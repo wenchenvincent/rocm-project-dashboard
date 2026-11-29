@@ -1,6 +1,66 @@
 {
-  "collected_at": "2026-11-28T16:28:26Z",
+  "collected_at": "2026-11-29T16:35:37Z",
   "prs": [
+    {
+      "number": 1047,
+      "title": "fix(umbp): plan local ranged puts object by object, with endpoint-only items",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T07:01:07Z",
+      "updated_at": "2026-11-29T14:49:08Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1047",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1113,
+      "title": "feat(umbp/standalone): a key a client reads whole leaves the store (UMBP_STANDALONE_READ_MOVES)",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T09:54:15Z",
+      "updated_at": "2026-11-29T10:04:47Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1113",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1112,
+      "title": "feat(umbp/l1): one copy - a load takes the store's copy with it (UMBP_L1_STORE_MOVE)",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T09:54:13Z",
+      "updated_at": "2026-11-29T10:04:45Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1112",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1111,
+      "title": "feat(umbp/l1): the store's own eviction is told to the L1 pools, and takes what they hold first",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T09:54:10Z",
+      "updated_at": "2026-11-29T10:04:43Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1111",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1110,
+      "title": "fix(umbp): a lookup changes nothing; a client touches what it loads",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T12:54:00Z",
+      "updated_at": "2026-11-29T08:22:58Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1110",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1042,
       "title": "feat(cco): ccoProxy, a host-proxy RDMA transport (KIWI step 2)",
@@ -38,18 +98,6 @@
       "draft": false
     },
     {
-      "number": 1110,
-      "title": "feat(umbp): lookups change nothing; BatchLease protects what a client loads",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T12:54:00Z",
-      "updated_at": "2026-11-27T12:58:23Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1110",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1049,
       "title": "perf(umbp): search the page bitmap a word at a time",
       "author": "isytwu",
@@ -70,18 +118,6 @@
       "created_at": "2026-11-19T07:01:09Z",
       "updated_at": "2026-11-27T12:09:07Z",
       "html_url": "https://github.com/ROCm/mori/pull/1048",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1047,
-      "title": "fix(umbp): plan local ranged puts object by object, with endpoint-only items",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T07:01:07Z",
-      "updated_at": "2026-11-27T12:09:05Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1047",
       "labels": [],
       "draft": false
     },

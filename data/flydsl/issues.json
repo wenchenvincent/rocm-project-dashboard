@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-11-28T16:28:32Z",
+  "collected_at": "2026-11-29T16:35:42Z",
   "issues": [
+    {
+      "number": 1339,
+      "title": "[Codegen][gfx950] fx.copy BufferCopyLDS128b repeats loop-invariant readfirstlane and rebuilds DMA offsets",
+      "author": "LuweiZhou2025",
+      "state": "open",
+      "created_at": "2026-10-28T02:56:30Z",
+      "updated_at": "2026-11-29T11:25:01Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1339",
+      "labels": []
+    },
     {
       "number": 1525,
       "title": "[gfx1201] `rocdl.cvt_pk_f32_fp8` on per-thread data cannot be built from the PyPI wheel (0.4.1, 0.5.4)",
@@ -22,16 +32,6 @@
       "labels": []
     },
     {
-      "number": 1339,
-      "title": "[Codegen][gfx950] fx.copy BufferCopyLDS128b repeats loop-invariant readfirstlane and rebuilds DMA offsets",
-      "author": "LuweiZhou2025",
-      "state": "open",
-      "created_at": "2026-10-28T02:56:30Z",
-      "updated_at": "2026-11-25T06:59:33Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1339",
-      "labels": []
-    },
-    {
       "number": 1493,
       "title": "[Bug] Custom all-reduce: graph pointer arrays are allocated in the capture pool, so a replay can overwrite them",
       "author": "Arist12",
@@ -49,16 +49,6 @@
       "created_at": "2026-11-23T23:39:57Z",
       "updated_at": "2026-11-23T23:39:57Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1491",
-      "labels": []
-    },
-    {
-      "number": 1472,
-      "title": "[Issue]: examples/01-vectorAdd.py: out-of-bounds float4 accesses when N is not a multiple of 4",
-      "author": "francois141",
-      "state": "open",
-      "created_at": "2026-11-21T21:25:06Z",
-      "updated_at": "2026-11-21T21:29:01Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1472",
       "labels": []
     },
     {

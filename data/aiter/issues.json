@@ -1,17 +1,187 @@
 {
-  "collected_at": "2026-11-28T16:28:13Z",
+  "collected_at": "2026-11-29T16:35:24Z",
   "issues": [
+    {
+      "number": 4524,
+      "title": "Please ship official gfx90a builds of the fmha_v3_fwd ASM kernels (48 of 56 are assembler-verified portable)",
+      "author": "davetha",
+      "state": "open",
+      "created_at": "2026-08-03T06:54:11Z",
+      "updated_at": "2026-11-29T16:33:29Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4524",
+      "labels": []
+    },
+    {
+      "number": 5160,
+      "title": "[gfx950] CK mha_batch_prefill: no group-mode paged instances at head_dim 64 (blocks gpt-oss-style GQA prefill entirely)",
+      "author": "alexnails",
+      "state": "open",
+      "created_at": "2026-09-01T00:58:32Z",
+      "updated_at": "2026-11-29T16:32:24Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5160",
+      "labels": []
+    },
+    {
+      "number": 4168,
+      "title": "[Feature]: Missing Prefix LM and Non-Causal kernel ",
+      "author": "GodRishUniverse",
+      "state": "open",
+      "created_at": "2026-07-09T20:40:23Z",
+      "updated_at": "2026-11-29T16:28:23Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4168",
+      "labels": []
+    },
+    {
+      "number": 7333,
+      "title": "[Perf] Gemma 4 26B-A4B BF16 on MI350P: CK MoE stage-2 kernel at ~30% of peak, stalled on memory waits (MoE 1.14x H200 prefill, 1.48x decode)",
+      "author": "amd-sriram",
+      "state": "open",
+      "created_at": "2026-11-02T11:17:45Z",
+      "updated_at": "2026-11-29T16:27:18Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/7333",
+      "labels": []
+    },
+    {
+      "number": 8136,
+      "title": "[Issue]: chunked_prefill_paged_decode uses the head count for the default attention scale",
+      "author": "jeffchen006",
+      "state": "open",
+      "created_at": "2026-11-17T23:35:45Z",
+      "updated_at": "2026-11-29T16:26:00Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8136",
+      "labels": []
+    },
+    {
+      "number": 2493,
+      "title": "Need MLA decode micro-benchmark for MI355X vs B300 operator comparison",
+      "author": "sunway513",
+      "state": "open",
+      "created_at": "2026-03-26T23:29:33Z",
+      "updated_at": "2026-11-29T16:22:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2493",
+      "labels": []
+    },
+    {
+      "number": 2749,
+      "title": "[Issue]: pa_mqa_logits problem with amd mi300x",
+      "author": "sir3mat",
+      "state": "open",
+      "created_at": "2026-04-15T14:45:03Z",
+      "updated_at": "2026-11-29T16:22:50Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2749",
+      "labels": []
+    },
+    {
+      "number": 181,
+      "title": "[Feature]: support seqlen_q large than 1 for PagedAttention with FP8KV",
+      "author": "sijiac",
+      "state": "open",
+      "created_at": "2025-03-06T05:57:49Z",
+      "updated_at": "2026-11-29T16:22:48Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/181",
+      "labels": []
+    },
+    {
+      "number": 3689,
+      "title": "aiter #3391 Caused SGLang MLA FP8/MXFP4 Prefill Paths Fail",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-06-12T04:29:15Z",
+      "updated_at": "2026-11-29T16:22:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3689",
+      "labels": []
+    },
+    {
+      "number": 4363,
+      "title": "[MLA][gfx942] Native qh64 fp8 persistent decode kernel GPU-faults at page_size=1 (block_size=1)",
+      "author": "MohitAMD",
+      "state": "open",
+      "created_at": "2026-07-24T01:01:26Z",
+      "updated_at": "2026-11-29T16:22:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4363",
+      "labels": []
+    },
+    {
+      "number": 3062,
+      "title": "[Issue]: aiter ASM paged-attention `block_id` truncation at the 2 GB / 65,536-block boundary",
+      "author": "yhl-amd",
+      "state": "open",
+      "created_at": "2026-05-07T03:32:25Z",
+      "updated_at": "2026-11-29T16:22:43Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3062",
+      "labels": []
+    },
+    {
+      "number": 6187,
+      "title": "gfx950 FP8 attention forward (MHA v4 `fwd_hd128_fp8`, v3 `fwd_hd128_fp8_group`) occasionally returns different results for identical inputs",
+      "author": "iseeyuan",
+      "state": "open",
+      "created_at": "2026-10-06T21:23:16Z",
+      "updated_at": "2026-11-29T16:17:59Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6187",
+      "labels": []
+    },
+    {
+      "number": 8893,
+      "title": "[Bug][gfx942] Missing software s_nop wait states for VALU->SGPR->VMEM (allreduce_*_N8192), VGPR->DPP & MFMA->VALU (pa/mla/flatmm), M0->LDS DMA, and gfx942 VALU->SGPR->VALU hazards",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:51Z",
+      "updated_at": "2026-11-29T09:27:50Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8893",
+      "labels": []
+    },
     {
       "number": 7037,
       "title": "Triton nightly status",
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-10-27T15:37:53Z",
-      "updated_at": "2026-11-28T07:26:02Z",
+      "updated_at": "2026-11-29T07:37:32Z",
       "html_url": "https://github.com/ROCm/aiter/issues/7037",
       "labels": [
         "triton-nightly"
       ]
+    },
+    {
+      "number": 8894,
+      "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:56Z",
+      "updated_at": "2026-11-29T07:35:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8894",
+      "labels": []
+    },
+    {
+      "number": 8892,
+      "title": "[Bug][gfx942][fmoe] Off-by-one VGPR allocation collision on v44 causes unawaited VMEM->VALU WAW race in 88 192-wide g1u1 kernels",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:46Z",
+      "updated_at": "2026-11-29T07:35:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8892",
+      "labels": []
+    },
+    {
+      "number": 8891,
+      "title": "[Bug][gfx942][fmha_v4_fwd] Missing vmcnt(0) on 0-KV-block path into label_anti_drain0_shared causes VMEM RAW/WAW hazard and FP8 NaN poisoning in all 8 256x64 sparse/SOL kernels",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:42Z",
+      "updated_at": "2026-11-29T07:35:42Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8891",
+      "labels": []
+    },
+    {
+      "number": 8890,
+      "title": "[Bug][gfx942][fmha_v3_bwd] Missing s_waitcnt lgkmcnt(0) between ds_read_b32 and buffer_store_dword in all 24 bwd_hd*_dq_convert_*.co kernels",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:37Z",
+      "updated_at": "2026-11-29T07:35:37Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8890",
+      "labels": []
     },
     {
       "number": 5356,
@@ -790,16 +960,6 @@
       "labels": []
     },
     {
-      "number": 6187,
-      "title": "gfx950 FP8 attention forward (MHA v4 `fwd_hd128_fp8`, v3 `fwd_hd128_fp8_group`) occasionally returns different results for identical inputs",
-      "author": "iseeyuan",
-      "state": "open",
-      "created_at": "2026-10-06T21:23:16Z",
-      "updated_at": "2026-11-23T18:59:03Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6187",
-      "labels": []
-    },
-    {
       "number": 5086,
       "title": "[Bug] BF16 FMHA returns zero for finite extreme negative logits",
       "author": "akshatvishu",
@@ -1159,16 +1319,6 @@
       "labels": []
     },
     {
-      "number": 181,
-      "title": "[Feature]: support seqlen_q large than 1 for PagedAttention with FP8KV",
-      "author": "sijiac",
-      "state": "open",
-      "created_at": "2025-03-06T05:57:49Z",
-      "updated_at": "2026-11-23T13:05:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/181",
-      "labels": []
-    },
-    {
       "number": 767,
       "title": "[Issue]: Attention not correct",
       "author": "ChengYao-amd",
@@ -1391,16 +1541,6 @@
       "labels": []
     },
     {
-      "number": 2493,
-      "title": "Need MLA decode micro-benchmark for MI355X vs B300 operator comparison",
-      "author": "sunway513",
-      "state": "open",
-      "created_at": "2026-03-26T23:29:33Z",
-      "updated_at": "2026-11-23T13:05:00Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2493",
-      "labels": []
-    },
-    {
       "number": 2484,
       "title": "[Bug] Step-3.5-Flash-FP8 via vLLM fails on ROCm AITER MoE with missing swiglustep",
       "author": "GoldenGrapeGentleman",
@@ -1448,16 +1588,6 @@
       "created_at": "2026-04-22T20:35:18Z",
       "updated_at": "2026-11-23T13:04:58Z",
       "html_url": "https://github.com/ROCm/aiter/issues/2870",
-      "labels": []
-    },
-    {
-      "number": 2749,
-      "title": "[Issue]: pa_mqa_logits problem with amd mi300x",
-      "author": "sir3mat",
-      "state": "open",
-      "created_at": "2026-04-15T14:45:03Z",
-      "updated_at": "2026-11-23T13:04:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2749",
       "labels": []
     },
     {
@@ -1515,16 +1645,6 @@
       ]
     },
     {
-      "number": 3062,
-      "title": "[Issue]: aiter ASM paged-attention `block_id` truncation at the 2 GB / 65,536-block boundary",
-      "author": "yhl-amd",
-      "state": "open",
-      "created_at": "2026-05-07T03:32:25Z",
-      "updated_at": "2026-11-23T13:04:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3062",
-      "labels": []
-    },
-    {
       "number": 3443,
       "title": "AITER Development Roadmap (2026 Q3)",
       "author": "sunway513",
@@ -1572,16 +1692,6 @@
       "created_at": "2026-05-15T08:51:23Z",
       "updated_at": "2026-11-23T13:04:51Z",
       "html_url": "https://github.com/ROCm/aiter/issues/3218",
-      "labels": []
-    },
-    {
-      "number": 3689,
-      "title": "aiter #3391 Caused SGLang MLA FP8/MXFP4 Prefill Paths Fail",
-      "author": "bingxche",
-      "state": "open",
-      "created_at": "2026-06-12T04:29:15Z",
-      "updated_at": "2026-11-23T13:04:50Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3689",
       "labels": []
     },
     {
@@ -1695,26 +1805,6 @@
       "labels": []
     },
     {
-      "number": 4168,
-      "title": "[Feature]: Missing Prefix LM and Non-Causal kernel ",
-      "author": "GodRishUniverse",
-      "state": "open",
-      "created_at": "2026-07-09T20:40:23Z",
-      "updated_at": "2026-11-23T13:04:42Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4168",
-      "labels": []
-    },
-    {
-      "number": 4455,
-      "title": "[Issue]: [FMHA][gfx950] flash_attn_varlen_func with block_table GPU-faults on bf16 paged KV",
-      "author": "ZJLi2013",
-      "state": "open",
-      "created_at": "2026-07-30T08:23:36Z",
-      "updated_at": "2026-11-23T13:04:41Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4455",
-      "labels": []
-    },
-    {
       "number": 4364,
       "title": "[MLA] qh16 fp8 sparse decode run-to-run nondeterministic (split-K reduce) \u2014 \u00b11-2 NIAH needle",
       "author": "MohitAMD",
@@ -1722,16 +1812,6 @@
       "created_at": "2026-07-24T01:01:36Z",
       "updated_at": "2026-11-23T13:04:41Z",
       "html_url": "https://github.com/ROCm/aiter/issues/4364",
-      "labels": []
-    },
-    {
-      "number": 4363,
-      "title": "[MLA][gfx942] Native qh64 fp8 persistent decode kernel GPU-faults at page_size=1 (block_size=1)",
-      "author": "MohitAMD",
-      "state": "open",
-      "created_at": "2026-07-24T01:01:26Z",
-      "updated_at": "2026-11-23T13:04:41Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4363",
       "labels": []
     },
     {
@@ -1792,16 +1872,6 @@
       "created_at": "2026-07-30T08:32:25Z",
       "updated_at": "2026-11-23T13:04:40Z",
       "html_url": "https://github.com/ROCm/aiter/issues/4456",
-      "labels": []
-    },
-    {
-      "number": 4524,
-      "title": "Please ship official gfx90a builds of the fmha_v3_fwd ASM kernels (48 of 56 are assembler-verified portable)",
-      "author": "davetha",
-      "state": "open",
-      "created_at": "2026-08-03T06:54:11Z",
-      "updated_at": "2026-11-23T13:04:39Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4524",
       "labels": []
     },
     {
@@ -1922,16 +1992,6 @@
       "created_at": "2026-09-01T00:58:49Z",
       "updated_at": "2026-11-23T13:04:28Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5161",
-      "labels": []
-    },
-    {
-      "number": 5160,
-      "title": "[gfx950] CK mha_batch_prefill: no group-mode paged instances at head_dim 64 (blocks gpt-oss-style GQA prefill entirely)",
-      "author": "alexnails",
-      "state": "open",
-      "created_at": "2026-09-01T00:58:32Z",
-      "updated_at": "2026-11-23T13:04:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5160",
       "labels": []
     },
     {
@@ -2279,16 +2339,6 @@
       "labels": []
     },
     {
-      "number": 6414,
-      "title": "[mha_v4] Suspected correctness issue: MXFP6 / MXFP4 V recipes are wrong when the KV length is not a multiple of 128 (gfx950)",
-      "author": "manproai",
-      "state": "open",
-      "created_at": "2026-10-12T04:53:43Z",
-      "updated_at": "2026-11-23T13:04:00Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6414",
-      "labels": []
-    },
-    {
       "number": 6413,
       "title": "[mha_v4] Suspected correctness issue: sorted-sparse output differs from dense for the MXFP8 recipe with an all-true block mask (gfx950)",
       "author": "manproai",
@@ -2376,16 +2426,6 @@
       "created_at": "2026-10-20T18:44:01Z",
       "updated_at": "2026-11-23T13:03:58Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6733",
-      "labels": []
-    },
-    {
-      "number": 7333,
-      "title": "[Perf] Gemma 4 26B-A4B BF16 on MI350P: CK MoE stage-2 kernel at ~30% of peak, stalled on memory waits (MoE 1.14x H200 prefill, 1.48x decode)",
-      "author": "amd-sriram",
-      "state": "open",
-      "created_at": "2026-11-02T11:17:45Z",
-      "updated_at": "2026-11-23T13:03:57Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7333",
       "labels": []
     },
     {
@@ -2529,16 +2569,6 @@
       "created_at": "2026-11-17T23:36:02Z",
       "updated_at": "2026-11-23T13:03:47Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8138",
-      "labels": []
-    },
-    {
-      "number": 8136,
-      "title": "[Issue]: chunked_prefill_paged_decode uses the head count for the default attention scale",
-      "author": "jeffchen006",
-      "state": "open",
-      "created_at": "2026-11-17T23:35:45Z",
-      "updated_at": "2026-11-23T13:03:47Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8136",
       "labels": []
     },
     {
@@ -3826,18 +3856,6 @@
       "updated_at": "2026-03-20T23:11:13Z",
       "html_url": "https://github.com/ROCm/aiter/issues/2405",
       "labels": []
-    },
-    {
-      "number": 2370,
-      "title": "[Feature]: MI450 FAv3 fwd mxfp8 hd64 poc asm kernels",
-      "author": "shay-li77",
-      "state": "open",
-      "created_at": "2026-03-20T03:18:31Z",
-      "updated_at": "2026-03-20T03:28:42Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2370",
-      "labels": [
-        "KernelsCore"
-      ]
     },
     {
       "number": 2364,

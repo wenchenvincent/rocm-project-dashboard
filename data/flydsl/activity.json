@@ -1,20 +1,20 @@
 {
-  "collected_at": "2026-11-28T16:31:35Z",
+  "collected_at": "2026-11-29T16:38:32Z",
   "project": "flydsl",
   "repo": "ROCm/FlyDSL",
   "pr_velocity": {
     "this_week": {
-      "opened": 64,
-      "merged": 32,
-      "closed": 15
+      "opened": 60,
+      "merged": 30,
+      "closed": 14
     },
     "last_week": {
-      "opened": 49,
-      "merged": 21,
-      "closed": 15
+      "opened": 54,
+      "merged": 24,
+      "closed": 16
     },
-    "median_time_to_merge_hours": 21.6,
-    "merge_count": 53,
+    "median_time_to_merge_hours": 22.0,
+    "merge_count": 54,
     "stale_prs": 14
   },
   "contributors": {
@@ -23,15 +23,15 @@
     "top_contributors": [
       {
         "author": "sjfeng1999",
-        "prs_submitted": 23,
-        "prs_merged": 19,
-        "commits": 24
+        "prs_submitted": 22,
+        "prs_merged": 18,
+        "commits": 23
       },
       {
         "author": "coderfeli",
         "prs_submitted": 20,
         "prs_merged": 15,
-        "commits": 20
+        "commits": 19
       },
       {
         "author": "Phil-amd",
@@ -47,7 +47,7 @@
       },
       {
         "author": "Arist12",
-        "prs_submitted": 10,
+        "prs_submitted": 11,
         "prs_merged": 2,
         "commits": 2
       },
@@ -66,8 +66,8 @@
       {
         "author": "merrittttt",
         "prs_submitted": 7,
-        "prs_merged": 0,
-        "commits": 0
+        "prs_merged": 1,
+        "commits": 1
       },
       {
         "author": "fsx950223",
@@ -85,17 +85,17 @@
     "bus_factor": 2
   },
   "issue_health": {
-    "total_open": 62,
-    "opened_this_week": 11,
-    "closed_this_week": 5,
-    "unanswered": 21
+    "total_open": 61,
+    "opened_this_week": 4,
+    "closed_this_week": 6,
+    "unanswered": 27
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 4.4,
-    "avg_interval_days": 10.2,
+    "days_since_last": 0.1,
+    "avg_interval_days": 7.6,
     "total_releases": 5,
-    "latest_tag": "v0.5.3"
+    "latest_tag": "v0.5.4"
   }
 }

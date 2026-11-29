@@ -1,23 +1,23 @@
 {
-  "collected_at": "2026-11-28T16:29:15Z",
+  "collected_at": "2026-11-29T16:36:17Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "CI - Bazel ROCm tests",
-    "run_id": 46132589227,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/46132589227",
-    "run_date": "2026-11-28T10:04:51Z",
-    "conclusion": "failure",
+    "run_id": 46241010857,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/46241010857",
+    "run_date": "2026-11-29T08:29:49Z",
+    "conclusion": "success",
     "summary": {
       "total_jobs": 2,
-      "passed": 1,
-      "failed": 1,
+      "passed": 2,
+      "failed": 0,
       "skipped": 0,
-      "pass_rate": 50.0
+      "pass_rate": 100.0
     },
     "suites": [
       {
-        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=pypi_latest, x64=0, build_jax=true, build_jaxlib=false",
-        "conclusion": "failure",
+        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=head, x64=0, build_jax=true, build_jaxlib=wheel",
+        "conclusion": "success",
         "tests": null,
         "passed": null,
         "failed": null,
@@ -25,7 +25,7 @@
         "errors": null
       },
       {
-        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=head, x64=0, build_jax=true, build_jaxlib=wheel",
+        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=pypi_latest, x64=0, build_jax=true, build_jaxlib=false",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -37,9 +37,9 @@
   },
   "cuda": {
     "workflow_name": "CI - Bazel H100 and B200 CUDA tests",
-    "run_id": 46163595233,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/46163595233",
-    "run_date": "2026-11-28T16:26:04Z",
+    "run_id": 46282392380,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/46282392380",
+    "run_date": "2026-11-29T16:33:12Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,

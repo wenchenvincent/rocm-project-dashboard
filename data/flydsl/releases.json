@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-11-28T16:28:32Z",
+  "collected_at": "2026-11-29T16:35:43Z",
   "releases": [
+    {
+      "tag_name": "v0.5.4",
+      "name": "v0.5.4",
+      "published_at": "2026-11-29T13:10:26Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/releases/tag/v0.5.4",
+      "prerelease": false
+    },
     {
       "tag_name": "v0.5.3",
       "name": "v0.5.3",
@@ -27,13 +34,6 @@
       "name": "v0.4.1",
       "published_at": "2026-10-30T06:45:14Z",
       "html_url": "https://github.com/ROCm/FlyDSL/releases/tag/v0.4.1",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v0.4.0",
-      "name": "v0.4.0",
-      "published_at": "2026-10-14T14:48:28Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/releases/tag/v0.4.0",
       "prerelease": false
     }
   ]

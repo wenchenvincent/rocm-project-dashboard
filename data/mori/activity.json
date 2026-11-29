@@ -1,17 +1,17 @@
 {
-  "collected_at": "2026-11-28T16:31:27Z",
+  "collected_at": "2026-11-29T16:38:25Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 40,
+      "opened": 41,
       "merged": 32,
       "closed": 5
     },
     "last_week": {
       "opened": 59,
       "merged": 26,
-      "closed": 12
+      "closed": 11
     },
     "median_time_to_merge_hours": 46.7,
     "merge_count": 59,
@@ -25,11 +25,11 @@
         "author": "jhchouuu",
         "prs_submitted": 35,
         "prs_merged": 18,
-        "commits": 24
+        "commits": 23
       },
       {
         "author": "TianDi101",
-        "prs_submitted": 26,
+        "prs_submitted": 29,
         "prs_merged": 14,
         "commits": 21
       },
@@ -43,7 +43,7 @@
         "author": "kawhil-amd",
         "prs_submitted": 12,
         "prs_merged": 7,
-        "commits": 13
+        "commits": 12
       },
       {
         "author": "amirakb89",
@@ -73,7 +73,7 @@
         "author": "wuyl1",
         "prs_submitted": 5,
         "prs_merged": 0,
-        "commits": 3
+        "commits": 2
       },
       {
         "author": "BadrBasowid",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 22.3,
+    "days_since_last": 23.3,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-11-28T16:27:42Z",
+  "collected_at": "2026-11-29T16:34:55Z",
   "prs": [
+    {
+      "number": 12838,
+      "title": "[AMD] Load the mbarrier state atomically in the wait loop",
+      "author": "jammm",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-19T06:58:23Z",
+      "updated_at": "2026-11-28T23:58:44Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12838",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12992,
+      "title": "[AMD] Make acquire atomics invalidate every wave's L0 in WGP mode",
+      "author": "antiagainst",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-28T23:15:40Z",
+      "updated_at": "2026-11-28T23:15:40Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12992",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 12964,
       "title": "[AMD] Accept buffer descriptors and soffset in buffer atomic RMW/CAS ops",
@@ -434,18 +458,6 @@
       "draft": false
     },
     {
-      "number": 12838,
-      "title": "[AMD] Load the mbarrier state atomically in the wait loop",
-      "author": "jammm",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T06:58:23Z",
-      "updated_at": "2026-11-19T14:20:00Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12838",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12759,
       "title": "[AMD][Gluon] Add CDNA5 cooperative atomic ops",
       "author": "efric",
@@ -706,18 +718,6 @@
       "created_at": "2026-11-06T23:09:44Z",
       "updated_at": "2026-11-10T19:54:56Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12651",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12646,
-      "title": "[AMD][ConSan] Handle startup cluster barrier synchronization in multi-CTA kernels",
-      "author": "PMylon",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-06T09:20:07Z",
-      "updated_at": "2026-11-10T19:00:58Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12646",
       "labels": [],
       "draft": false
     }
