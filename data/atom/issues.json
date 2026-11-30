@@ -1,6 +1,102 @@
 {
-  "collected_at": "2026-11-29T16:35:35Z",
+  "collected_at": "2026-11-30T20:36:27Z",
   "issues": [
+    {
+      "number": 2081,
+      "title": "[Feature]: Profiler: option to set a profiler window",
+      "author": "devalshahamd",
+      "state": "open",
+      "created_at": "2026-08-28T15:27:53Z",
+      "updated_at": "2026-11-30T20:05:22Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2081",
+      "labels": []
+    },
+    {
+      "number": 4005,
+      "title": "[Perf Regression] 15 config(s) regressed @ 27529b88",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-11-30T16:41:48Z",
+      "updated_at": "2026-11-30T16:41:48Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4005",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 2928,
+      "title": "[Issue]: Native sampler shares one exponential-noise row across all unfiltered stochastic rows of a batch (ordinary n=1 requests)",
+      "author": "yelkhamra",
+      "state": "open",
+      "created_at": "2026-11-02T19:51:54Z",
+      "updated_at": "2026-11-30T16:29:58Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2928",
+      "labels": []
+    },
+    {
+      "number": 3657,
+      "title": "[RFC] ATOM gRPC interface for atomesh: token ids in, token ids out",
+      "author": "Jasen2201",
+      "state": "open",
+      "created_at": "2026-11-21T12:53:11Z",
+      "updated_at": "2026-11-30T09:06:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3657",
+      "labels": []
+    },
+    {
+      "number": 702,
+      "title": "[Issue]:  aiter ASM paged-attention with block_size=16",
+      "author": "yhl-amd",
+      "state": "open",
+      "created_at": "2026-05-06T16:17:14Z",
+      "updated_at": "2026-11-30T03:33:26Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/702",
+      "labels": []
+    },
+    {
+      "number": 3120,
+      "title": "GLM-5.3-Flash with bf16 KV: aiter MLA decode misreads KV stored past 4 GiB of a layer's cache",
+      "author": "PerryZhang01",
+      "state": "open",
+      "created_at": "2026-11-09T12:07:38Z",
+      "updated_at": "2026-11-30T03:33:25Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3120",
+      "labels": []
+    },
+    {
+      "number": 3123,
+      "title": "[Bug] Qwen3.8-Flash-Next (qwen4_exp) image prompts crash on a prefix-cache hit inside or past an image",
+      "author": "syang-genai",
+      "state": "open",
+      "created_at": "2026-11-09T13:26:07Z",
+      "updated_at": "2026-11-30T03:33:24Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3123",
+      "labels": []
+    },
+    {
+      "number": 2865,
+      "title": "Qwen3.5 image prompt: prefix-cache hit covering image tokens crashes merge_multimodal_embeddings (shape mismatch), reproduces on main without offload",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-10-30T13:35:30Z",
+      "updated_at": "2026-11-30T03:33:23Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2865",
+      "labels": []
+    },
+    {
+      "number": 3970,
+      "title": "[Perf Regression] 6 config(s) regressed @ c543d1bd",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-11-29T22:57:57Z",
+      "updated_at": "2026-11-29T22:57:57Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3970",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
     {
       "number": 3968,
       "title": "[Perf Regression] 18 config(s) regressed @ c543d1bd",
@@ -55,16 +151,6 @@
       "created_at": "2026-11-12T04:38:48Z",
       "updated_at": "2026-11-28T13:04:53Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3231",
-      "labels": []
-    },
-    {
-      "number": 2081,
-      "title": "[Feature]: Profiler: option to set a profiler window",
-      "author": "devalshahamd",
-      "state": "open",
-      "created_at": "2026-08-28T15:27:53Z",
-      "updated_at": "2026-11-28T05:42:47Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2081",
       "labels": []
     },
     {
@@ -265,16 +351,6 @@
       ]
     },
     {
-      "number": 3657,
-      "title": "[RFC] ATOM gRPC interface for atomesh: token ids in, token ids out",
-      "author": "Jasen2201",
-      "state": "open",
-      "created_at": "2026-11-21T12:53:11Z",
-      "updated_at": "2026-11-23T09:02:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3657",
-      "labels": []
-    },
-    {
       "number": 3259,
       "title": "[RFC] Pluggable KV pool backend: MORI-UMBP owns the L1 (HBM) pool so DP ranks share it",
       "author": "TianDi101",
@@ -292,16 +368,6 @@
       "created_at": "2026-08-18T09:51:22Z",
       "updated_at": "2026-11-23T06:37:58Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/1944",
-      "labels": []
-    },
-    {
-      "number": 2928,
-      "title": "[Issue]: Native sampler shares one exponential-noise row across all unfiltered stochastic rows of a batch (ordinary n=1 requests)",
-      "author": "yelkhamra",
-      "state": "open",
-      "created_at": "2026-11-02T19:51:54Z",
-      "updated_at": "2026-11-23T06:26:12Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2928",
       "labels": []
     },
     {
@@ -593,16 +659,6 @@
       ]
     },
     {
-      "number": 702,
-      "title": "[Issue]:  aiter ASM paged-attention with block_size=16",
-      "author": "yhl-amd",
-      "state": "open",
-      "created_at": "2026-05-06T16:17:14Z",
-      "updated_at": "2026-11-19T07:44:50Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/702",
-      "labels": []
-    },
-    {
       "number": 707,
       "title": "[Tracker]: DeepSeek-V4 Support and Optimization on ATOM",
       "author": "jamestangg",
@@ -877,16 +933,6 @@
       "labels": []
     },
     {
-      "number": 2865,
-      "title": "Qwen3.5 image prompt: prefix-cache hit covering image tokens crashes merge_multimodal_embeddings (shape mismatch), reproduces on main without offload",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "created_at": "2026-10-30T13:35:30Z",
-      "updated_at": "2026-11-19T07:43:28Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2865",
-      "labels": []
-    },
-    {
       "number": 2866,
       "title": "Qwen3-Next-80B-A3B-Instruct-FP8 (TP1, cudagraph): HIP illegal memory access after 193/200 GSM8K requests; --enforce-eager is fine",
       "author": "ZLkanyo009",
@@ -993,26 +1039,6 @@
       "created_at": "2026-11-05T07:29:56Z",
       "updated_at": "2026-11-19T07:43:01Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3032",
-      "labels": []
-    },
-    {
-      "number": 3120,
-      "title": "GLM-5.3-Flash with bf16 KV: aiter MLA decode misreads KV stored past 4 GiB of a layer's cache",
-      "author": "PerryZhang01",
-      "state": "open",
-      "created_at": "2026-11-09T12:07:38Z",
-      "updated_at": "2026-11-19T07:42:56Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3120",
-      "labels": []
-    },
-    {
-      "number": 3123,
-      "title": "[Bug] Qwen3.8-Flash-Next (qwen4_exp) image prompts crash on a prefix-cache hit inside or past an image",
-      "author": "syang-genai",
-      "state": "open",
-      "created_at": "2026-11-09T13:26:07Z",
-      "updated_at": "2026-11-19T07:42:53Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3123",
       "labels": []
     },
     {

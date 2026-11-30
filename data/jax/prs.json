@@ -1,6 +1,47 @@
 {
-  "collected_at": "2026-11-29T16:34:29Z",
+  "collected_at": "2026-11-30T20:35:02Z",
   "prs": [
+    {
+      "number": 43007,
+      "title": "[ROCm] Skip the GPU topology fingerprint check in ROCm CI tests",
+      "author": "AratiGanesh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T19:16:18Z",
+      "updated_at": "2026-11-30T19:40:38Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/43007",
+      "labels": [
+        "pull ready"
+      ],
+      "draft": false
+    },
+    {
+      "number": 42992,
+      "title": "Don't hard-code Ubuntu's clang in rocm_clang_local",
+      "author": "haampie",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T09:38:19Z",
+      "updated_at": "2026-11-30T09:51:02Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42992",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 42742,
+      "title": "Mark Open MPI GPU test multiaccelerator and require 4 GPUs",
+      "author": "tsrw2048",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-18T19:18:07Z",
+      "updated_at": "2026-11-30T08:07:15Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42742",
+      "labels": [
+        "pull ready",
+        "AMD GPU"
+      ],
+      "draft": false
+    },
     {
       "number": 42843,
       "title": "[ROCm] Allow post-release versions in the JAX version test regex",

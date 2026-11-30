@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-11-29T16:38:25Z",
+  "collected_at": "2026-11-30T20:39:29Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 41,
-      "merged": 32,
-      "closed": 5
+      "opened": 40,
+      "merged": 30,
+      "closed": 8
     },
     "last_week": {
-      "opened": 59,
-      "merged": 26,
+      "opened": 58,
+      "merged": 28,
       "closed": 11
     },
-    "median_time_to_merge_hours": 46.7,
-    "merge_count": 59,
+    "median_time_to_merge_hours": 83.6,
+    "merge_count": 58,
     "stale_prs": 33
   },
   "contributors": {
-    "active_this_week": 24,
-    "total_contributors": 51,
+    "active_this_week": 23,
+    "total_contributors": 52,
     "top_contributors": [
       {
         "author": "jhchouuu",
         "prs_submitted": 35,
-        "prs_merged": 18,
-        "commits": 23
+        "prs_merged": 17,
+        "commits": 25
       },
       {
         "author": "TianDi101",
@@ -35,15 +35,15 @@
       },
       {
         "author": "isytwu",
-        "prs_submitted": 18,
-        "prs_merged": 2,
-        "commits": 8
+        "prs_submitted": 17,
+        "prs_merged": 3,
+        "commits": 9
       },
       {
         "author": "kawhil-amd",
         "prs_submitted": 12,
         "prs_merged": 7,
-        "commits": 12
+        "commits": 11
       },
       {
         "author": "amirakb89",
@@ -52,10 +52,10 @@
         "commits": 5
       },
       {
-        "author": "zhangfei829",
-        "prs_submitted": 8,
-        "prs_merged": 8,
-        "commits": 10
+        "author": "wuyl1",
+        "prs_submitted": 6,
+        "prs_merged": 0,
+        "commits": 1
       },
       {
         "author": "i-chaochen",
@@ -70,10 +70,10 @@
         "commits": 0
       },
       {
-        "author": "wuyl1",
+        "author": "pemeliya",
         "prs_submitted": 5,
-        "prs_merged": 0,
-        "commits": 2
+        "prs_merged": 1,
+        "commits": 1
       },
       {
         "author": "BadrBasowid",
@@ -82,18 +82,18 @@
         "commits": 1
       }
     ],
-    "bus_factor": 3
+    "bus_factor": 4
   },
   "issue_health": {
     "total_open": 40,
-    "opened_this_week": 2,
+    "opened_this_week": 1,
     "closed_this_week": 4,
     "unanswered": 15
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 23.3,
+    "days_since_last": 24.5,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

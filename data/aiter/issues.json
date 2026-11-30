@@ -1,6 +1,178 @@
 {
-  "collected_at": "2026-11-29T16:35:24Z",
+  "collected_at": "2026-11-30T20:36:14Z",
   "issues": [
+    {
+      "number": 8958,
+      "title": "gemm_a16w16 raises on M=0 (empty batch); hangs DP-attention serving on gfx1250 after #8031",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-11-30T20:24:16Z",
+      "updated_at": "2026-11-30T20:24:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8958",
+      "labels": []
+    },
+    {
+      "number": 8539,
+      "title": "[Issue]: gfx1250 a8w4 grouped MoE on 256x256x256 TDM tiles: wrong results, out-of-resources, or a hang",
+      "author": "andyluo7",
+      "state": "open",
+      "created_at": "2026-11-24T05:43:07Z",
+      "updated_at": "2026-11-30T17:12:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8539",
+      "labels": []
+    },
+    {
+      "number": 4168,
+      "title": "[Feature]: Missing Prefix LM and Non-Causal kernel ",
+      "author": "GodRishUniverse",
+      "state": "open",
+      "created_at": "2026-07-09T20:40:23Z",
+      "updated_at": "2026-11-30T15:54:26Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4168",
+      "labels": []
+    },
+    {
+      "number": 8934,
+      "title": "[FlyDSL] One 128-point Hadamard transform for the Q/K prep, the attention A2A and rot_quant",
+      "author": "ksikiric",
+      "state": "open",
+      "created_at": "2026-11-30T13:23:23Z",
+      "updated_at": "2026-11-30T13:23:23Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8934",
+      "labels": []
+    },
+    {
+      "number": 8933,
+      "title": "[FlyDSL] INT8 4-wave GEMM: the bias as its own operand",
+      "author": "ksikiric",
+      "state": "open",
+      "created_at": "2026-11-30T13:23:21Z",
+      "updated_at": "2026-11-30T13:23:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8933",
+      "labels": []
+    },
+    {
+      "number": 8926,
+      "title": "[Bug] Missing third __syncthreads() in 2-stage all-reduce loop causes shared-memory WAR race across 4 kernels in custom_all_reduce.cuh",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-11-30T09:33:21Z",
+      "updated_at": "2026-11-30T09:33:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8926",
+      "labels": []
+    },
+    {
+      "number": 5049,
+      "title": "[Bug] fused MoE GPU-faults on GLM-5.3-Flash 288-expert/top-8 shape (gfx950, no tuned config)",
+      "author": "stefanskiasan",
+      "state": "open",
+      "created_at": "2026-08-27T10:27:17Z",
+      "updated_at": "2026-11-30T09:09:10Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5049",
+      "labels": []
+    },
+    {
+      "number": 7037,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-10-27T15:37:53Z",
+      "updated_at": "2026-11-30T07:36:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/7037",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 8140,
+      "title": "[Issue]: RoPE Q/K kernels change V when equal head counts are not a power of two",
+      "author": "jeffchen006",
+      "state": "open",
+      "created_at": "2026-11-17T23:36:15Z",
+      "updated_at": "2026-11-30T07:16:15Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8140",
+      "labels": []
+    },
+    {
+      "number": 5091,
+      "title": "[Bug] mp_tuner: a mapping error stalls the run forever \u2014 it is the only error path that never rebuilds gpu_map",
+      "author": "stefanskiasan",
+      "state": "open",
+      "created_at": "2026-08-29T00:25:56Z",
+      "updated_at": "2026-11-30T06:03:07Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5091",
+      "labels": []
+    },
+    {
+      "number": 8901,
+      "title": "[Issue]: gemm_a4w4 on gfx950 gives a row different bits depending on M",
+      "author": "josh-schell-amd",
+      "state": "open",
+      "created_at": "2026-11-30T02:03:00Z",
+      "updated_at": "2026-11-30T02:06:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8901",
+      "labels": []
+    },
+    {
+      "number": 2493,
+      "title": "Need MLA decode micro-benchmark for MI355X vs B300 operator comparison",
+      "author": "sunway513",
+      "state": "open",
+      "created_at": "2026-03-26T23:29:33Z",
+      "updated_at": "2026-11-30T01:38:47Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2493",
+      "labels": []
+    },
+    {
+      "number": 181,
+      "title": "[Feature]: support seqlen_q large than 1 for PagedAttention with FP8KV",
+      "author": "sijiac",
+      "state": "open",
+      "created_at": "2025-03-06T05:57:49Z",
+      "updated_at": "2026-11-30T01:38:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/181",
+      "labels": []
+    },
+    {
+      "number": 3689,
+      "title": "aiter #3391 Caused SGLang MLA FP8/MXFP4 Prefill Paths Fail",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-06-12T04:29:15Z",
+      "updated_at": "2026-11-30T01:38:43Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3689",
+      "labels": []
+    },
+    {
+      "number": 4363,
+      "title": "[MLA][gfx942] Native qh64 fp8 persistent decode kernel GPU-faults at page_size=1 (block_size=1)",
+      "author": "MohitAMD",
+      "state": "open",
+      "created_at": "2026-07-24T01:01:26Z",
+      "updated_at": "2026-11-30T01:38:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4363",
+      "labels": []
+    },
+    {
+      "number": 3062,
+      "title": "[Issue]: aiter ASM paged-attention `block_id` truncation at the 2 GB / 65,536-block boundary",
+      "author": "yhl-amd",
+      "state": "open",
+      "created_at": "2026-05-07T03:32:25Z",
+      "updated_at": "2026-11-30T01:38:39Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3062",
+      "labels": []
+    },
+    {
+      "number": 8523,
+      "title": "hipb_mm bpreshuffle FP8 GEMM returns NaN or wrong results at K % 64 == 32 on gfx942",
+      "author": "frida-andersson",
+      "state": "open",
+      "created_at": "2026-11-24T00:30:43Z",
+      "updated_at": "2026-11-29T17:11:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8523",
+      "labels": []
+    },
     {
       "number": 4524,
       "title": "Please ship official gfx90a builds of the fmha_v3_fwd ASM kernels (48 of 56 are assembler-verified portable)",
@@ -19,16 +191,6 @@
       "created_at": "2026-09-01T00:58:32Z",
       "updated_at": "2026-11-29T16:32:24Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5160",
-      "labels": []
-    },
-    {
-      "number": 4168,
-      "title": "[Feature]: Missing Prefix LM and Non-Causal kernel ",
-      "author": "GodRishUniverse",
-      "state": "open",
-      "created_at": "2026-07-09T20:40:23Z",
-      "updated_at": "2026-11-29T16:28:23Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4168",
       "labels": []
     },
     {
@@ -52,16 +214,6 @@
       "labels": []
     },
     {
-      "number": 2493,
-      "title": "Need MLA decode micro-benchmark for MI355X vs B300 operator comparison",
-      "author": "sunway513",
-      "state": "open",
-      "created_at": "2026-03-26T23:29:33Z",
-      "updated_at": "2026-11-29T16:22:51Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2493",
-      "labels": []
-    },
-    {
       "number": 2749,
       "title": "[Issue]: pa_mqa_logits problem with amd mi300x",
       "author": "sir3mat",
@@ -69,46 +221,6 @@
       "created_at": "2026-04-15T14:45:03Z",
       "updated_at": "2026-11-29T16:22:50Z",
       "html_url": "https://github.com/ROCm/aiter/issues/2749",
-      "labels": []
-    },
-    {
-      "number": 181,
-      "title": "[Feature]: support seqlen_q large than 1 for PagedAttention with FP8KV",
-      "author": "sijiac",
-      "state": "open",
-      "created_at": "2025-03-06T05:57:49Z",
-      "updated_at": "2026-11-29T16:22:48Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/181",
-      "labels": []
-    },
-    {
-      "number": 3689,
-      "title": "aiter #3391 Caused SGLang MLA FP8/MXFP4 Prefill Paths Fail",
-      "author": "bingxche",
-      "state": "open",
-      "created_at": "2026-06-12T04:29:15Z",
-      "updated_at": "2026-11-29T16:22:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3689",
-      "labels": []
-    },
-    {
-      "number": 4363,
-      "title": "[MLA][gfx942] Native qh64 fp8 persistent decode kernel GPU-faults at page_size=1 (block_size=1)",
-      "author": "MohitAMD",
-      "state": "open",
-      "created_at": "2026-07-24T01:01:26Z",
-      "updated_at": "2026-11-29T16:22:45Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4363",
-      "labels": []
-    },
-    {
-      "number": 3062,
-      "title": "[Issue]: aiter ASM paged-attention `block_id` truncation at the 2 GB / 65,536-block boundary",
-      "author": "yhl-amd",
-      "state": "open",
-      "created_at": "2026-05-07T03:32:25Z",
-      "updated_at": "2026-11-29T16:22:43Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3062",
       "labels": []
     },
     {
@@ -130,18 +242,6 @@
       "updated_at": "2026-11-29T09:27:50Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8893",
       "labels": []
-    },
-    {
-      "number": 7037,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-10-27T15:37:53Z",
-      "updated_at": "2026-11-29T07:37:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7037",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 8894,
@@ -301,16 +401,6 @@
       "created_at": "2026-10-08T08:54:13Z",
       "updated_at": "2026-11-27T07:43:23Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6255",
-      "labels": []
-    },
-    {
-      "number": 8405,
-      "title": "[OPUS] gfx942 a8w8_blockscale_bpreshuffle kid 0 sometimes returns wrong results",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-11-20T20:33:16Z",
-      "updated_at": "2026-11-27T07:43:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8405",
       "labels": []
     },
     {
@@ -628,26 +718,6 @@
       "labels": []
     },
     {
-      "number": 8539,
-      "title": "[Issue]: gfx1250 a8w4 grouped MoE on 256x256x256 TDM tiles: wrong results, out-of-resources, or a hang",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-24T05:43:07Z",
-      "updated_at": "2026-11-25T03:04:15Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8539",
-      "labels": []
-    },
-    {
-      "number": 8523,
-      "title": "hipb_mm bpreshuffle FP8 GEMM returns NaN or wrong results at K % 64 == 32 on gfx942",
-      "author": "frida-andersson",
-      "state": "open",
-      "created_at": "2026-11-24T00:30:43Z",
-      "updated_at": "2026-11-25T01:12:51Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8523",
-      "labels": []
-    },
-    {
       "number": 8533,
       "title": "[Issue]: test_gemm_a16wfp4 (256, 106496, 16384) intermittently never finishes on gfx1250 and holds the GPU",
       "author": "andyluo7",
@@ -685,16 +755,6 @@
       "created_at": "2026-11-24T16:38:57Z",
       "updated_at": "2026-11-25T01:12:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8603",
-      "labels": []
-    },
-    {
-      "number": 8613,
-      "title": "[HIP] `fused_qk_rmsnorm`: LDS race between rows when m >= 4096 (no barrier between two `block_reduce` calls)",
-      "author": "merrittttt",
-      "state": "open",
-      "created_at": "2026-11-24T21:58:52Z",
-      "updated_at": "2026-11-25T01:12:29Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8613",
       "labels": []
     },
     {
@@ -910,16 +970,6 @@
       "labels": []
     },
     {
-      "number": 8140,
-      "title": "[Issue]: RoPE Q/K kernels change V when equal head counts are not a power of two",
-      "author": "jeffchen006",
-      "state": "open",
-      "created_at": "2026-11-17T23:36:15Z",
-      "updated_at": "2026-11-24T02:05:31Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8140",
-      "labels": []
-    },
-    {
       "number": 8520,
       "title": "[Triton/Gluon] gfx950 fp8_mqa_logits: 16-head calls with a KV split return wrong logits on Triton 3.7.0",
       "author": "Arist12",
@@ -957,16 +1007,6 @@
       "created_at": "2026-11-21T02:09:49Z",
       "updated_at": "2026-11-23T19:42:37Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8420",
-      "labels": []
-    },
-    {
-      "number": 5086,
-      "title": "[Bug] BF16 FMHA returns zero for finite extreme negative logits",
-      "author": "akshatvishu",
-      "state": "open",
-      "created_at": "2026-08-28T16:39:34Z",
-      "updated_at": "2026-11-23T13:41:27Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5086",
       "labels": []
     },
     {
@@ -1972,16 +2012,6 @@
       "created_at": "2026-08-18T16:15:13Z",
       "updated_at": "2026-11-23T13:04:30Z",
       "html_url": "https://github.com/ROCm/aiter/issues/4830",
-      "labels": []
-    },
-    {
-      "number": 5049,
-      "title": "[Bug] fused MoE GPU-faults on GLM-5.3-Flash 288-expert/top-8 shape (gfx950, no tuned config)",
-      "author": "stefanskiasan",
-      "state": "open",
-      "created_at": "2026-08-27T10:27:17Z",
-      "updated_at": "2026-11-23T13:04:29Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5049",
       "labels": []
     },
     {
@@ -3069,16 +3099,6 @@
       "labels": []
     },
     {
-      "number": 5091,
-      "title": "[Bug] mp_tuner: a mapping error stalls the run forever \u2014 it is the only error path that never rebuilds gpu_map",
-      "author": "stefanskiasan",
-      "state": "open",
-      "created_at": "2026-08-29T00:25:56Z",
-      "updated_at": "2026-11-19T06:26:37Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5091",
-      "labels": []
-    },
-    {
       "number": 5125,
       "title": "gemm_moe_tune.py accepts non-power-of-2 token counts that get_padded_M can never look up (and no fallback below M=32768)",
       "author": "stefanskiasan",
@@ -3919,16 +3939,6 @@
       "created_at": "2026-01-12T10:53:43Z",
       "updated_at": "2026-01-12T15:17:54Z",
       "html_url": "https://github.com/ROCm/aiter/issues/1819",
-      "labels": []
-    },
-    {
-      "number": 1223,
-      "title": "how to benchmark the triton kernels",
-      "author": "simran-arora",
-      "state": "open",
-      "created_at": "2025-10-19T21:49:35Z",
-      "updated_at": "2025-12-18T15:56:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/1223",
       "labels": []
     },
     {

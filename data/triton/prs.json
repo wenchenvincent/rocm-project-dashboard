@@ -1,6 +1,102 @@
 {
-  "collected_at": "2026-11-29T16:34:55Z",
+  "collected_at": "2026-11-30T20:35:35Z",
   "prs": [
+    {
+      "number": 13014,
+      "title": "[AMD] Count async loads issued by redundant warps in wait counts",
+      "author": "umangyadav",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T20:07:13Z",
+      "updated_at": "2026-11-30T20:11:08Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13014",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12814,
+      "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
+      "author": "umangyadav",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T00:19:00Z",
+      "updated_at": "2026-11-30T20:02:56Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12814",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12813,
+      "title": "[AMD] Fix rounding-mode handling in FpToFpOp lowering",
+      "author": "umangyadav",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-17T23:22:03Z",
+      "updated_at": "2026-11-30T18:03:43Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12813",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12943,
+      "title": "[AMD] Allow TDM loads into one piece of a partitioned buffer",
+      "author": "ppalaniappan-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T20:49:04Z",
+      "updated_at": "2026-11-30T17:23:06Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12943",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13008,
+      "title": "[AMD][Gluon] Add descriptor-based buffer atomic RMW/CAS Gluon APIs",
+      "author": "justinrosner",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T17:11:34Z",
+      "updated_at": "2026-11-30T17:11:47Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13008",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12553,
+      "title": "[AMD][IR] Implement InferIntRangeInterface for MakeRangeOp",
+      "author": "Betelgeu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T06:09:15Z",
+      "updated_at": "2026-11-30T16:05:50Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12553",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12634,
+      "title": "[AMD] Revert the change to masked offset for pointer-based buffer ops",
+      "author": "Liang-jianhao97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T11:05:03Z",
+      "updated_at": "2026-11-30T14:45:33Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12634",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12854,
+      "title": "[AMD] Use aligned buffer mask offsets when bounds permit",
+      "author": "Liang-jianhao97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T03:32:32Z",
+      "updated_at": "2026-11-30T14:45:19Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12854",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12838,
       "title": "[AMD] Load the mbarrier state atomically in the wait loop",
@@ -34,18 +130,6 @@
       "created_at": "2026-11-26T20:13:20Z",
       "updated_at": "2026-11-27T18:06:36Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12964",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12813,
-      "title": "[AMD] Fix rounding-mode handling in FpToFpOp lowering",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T23:22:03Z",
-      "updated_at": "2026-11-27T16:38:03Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12813",
       "labels": [],
       "draft": false
     },
@@ -100,7 +184,7 @@
     {
       "number": 12828,
       "title": "[AMD] Swizzle the LDS buffer of a dot operand reached through tt.trans",
-      "author": "klin2024",
+      "author": "klin-amd",
       "state": "open",
       "merged": false,
       "created_at": "2026-11-18T15:44:00Z",
@@ -118,18 +202,6 @@
       "created_at": "2026-11-24T11:29:39Z",
       "updated_at": "2026-11-26T22:43:07Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12937",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12943,
-      "title": "[AMD] Allow TDM loads into one piece of a partitioned buffer",
-      "author": "ppalaniappan-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T20:49:04Z",
-      "updated_at": "2026-11-26T20:46:11Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12943",
       "labels": [],
       "draft": false
     },
@@ -350,18 +422,6 @@
       "draft": false
     },
     {
-      "number": 12854,
-      "title": "[AMD] Restore the masked offset for pointer-based buffers",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T03:32:32Z",
-      "updated_at": "2026-11-21T09:50:40Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12854",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12884,
       "title": "[AMD] Build LLVM @1cc8189160e9 for CodeGen",
       "author": "antiagainst",
@@ -384,18 +444,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12877",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12634,
-      "title": "[AMD][Triton] Use aligned buffer mask offsets when bounds permit",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T11:05:03Z",
-      "updated_at": "2026-11-20T03:34:53Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12634",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12852,
@@ -506,18 +554,6 @@
       "draft": false
     },
     {
-      "number": 12814,
-      "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T00:19:00Z",
-      "updated_at": "2026-11-18T00:50:04Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12814",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12809,
       "title": "[AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950",
       "author": "leonling-ll",
@@ -574,30 +610,6 @@
       "created_at": "2026-11-07T15:02:20Z",
       "updated_at": "2026-11-16T19:49:18Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12656",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12115,
-      "title": "[AMD] Use native F8F6F4 MFMAs when scales are absent",
-      "author": "dhernandez0",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-05T10:00:49Z",
-      "updated_at": "2026-11-16T15:12:55Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12115",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 12553,
-      "title": "[AMD][IR] Implement InferIntRangeInterface for MakeRangeOp",
-      "author": "Betelgeu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T06:09:15Z",
-      "updated_at": "2026-11-16T02:27:34Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12553",
       "labels": [],
       "draft": false
     },
@@ -706,18 +718,6 @@
       "created_at": "2026-11-10T21:58:19Z",
       "updated_at": "2026-11-10T23:48:02Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12702",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12651,
-      "title": "[AMD]Support PartitionedSharedLayout in TDM Gather",
-      "author": "knwng",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-06T23:09:44Z",
-      "updated_at": "2026-11-10T19:54:56Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12651",
       "labels": [],
       "draft": false
     }

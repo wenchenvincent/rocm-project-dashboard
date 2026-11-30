@@ -1,6 +1,64 @@
 {
-  "collected_at": "2026-11-29T16:35:44Z",
+  "collected_at": "2026-11-30T20:36:39Z",
   "prs": [
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-11-30T20:23:21Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 801,
+      "title": "[TE] MXFP8 quantize: 2D block scaling and GEMM-swizzled scales",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-12T01:27:27Z",
+      "updated_at": "2026-11-30T20:02:02Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/801",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 820,
+      "title": "AITER/CK per-arch build",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T18:54:07Z",
+      "updated_at": "2026-11-30T19:06:41Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/820",
+      "labels": [
+        "ci-level 2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 816,
+      "title": "[ROCm] Fix JAX CI OOM flake: drain stale HIP last-error state before checking it",
+      "author": "VeeraRajasekhar",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T07:27:57Z",
+      "updated_at": "2026-11-30T16:54:39Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/816",
+      "labels": [
+        "ci-level 3",
+        "P1"
+      ],
+      "draft": false
+    },
     {
       "number": 819,
       "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attentio\u2026",
@@ -11,21 +69,6 @@
       "updated_at": "2026-11-27T14:59:07Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/819",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-11-26T04:21:17Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
       "draft": false
     },
     {
@@ -50,21 +93,6 @@
       "updated_at": "2026-11-26T03:35:08Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/817",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 816,
-      "title": "[ROCm] Fix JAX CI OOM flake: drain stale HIP last-error state before checking it",
-      "author": "VeeraRajasekhar",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T07:27:57Z",
-      "updated_at": "2026-11-26T00:29:14Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/816",
-      "labels": [
-        "ci-level 3",
-        "P1"
-      ],
       "draft": false
     },
     {
@@ -220,20 +248,6 @@
       "labels": [
         "ci-level 1",
         "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 801,
-      "title": "[TE] MXFP8 quantize: 2D block scaling and GEMM-swizzled scales",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T01:27:27Z",
-      "updated_at": "2026-11-19T20:13:46Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/801",
-      "labels": [
-        "ci-level 3"
       ],
       "draft": false
     },
