@@ -1,17 +1,15 @@
 {
-  "collected_at": "2026-11-30T20:35:32Z",
+  "collected_at": "2026-12-02T05:06:57Z",
   "issues": [
     {
-      "number": 45847,
-      "title": "[Failure Tracker] PR Test (AMD)",
-      "author": "bingxche",
+      "number": 54418,
+      "title": "[RFC] DeepSeek-V4.1 on SM80 (A100/A800)",
+      "author": "syang-genai",
       "state": "open",
-      "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-11-30T20:28:48Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
-      "labels": [
-        "ci-failure-tracker"
-      ]
+      "created_at": "2026-12-01T12:01:04Z",
+      "updated_at": "2026-12-02T04:44:09Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/54418",
+      "labels": []
     },
     {
       "number": 17050,
@@ -19,8 +17,113 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-11-30T20:08:28Z",
+      "updated_at": "2026-12-02T04:31:09Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 45847,
+      "title": "[Failure Tracker] PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-10-22T16:44:47Z",
+      "updated_at": "2026-12-02T04:28:13Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
+      "labels": [
+        "ci-failure-tracker"
+      ]
+    },
+    {
+      "number": 43098,
+      "title": "Agentic Cache Scheduling System Roadmap (Q4)",
+      "author": "hzh0425",
+      "state": "open",
+      "created_at": "2026-10-08T11:44:11Z",
+      "updated_at": "2026-12-02T02:36:16Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/43098",
+      "labels": []
+    },
+    {
+      "number": 46803,
+      "title": "[Bug] FlashInfer `cascade` module JIT-compiles inside the first prefixed request (~4.5 s) on pip installs",
+      "author": "AgentHan115",
+      "state": "open",
+      "created_at": "2026-10-27T09:07:20Z",
+      "updated_at": "2026-12-02T00:58:17Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46803",
+      "labels": []
+    },
+    {
+      "number": 51383,
+      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
+      "author": "weiyan-creatify",
+      "state": "open",
+      "created_at": "2026-11-19T00:12:45Z",
+      "updated_at": "2026-12-01T22:22:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
+      "labels": [
+        "diffusion",
+        "highest-priority"
+      ]
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-01T19:39:15Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 53151,
+      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
+      "author": "gettsw",
+      "state": "open",
+      "created_at": "2026-11-25T18:32:30Z",
+      "updated_at": "2026-12-01T17:17:26Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
+      "labels": []
+    },
+    {
+      "number": 46520,
+      "title": "[RFC] [XPU] paged-experts: Intel XPU support with Lookahead Expert Scheduling (LES) and an SSD tier for iGPU, single-GPU MoE offload",
+      "author": "wyc55069407",
+      "state": "open",
+      "created_at": "2026-10-26T06:00:06Z",
+      "updated_at": "2026-12-01T06:12:13Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46520",
+      "labels": []
+    },
+    {
+      "number": 54290,
+      "title": "[Bug] Baichuan2-13B-Base silently drops ALiBi on CUDA under default attention selection",
+      "author": "sha7doww",
+      "state": "open",
+      "created_at": "2026-12-01T02:53:30Z",
+      "updated_at": "2026-12-01T04:54:38Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/54290",
+      "labels": []
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2026-12-01T00:52:25Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
+      "labels": []
+    },
+    {
+      "number": 46462,
+      "title": "AMD Development Roadmap (2026 Q4)",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-10-25T20:21:48Z",
+      "updated_at": "2026-12-01T00:50:00Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46462",
       "labels": []
     },
     {
@@ -31,16 +134,6 @@
       "created_at": "2026-11-30T08:36:33Z",
       "updated_at": "2026-11-30T17:00:38Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/54057",
-      "labels": []
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-11-30T15:28:25Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
       "labels": []
     },
     {
@@ -74,16 +167,6 @@
       "labels": []
     },
     {
-      "number": 43098,
-      "title": "Agentic Cache Scheduling System Roadmap (Q4)",
-      "author": "hzh0425",
-      "state": "open",
-      "created_at": "2026-10-08T11:44:11Z",
-      "updated_at": "2026-11-30T03:56:49Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/43098",
-      "labels": []
-    },
-    {
       "number": 53571,
       "title": "[Bug] mxfp4: the SM120 CUTLASS preprocessing assumes GPT-OSS pair-wise w13 rows and hardcodes its SwiGLU scalars",
       "author": "xulunfan",
@@ -94,16 +177,6 @@
       "labels": []
     },
     {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-11-29T23:15:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
-      "labels": []
-    },
-    {
       "number": 53652,
       "title": "[Bug] ROCm Qwen3.5 MoE FP8: decode CUDA graph capture fails at batch size > 1",
       "author": "florianleibert",
@@ -111,16 +184,6 @@
       "created_at": "2026-11-28T00:31:30Z",
       "updated_at": "2026-11-29T20:10:24Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/53652",
-      "labels": []
-    },
-    {
-      "number": 46520,
-      "title": "[RFC] [XPU] paged-experts: Intel XPU support with Lookahead Expert Scheduling (LES) and an SSD tier for iGPU, single-GPU MoE offload",
-      "author": "wyc55069407",
-      "state": "open",
-      "created_at": "2026-10-26T06:00:06Z",
-      "updated_at": "2026-11-29T07:49:19Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46520",
       "labels": []
     },
     {
@@ -141,16 +204,6 @@
       "created_at": "2026-11-13T06:02:06Z",
       "updated_at": "2026-11-29T06:35:24Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50241",
-      "labels": []
-    },
-    {
-      "number": 53151,
-      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
-      "author": "gettsw",
-      "state": "open",
-      "created_at": "2026-11-25T18:32:30Z",
-      "updated_at": "2026-11-29T01:23:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
       "labels": []
     },
     {
@@ -194,19 +247,6 @@
       "updated_at": "2026-11-27T12:07:18Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/52575",
       "labels": []
-    },
-    {
-      "number": 51383,
-      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
-      "author": "weiyan-creatify",
-      "state": "open",
-      "created_at": "2026-11-19T00:12:45Z",
-      "updated_at": "2026-11-26T08:14:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
-      "labels": [
-        "diffusion",
-        "highest-priority"
-      ]
     },
     {
       "number": 53085,
@@ -279,16 +319,6 @@
       "created_at": "2026-11-01T22:15:50Z",
       "updated_at": "2026-11-23T05:20:05Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/47801",
-      "labels": []
-    },
-    {
-      "number": 48967,
-      "title": "[Bug] [AMD] decode attention: MLA-shaped Triton decode returns NaN / wrong rows on ragged batches (gfx1151)",
-      "author": "twoask",
-      "state": "open",
-      "created_at": "2026-11-06T21:15:12Z",
-      "updated_at": "2026-11-23T02:19:30Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/48967",
       "labels": []
     },
     {
@@ -613,26 +643,6 @@
       "created_at": "2026-10-09T19:02:21Z",
       "updated_at": "2026-10-27T09:10:18Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/43412",
-      "labels": []
-    },
-    {
-      "number": 46312,
-      "title": "[Bug] DeepSeek AWQ checkpoints fail to load on CUDA: ModuleNotFoundError: No module named 'sglang.kernel_api_logging'",
-      "author": "znzryb",
-      "state": "open",
-      "created_at": "2026-10-24T16:04:03Z",
-      "updated_at": "2026-10-24T16:04:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46312",
-      "labels": []
-    },
-    {
-      "number": 45162,
-      "title": "[Bug] PP + EAGLE/MTP: --speculative-use-block-verification / --speculative-use-rejection-sampling crash on first sampled request (PP relay drops draft_probs)",
-      "author": "jhsmith409",
-      "state": "open",
-      "created_at": "2026-10-19T11:51:19Z",
-      "updated_at": "2026-10-19T11:58:53Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45162",
       "labels": []
     }
   ]

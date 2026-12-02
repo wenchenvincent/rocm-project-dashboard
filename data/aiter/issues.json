@@ -1,14 +1,226 @@
 {
-  "collected_at": "2026-11-30T20:36:14Z",
+  "collected_at": "2026-12-02T05:07:36Z",
   "issues": [
+    {
+      "number": 8893,
+      "title": "[Bug][gfx942] Missing software s_nop wait states for VALU->SGPR->VMEM (allreduce_*_N8192), VGPR->DPP & MFMA->VALU (pa/mla/flatmm), M0->LDS DMA, and gfx942 VALU->SGPR->VALU hazards",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:51Z",
+      "updated_at": "2026-12-02T04:24:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8893",
+      "labels": []
+    },
+    {
+      "number": 8988,
+      "title": "[Aiter Test] Low-confidence culprit candidate fa69a39e53: [OPUS] [Bugfix] Fix LDS race in gfx942 A8W8 blockscale B-preshuffle GEMM (#7509)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-01T07:21:55Z",
+      "updated_at": "2026-12-02T01:31:27Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8988",
+      "labels": []
+    },
+    {
+      "number": 8797,
+      "title": "[Issue]: fused_moe stage 2 adds the top-k expert outputs with atomics: output is not repeatable for topk >= 3 (bf16 CK, MXFP4 CK-Tile and FlyDSL atomic kernels, gfx950)",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-11-27T04:32:56Z",
+      "updated_at": "2026-12-02T01:29:50Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8797",
+      "labels": []
+    },
+    {
+      "number": 8808,
+      "title": "[Issue]: mla_prefill_ps_asm_fwd (gfx950, qh192/vh128 causal) writes different partial results for identical inputs",
+      "author": "hanli0612",
+      "state": "open",
+      "created_at": "2026-11-27T06:29:08Z",
+      "updated_at": "2026-12-02T01:29:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8808",
+      "labels": []
+    },
+    {
+      "number": 8890,
+      "title": "[Bug][gfx942][fmha_v3_bwd] Missing s_waitcnt lgkmcnt(0) between ds_read_b32 and buffer_store_dword in all 24 bwd_hd*_dq_convert_*.co kernels",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:37Z",
+      "updated_at": "2026-12-02T01:29:44Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8890",
+      "labels": []
+    },
+    {
+      "number": 8891,
+      "title": "[Bug][gfx942][fmha_v4_fwd] Missing vmcnt(0) on 0-KV-block path into label_anti_drain0_shared causes VMEM RAW/WAW hazard and FP8 NaN poisoning in all 8 256x64 sparse/SOL kernels",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:42Z",
+      "updated_at": "2026-12-02T01:29:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8891",
+      "labels": []
+    },
+    {
+      "number": 8892,
+      "title": "[Bug][gfx942][fmoe] Off-by-one VGPR allocation collision on v44 causes unawaited VMEM->VALU WAW race in 88 192-wide g1u1 kernels",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:46Z",
+      "updated_at": "2026-12-02T01:29:37Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8892",
+      "labels": []
+    },
+    {
+      "number": 8894,
+      "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:56Z",
+      "updated_at": "2026-12-02T01:29:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8894",
+      "labels": []
+    },
+    {
+      "number": 8901,
+      "title": "[Issue]: gemm_a4w4 on gfx950 gives a row different bits depending on M",
+      "author": "josh-schell-amd",
+      "state": "open",
+      "created_at": "2026-11-30T02:03:00Z",
+      "updated_at": "2026-12-02T01:29:31Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8901",
+      "labels": []
+    },
+    {
+      "number": 8926,
+      "title": "[Bug] Missing third __syncthreads() in 2-stage all-reduce loop causes shared-memory WAR race across 4 kernels in custom_all_reduce.cuh",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-11-30T09:33:21Z",
+      "updated_at": "2026-12-02T01:29:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8926",
+      "labels": []
+    },
+    {
+      "number": 8933,
+      "title": "[FlyDSL] INT8 4-wave GEMM: the bias as its own operand",
+      "author": "ksikiric",
+      "state": "open",
+      "created_at": "2026-11-30T13:23:21Z",
+      "updated_at": "2026-12-02T01:29:24Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8933",
+      "labels": []
+    },
+    {
+      "number": 8934,
+      "title": "[FlyDSL] One 128-point Hadamard transform for the Q/K prep, the attention A2A and rot_quant",
+      "author": "ksikiric",
+      "state": "open",
+      "created_at": "2026-11-30T13:23:23Z",
+      "updated_at": "2026-12-02T01:29:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8934",
+      "labels": []
+    },
     {
       "number": 8958,
       "title": "gemm_a16w16 raises on M=0 (empty batch); hangs DP-attention serving on gfx1250 after #8031",
       "author": "srinivamd",
       "state": "open",
       "created_at": "2026-11-30T20:24:16Z",
-      "updated_at": "2026-11-30T20:24:16Z",
+      "updated_at": "2026-12-02T01:29:17Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8958",
+      "labels": []
+    },
+    {
+      "number": 9012,
+      "title": "sparse_pa_nvfp4_decode in-kernel top-16 select: bound the tied-score exact fallback (465-1321 us vs 11-20 us)",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "created_at": "2026-12-01T15:18:26Z",
+      "updated_at": "2026-12-02T01:29:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9012",
+      "labels": []
+    },
+    {
+      "number": 8135,
+      "title": "[Issue]: fused and A16W8 block-scale GEMMs use wrong scales when a K tile spans two groups",
+      "author": "jeffchen006",
+      "state": "open",
+      "created_at": "2026-11-17T23:35:32Z",
+      "updated_at": "2026-12-01T14:37:08Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8135",
+      "labels": []
+    },
+    {
+      "number": 8618,
+      "title": "[Triton/Gluon] softmax, rms_norm and layer_norm give wrong results for inputs with a column stride other than 1",
+      "author": "merrittttt",
+      "state": "open",
+      "created_at": "2026-11-24T23:12:07Z",
+      "updated_at": "2026-12-01T14:36:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8618",
+      "labels": []
+    },
+    {
+      "number": 8984,
+      "title": "[Tracking] Zero-size GEMM inputs (M=0/N=0) across AITER: empty = no-op, never hang",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-01T06:17:57Z",
+      "updated_at": "2026-12-01T09:19:39Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8984",
+      "labels": []
+    },
+    {
+      "number": 7037,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-10-27T15:37:53Z",
+      "updated_at": "2026-12-01T08:32:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/7037",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 3964,
+      "title": "[Issue]: CK stage2 fp4 MoE kernel returns non-finite output (nan/inf) for M<=4 on gfx950 (a4w4 per_1x32)",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-06-26T21:09:32Z",
+      "updated_at": "2026-12-01T06:52:08Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3964",
+      "labels": []
+    },
+    {
+      "number": 2424,
+      "title": "[Issue]: fused_moe uses wrong quantizations for mxfp4",
+      "author": "Epliz",
+      "state": "open",
+      "created_at": "2026-03-23T07:50:10Z",
+      "updated_at": "2026-12-01T05:34:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2424",
+      "labels": []
+    },
+    {
+      "number": 2515,
+      "title": "GemmTuner fails on 76/92 BF16 shapes on gfx950 \u2014 ASM tile constraints and grid overflow",
+      "author": "sunway513",
+      "state": "open",
+      "created_at": "2026-03-28T01:04:43Z",
+      "updated_at": "2026-12-01T03:28:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2515",
+      "labels": []
+    },
+    {
+      "number": 8974,
+      "title": "[gfx950] ASM MoE stage-1 per-token kernels (`fmoe_stage1_bf16_pertoken{Fp8,Int8}_g1u1_*`) race: LDS prefetch overwrites epilogue results, giving random 1e20\u20131e38 / garbage outputs",
+      "author": "qli88",
+      "state": "open",
+      "created_at": "2026-12-01T01:41:34Z",
+      "updated_at": "2026-12-01T01:48:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8974",
       "labels": []
     },
     {
@@ -32,36 +244,6 @@
       "labels": []
     },
     {
-      "number": 8934,
-      "title": "[FlyDSL] One 128-point Hadamard transform for the Q/K prep, the attention A2A and rot_quant",
-      "author": "ksikiric",
-      "state": "open",
-      "created_at": "2026-11-30T13:23:23Z",
-      "updated_at": "2026-11-30T13:23:23Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8934",
-      "labels": []
-    },
-    {
-      "number": 8933,
-      "title": "[FlyDSL] INT8 4-wave GEMM: the bias as its own operand",
-      "author": "ksikiric",
-      "state": "open",
-      "created_at": "2026-11-30T13:23:21Z",
-      "updated_at": "2026-11-30T13:23:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8933",
-      "labels": []
-    },
-    {
-      "number": 8926,
-      "title": "[Bug] Missing third __syncthreads() in 2-stage all-reduce loop causes shared-memory WAR race across 4 kernels in custom_all_reduce.cuh",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-11-30T09:33:21Z",
-      "updated_at": "2026-11-30T09:33:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8926",
-      "labels": []
-    },
-    {
       "number": 5049,
       "title": "[Bug] fused MoE GPU-faults on GLM-5.3-Flash 288-expert/top-8 shape (gfx950, no tuned config)",
       "author": "stefanskiasan",
@@ -70,18 +252,6 @@
       "updated_at": "2026-11-30T09:09:10Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5049",
       "labels": []
-    },
-    {
-      "number": 7037,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-10-27T15:37:53Z",
-      "updated_at": "2026-11-30T07:36:30Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7037",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 8140,
@@ -101,16 +271,6 @@
       "created_at": "2026-08-29T00:25:56Z",
       "updated_at": "2026-11-30T06:03:07Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5091",
-      "labels": []
-    },
-    {
-      "number": 8901,
-      "title": "[Issue]: gemm_a4w4 on gfx950 gives a row different bits depending on M",
-      "author": "josh-schell-amd",
-      "state": "open",
-      "created_at": "2026-11-30T02:03:00Z",
-      "updated_at": "2026-11-30T02:06:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8901",
       "labels": []
     },
     {
@@ -231,56 +391,6 @@
       "created_at": "2026-10-06T21:23:16Z",
       "updated_at": "2026-11-29T16:17:59Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6187",
-      "labels": []
-    },
-    {
-      "number": 8893,
-      "title": "[Bug][gfx942] Missing software s_nop wait states for VALU->SGPR->VMEM (allreduce_*_N8192), VGPR->DPP & MFMA->VALU (pa/mla/flatmm), M0->LDS DMA, and gfx942 VALU->SGPR->VALU hazards",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:51Z",
-      "updated_at": "2026-11-29T09:27:50Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8893",
-      "labels": []
-    },
-    {
-      "number": 8894,
-      "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:56Z",
-      "updated_at": "2026-11-29T07:35:56Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8894",
-      "labels": []
-    },
-    {
-      "number": 8892,
-      "title": "[Bug][gfx942][fmoe] Off-by-one VGPR allocation collision on v44 causes unawaited VMEM->VALU WAW race in 88 192-wide g1u1 kernels",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:46Z",
-      "updated_at": "2026-11-29T07:35:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8892",
-      "labels": []
-    },
-    {
-      "number": 8891,
-      "title": "[Bug][gfx942][fmha_v4_fwd] Missing vmcnt(0) on 0-KV-block path into label_anti_drain0_shared causes VMEM RAW/WAW hazard and FP8 NaN poisoning in all 8 256x64 sparse/SOL kernels",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:42Z",
-      "updated_at": "2026-11-29T07:35:42Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8891",
-      "labels": []
-    },
-    {
-      "number": 8890,
-      "title": "[Bug][gfx942][fmha_v3_bwd] Missing s_waitcnt lgkmcnt(0) between ds_read_b32 and buffer_store_dword in all 24 bwd_hd*_dq_convert_*.co kernels",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:37Z",
-      "updated_at": "2026-11-29T07:35:37Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8890",
       "labels": []
     },
     {
@@ -471,26 +581,6 @@
       "created_at": "2026-11-27T06:27:34Z",
       "updated_at": "2026-11-27T06:32:04Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8807",
-      "labels": []
-    },
-    {
-      "number": 8808,
-      "title": "[Issue]: mla_prefill_ps_asm_fwd (gfx950, qh192/vh128 causal) writes different partial results for identical inputs",
-      "author": "hanli0612",
-      "state": "open",
-      "created_at": "2026-11-27T06:29:08Z",
-      "updated_at": "2026-11-27T06:29:08Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8808",
-      "labels": []
-    },
-    {
-      "number": 8797,
-      "title": "[Issue]: fused_moe stage 2 adds the top-k expert outputs with atomics: output is not repeatable for topk >= 3 (bf16 CK, MXFP4 CK-Tile and FlyDSL atomic kernels, gfx950)",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-11-27T04:32:56Z",
-      "updated_at": "2026-11-27T04:32:56Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8797",
       "labels": []
     },
     {
@@ -708,16 +798,6 @@
       "labels": []
     },
     {
-      "number": 8571,
-      "title": "[CI]: C++ interface Test is broken on main ",
-      "author": "antsaukk",
-      "state": "open",
-      "created_at": "2026-11-24T12:30:38Z",
-      "updated_at": "2026-11-25T03:35:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8571",
-      "labels": []
-    },
-    {
       "number": 8533,
       "title": "[Issue]: test_gemm_a16wfp4 (256, 106496, 16384) intermittently never finishes on gfx1250 and holds the GPU",
       "author": "andyluo7",
@@ -775,16 +855,6 @@
       "created_at": "2026-11-24T22:52:20Z",
       "updated_at": "2026-11-25T01:12:21Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8617",
-      "labels": []
-    },
-    {
-      "number": 8618,
-      "title": "[Triton/Gluon] softmax, rms_norm and layer_norm give wrong results for inputs with a column stride other than 1",
-      "author": "merrittttt",
-      "state": "open",
-      "created_at": "2026-11-24T23:12:07Z",
-      "updated_at": "2026-11-25T01:12:18Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8618",
       "labels": []
     },
     {
@@ -1511,16 +1581,6 @@
       "labels": []
     },
     {
-      "number": 2424,
-      "title": "[Issue]: fused_moe uses wrong quantizations for mxfp4",
-      "author": "Epliz",
-      "state": "open",
-      "created_at": "2026-03-23T07:50:10Z",
-      "updated_at": "2026-11-23T13:05:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2424",
-      "labels": []
-    },
-    {
       "number": 2421,
       "title": "[Issue]: FP8 fused MoE precision",
       "author": "AndreasKaratzas",
@@ -1558,16 +1618,6 @@
       "created_at": "2026-03-22T05:12:30Z",
       "updated_at": "2026-11-23T13:05:01Z",
       "html_url": "https://github.com/ROCm/aiter/issues/2410",
-      "labels": []
-    },
-    {
-      "number": 2515,
-      "title": "GemmTuner fails on 76/92 BF16 shapes on gfx950 \u2014 ASM tile constraints and grid overflow",
-      "author": "sunway513",
-      "state": "open",
-      "created_at": "2026-03-28T01:04:43Z",
-      "updated_at": "2026-11-23T13:05:00Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2515",
       "labels": []
     },
     {
@@ -1792,16 +1842,6 @@
       "created_at": "2026-07-01T04:56:40Z",
       "updated_at": "2026-11-23T13:04:48Z",
       "html_url": "https://github.com/ROCm/aiter/issues/4032",
-      "labels": []
-    },
-    {
-      "number": 3964,
-      "title": "[Issue]: CK stage2 fp4 MoE kernel returns non-finite output (nan/inf) for M<=4 on gfx950 (a4w4 per_1x32)",
-      "author": "jhinpan",
-      "state": "open",
-      "created_at": "2026-06-26T21:09:32Z",
-      "updated_at": "2026-11-23T13:04:48Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3964",
       "labels": []
     },
     {
@@ -3432,16 +3472,6 @@
       "created_at": "2026-11-17T23:36:22Z",
       "updated_at": "2026-11-19T05:08:07Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8141",
-      "labels": []
-    },
-    {
-      "number": 8135,
-      "title": "[Issue]: fused and A16W8 block-scale GEMMs use wrong scales when a K tile spans two groups",
-      "author": "jeffchen006",
-      "state": "open",
-      "created_at": "2026-11-17T23:35:32Z",
-      "updated_at": "2026-11-19T04:58:43Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8135",
       "labels": []
     },
     {

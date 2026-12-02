@@ -1,6 +1,68 @@
 {
-  "collected_at": "2026-11-30T20:36:35Z",
+  "collected_at": "2026-12-02T05:07:56Z",
   "prs": [
+    {
+      "number": 1557,
+      "title": "[Runtime] Reuse a live ROCm torch context for arch detection",
+      "author": "Shan2L",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T02:34:59Z",
+      "updated_at": "2026-12-02T02:34:59Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1557",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1556,
+      "title": "[DSL] Lower s_buffer_load to ptr.s.buffer.load and accept raw resources",
+      "author": "LuweiZhou2025",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T12:26:55Z",
+      "updated_at": "2026-12-01T12:31:45Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1556",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1555,
+      "title": "[CI] Point the skill evals at amd/skillgauge",
+      "author": "rominf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T11:40:35Z",
+      "updated_at": "2026-12-01T11:42:07Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1555",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1554,
+      "title": "[DSL] Document control flow and fix error-prone rewriter paths",
+      "author": "sjfeng1999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T08:11:39Z",
+      "updated_at": "2026-12-01T08:45:58Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1554",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1552,
+      "title": "[CI] Run vLLM's FlyDSL unit tests against the CI wheel; one Downstream badge",
+      "author": "coderfeli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T01:11:44Z",
+      "updated_at": "2026-12-01T08:41:09Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1552",
+      "labels": [
+        "downstream"
+      ],
+      "draft": false
+    },
     {
       "number": 1548,
       "title": "[ROCDL] Move WMMA operand-reuse hints from the atom to the call",
@@ -8,20 +70,48 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-30T15:48:06Z",
-      "updated_at": "2026-11-30T15:53:14Z",
+      "updated_at": "2026-12-01T08:19:00Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1548",
       "labels": [],
       "draft": true
     },
     {
-      "number": 1482,
-      "title": "CI: run ATOM and sgl-amd-mono unit tests against the PR wheel",
-      "author": "coderfeli",
+      "number": 1549,
+      "title": "[Kernel][Perf] Pick the gfx950 fp8 preshuffle prefill launch from the tile count",
+      "author": "Arist12",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-23T01:15:48Z",
-      "updated_at": "2026-11-30T14:43:12Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1482",
+      "created_at": "2026-11-30T21:08:51Z",
+      "updated_at": "2026-12-01T03:39:41Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1549",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1550,
+      "title": "[Test] Add a regression test for the fp8 flash-attn stagger K/V copy race",
+      "author": "thechenli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T00:55:23Z",
+      "updated_at": "2026-12-01T03:18:39Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1550",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1553,
+      "title": "[Kernel][Perf] Add a token-granular ragged PA decode fast path",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T01:26:27Z",
+      "updated_at": "2026-12-01T01:26:36Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1553",
       "labels": [],
       "draft": false
     },
@@ -1413,6 +1503,32 @@
       "draft": false
     },
     {
+      "number": 1482,
+      "title": "CI: run ATOM and sgl-amd-mono unit tests against the PR wheel",
+      "author": "coderfeli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-23T01:15:48Z",
+      "updated_at": "2026-12-01T01:04:44Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1482",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1503,
+      "title": "[Bugfix] Fix the stagger K/V LDS race in flash_attn_fp8_gfx950",
+      "author": "thechenli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-25T02:03:04Z",
+      "updated_at": "2026-11-30T23:14:20Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1503",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
       "number": 1547,
       "title": "[Doc] Add FlyDSL logo to README",
       "author": "jamestangg",
@@ -1538,20 +1654,6 @@
       "updated_at": "2026-11-27T09:15:10Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1431",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1503,
-      "title": "[Bugfix] Fix the stagger K/V LDS race in flash_attn_fp8_gfx950",
-      "author": "thechenli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-25T02:03:04Z",
-      "updated_at": "2026-11-27T07:37:56Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1503",
-      "labels": [
-        "kernels"
-      ],
       "draft": false
     },
     {
@@ -2225,30 +2327,6 @@
       "created_at": "2026-11-13T07:44:53Z",
       "updated_at": "2026-11-13T12:20:55Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1406",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1402,
-      "title": "[JIT] Drop redundant LLVM lowering passes from the ROCm pipeline",
-      "author": "sjfeng1999",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T09:30:23Z",
-      "updated_at": "2026-11-12T13:35:43Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1402",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1390,
-      "title": "[Coop] Optimize warp-level prims on the rocdl",
-      "author": "sjfeng1999",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-09T11:22:52Z",
-      "updated_at": "2026-11-12T13:34:59Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1390",
       "labels": [],
       "draft": false
     }
