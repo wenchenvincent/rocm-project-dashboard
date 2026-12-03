@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-12-02T05:07:00Z",
+  "collected_at": "2026-12-03T09:31:46Z",
   "issues": [
+    {
+      "number": 12946,
+      "title": "[AMD][gfx1250] Triton: intra-wave atomic reduction is disabled on gfx1250 (CDNA3/CDNA4-only gate), so contended atomics issue one memory atomic per lane",
+      "author": "umechand-amd",
+      "state": "open",
+      "created_at": "2026-11-24T23:12:29Z",
+      "updated_at": "2026-12-03T01:52:35Z",
+      "html_url": "https://github.com/triton-lang/triton/issues/12946",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 13059,
+      "title": "[AMD][gfx950] Silent wrong results: software-pipelined tl.dot inside 3-level nested dynamic-bound tl.range (num_stages >= 2)",
+      "author": "umechand-amd",
+      "state": "open",
+      "created_at": "2026-12-03T00:32:43Z",
+      "updated_at": "2026-12-03T00:32:43Z",
+      "html_url": "https://github.com/triton-lang/triton/issues/13059",
+      "labels": [
+        "bug"
+      ]
+    },
     {
       "number": 12966,
       "title": "[AMD] `eviction_policy` in `tt.cache_policy` is silently ignored during LLVM lowering on all AMD targets",
@@ -21,18 +45,6 @@
       "created_at": "2026-11-23T12:13:56Z",
       "updated_at": "2026-11-25T16:32:19Z",
       "html_url": "https://github.com/triton-lang/triton/issues/12926",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 12946,
-      "title": "[AMD][gfx1250] Triton: intra-wave atomic reduction is disabled on gfx1250 (CDNA3/CDNA4-only gate), so contended atomics issue one memory atomic per lane",
-      "author": "umechand-amd",
-      "state": "open",
-      "created_at": "2026-11-24T23:12:29Z",
-      "updated_at": "2026-11-24T23:12:29Z",
-      "html_url": "https://github.com/triton-lang/triton/issues/12946",
       "labels": [
         "bug"
       ]

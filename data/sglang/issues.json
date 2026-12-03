@@ -1,14 +1,14 @@
 {
-  "collected_at": "2026-12-02T05:06:57Z",
+  "collected_at": "2026-12-03T09:31:43Z",
   "issues": [
     {
-      "number": 54418,
-      "title": "[RFC] DeepSeek-V4.1 on SM80 (A100/A800)",
-      "author": "syang-genai",
+      "number": 45373,
+      "title": "[Tracking] GLM-5.3-Flash performance optimization on Hopper (SM90)",
+      "author": "JackChuang",
       "state": "open",
-      "created_at": "2026-12-01T12:01:04Z",
-      "updated_at": "2026-12-02T04:44:09Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54418",
+      "created_at": "2026-10-20T10:04:23Z",
+      "updated_at": "2026-12-03T09:03:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45373",
       "labels": []
     },
     {
@@ -17,7 +17,7 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-02T04:31:09Z",
+      "updated_at": "2026-12-03T08:45:58Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
       "labels": []
     },
@@ -27,11 +27,133 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-02T04:28:13Z",
+      "updated_at": "2026-12-03T08:39:00Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
       ]
+    },
+    {
+      "number": 54979,
+      "title": "[CI] [AMD] Runner maintenance switch for PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-12-03T08:37:57Z",
+      "updated_at": "2026-12-03T08:37:57Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/54979",
+      "labels": []
+    },
+    {
+      "number": 50083,
+      "title": "[Tracking] Deterministic inference for GLM-5.3 on AMD MI350X / MI355X",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-11-12T10:50:10Z",
+      "updated_at": "2026-12-03T07:33:33Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50083",
+      "labels": []
+    },
+    {
+      "number": 50241,
+      "title": "[Tracking] Deterministic inference on AMD Instinct MI350X / MI355X (gfx950)",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-11-13T06:02:06Z",
+      "updated_at": "2026-12-03T07:32:47Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50241",
+      "labels": []
+    },
+    {
+      "number": 54928,
+      "title": "[Bug][NPU] logprob_processor selects CUDA-only paths on Ascend because Tensor.is_cuda is aliased to NPU",
+      "author": "ychy7001",
+      "state": "open",
+      "created_at": "2026-12-03T05:40:58Z",
+      "updated_at": "2026-12-03T05:49:05Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/54928",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-03T02:32:43Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 47562,
+      "title": "[AITER-Upgrade] PR readiness gfx1250 (MI45x)",
+      "author": "kangwangamd",
+      "state": "open",
+      "created_at": "2026-10-31T01:10:06Z",
+      "updated_at": "2026-12-03T01:35:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/47562",
+      "labels": []
+    },
+    {
+      "number": 21302,
+      "title": "[AITER-Upgrade] PR readiness",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-03-24T09:28:38Z",
+      "updated_at": "2026-12-03T00:35:35Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
+      "labels": []
+    },
+    {
+      "number": 46520,
+      "title": "[RFC] [XPU] paged-experts: Intel XPU support with Lookahead Expert Scheduling (LES) and an SSD tier for iGPU, single-GPU MoE offload",
+      "author": "wyc55069407",
+      "state": "open",
+      "created_at": "2026-10-26T06:00:06Z",
+      "updated_at": "2026-12-02T22:03:09Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46520",
+      "labels": []
+    },
+    {
+      "number": 50045,
+      "title": "SGLang 1.0 Release Tracker",
+      "author": "hnyls2002",
+      "state": "open",
+      "created_at": "2026-11-12T07:42:20Z",
+      "updated_at": "2026-12-02T16:10:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
+      "labels": [
+        "roadmap"
+      ]
+    },
+    {
+      "number": 54722,
+      "title": "[Bug] `--attention-backend aiter` without aiter installed fails deep in forward with `NameError` instead of a clear startup error",
+      "author": "jyfct356",
+      "state": "open",
+      "created_at": "2026-12-02T14:31:36Z",
+      "updated_at": "2026-12-02T14:31:36Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/54722",
+      "labels": []
+    },
+    {
+      "number": 53151,
+      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
+      "author": "gettsw",
+      "state": "open",
+      "created_at": "2026-11-25T18:32:30Z",
+      "updated_at": "2026-12-02T14:17:12Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
+      "labels": []
+    },
+    {
+      "number": 52575,
+      "title": "[Bug] sgl-kv-indexer: a prefix query holds the single RwLock read guard for the whole scan, starving apply",
+      "author": "xulunfan",
+      "state": "open",
+      "created_at": "2026-11-23T12:32:16Z",
+      "updated_at": "2026-12-02T12:17:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/52575",
+      "labels": []
     },
     {
       "number": 43098,
@@ -39,8 +161,28 @@
       "author": "hzh0425",
       "state": "open",
       "created_at": "2026-10-08T11:44:11Z",
-      "updated_at": "2026-12-02T02:36:16Z",
+      "updated_at": "2026-12-02T09:08:56Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/43098",
+      "labels": []
+    },
+    {
+      "number": 50553,
+      "title": "[Bug] HiCache write_back: TP ranks diverge on reclaim victims with MiniMax-M3.1-Flash TP4 on MI355X",
+      "author": "michaelzhang-ai",
+      "state": "open",
+      "created_at": "2026-11-14T21:58:20Z",
+      "updated_at": "2026-12-02T06:54:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50553",
+      "labels": []
+    },
+    {
+      "number": 54418,
+      "title": "[RFC] DeepSeek-V4.1 on SM80 (A100/A800)",
+      "author": "syang-genai",
+      "state": "open",
+      "created_at": "2026-12-01T12:01:04Z",
+      "updated_at": "2026-12-02T04:44:09Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/54418",
       "labels": []
     },
     {
@@ -65,36 +207,6 @@
         "diffusion",
         "highest-priority"
       ]
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-01T19:39:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
-      "labels": []
-    },
-    {
-      "number": 53151,
-      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
-      "author": "gettsw",
-      "state": "open",
-      "created_at": "2026-11-25T18:32:30Z",
-      "updated_at": "2026-12-01T17:17:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
-      "labels": []
-    },
-    {
-      "number": 46520,
-      "title": "[RFC] [XPU] paged-experts: Intel XPU support with Lookahead Expert Scheduling (LES) and an SSD tier for iGPU, single-GPU MoE offload",
-      "author": "wyc55069407",
-      "state": "open",
-      "created_at": "2026-10-26T06:00:06Z",
-      "updated_at": "2026-12-01T06:12:13Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46520",
-      "labels": []
     },
     {
       "number": 54290,
@@ -187,26 +299,6 @@
       "labels": []
     },
     {
-      "number": 50083,
-      "title": "[Tracking] Deterministic inference for GLM-5.3 on AMD MI350X / MI355X",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-11-12T10:50:10Z",
-      "updated_at": "2026-11-29T06:45:34Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50083",
-      "labels": []
-    },
-    {
-      "number": 50241,
-      "title": "[Tracking] Deterministic inference on AMD Instinct MI350X / MI355X (gfx950)",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-11-13T06:02:06Z",
-      "updated_at": "2026-11-29T06:35:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50241",
-      "labels": []
-    },
-    {
       "number": 53552,
       "title": "[CI] Shared GITHUB_TOKEN quota (15k/h) runs out daily at ~08:55\u201309:20 UTC; CI jobs fail with \"API rate limit exceeded for installation\"",
       "author": "nvpohanh",
@@ -217,18 +309,6 @@
       "labels": []
     },
     {
-      "number": 50045,
-      "title": "SGLang 1.0 Release Tracker",
-      "author": "hnyls2002",
-      "state": "open",
-      "created_at": "2026-11-12T07:42:20Z",
-      "updated_at": "2026-11-28T07:56:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
-      "labels": [
-        "roadmap"
-      ]
-    },
-    {
       "number": 51275,
       "title": "[Bug] dsv41: Candidate graph variants can differ across attention-DP ranks (decode and DSpark verify)",
       "author": "llying-001",
@@ -236,16 +316,6 @@
       "created_at": "2026-11-18T15:08:46Z",
       "updated_at": "2026-11-27T15:13:10Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/51275",
-      "labels": []
-    },
-    {
-      "number": 52575,
-      "title": "[Bug] sgl-kv-indexer: a prefix query holds the single RwLock read guard for the whole scan, starving apply",
-      "author": "xulunfan",
-      "state": "open",
-      "created_at": "2026-11-23T12:32:16Z",
-      "updated_at": "2026-11-27T12:07:18Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/52575",
       "labels": []
     },
     {
@@ -332,26 +402,6 @@
       "labels": []
     },
     {
-      "number": 51548,
-      "title": "[Tracking] Kimi-K3 and Kimi-K3.1 performance optimization on consumer Blackwell (SM120)",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-11-19T14:12:41Z",
-      "updated_at": "2026-11-21T10:18:07Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51548",
-      "labels": []
-    },
-    {
-      "number": 51740,
-      "title": "[Benchmark] Qwen3.8-27B-FP8 at 256K on one RTX 4090 48GB: 18-batch code review \u2014 SGLang 0.5.23 vs FastLLM 1.9.2 / vLLM 0.34.0 / llama.cpp b12498",
-      "author": "wangminle",
-      "state": "open",
-      "created_at": "2026-11-20T06:34:25Z",
-      "updated_at": "2026-11-20T08:21:29Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51740",
-      "labels": []
-    },
-    {
       "number": 50920,
       "title": "Idle-burst prefill: first request waits for the next batch (consecutive prefill overlap) and bursts are split 1+N",
       "author": "ZLkanyo009",
@@ -359,16 +409,6 @@
       "created_at": "2026-11-17T03:29:15Z",
       "updated_at": "2026-11-20T05:17:01Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50920",
-      "labels": []
-    },
-    {
-      "number": 45373,
-      "title": "[Tracking] GLM-5.3-Flash performance optimization on Hopper (SM90)",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-10-20T10:04:23Z",
-      "updated_at": "2026-11-20T02:22:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45373",
       "labels": []
     },
     {
@@ -399,16 +439,6 @@
       "created_at": "2026-11-18T21:49:07Z",
       "updated_at": "2026-11-18T21:49:07Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/51359",
-      "labels": []
-    },
-    {
-      "number": 21302,
-      "title": "[AITER-Upgrade] PR readiness",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-03-24T09:28:38Z",
-      "updated_at": "2026-11-18T10:05:11Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
       "labels": []
     },
     {
@@ -481,26 +511,6 @@
       "created_at": "2026-10-28T00:39:48Z",
       "updated_at": "2026-11-16T09:03:27Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/46900",
-      "labels": []
-    },
-    {
-      "number": 50553,
-      "title": "[Bug] HiCache write_back: TP ranks diverge on reclaim victims with MiniMax-M3.1-Flash TP4 on MI355X",
-      "author": "michaelzhang-ai",
-      "state": "open",
-      "created_at": "2026-11-14T21:58:20Z",
-      "updated_at": "2026-11-14T21:58:20Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50553",
-      "labels": []
-    },
-    {
-      "number": 47562,
-      "title": "[AITER-Upgrade] PR readiness gfx1250 (MI45x)",
-      "author": "kangwangamd",
-      "state": "open",
-      "created_at": "2026-10-31T01:10:06Z",
-      "updated_at": "2026-11-13T02:57:33Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47562",
       "labels": []
     },
     {
@@ -623,26 +633,6 @@
       "created_at": "2026-06-30T08:43:14Z",
       "updated_at": "2026-10-28T06:55:31Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/29736",
-      "labels": []
-    },
-    {
-      "number": 46829,
-      "title": "[Bug] ROCm absorb-BMM hand config aborts Triton compilation at M=256 on gfx950",
-      "author": "dorado269",
-      "state": "open",
-      "created_at": "2026-10-27T11:15:22Z",
-      "updated_at": "2026-10-27T11:15:22Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46829",
-      "labels": []
-    },
-    {
-      "number": 43412,
-      "title": "Speculative decoding crashes server on first non-greedy request: flashinfer verify-sampling op JIT fails (bundled cccl vs pip cu13 toolkit) and kills the process tree",
-      "author": "santanu20",
-      "state": "open",
-      "created_at": "2026-10-09T19:02:21Z",
-      "updated_at": "2026-10-27T09:10:18Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/43412",
       "labels": []
     }
   ]

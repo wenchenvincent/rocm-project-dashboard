@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-02T05:08:31Z",
+  "collected_at": "2026-12-03T09:33:25Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 7,
-      "merged": 9,
+      "opened": 10,
+      "merged": 11,
       "closed": 0
     },
     "last_week": {
-      "opened": 19,
-      "merged": 9,
+      "opened": 13,
+      "merged": 10,
       "closed": 0
     },
-    "median_time_to_merge_hours": 69.2,
+    "median_time_to_merge_hours": 115.3,
     "merge_count": 30,
     "stale_prs": 0
   },
   "contributors": {
     "active_this_week": 22,
-    "total_contributors": 38,
+    "total_contributors": 39,
     "top_contributors": [
       {
         "author": "antiagainst",
@@ -34,9 +34,9 @@
         "commits": 0
       },
       {
-        "author": "borontion",
+        "author": "PMylon",
         "prs_submitted": 3,
-        "prs_merged": 2,
+        "prs_merged": 1,
         "commits": 0
       },
       {
@@ -46,15 +46,27 @@
         "commits": 0
       },
       {
-        "author": "PMylon",
+        "author": "borontion",
         "prs_submitted": 3,
-        "prs_merged": 1,
+        "prs_merged": 2,
         "commits": 0
       },
       {
         "author": "Liang-jianhao97",
         "prs_submitted": 2,
-        "prs_merged": 0,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "leonling-ll",
+        "prs_submitted": 2,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "krzysz00",
+        "prs_submitted": 2,
+        "prs_merged": 1,
         "commits": 0
       },
       {
@@ -68,27 +80,15 @@
         "prs_submitted": 2,
         "prs_merged": 2,
         "commits": 0
-      },
-      {
-        "author": "knwng",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "yiqian1",
-        "prs_submitted": 2,
-        "prs_merged": 2,
-        "commits": 0
       }
     ],
     "bus_factor": 7
   },
   "issue_health": {
-    "total_open": 25,
-    "opened_this_week": 1,
+    "total_open": 26,
+    "opened_this_week": 2,
     "closed_this_week": 15,
-    "unanswered": 9
+    "unanswered": 8
   },
   "ci_health": {
     "rocm": null,
@@ -104,7 +104,7 @@
     "cuda": null
   },
   "release_cadence": {
-    "days_since_last": 35.4,
+    "days_since_last": 36.6,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"

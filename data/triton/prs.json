@@ -1,15 +1,27 @@
 {
-  "collected_at": "2026-12-02T05:06:59Z",
+  "collected_at": "2026-12-03T09:31:45Z",
   "prs": [
     {
-      "number": 12781,
-      "title": "[AMD][GLUON] Add AMD gluon tutorials",
-      "author": "borontion",
+      "number": 12782,
+      "title": "[AMD] Avoid hashing stale cluster iterators in initSchedule",
+      "author": "kazhang2",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-16T07:20:49Z",
-      "updated_at": "2026-12-02T03:49:09Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12781",
+      "created_at": "2026-11-16T07:50:39Z",
+      "updated_at": "2026-12-03T08:58:54Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12782",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13062,
+      "title": "[AMD] Saturate nested loop trip count in range analysis",
+      "author": "Liang-jianhao97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T05:16:48Z",
+      "updated_at": "2026-12-03T07:08:28Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13062",
       "labels": [],
       "draft": false
     },
@@ -20,20 +32,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-21T05:16:54Z",
-      "updated_at": "2026-12-02T02:35:30Z",
+      "updated_at": "2026-12-03T06:42:11Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12887",
       "labels": [],
       "draft": true
     },
     {
-      "number": 12587,
-      "title": "[AMD] Add warp_pipeline_stage(schedule_hint=\"mfma-valu\") and delay=N for gfx950",
-      "author": "zhanglx13",
+      "number": 12809,
+      "title": "[AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950",
+      "author": "leonling-ll",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-02T07:36:08Z",
-      "updated_at": "2026-12-02T02:10:54Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12587",
+      "created_at": "2026-11-17T18:38:00Z",
+      "updated_at": "2026-12-03T05:51:20Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12809",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12634,
+      "title": "[AMD] Revert the change to masked offset for pointer-based buffer ops",
+      "author": "Liang-jianhao97",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-05T11:05:03Z",
+      "updated_at": "2026-12-03T05:36:09Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12634",
       "labels": [],
       "draft": false
     },
@@ -44,20 +68,20 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-10-30T06:09:15Z",
-      "updated_at": "2026-12-02T00:33:58Z",
+      "updated_at": "2026-12-03T02:42:51Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12553",
       "labels": [],
       "draft": false
     },
     {
-      "number": 12686,
-      "title": "[AMD] Implement TargetFeatures with mlir::ROCDL::TargetInfo",
-      "author": "krzysz00",
+      "number": 12877,
+      "title": "[AMD] Enable ConSan on gfx950 with warp-scheduling guards",
+      "author": "Max191",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-09T22:24:07Z",
-      "updated_at": "2026-12-02T00:30:57Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12686",
+      "created_at": "2026-11-20T19:46:14Z",
+      "updated_at": "2026-12-02T22:21:09Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12877",
       "labels": [],
       "draft": false
     },
@@ -68,10 +92,82 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-30T17:11:34Z",
-      "updated_at": "2026-12-02T00:20:30Z",
+      "updated_at": "2026-12-02T21:27:59Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13008",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 13057,
+      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
+      "author": "krzysz00",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T21:06:31Z",
+      "updated_at": "2026-12-02T21:06:33Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13057",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12961,
+      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
+      "author": "PMylon",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T18:10:35Z",
+      "updated_at": "2026-12-02T18:41:15Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12961",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12686,
+      "title": "[AMD] Implement TargetFeatures with mlir::ROCDL::TargetInfo",
+      "author": "krzysz00",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-09T22:24:07Z",
+      "updated_at": "2026-12-02T18:38:04Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12686",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12587,
+      "title": "[AMD] Add warp_pipeline_stage(schedule_hint=\"mfma-valu\") and delay=N for gfx950",
+      "author": "zhanglx13",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-02T07:36:08Z",
+      "updated_at": "2026-12-02T18:32:22Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12587",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12814,
+      "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
+      "author": "umangyadav",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T00:19:00Z",
+      "updated_at": "2026-12-02T17:32:47Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12814",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12929,
+      "title": "[AMD] Support rank-reducing TDM stores",
+      "author": "justinrosner",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T14:25:37Z",
+      "updated_at": "2026-12-02T15:59:45Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12929",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 13021,
@@ -80,8 +176,56 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-01T05:59:51Z",
-      "updated_at": "2026-12-01T20:39:07Z",
+      "updated_at": "2026-12-02T14:04:38Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13021",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12938,
+      "title": "[AMD] Fix multi-instruction partitioned TDM copies across CTAs",
+      "author": "PMylon",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T12:09:52Z",
+      "updated_at": "2026-12-02T12:22:43Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12938",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12967,
+      "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
+      "author": "znwang-gpu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T08:59:44Z",
+      "updated_at": "2026-12-02T10:01:55Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12967",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13040,
+      "title": "[AMD] Fix dot_scaled with fp4 not packed along K",
+      "author": "hamzaqureshi5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T07:35:14Z",
+      "updated_at": "2026-12-02T07:35:15Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13040",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12781,
+      "title": "[AMD][GLUON] Add AMD gluon tutorials",
+      "author": "borontion",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T07:20:49Z",
+      "updated_at": "2026-12-02T03:49:09Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12781",
       "labels": [],
       "draft": false
     },
@@ -96,18 +240,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13014",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12814,
-      "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T00:19:00Z",
-      "updated_at": "2026-11-30T20:02:56Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12814",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12813,
@@ -130,30 +262,6 @@
       "created_at": "2026-11-24T20:49:04Z",
       "updated_at": "2026-11-30T17:23:06Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12943",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12634,
-      "title": "[AMD] Revert the change to masked offset for pointer-based buffer ops",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T11:05:03Z",
-      "updated_at": "2026-11-30T14:45:33Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12634",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 12854,
-      "title": "[AMD] Use aligned buffer mask offsets when bounds permit",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T03:32:32Z",
-      "updated_at": "2026-11-30T14:45:19Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12854",
       "labels": [],
       "draft": false
     },
@@ -218,30 +326,6 @@
       "draft": false
     },
     {
-      "number": 12961,
-      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T18:10:35Z",
-      "updated_at": "2026-11-27T10:28:02Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12961",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12967,
-      "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
-      "author": "znwang-gpu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T08:59:44Z",
-      "updated_at": "2026-11-27T08:59:45Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12967",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12828,
       "title": "[AMD] Swizzle the LDS buffer of a dot operand reached through tt.trans",
       "author": "klin-amd",
@@ -274,18 +358,6 @@
       "created_at": "2026-11-19T02:59:54Z",
       "updated_at": "2026-11-26T19:05:32Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12835",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12938,
-      "title": "[AMD] Fix multi-instruction partitioned TDM copies across CTAs",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T12:09:52Z",
-      "updated_at": "2026-11-26T18:25:06Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12938",
       "labels": [],
       "draft": false
     },
@@ -410,18 +482,6 @@
       "draft": false
     },
     {
-      "number": 12929,
-      "title": "[AMD] Support rank-reducing TDM stores",
-      "author": "justinrosner",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T14:25:37Z",
-      "updated_at": "2026-11-23T14:25:37Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12929",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12802,
       "title": " [AMD] Add k_warp_bases to the WMMA layout for per-warp K order",
       "author": "Dewei-Wang-sh",
@@ -454,18 +514,6 @@
       "created_at": "2026-11-21T03:29:29Z",
       "updated_at": "2026-11-21T03:31:13Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12884",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12877,
-      "title": "[AMD] Enable ConSan on gfx950 with warp-scheduling guards",
-      "author": "Max191",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T19:46:14Z",
-      "updated_at": "2026-11-20T19:46:15Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12877",
       "labels": [],
       "draft": false
     },
@@ -566,18 +614,6 @@
       "draft": false
     },
     {
-      "number": 12809,
-      "title": "[AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950",
-      "author": "leonling-ll",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T18:38:00Z",
-      "updated_at": "2026-11-17T18:39:49Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12809",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12804,
       "title": "[AMD] Report backend compilation failures as BackendCompilationError",
       "author": "jungpark-mlir",
@@ -588,18 +624,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12804",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 12782,
-      "title": "[AMD] Avoid hashing stale cluster iterators in initSchedule",
-      "author": "kazhang2",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-16T07:50:39Z",
-      "updated_at": "2026-11-17T08:44:00Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12782",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 12715,
@@ -624,6 +648,18 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12656",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 12115,
+      "title": "[AMD] Use native F8F6F4 MFMAs when scales are absent",
+      "author": "dhernandez0",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-05T10:00:49Z",
+      "updated_at": "2026-11-16T15:12:55Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12115",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 12657,
@@ -682,42 +718,6 @@
       "created_at": "2026-11-05T10:58:00Z",
       "updated_at": "2026-11-12T22:01:59Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12633",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12716,
-      "title": "[AMD]Handle tt.annotate in Pointer Canonicalization",
-      "author": "knwng",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-11T20:29:54Z",
-      "updated_at": "2026-11-12T21:49:07Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12716",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12669,
-      "title": "[AMD] Invalidate the compilation cache on the MIR swap knobs",
-      "author": "tyb0807",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-09T03:22:27Z",
-      "updated_at": "2026-11-12T04:28:26Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12669",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12648,
-      "title": "[AMD] Infer async_wait completion scope",
-      "author": "jungpark-mlir",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-06T14:07:15Z",
-      "updated_at": "2026-11-11T03:40:57Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12648",
       "labels": [],
       "draft": false
     }

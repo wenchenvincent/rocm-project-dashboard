@@ -1,6 +1,26 @@
 {
-  "collected_at": "2026-12-02T05:07:07Z",
+  "collected_at": "2026-12-03T09:31:54Z",
   "issues": [
+    {
+      "number": 5640,
+      "title": "PP-OCR det models fail to compile with a dynamic batch",
+      "author": "menglcai-amd",
+      "state": "open",
+      "created_at": "2026-12-03T07:08:17Z",
+      "updated_at": "2026-12-03T07:43:32Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5640",
+      "labels": []
+    },
+    {
+      "number": 5635,
+      "title": "Program serialization always inlines literal data, so N programs compiled from one model store N copies of the weights",
+      "author": "psakhamo",
+      "state": "open",
+      "created_at": "2026-12-02T16:53:32Z",
+      "updated_at": "2026-12-03T00:17:03Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5635",
+      "labels": []
+    },
     {
       "number": 5622,
       "title": "[Issue]: [gfx1151] fp16 NCHW model slower with rocmlirTriton than with rocMLIR 2e1e7abf",
@@ -51,16 +71,6 @@
       "created_at": "2022-04-01T16:56:39Z",
       "updated_at": "2026-11-19T15:11:19Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/1156",
-      "labels": []
-    },
-    {
-      "number": 5101,
-      "title": "[Issue]: Buillds fails with -DMIGRAPHX_USE_HIPBLASLT=Off",
-      "author": "Schaka",
-      "state": "open",
-      "created_at": "2026-07-29T16:15:24Z",
-      "updated_at": "2026-11-18T14:17:57Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5101",
       "labels": []
     },
     {

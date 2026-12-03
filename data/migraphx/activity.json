@@ -1,43 +1,49 @@
 {
-  "collected_at": "2026-12-02T05:08:33Z",
+  "collected_at": "2026-12-03T09:33:27Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 27,
-      "merged": 33,
-      "closed": 6
+      "opened": 35,
+      "merged": 45,
+      "closed": 9
     },
     "last_week": {
-      "opened": 29,
-      "merged": 27,
-      "closed": 4
+      "opened": 22,
+      "merged": 22,
+      "closed": 2
     },
-    "median_time_to_merge_hours": 159.4,
-    "merge_count": 62,
-    "stale_prs": 75
+    "median_time_to_merge_hours": 202.1,
+    "merge_count": 68,
+    "stale_prs": 73
   },
   "contributors": {
-    "active_this_week": 28,
-    "total_contributors": 61,
+    "active_this_week": 30,
+    "total_contributors": 60,
     "top_contributors": [
-      {
-        "author": "pfultz2",
-        "prs_submitted": 50,
-        "prs_merged": 16,
-        "commits": 18
-      },
       {
         "author": "klin-amd",
         "prs_submitted": 44,
-        "prs_merged": 11,
-        "commits": 11
+        "prs_merged": 15,
+        "commits": 15
       },
       {
-        "author": "shivadbhavsar",
+        "author": "pfultz2",
+        "prs_submitted": 43,
+        "prs_merged": 9,
+        "commits": 16
+      },
+      {
+        "author": "VishalX",
+        "prs_submitted": 11,
+        "prs_merged": 9,
+        "commits": 9
+      },
+      {
+        "author": "kazhang2",
         "prs_submitted": 8,
-        "prs_merged": 1,
-        "commits": 2
+        "prs_merged": 3,
+        "commits": 3
       },
       {
         "author": "rlegithub",
@@ -46,54 +52,48 @@
         "commits": 0
       },
       {
-        "author": "VishalX",
-        "prs_submitted": 8,
-        "prs_merged": 8,
-        "commits": 7
-      },
-      {
-        "author": "kazhang2",
-        "prs_submitted": 7,
-        "prs_merged": 2,
-        "commits": 2
-      },
-      {
-        "author": "anilmartha",
-        "prs_submitted": 7,
-        "prs_merged": 6,
-        "commits": 6
-      },
-      {
         "author": "peterjunpark",
         "prs_submitted": 7,
         "prs_merged": 6,
         "commits": 2
       },
       {
-        "author": "anupsing-amd",
+        "author": "anilmartha",
+        "prs_submitted": 7,
+        "prs_merged": 7,
+        "commits": 7
+      },
+      {
+        "author": "shivadbhavsar",
         "prs_submitted": 6,
-        "prs_merged": 4,
-        "commits": 4
+        "prs_merged": 0,
+        "commits": 2
+      },
+      {
+        "author": "causten",
+        "prs_submitted": 5,
+        "prs_merged": 2,
+        "commits": 2
       },
       {
         "author": "ppetrovi-amd",
         "prs_submitted": 5,
-        "prs_merged": 1,
-        "commits": 1
+        "prs_merged": 2,
+        "commits": 2
       }
     ],
     "bus_factor": 4
   },
   "issue_health": {
-    "total_open": 253,
-    "opened_this_week": 2,
-    "closed_this_week": 1,
-    "unanswered": 129
+    "total_open": 254,
+    "opened_this_week": 3,
+    "closed_this_week": 2,
+    "unanswered": 130
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 4.7,
+    "days_since_last": 5.9,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

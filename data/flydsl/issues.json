@@ -1,6 +1,62 @@
 {
-  "collected_at": "2026-12-02T05:07:58Z",
+  "collected_at": "2026-12-03T09:32:49Z",
   "issues": [
+    {
+      "number": 1563,
+      "title": "[Feature]:  Region modes: instruction order, register placement and instruction selection written in the kernel source and checked after code generation",
+      "author": "Phil-amd",
+      "state": "open",
+      "created_at": "2026-12-03T07:36:05Z",
+      "updated_at": "2026-12-03T07:43:44Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1563",
+      "labels": []
+    },
+    {
+      "number": 1429,
+      "title": "[gfx1250] Register allocation: give 16-bit WMMA `srcB` and `srcC` different VGPR banks (4-register offset)",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-11-18T02:45:18Z",
+      "updated_at": "2026-12-02T09:37:55Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1429",
+      "labels": [
+        "performance",
+        "compiler"
+      ]
+    },
+    {
+      "number": 1561,
+      "title": "[Issue]: `SIInsertWaitcnts` emits `s_wait_alu depctr_va_vdst(0)` before `ds_load` where a relaxed count or no wait is sufficient",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-11-27T06:27:34Z",
+      "updated_at": "2026-12-02T08:37:03Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1561",
+      "labels": []
+    },
+    {
+      "number": 1560,
+      "title": "[Issue]: `llvm.amdgcn.sched_barrier` does not prevent MachineSink from moving instructions past it",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-11-27T06:10:55Z",
+      "updated_at": "2026-12-02T08:36:51Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1560",
+      "labels": []
+    },
+    {
+      "number": 1559,
+      "title": "[Issue]: Compiler emits a full `s_wait_alu depctr_va_vdst(0)` drain where a distance wait is provably safe (wide-XDL total-order rule is not modelled)",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-12-02T08:33:56Z",
+      "updated_at": "2026-12-02T08:36:24Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1559",
+      "labels": [
+        "performance",
+        "compiler"
+      ]
+    },
     {
       "number": 1544,
       "title": "gfx950: packed FP32 ops with op_sel on src1 return wrong low halves next to MFMA waves; LLVM pin predates the fix (llvm/llvm-project#232016, #233970)",
@@ -29,16 +85,6 @@
       "created_at": "2026-10-28T02:56:30Z",
       "updated_at": "2026-11-29T11:25:01Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1339",
-      "labels": []
-    },
-    {
-      "number": 1525,
-      "title": "[gfx1201] `rocdl.cvt_pk_f32_fp8` on per-thread data cannot be built from the PyPI wheel (0.4.1, 0.5.4)",
-      "author": "pty819",
-      "state": "open",
-      "created_at": "2026-11-25T13:40:27Z",
-      "updated_at": "2026-11-27T09:02:19Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1525",
       "labels": []
     },
     {
@@ -130,29 +176,6 @@
       "updated_at": "2026-11-20T08:40:51Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1413",
       "labels": []
-    },
-    {
-      "number": 1427,
-      "title": "[Feature] Support -amdgpu-anti-hints-for-va-vdst on gfx1250 (LLVM pin needs llvm/llvm-project#226397)",
-      "author": "slippedJim",
-      "state": "open",
-      "created_at": "2026-11-17T08:41:44Z",
-      "updated_at": "2026-11-20T06:03:20Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1427",
-      "labels": []
-    },
-    {
-      "number": 1429,
-      "title": "[gfx1250] Register allocation: give 16-bit WMMA `srcB` and `srcC` different VGPR banks (4-register offset)",
-      "author": "ruanjm",
-      "state": "open",
-      "created_at": "2026-11-18T02:45:18Z",
-      "updated_at": "2026-11-18T02:46:12Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1429",
-      "labels": [
-        "performance",
-        "compiler"
-      ]
     },
     {
       "number": 1344,
@@ -301,16 +324,6 @@
       "created_at": "2026-09-20T01:06:10Z",
       "updated_at": "2026-09-20T01:06:10Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1173",
-      "labels": []
-    },
-    {
-      "number": 1172,
-      "title": "[Documentation]: more docs about API details.",
-      "author": "coderfeli",
-      "state": "open",
-      "created_at": "2026-09-20T01:05:29Z",
-      "updated_at": "2026-09-20T01:05:29Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1172",
       "labels": []
     },
     {

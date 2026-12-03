@@ -1,6 +1,106 @@
 {
-  "collected_at": "2026-12-02T05:08:00Z",
+  "collected_at": "2026-12-03T09:32:51Z",
   "prs": [
+    {
+      "number": 794,
+      "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T00:53:24Z",
+      "updated_at": "2026-12-02T23:36:15Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 811,
+      "title": "fix hipBLASLt autotuning issues",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T00:06:39Z",
+      "updated_at": "2026-12-02T23:27:01Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 803,
+      "title": "NVFP4 UE5M3 support for gfx1250/gfx950",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-12T23:32:37Z",
+      "updated_at": "2026-12-02T23:00:57Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/803",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-12-02T22:08:43Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 766,
+      "title": "gfx1250: use hipblaslt device alpha for NVFP4 GEMM",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-16T22:23:27Z",
+      "updated_at": "2026-12-02T21:59:30Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/766",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 817,
+      "title": "Integrate KOSMOS fused MoE into TE for bf16",
+      "author": "wangye805",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T16:23:17Z",
+      "updated_at": "2026-12-02T15:16:52Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/817",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 815,
+      "title": "16-bit grouped GEMMs with HK",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T21:49:28Z",
+      "updated_at": "2026-12-02T15:09:53Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/815",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 810,
       "title": "[HK] Relaxes alignment requirements for gfx950 mxfp8 GEMMs",
@@ -31,34 +131,6 @@
       "draft": false
     },
     {
-      "number": 811,
-      "title": "fix hipBLASLt autotuning issues",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T00:06:39Z",
-      "updated_at": "2026-12-02T03:31:35Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 812,
-      "title": "[gfx1250] use the padded MXFP8 scale stride in dequantize and multi-quantize",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T21:33:43Z",
-      "updated_at": "2026-12-02T03:07:31Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/812",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
       "number": 814,
       "title": "Install the CI test environment at runtime instead of a CI image",
       "author": "VeeraRajasekhar",
@@ -70,47 +142,6 @@
       "labels": [
         "ci-level 3",
         "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 815,
-      "title": "16-bit grouped GEMMs with HK",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T21:49:28Z",
-      "updated_at": "2026-12-02T00:56:37Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/815",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 817,
-      "title": "Integrate KOSMOS fused MoE into TE for bf16",
-      "author": "wangye805",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T16:23:17Z",
-      "updated_at": "2026-12-01T21:39:51Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/817",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-12-01T16:46:11Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
       ],
       "draft": false
     },
@@ -169,18 +200,6 @@
         "ci-level 3",
         "P1"
       ],
-      "draft": false
-    },
-    {
-      "number": 794,
-      "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T00:53:24Z",
-      "updated_at": "2026-11-26T04:20:19Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
-      "labels": [],
       "draft": false
     },
     {
@@ -255,21 +274,6 @@
       "draft": false
     },
     {
-      "number": 803,
-      "title": "NVFP4 UE5M3 support for gfx1250/gfx950",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T23:32:37Z",
-      "updated_at": "2026-11-19T21:36:59Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/803",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
       "number": 759,
       "title": "speed up multi-stream execution",
       "author": "matthiasdiener",
@@ -324,21 +328,6 @@
         "ci-level 3"
       ],
       "draft": true
-    },
-    {
-      "number": 766,
-      "title": "gfx1250: use hipblaslt device alpha for NVFP4 GEMM",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-16T22:23:27Z",
-      "updated_at": "2026-11-18T17:09:56Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/766",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
     },
     {
       "number": 663,
@@ -940,6 +929,20 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 812,
+      "title": "[gfx1250] use the padded MXFP8 scale stride in dequantize and multi-quantize",
+      "author": "matthiasdiener",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-20T21:33:43Z",
+      "updated_at": "2026-12-02T19:49:16Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/812",
+      "labels": [
+        "ci-level 1"
       ],
       "draft": false
     },
@@ -2094,20 +2097,6 @@
       "created_at": "2026-08-18T20:44:30Z",
       "updated_at": "2026-08-22T17:48:54Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/707",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 706,
-      "title": "Disable FlashAttention on ROCm for MLA-style unequal QK/V head dims",
-      "author": "sudhu2k",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-18T19:09:44Z",
-      "updated_at": "2026-08-21T06:29:42Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/706",
       "labels": [
         "ci-level 3"
       ],
