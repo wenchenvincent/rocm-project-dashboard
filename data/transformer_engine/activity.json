@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-12-03T09:36:19Z",
+  "collected_at": "2026-12-04T16:35:42Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
     "this_week": {
-      "opened": 4,
-      "merged": 2,
+      "opened": 5,
+      "merged": 3,
       "closed": 1
     },
     "last_week": {
-      "opened": 8,
+      "opened": 7,
       "merged": 6,
       "closed": 0
     },
-    "median_time_to_merge_hours": 265.5,
-    "merge_count": 8,
+    "median_time_to_merge_hours": 286.3,
+    "merge_count": 9,
     "stale_prs": 35
   },
   "contributors": {
-    "active_this_week": 7,
+    "active_this_week": 8,
     "total_contributors": 29,
     "top_contributors": [
       {
         "author": "matthiasdiener",
-        "prs_submitted": 32,
-        "prs_merged": 20,
-        "commits": 8
+        "prs_submitted": 33,
+        "prs_merged": 21,
+        "commits": 9
       },
       {
         "author": "ipanfilo",
@@ -37,7 +37,7 @@
         "author": "AllenFarcas",
         "prs_submitted": 15,
         "prs_merged": 11,
-        "commits": 3
+        "commits": 2
       },
       {
         "author": "VeeraRajasekhar",
@@ -47,8 +47,14 @@
       },
       {
         "author": "alextmagro",
-        "prs_submitted": 13,
-        "prs_merged": 10,
+        "prs_submitted": 12,
+        "prs_merged": 9,
+        "commits": 2
+      },
+      {
+        "author": "aris134",
+        "prs_submitted": 10,
+        "prs_merged": 6,
         "commits": 2
       },
       {
@@ -56,12 +62,6 @@
         "prs_submitted": 10,
         "prs_merged": 4,
         "commits": 0
-      },
-      {
-        "author": "aris134",
-        "prs_submitted": 9,
-        "prs_merged": 6,
-        "commits": 2
       },
       {
         "author": "wangye805",
@@ -86,14 +86,14 @@
   },
   "issue_health": {
     "total_open": 10,
-    "opened_this_week": 1,
+    "opened_this_week": 0,
     "closed_this_week": 1,
-    "unanswered": 2
+    "unanswered": 3
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 22.3,
+    "days_since_last": 23.6,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

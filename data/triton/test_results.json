@@ -1,6 +1,108 @@
 {
-  "collected_at": "2026-12-03T09:33:07Z",
+  "collected_at": "2026-12-04T16:32:17Z",
   "source": "automated",
-  "rocm": null,
-  "cuda": null
+  "rocm": {
+    "workflow_name": "Integration Tests",
+    "run_id": 47129372545,
+    "run_url": "https://github.com/triton-lang/triton/actions/runs/47129372545",
+    "run_date": "2026-12-04T14:40:37Z",
+    "conclusion": "failure",
+    "summary": {
+      "total_jobs": 5,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 2,
+      "pass_rate": 100.0
+    },
+    "suites": [
+      {
+        "name": "integration-tests-amd / integration-tests-amd (amd-gfx90a)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-amd / integration-tests-amd (gfx1250-rocjitsu)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-amd / integration-tests-amd (amd-gfx950)",
+        "conclusion": "cancelled",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-amd / integration-tests-amd (amd-gfx942)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-amd / integration-tests-amd (amd-gfx950, rocm10.1)",
+        "conclusion": "cancelled",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      }
+    ]
+  },
+  "cuda": {
+    "workflow_name": "Integration Tests",
+    "run_id": 47129372545,
+    "run_url": "https://github.com/triton-lang/triton/actions/runs/47129372545",
+    "run_date": "2026-12-04T14:40:37Z",
+    "conclusion": "failure",
+    "summary": {
+      "total_jobs": 3,
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "pass_rate": 100.0
+    },
+    "suites": [
+      {
+        "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-a100)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-gb200)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-h100)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      }
+    ]
+  }
 }

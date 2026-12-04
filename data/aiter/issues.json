@@ -1,27 +1,634 @@
 {
-  "collected_at": "2026-12-03T09:32:24Z",
+  "collected_at": "2026-12-04T16:31:07Z",
   "issues": [
+    {
+      "number": 7778,
+      "title": "[Issue]: gemm_afp4wfp4 preshuffled split-K raises KeyError NUM_BUFFERS on gfx1250",
+      "author": "andyluo7",
+      "state": "open",
+      "created_at": "2026-11-10T23:11:41Z",
+      "updated_at": "2026-12-04T16:28:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/7778",
+      "labels": []
+    },
+    {
+      "number": 8774,
+      "title": "[Issue]: fused_moe MXFP8 (per_1x32) with the default gate_mode=\"separated\": CK 2-stage module fails to build on gfx950",
+      "author": "jjuvonen-amd",
+      "state": "open",
+      "created_at": "2026-11-26T14:56:00Z",
+      "updated_at": "2026-12-04T13:43:44Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8774",
+      "labels": []
+    },
+    {
+      "number": 5931,
+      "title": "[Issue]: [Bugfix][ROCm] Force Triton MXFP4 for 96-row ASM scale tiles",
+      "author": "abrahamzewoudie",
+      "state": "open",
+      "created_at": "2026-09-29T07:51:48Z",
+      "updated_at": "2026-12-04T13:08:08Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5931",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-04T07:30:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9191,
+      "title": "FlyDSL: add ReLU2/gate-only support for a8w4 (MXFP8xMXFP4) MoE to enable CK fallback",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-04T02:11:52Z",
+      "updated_at": "2026-12-04T02:11:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9191",
+      "labels": []
+    },
+    {
+      "number": 9122,
+      "title": "[Aiter Test] Low-confidence culprit candidate e1bc1420fd: [gfx9] Fuse the add of tensor_model_parallel_all_reduce_add into the lamport all-reduce (#8488)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-03T07:22:49Z",
+      "updated_at": "2026-12-04T01:43:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9122",
+      "labels": []
+    },
+    {
+      "number": 9143,
+      "title": "[Perf] No fast path for bf16 head dim 32 on MI300X: `aiter.flash_attn_func` is slower than torch SDPA (CK backend)",
+      "author": "samutamm",
+      "state": "open",
+      "created_at": "2026-12-03T12:58:24Z",
+      "updated_at": "2026-12-04T01:43:08Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9143",
+      "labels": []
+    },
+    {
+      "number": 9159,
+      "title": "[ASM] [MLA] gfx950 FP8 QH16 qseqlen2 decode reads KV slot 0 when no index points to it",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-12-03T17:50:08Z",
+      "updated_at": "2026-12-04T01:43:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9159",
+      "labels": [
+        "bug",
+        "ASM"
+      ]
+    },
+    {
+      "number": 9180,
+      "title": "gfx950: gemm_a8w8_CK and ASM gemm_a8w8_blockscale_bpreshuffle are run-to-run nondeterministic (split-K bf16 atomics)",
+      "author": "ajassani",
+      "state": "open",
+      "created_at": "2026-12-03T20:09:17Z",
+      "updated_at": "2026-12-04T01:43:01Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9180",
+      "labels": []
+    },
+    {
+      "number": 9184,
+      "title": "gemm_a8w8 (per-token): tuned CK split-K configs on gfx950 add partials in the output dtype, 2.5x error and nondeterministic",
+      "author": "KHassanQazi",
+      "state": "open",
+      "created_at": "2026-12-03T21:54:16Z",
+      "updated_at": "2026-12-04T01:42:58Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9184",
+      "labels": []
+    },
+    {
+      "number": 9188,
+      "title": "[fused_moe] MXFP4 stage-1 silently drops an active swiglu_limit for non-SiLU/non-SwiGLU activations",
+      "author": "jatseng-ai",
+      "state": "open",
+      "created_at": "2026-12-03T23:29:26Z",
+      "updated_at": "2026-12-04T01:42:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9188",
+      "labels": []
+    },
+    {
+      "number": 9189,
+      "title": "[Triton] clip() inline-asm v_min_f32 reads an MFMA result too early on gfx942 (a16w4 MoE SwiGLU clamp)",
+      "author": "Qam1ng",
+      "state": "open",
+      "created_at": "2026-12-04T00:24:30Z",
+      "updated_at": "2026-12-04T00:24:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9189",
+      "labels": []
+    },
+    {
+      "number": 6643,
+      "title": "[Feature] Non-gated ReLU\u00b2 fused MoE for BF16 and FP8 weights",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-10-17T06:05:40Z",
+      "updated_at": "2026-12-04T00:21:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6643",
+      "labels": []
+    },
+    {
+      "number": 8523,
+      "title": "hipb_mm bpreshuffle FP8 GEMM returns NaN or wrong results at K % 64 == 32 on gfx942",
+      "author": "frida-andersson",
+      "state": "open",
+      "created_at": "2026-11-24T00:30:43Z",
+      "updated_at": "2026-12-03T22:43:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8523",
+      "labels": []
+    },
+    {
+      "number": 9176,
+      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-R1 gemm_afp4wfp4_preshuffle configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:31:26Z",
+      "updated_at": "2026-12-03T18:31:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9176",
+      "labels": []
+    },
+    {
+      "number": 9175,
+      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-R1 gemm_a8w8_blockscale_preshuffled configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:31:20Z",
+      "updated_at": "2026-12-03T18:31:23Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9175",
+      "labels": []
+    },
+    {
+      "number": 9174,
+      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-R1 gemm_a8w8_blockscale configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:31:16Z",
+      "updated_at": "2026-12-03T18:31:18Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9174",
+      "labels": []
+    },
+    {
+      "number": 9173,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Qwen3.8-Flash-Next Triton gemm_a8w8 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:31:11Z",
+      "updated_at": "2026-12-03T18:31:13Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9173",
+      "labels": []
+    },
+    {
+      "number": 9172,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Qwen3.5-397B Triton gemm_a8w8 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:31:07Z",
+      "updated_at": "2026-12-03T18:31:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9172",
+      "labels": []
+    },
+    {
+      "number": 9171,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Qwen3.8-Flash-Next Gluon MoE a4w4 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:31:01Z",
+      "updated_at": "2026-12-03T18:31:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9171",
+      "labels": []
+    },
+    {
+      "number": 9170,
+      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-V4.1-Flash Gluon MoE a8w4 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:56Z",
+      "updated_at": "2026-12-03T18:30:58Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9170",
+      "labels": []
+    },
+    {
+      "number": 9169,
+      "title": "[Triton/Gluon] [Tune] gfx1250: GLM-5.3 Gluon MoE a4w4 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:52Z",
+      "updated_at": "2026-12-03T18:30:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9169",
+      "labels": []
+    },
+    {
+      "number": 9168,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Qwen3.8-Flash-Next gemm_afp4wfp4_preshuffle configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:47Z",
+      "updated_at": "2026-12-03T18:30:50Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9168",
+      "labels": []
+    },
+    {
+      "number": 9167,
+      "title": "[Triton/Gluon] [Tune] gfx1250: GLM-5.3 gemm_afp4wfp4_preshuffle configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:43Z",
+      "updated_at": "2026-12-03T18:30:44Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9167",
+      "labels": []
+    },
+    {
+      "number": 9166,
+      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-V4.1-Flash gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:38Z",
+      "updated_at": "2026-12-03T18:30:40Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9166",
+      "labels": []
+    },
+    {
+      "number": 9165,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Muse-Spark-Open gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:33Z",
+      "updated_at": "2026-12-03T18:30:35Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9165",
+      "labels": []
+    },
+    {
+      "number": 9164,
+      "title": "[Triton/Gluon] [Tune] gfx1250: MiniMax-M3.1-Flash gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:28Z",
+      "updated_at": "2026-12-03T18:30:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9164",
+      "labels": []
+    },
+    {
+      "number": 9163,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Qwen3.8-Flash-Next gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:23Z",
+      "updated_at": "2026-12-03T18:30:25Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9163",
+      "labels": []
+    },
+    {
+      "number": 9162,
+      "title": "[Triton/Gluon] [Tune] gfx1250: Qwen3.5-397B gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:18Z",
+      "updated_at": "2026-12-03T18:30:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9162",
+      "labels": []
+    },
+    {
+      "number": 9161,
+      "title": "[Triton/Gluon] [Tune] gfx1250: GLM-5.3 gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:12Z",
+      "updated_at": "2026-12-03T18:30:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9161",
+      "labels": []
+    },
+    {
+      "number": 9160,
+      "title": "[Triton/Gluon] [Tune] gfx1250: GLM-5.3 gemm_a8w8_blockscale_preshuffled configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:08Z",
+      "updated_at": "2026-12-03T18:30:10Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9160",
+      "labels": []
+    },
+    {
+      "number": 8734,
+      "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "created_at": "2026-11-26T06:03:37Z",
+      "updated_at": "2026-12-03T15:30:19Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8734",
+      "labels": []
+    },
+    {
+      "number": 8288,
+      "title": "When unified attention launches one query block",
+      "author": "amd-mghanimi",
+      "state": "open",
+      "created_at": "2026-11-19T08:42:36Z",
+      "updated_at": "2026-12-03T13:22:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8288",
+      "labels": []
+    },
+    {
+      "number": 2614,
+      "title": "[Issue]: aiter.ops.triton.fused_add_rmsnorm_pad produces different result with the unfused version.",
+      "author": "charlifu",
+      "state": "open",
+      "created_at": "2026-04-03T18:11:06Z",
+      "updated_at": "2026-12-03T13:21:43Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2614",
+      "labels": []
+    },
+    {
+      "number": 5119,
+      "title": "[Gluon MLA][gfx950] FP8 bh16bn128 faults when a KV split reaches 3+ pipeline iterations",
+      "author": "YukioZzz",
+      "state": "open",
+      "created_at": "2026-08-30T08:23:05Z",
+      "updated_at": "2026-12-03T13:21:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5119",
+      "labels": []
+    },
+    {
+      "number": 5477,
+      "title": "gfx950 paged MQA logits: next_n spends the tile on program count, leaving the kernel's own M-efficiency curve unused (M=32 vs 1.53x at M=128)",
+      "author": "Fangzhou-Ai",
+      "state": "open",
+      "created_at": "2026-09-12T19:44:26Z",
+      "updated_at": "2026-12-03T13:20:57Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5477",
+      "labels": []
+    },
+    {
+      "number": 472,
+      "title": "Support BatchMM for `aiter.gemm_a8w8_blockscale()`",
+      "author": "ghostplant",
+      "state": "open",
+      "created_at": "2025-05-25T08:02:03Z",
+      "updated_at": "2026-12-03T13:20:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/472",
+      "labels": []
+    },
+    {
+      "number": 2398,
+      "title": "compile_mixed_moe_gemm1 fails for b_dtype=\"fp4\" \u2014 kwarg mismatch in compute_f8f6f4_tile",
+      "author": "josusanmartin",
+      "state": "open",
+      "created_at": "2026-03-20T15:18:30Z",
+      "updated_at": "2026-12-03T13:20:07Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2398",
+      "labels": []
+    },
+    {
+      "number": 2797,
+      "title": "[Feature]: Allow loading custom tuned kernel configuration file without `AITER_REBUILD=1` with Prebuilt AITER",
+      "author": "tjtanaa",
+      "state": "open",
+      "created_at": "2026-04-20T05:48:51Z",
+      "updated_at": "2026-12-03T13:19:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/2797",
+      "labels": []
+    },
+    {
+      "number": 3566,
+      "title": "[Issue]: gfx950 slow compilation for one of Kimi-K2.5-MXFP4 module",
+      "author": "hanhanW",
+      "state": "open",
+      "created_at": "2026-06-05T20:08:19Z",
+      "updated_at": "2026-12-03T13:19:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3566",
+      "labels": []
+    },
+    {
+      "number": 3852,
+      "title": "[Issue]: Add gfx942/cu304 tuned config coverage for A8W8 blockscale GEMM shapes",
+      "author": "chaeminlim-mb",
+      "state": "open",
+      "created_at": "2026-06-22T13:08:40Z",
+      "updated_at": "2026-12-03T13:19:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/3852",
+      "labels": []
+    },
+    {
+      "number": 4634,
+      "title": "[Bug] dsv4 a8w8_blockscale_bpreshuffle tuned CSV uses cu_num=80, never matches gfx942 nodes reporting cu_num=304 -> \"This GEMM is not supported\"; fixing the row surfaces a second bug in opus kernel-baking",
+      "author": "abhishekkumar-sing",
+      "state": "open",
+      "created_at": "2026-08-07T18:03:19Z",
+      "updated_at": "2026-12-03T13:18:53Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4634",
+      "labels": []
+    },
+    {
+      "number": 4735,
+      "title": "[Bug]: gfx950 a16w16 bf16 tuned CSV hardcoded to cu_num=256, crashes serving when corrected (same pattern as #4634)",
+      "author": "sscargal",
+      "state": "open",
+      "created_at": "2026-08-13T15:35:26Z",
+      "updated_at": "2026-12-03T13:18:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4735",
+      "labels": []
+    },
+    {
+      "number": 4840,
+      "title": "FlyDSL cache-name collision risk: compile_moe_reduction() residual-pointer signature change keeps the pre-change cache name when use_residual=False",
+      "author": "vvagaytsev",
+      "state": "open",
+      "created_at": "2026-08-18T23:14:01Z",
+      "updated_at": "2026-12-03T13:18:01Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/4840",
+      "labels": []
+    },
+    {
+      "number": 5267,
+      "title": "Untuned-shape logging exists only for bf16 (AITER_TUNE_GEMM); fp8/blockscale/a4w4 have none",
+      "author": "ThomasNing",
+      "state": "open",
+      "created_at": "2026-09-03T23:44:00Z",
+      "updated_at": "2026-12-03T13:17:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5267",
+      "labels": []
+    },
+    {
+      "number": 5299,
+      "title": "[Bug] AITER_FLYDSL_FORCE_REDUCE: comment states the inverse default, and the switch is inert on the tuned-config path",
+      "author": "stefanskiasan",
+      "state": "open",
+      "created_at": "2026-09-07T00:43:53Z",
+      "updated_at": "2026-12-03T13:16:42Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5299",
+      "labels": []
+    },
+    {
+      "number": 5356,
+      "title": "[tune] a4w4_blockscale tuner has no --libtype axis, so CK Tile's MX GEMM can never compete",
+      "author": "ThomasNing",
+      "state": "open",
+      "created_at": "2026-09-08T20:59:50Z",
+      "updated_at": "2026-12-03T13:16:23Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5356",
+      "labels": []
+    },
+    {
+      "number": 5380,
+      "title": "[Config] bf16_tuned_gemm.csv ships no gfx942 rows - every bf16 GEMM falls back to torch on MI300X",
+      "author": "skimanwhite",
+      "state": "open",
+      "created_at": "2026-09-09T17:27:39Z",
+      "updated_at": "2026-12-03T13:15:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5380",
+      "labels": []
+    },
+    {
+      "number": 6255,
+      "title": "[Issue]: gfx950 with 128 CUs (MI350P): no tuned a4w4 tables, tuner faults on N=96, CK-tuned rows unusable with prebuilt module",
+      "author": "fyun89",
+      "state": "open",
+      "created_at": "2026-10-08T08:54:13Z",
+      "updated_at": "2026-12-03T13:14:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6255",
+      "labels": []
+    },
+    {
+      "number": 5286,
+      "title": "[Issue]: gemm_a8w8_blockscale (Triton) returns NaN when K/NUM_KSPLIT is not a multiple of BLOCK_SIZE_K (gfx1201 DEFAULT config, K=12800 -> vLLM garbage on R9700)",
+      "author": "xy7ra",
+      "state": "open",
+      "created_at": "2026-09-05T05:51:32Z",
+      "updated_at": "2026-12-03T13:14:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5286",
+      "labels": []
+    },
+    {
+      "number": 6685,
+      "title": "[Feature]: Add `arch_info.is_sw_emulated_fp4_avail()` for Triton MXFP4 on gfx11 GPUs without native FP4",
+      "author": "Ragua1",
+      "state": "open",
+      "created_at": "2026-10-19T19:40:44Z",
+      "updated_at": "2026-12-03T13:13:53Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6685",
+      "labels": []
+    },
+    {
+      "number": 5959,
+      "title": "[Issue]: AITER_TRITON_ONLY leaves `aiter.dtypes` unbound, silently disabling `aiter.ops.triton.quant`",
+      "author": "Ragua1",
+      "state": "open",
+      "created_at": "2026-09-29T20:40:29Z",
+      "updated_at": "2026-12-03T13:13:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5959",
+      "labels": []
+    },
+    {
+      "number": 6775,
+      "title": "Automate the addition of new model shapes and kernels into model shapes json in benchmarks",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-10-21T14:25:06Z",
+      "updated_at": "2026-12-03T13:12:55Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6775",
+      "labels": [
+        "Triton/Gluon"
+      ]
+    },
+    {
+      "number": 6105,
+      "title": "[Triton/Gluon]: Update test and process so that all configs are tested",
+      "author": "rahulbatra85",
+      "state": "open",
+      "created_at": "2026-10-02T18:28:30Z",
+      "updated_at": "2026-12-03T13:12:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6105",
+      "labels": [
+        "Triton/Gluon"
+      ]
+    },
+    {
+      "number": 5277,
+      "title": "[Perf] a8w8_blockscale tuned table for gfx950 appears to be generated without --splitK: re-tuning gains 13-61% on low-M shapes",
+      "author": "stefanskiasan",
+      "state": "open",
+      "created_at": "2026-09-04T16:01:42Z",
+      "updated_at": "2026-12-03T13:11:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5277",
+      "labels": []
+    },
+    {
+      "number": 8131,
+      "title": "Tuned configs can't tell MI300X from MI325X (both gfx942 / 304 CUs)",
+      "author": "frida-andersson",
+      "state": "open",
+      "created_at": "2026-11-17T21:16:25Z",
+      "updated_at": "2026-12-03T13:09:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8131",
+      "labels": []
+    },
+    {
+      "number": 8078,
+      "title": "[Issue]: test_mla_decode_fwd_unshuffled_pipeline_ring_wraparound intermittently page-faults on gfx1250",
+      "author": "andyluo7",
+      "state": "open",
+      "created_at": "2026-11-17T03:01:53Z",
+      "updated_at": "2026-12-03T13:07:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8078",
+      "labels": []
+    },
+    {
+      "number": 8141,
+      "title": "[Issue]: rope_fwd_3d leaves padded output tokens unwritten",
+      "author": "jeffchen006",
+      "state": "open",
+      "created_at": "2026-11-17T23:36:22Z",
+      "updated_at": "2026-12-03T13:07:38Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8141",
+      "labels": []
+    },
+    {
+      "number": 6777,
+      "title": "Tuning should use the benchmarks from benchmark folder",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-10-21T14:27:10Z",
+      "updated_at": "2026-12-03T13:06:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6777",
+      "labels": []
+    },
+    {
+      "number": 9144,
+      "title": "gfx950 Gluon gemm_afp4wfp4 compiles only one tile",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T13:05:08Z",
+      "updated_at": "2026-12-03T13:05:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9144",
+      "labels": []
+    },
     {
       "number": 8773,
       "title": "[Issue]: fused_moe MXFP8 (per_1x32) on gfx950: wrong output for hidden % 256 != 0 and for w2 > 4 GiB; SIGABRT for hidden > 8192 at small batch",
       "author": "jjuvonen-amd",
       "state": "open",
       "created_at": "2026-11-26T14:51:30Z",
-      "updated_at": "2026-12-03T09:22:47Z",
+      "updated_at": "2026-12-03T12:48:22Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8773",
       "labels": []
     },
     {
-      "number": 7037,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
+      "number": 9142,
+      "title": "Add SplitK support for BF16 gluon GEMM",
+      "author": "Boss2002n",
       "state": "open",
-      "created_at": "2026-10-27T15:37:53Z",
-      "updated_at": "2026-12-03T07:58:41Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7037",
-      "labels": [
-        "triton-nightly"
-      ]
+      "created_at": "2026-12-03T12:40:53Z",
+      "updated_at": "2026-12-03T12:41:10Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9142",
+      "labels": []
     },
     {
       "number": 8420,
@@ -31,16 +638,6 @@
       "created_at": "2026-11-21T02:09:49Z",
       "updated_at": "2026-12-03T07:54:59Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8420",
-      "labels": []
-    },
-    {
-      "number": 9122,
-      "title": "[Aiter Test] Low-confidence culprit candidate e1bc1420fd: [gfx9] Fuse the add of tensor_model_parallel_all_reduce_add into the lamport all-reduce (#8488)",
-      "author": "aiter-bot",
-      "state": "open",
-      "created_at": "2026-12-03T07:22:49Z",
-      "updated_at": "2026-12-03T07:22:49Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9122",
       "labels": []
     },
     {
@@ -169,16 +766,6 @@
       "labels": [
         "KernelsCore"
       ]
-    },
-    {
-      "number": 8974,
-      "title": "[gfx950] ASM MoE stage-1 per-token kernels (`fmoe_stage1_bf16_pertoken{Fp8,Int8}_g1u1_*`) race: LDS prefetch overwrites epilogue results, giving random 1e20\u20131e38 / garbage outputs",
-      "author": "qli88",
-      "state": "open",
-      "created_at": "2026-12-01T01:41:34Z",
-      "updated_at": "2026-12-02T06:42:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8974",
-      "labels": []
     },
     {
       "number": 8893,
@@ -441,16 +1028,6 @@
       "labels": []
     },
     {
-      "number": 8523,
-      "title": "hipb_mm bpreshuffle FP8 GEMM returns NaN or wrong results at K % 64 == 32 on gfx942",
-      "author": "frida-andersson",
-      "state": "open",
-      "created_at": "2026-11-24T00:30:43Z",
-      "updated_at": "2026-11-29T17:11:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8523",
-      "labels": []
-    },
-    {
       "number": 4524,
       "title": "Please ship official gfx90a builds of the fmha_v3_fwd ASM kernels (48 of 56 are assembler-verified portable)",
       "author": "davetha",
@@ -508,16 +1085,6 @@
       "created_at": "2026-10-06T21:23:16Z",
       "updated_at": "2026-11-29T16:17:59Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6187",
-      "labels": []
-    },
-    {
-      "number": 5356,
-      "title": "[tune] a4w4_blockscale tuner has no --libtype axis, so CK Tile's MX GEMM can never compete",
-      "author": "ThomasNing",
-      "state": "open",
-      "created_at": "2026-09-08T20:59:50Z",
-      "updated_at": "2026-11-27T14:42:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5356",
       "labels": []
     },
     {
@@ -581,16 +1148,6 @@
       "labels": []
     },
     {
-      "number": 5380,
-      "title": "[Config] bf16_tuned_gemm.csv ships no gfx942 rows - every bf16 GEMM falls back to torch on MI300X",
-      "author": "skimanwhite",
-      "state": "open",
-      "created_at": "2026-09-09T17:27:39Z",
-      "updated_at": "2026-11-27T08:01:43Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5380",
-      "labels": []
-    },
-    {
       "number": 2371,
       "title": "[Feature]: int4_w4a16 kernel support",
       "author": "akao-amd",
@@ -598,26 +1155,6 @@
       "created_at": "2026-03-20T03:20:45Z",
       "updated_at": "2026-11-27T08:00:31Z",
       "html_url": "https://github.com/ROCm/aiter/issues/2371",
-      "labels": []
-    },
-    {
-      "number": 3852,
-      "title": "[Issue]: Add gfx942/cu304 tuned config coverage for A8W8 blockscale GEMM shapes",
-      "author": "chaeminlim-mb",
-      "state": "open",
-      "created_at": "2026-06-22T13:08:40Z",
-      "updated_at": "2026-11-27T07:43:25Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3852",
-      "labels": []
-    },
-    {
-      "number": 6255,
-      "title": "[Issue]: gfx950 with 128 CUs (MI350P): no tuned a4w4 tables, tuner faults on N=96, CK-tuned rows unusable with prebuilt module",
-      "author": "fyun89",
-      "state": "open",
-      "created_at": "2026-10-08T08:54:13Z",
-      "updated_at": "2026-11-27T07:43:23Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6255",
       "labels": []
     },
     {
@@ -631,16 +1168,6 @@
       "labels": []
     },
     {
-      "number": 3566,
-      "title": "[Issue]: gfx950 slow compilation for one of Kimi-K2.5-MXFP4 module",
-      "author": "hanhanW",
-      "state": "open",
-      "created_at": "2026-06-05T20:08:19Z",
-      "updated_at": "2026-11-27T07:43:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3566",
-      "labels": []
-    },
-    {
       "number": 6275,
       "title": "[Bug] fused_moe dynamic per-tensor quant: inf in an unrouted/padding row corrupts the entire batch's output",
       "author": "divakar-amd",
@@ -648,16 +1175,6 @@
       "created_at": "2026-10-08T17:03:11Z",
       "updated_at": "2026-11-27T07:43:01Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6275",
-      "labels": []
-    },
-    {
-      "number": 6643,
-      "title": "[Feature] Non-gated ReLU\u00b2 fused MoE for BF16 and FP8 weights",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-10-17T06:05:40Z",
-      "updated_at": "2026-11-27T07:42:54Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6643",
       "labels": []
     },
     {
@@ -681,16 +1198,6 @@
       "labels": []
     },
     {
-      "number": 8734,
-      "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "created_at": "2026-11-26T06:03:37Z",
-      "updated_at": "2026-11-27T01:42:47Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8734",
-      "labels": []
-    },
-    {
       "number": 8738,
       "title": "[ASM] [gfx942] Rebuild mhc_seam residual_out with RNE (the ATOM DeepSeek-V4.1 path)",
       "author": "Arist12",
@@ -698,16 +1205,6 @@
       "created_at": "2026-11-26T07:49:19Z",
       "updated_at": "2026-11-27T01:42:44Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8738",
-      "labels": []
-    },
-    {
-      "number": 8774,
-      "title": "[Issue]: fused_moe MXFP8 (per_1x32) with the default gate_mode=\"separated\": CK 2-stage module fails to build on gfx950",
-      "author": "jjuvonen-amd",
-      "state": "open",
-      "created_at": "2026-11-26T14:56:00Z",
-      "updated_at": "2026-11-27T01:42:38Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8774",
       "labels": []
     },
     {
@@ -922,16 +1419,6 @@
       "created_at": "2026-11-24T22:52:20Z",
       "updated_at": "2026-11-25T01:12:21Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8617",
-      "labels": []
-    },
-    {
-      "number": 8620,
-      "title": "[HIP] `rope_2d_fwd` / `rope_2d_bwd` with `reuse_freqs_front_part=True` rotate across the whole head and read/write past the tensors",
-      "author": "merrittttt",
-      "state": "open",
-      "created_at": "2026-11-24T23:24:58Z",
-      "updated_at": "2026-11-25T01:12:15Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8620",
       "labels": []
     },
     {
@@ -1668,16 +2155,6 @@
       "labels": []
     },
     {
-      "number": 2614,
-      "title": "[Issue]: aiter.ops.triton.fused_add_rmsnorm_pad produces different result with the unfused version.",
-      "author": "charlifu",
-      "state": "open",
-      "created_at": "2026-04-03T18:11:06Z",
-      "updated_at": "2026-11-23T13:04:59Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2614",
-      "labels": []
-    },
-    {
       "number": 2543,
       "title": "gemm_afp4wfp4 Triton kernel produces inf/garbage on gfx1250",
       "author": "sunway513",
@@ -2102,16 +2579,6 @@
       "labels": []
     },
     {
-      "number": 5119,
-      "title": "[Gluon MLA][gfx950] FP8 bh16bn128 faults when a KV split reaches 3+ pipeline iterations",
-      "author": "YukioZzz",
-      "state": "open",
-      "created_at": "2026-08-30T08:23:05Z",
-      "updated_at": "2026-11-23T13:04:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5119",
-      "labels": []
-    },
-    {
       "number": 5193,
       "title": "[Bug]: MLA get_meta_param returns an lru_cache'd device tensor, corrupting the split indptr under CUDA graph replay",
       "author": "peizhang56",
@@ -2119,16 +2586,6 @@
       "created_at": "2026-09-02T00:18:26Z",
       "updated_at": "2026-11-23T13:04:27Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5193",
-      "labels": []
-    },
-    {
-      "number": 5477,
-      "title": "gfx950 paged MQA logits: next_n spends the tile on program count, leaving the kernel's own M-efficiency curve unused (M=32 vs 1.53x at M=128)",
-      "author": "Fangzhou-Ai",
-      "state": "open",
-      "created_at": "2026-09-12T19:44:26Z",
-      "updated_at": "2026-11-23T13:04:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5477",
       "labels": []
     },
     {
@@ -2350,18 +2807,6 @@
       "updated_at": "2026-11-23T13:04:09Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6137",
       "labels": []
-    },
-    {
-      "number": 6105,
-      "title": "[Triton/Gluon]: Update test and process so that all configs are tested",
-      "author": "rahulbatra85",
-      "state": "open",
-      "created_at": "2026-10-02T18:28:30Z",
-      "updated_at": "2026-11-23T13:04:09Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6105",
-      "labels": [
-        "Triton/Gluon"
-      ]
     },
     {
       "number": 6320,
@@ -2609,16 +3054,6 @@
       "labels": []
     },
     {
-      "number": 7967,
-      "title": "[FlyDSL gfx950] bmm_a8w8_mxscale_gfx950: support a K of 32 mod 64 (DeepSeek-V4.1 shared-expert down projection at TP8, K = 288)",
-      "author": "rdoshi-amd",
-      "state": "open",
-      "created_at": "2026-11-15T00:44:38Z",
-      "updated_at": "2026-11-23T13:03:48Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7967",
-      "labels": []
-    },
-    {
       "number": 7780,
       "title": "[Issue]: benchmark-style op_tests are not runnable under pytest (test_mhc argv, positional test_* sweeps)",
       "author": "andyluo7",
@@ -2839,16 +3274,6 @@
       "labels": []
     },
     {
-      "number": 4634,
-      "title": "[Bug] dsv4 a8w8_blockscale_bpreshuffle tuned CSV uses cu_num=80, never matches gfx942 nodes reporting cu_num=304 -> \"This GEMM is not supported\"; fixing the row surfaces a second bug in opus kernel-baking",
-      "author": "abhishekkumar-sing",
-      "state": "open",
-      "created_at": "2026-08-07T18:03:19Z",
-      "updated_at": "2026-11-23T08:35:15Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4634",
-      "labels": []
-    },
-    {
       "number": 6818,
       "title": "Fixes from running agentic RL rollouts with SGLang on MI350X / MI355X",
       "author": "Arist12",
@@ -2898,16 +3323,6 @@
       "created_at": "2026-11-20T17:39:25Z",
       "updated_at": "2026-11-21T11:42:39Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8399",
-      "labels": []
-    },
-    {
-      "number": 8131,
-      "title": "Tuned configs can't tell MI300X from MI325X (both gfx942 / 304 CUs)",
-      "author": "frida-andersson",
-      "state": "open",
-      "created_at": "2026-11-17T21:16:25Z",
-      "updated_at": "2026-11-20T14:40:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8131",
       "labels": []
     },
     {
@@ -3034,16 +3449,6 @@
         "bug",
         "FlyDSL"
       ]
-    },
-    {
-      "number": 8288,
-      "title": "When unified attention launches one query block",
-      "author": "amd-mghanimi",
-      "state": "open",
-      "created_at": "2026-11-19T08:42:36Z",
-      "updated_at": "2026-11-20T02:02:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8288",
-      "labels": []
     },
     {
       "number": 1802,
@@ -3206,36 +3611,6 @@
       "labels": []
     },
     {
-      "number": 472,
-      "title": "Support BatchMM for `aiter.gemm_a8w8_blockscale()`",
-      "author": "ghostplant",
-      "state": "open",
-      "created_at": "2025-05-25T08:02:03Z",
-      "updated_at": "2026-11-19T05:25:49Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/472",
-      "labels": []
-    },
-    {
-      "number": 2398,
-      "title": "compile_mixed_moe_gemm1 fails for b_dtype=\"fp4\" \u2014 kwarg mismatch in compute_f8f6f4_tile",
-      "author": "josusanmartin",
-      "state": "open",
-      "created_at": "2026-03-20T15:18:30Z",
-      "updated_at": "2026-11-19T05:24:38Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2398",
-      "labels": []
-    },
-    {
-      "number": 2797,
-      "title": "[Feature]: Allow loading custom tuned kernel configuration file without `AITER_REBUILD=1` with Prebuilt AITER",
-      "author": "tjtanaa",
-      "state": "open",
-      "created_at": "2026-04-20T05:48:51Z",
-      "updated_at": "2026-11-19T05:24:03Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2797",
-      "labels": []
-    },
-    {
       "number": 3864,
       "title": "[Feature]:  dsv4 a4w4 moe support",
       "author": "Bernard-Liu",
@@ -3253,46 +3628,6 @@
       "created_at": "2026-07-22T09:09:33Z",
       "updated_at": "2026-11-19T05:23:13Z",
       "html_url": "https://github.com/ROCm/aiter/issues/4333",
-      "labels": []
-    },
-    {
-      "number": 4735,
-      "title": "[Bug]: gfx950 a16w16 bf16 tuned CSV hardcoded to cu_num=256, crashes serving when corrected (same pattern as #4634)",
-      "author": "sscargal",
-      "state": "open",
-      "created_at": "2026-08-13T15:35:26Z",
-      "updated_at": "2026-11-19T05:22:47Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4735",
-      "labels": []
-    },
-    {
-      "number": 4840,
-      "title": "FlyDSL cache-name collision risk: compile_moe_reduction() residual-pointer signature change keeps the pre-change cache name when use_residual=False",
-      "author": "vvagaytsev",
-      "state": "open",
-      "created_at": "2026-08-18T23:14:01Z",
-      "updated_at": "2026-11-19T05:22:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/4840",
-      "labels": []
-    },
-    {
-      "number": 5267,
-      "title": "Untuned-shape logging exists only for bf16 (AITER_TUNE_GEMM); fp8/blockscale/a4w4 have none",
-      "author": "ThomasNing",
-      "state": "open",
-      "created_at": "2026-09-03T23:44:00Z",
-      "updated_at": "2026-11-19T05:22:13Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5267",
-      "labels": []
-    },
-    {
-      "number": 5299,
-      "title": "[Bug] AITER_FLYDSL_FORCE_REDUCE: comment states the inverse default, and the switch is inert on the tuned-config path",
-      "author": "stefanskiasan",
-      "state": "open",
-      "created_at": "2026-09-07T00:43:53Z",
-      "updated_at": "2026-11-19T05:22:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5299",
       "labels": []
     },
     {
@@ -3320,16 +3655,6 @@
       ]
     },
     {
-      "number": 5931,
-      "title": "[Issue]: [Bugfix][ROCm] Force Triton MXFP4 for 96-row ASM scale tiles",
-      "author": "abrahamzewoudie",
-      "state": "open",
-      "created_at": "2026-09-29T07:51:48Z",
-      "updated_at": "2026-11-19T05:20:37Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5931",
-      "labels": []
-    },
-    {
       "number": 6489,
       "title": "MLA prefill fails when query blocks exceed the HIP grid-y limit",
       "author": "azaidy",
@@ -3342,16 +3667,6 @@
       ]
     },
     {
-      "number": 5286,
-      "title": "[Issue]: gemm_a8w8_blockscale (Triton) returns NaN when K/NUM_KSPLIT is not a multiple of BLOCK_SIZE_K (gfx1201 DEFAULT config, K=12800 -> vLLM garbage on R9700)",
-      "author": "xy7ra",
-      "state": "open",
-      "created_at": "2026-09-05T05:51:32Z",
-      "updated_at": "2026-11-19T05:20:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5286",
-      "labels": []
-    },
-    {
       "number": 6632,
       "title": "[Triton] [GFX950] mxfp4 GEMM perf worse on preshuffled vs un-shuffled",
       "author": "k50112113",
@@ -3359,50 +3674,6 @@
       "created_at": "2026-10-16T16:19:48Z",
       "updated_at": "2026-11-19T05:20:14Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6632",
-      "labels": [
-        "Triton/Gluon"
-      ]
-    },
-    {
-      "number": 6685,
-      "title": "[Feature]: Add `arch_info.is_sw_emulated_fp4_avail()` for Triton MXFP4 on gfx11 GPUs without native FP4",
-      "author": "Ragua1",
-      "state": "open",
-      "created_at": "2026-10-19T19:40:44Z",
-      "updated_at": "2026-11-19T05:19:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6685",
-      "labels": []
-    },
-    {
-      "number": 6777,
-      "title": "Tuning should use the benchmarks from benchmark folder",
-      "author": "Boss2002n",
-      "state": "open",
-      "created_at": "2026-10-21T14:27:10Z",
-      "updated_at": "2026-11-19T05:19:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6777",
-      "labels": []
-    },
-    {
-      "number": 6775,
-      "title": "Automate the addition of new model shapes and kernels into model shapes json in benchmarks",
-      "author": "Boss2002n",
-      "state": "open",
-      "created_at": "2026-10-21T14:25:06Z",
-      "updated_at": "2026-11-19T05:19:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6775",
-      "labels": [
-        "Triton/Gluon"
-      ]
-    },
-    {
-      "number": 6774,
-      "title": "track Upstream vs Internal triton regressions",
-      "author": "Boss2002n",
-      "state": "open",
-      "created_at": "2026-10-21T14:23:00Z",
-      "updated_at": "2026-11-19T05:19:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6774",
       "labels": [
         "Triton/Gluon"
       ]
@@ -3432,16 +3703,6 @@
       ]
     },
     {
-      "number": 5277,
-      "title": "[Perf] a8w8_blockscale tuned table for gfx950 appears to be generated without --splitK: re-tuning gains 13-61% on low-M shapes",
-      "author": "stefanskiasan",
-      "state": "open",
-      "created_at": "2026-09-04T16:01:42Z",
-      "updated_at": "2026-11-19T05:15:17Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5277",
-      "labels": []
-    },
-    {
       "number": 7504,
       "title": "[FlyDSL] moe_reduce: masked reduction does not bound-check topk_ids against expert_mask size",
       "author": "Bernard-Liu",
@@ -3449,36 +3710,6 @@
       "created_at": "2026-11-05T08:52:53Z",
       "updated_at": "2026-11-19T05:14:53Z",
       "html_url": "https://github.com/ROCm/aiter/issues/7504",
-      "labels": []
-    },
-    {
-      "number": 5959,
-      "title": "[Issue]: AITER_TRITON_ONLY leaves `aiter.dtypes` unbound, silently disabling `aiter.ops.triton.quant`",
-      "author": "Ragua1",
-      "state": "open",
-      "created_at": "2026-09-29T20:40:29Z",
-      "updated_at": "2026-11-19T05:09:00Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5959",
-      "labels": []
-    },
-    {
-      "number": 7778,
-      "title": "[Issue]: gemm_afp4wfp4 preshuffled split-K raises KeyError NUM_BUFFERS on gfx1250",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-10T23:11:41Z",
-      "updated_at": "2026-11-19T05:08:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7778",
-      "labels": []
-    },
-    {
-      "number": 8141,
-      "title": "[Issue]: rope_fwd_3d leaves padded output tokens unwritten",
-      "author": "jeffchen006",
-      "state": "open",
-      "created_at": "2026-11-17T23:36:22Z",
-      "updated_at": "2026-11-19T05:08:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8141",
       "labels": []
     },
     {
@@ -3532,16 +3763,6 @@
       "labels": []
     },
     {
-      "number": 8078,
-      "title": "[Issue]: test_mla_decode_fwd_unshuffled_pipeline_ring_wraparound intermittently page-faults on gfx1250",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-17T03:01:53Z",
-      "updated_at": "2026-11-19T04:49:02Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8078",
-      "labels": []
-    },
-    {
       "number": 8176,
       "title": "[Bug] gemm_a16w16 aborts on CPU tensors; FlyDSL JIT collides with hipcc LLVM",
       "author": "kangwangamd",
@@ -3579,16 +3800,6 @@
       "created_at": "2026-11-10T23:11:38Z",
       "updated_at": "2026-11-13T09:05:43Z",
       "html_url": "https://github.com/ROCm/aiter/issues/7776",
-      "labels": []
-    },
-    {
-      "number": 7536,
-      "title": "[Issue]: grouped MoE GEMM tests require an AOT entry for moe_fused_route_quant_scatter that run_aot does not build",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-06T00:20:38Z",
-      "updated_at": "2026-11-10T23:50:51Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7536",
       "labels": []
     },
     {
@@ -3675,18 +3886,6 @@
       "created_at": "2026-09-30T15:51:32Z",
       "updated_at": "2026-09-30T15:51:32Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6008",
-      "labels": [
-        "Triton/Gluon"
-      ]
-    },
-    {
-      "number": 5946,
-      "title": "[Task]: Tune DSr1 GEMMs on gfx1250",
-      "author": "Boss2002n",
-      "state": "open",
-      "created_at": "2026-09-29T13:36:56Z",
-      "updated_at": "2026-09-29T13:37:37Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5946",
       "labels": [
         "Triton/Gluon"
       ]

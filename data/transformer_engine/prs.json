@@ -1,6 +1,151 @@
 {
-  "collected_at": "2026-12-03T09:32:51Z",
+  "collected_at": "2026-12-04T16:31:37Z",
   "prs": [
+    {
+      "number": 792,
+      "title": "pin Triton RMSNorm/LayerNorm launch configs instead of autotuning",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-02T20:25:56Z",
+      "updated_at": "2026-12-04T16:28:33Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/792",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 803,
+      "title": "NVFP4 UE5M3 support for gfx1250/gfx950",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-12T23:32:37Z",
+      "updated_at": "2026-12-04T16:06:34Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/803",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 825,
+      "title": "[gfx1250] Score NVFP4 4over6 candidates 8 values per conversion",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T00:19:17Z",
+      "updated_at": "2026-12-04T16:04:55Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/825",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": true
+    },
+    {
+      "number": 762,
+      "title": "Ipanfilo/security scaning",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-16T00:00:37Z",
+      "updated_at": "2026-12-04T15:52:09Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
+      "labels": [
+        "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 801,
+      "title": "[gfx1250] MXFP8 quantize: 2D block scaling and GEMM-swizzled scales",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-12T01:27:27Z",
+      "updated_at": "2026-12-04T06:10:28Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/801",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 788,
+      "title": "[TE][HipKittens] Require K % 128 for blockwise FP8 GEMMs",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T20:41:51Z",
+      "updated_at": "2026-12-04T05:50:09Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/788",
+      "labels": [
+        "ci-level 3",
+        "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 755,
+      "title": "[TE] CK fused attention: return max_logit",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-07T15:54:41Z",
+      "updated_at": "2026-12-04T05:21:27Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/755",
+      "labels": [
+        "ci-level 3",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 816,
+      "title": "[ROCm] Fix JAX CI OOM flake: drain stale HIP last-error state before checking it",
+      "author": "VeeraRajasekhar",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T07:27:57Z",
+      "updated_at": "2026-12-04T04:33:48Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/816",
+      "labels": [
+        "ci-level 3",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-12-03T23:42:04Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 824,
+      "title": "Bump CK Tile for gfx1250 and gfx1250-strict support",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T23:17:19Z",
+      "updated_at": "2026-12-03T23:19:00Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/824",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": true
+    },
     {
       "number": 794,
       "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
@@ -8,11 +153,54 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-06T00:53:24Z",
-      "updated_at": "2026-12-02T23:36:15Z",
+      "updated_at": "2026-12-03T23:00:39Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
       "labels": [
         "ci-level 1",
         "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 823,
+      "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T23:38:29Z",
+      "updated_at": "2026-12-03T19:00:23Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 819,
+      "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attentio\u2026",
+      "author": "mhalk",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T14:59:05Z",
+      "updated_at": "2026-12-03T18:27:26Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/819",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 814,
+      "title": "Install the CI test environment at runtime instead of a CI image",
+      "author": "VeeraRajasekhar",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T04:29:26Z",
+      "updated_at": "2026-12-03T18:10:49Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/814",
+      "labels": [
+        "ci-level 3",
+        "P2"
       ],
       "draft": false
     },
@@ -27,51 +215,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
       "labels": [
         "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 803,
-      "title": "NVFP4 UE5M3 support for gfx1250/gfx950",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T23:32:37Z",
-      "updated_at": "2026-12-02T23:00:57Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/803",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-12-02T22:08:43Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 766,
-      "title": "gfx1250: use hipblaslt device alpha for NVFP4 GEMM",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-16T22:23:27Z",
-      "updated_at": "2026-12-02T21:59:30Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/766",
-      "labels": [
-        "ci-level 1",
-        "P1"
       ],
       "draft": false
     },
@@ -117,49 +260,6 @@
       "draft": false
     },
     {
-      "number": 819,
-      "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attentio\u2026",
-      "author": "mhalk",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T14:59:05Z",
-      "updated_at": "2026-12-02T03:45:57Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/819",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 814,
-      "title": "Install the CI test environment at runtime instead of a CI image",
-      "author": "VeeraRajasekhar",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T04:29:26Z",
-      "updated_at": "2026-12-02T03:01:01Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/814",
-      "labels": [
-        "ci-level 3",
-        "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 823,
-      "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T23:38:29Z",
-      "updated_at": "2026-12-01T15:58:54Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
       "number": 820,
       "title": "AITER/CK per-arch build",
       "author": "ipanfilo",
@@ -170,78 +270,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/820",
       "labels": [
         "ci-level 2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 801,
-      "title": "[gfx1250] MXFP8 quantize: 2D block scaling and GEMM-swizzled scales",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T01:27:27Z",
-      "updated_at": "2026-11-30T21:57:05Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/801",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 816,
-      "title": "[ROCm] Fix JAX CI OOM flake: drain stale HIP last-error state before checking it",
-      "author": "VeeraRajasekhar",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T07:27:57Z",
-      "updated_at": "2026-11-30T16:54:39Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/816",
-      "labels": [
-        "ci-level 3",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 788,
-      "title": "[TE][HipKittens] Require K % 128 for blockwise FP8 GEMMs",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T20:41:51Z",
-      "updated_at": "2026-11-25T16:58:48Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/788",
-      "labels": [
-        "ci-level 3",
-        "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 792,
-      "title": "pin Triton RMSNorm/LayerNorm launch configs instead of autotuning",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-02T20:25:56Z",
-      "updated_at": "2026-11-24T21:59:55Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/792",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 755,
-      "title": "[TE] CK fused attention: return max_logit",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-07T15:54:41Z",
-      "updated_at": "2026-11-23T19:14:26Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/755",
-      "labels": [
-        "P1"
       ],
       "draft": false
     },
@@ -258,20 +286,6 @@
         "P2"
       ],
       "draft": true
-    },
-    {
-      "number": 762,
-      "title": "Ipanfilo/security scaning",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-16T00:00:37Z",
-      "updated_at": "2026-11-19T22:20:16Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
-      "labels": [
-        "P2"
-      ],
-      "draft": false
     },
     {
       "number": 759,
@@ -929,6 +943,21 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 766,
+      "title": "gfx1250: use hipblaslt device alpha for NVFP4 GEMM",
+      "author": "matthiasdiener",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-16T22:23:27Z",
+      "updated_at": "2026-12-04T15:58:07Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/766",
+      "labels": [
+        "ci-level 1",
+        "P1"
       ],
       "draft": false
     },
@@ -2083,20 +2112,6 @@
       "created_at": "2026-06-08T19:23:09Z",
       "updated_at": "2026-08-24T15:14:39Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/618",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 707,
-      "title": "Persistent AG + GEMM kernels w/ HipKittens & UserBuffers",
-      "author": "alextmagro",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-18T20:44:30Z",
-      "updated_at": "2026-08-22T17:48:54Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/707",
       "labels": [
         "ci-level 3"
       ],

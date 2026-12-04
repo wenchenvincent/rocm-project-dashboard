@@ -1,15 +1,51 @@
 {
-  "collected_at": "2026-12-03T09:31:45Z",
+  "collected_at": "2026-12-04T16:30:24Z",
   "prs": [
     {
-      "number": 12782,
-      "title": "[AMD] Avoid hashing stale cluster iterators in initSchedule",
-      "author": "kazhang2",
+      "number": 12814,
+      "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
+      "author": "umangyadav",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-16T07:50:39Z",
-      "updated_at": "2026-12-03T08:58:54Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12782",
+      "created_at": "2026-11-18T00:19:00Z",
+      "updated_at": "2026-12-04T15:45:12Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12814",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12943,
+      "title": "[AMD] Allow TDM loads into one piece of a partitioned buffer",
+      "author": "ppalaniappan-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T20:49:04Z",
+      "updated_at": "2026-12-04T14:08:20Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12943",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12938,
+      "title": "[AMD] Fix multi-instruction partitioned TDM copies across CTAs",
+      "author": "PMylon",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T12:09:52Z",
+      "updated_at": "2026-12-04T13:27:22Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12938",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13066,
+      "title": "[AMD][TRITON_KERNELS] Improve MXFP4 matmul_ogs config on CDNA3",
+      "author": "tnguyeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T14:07:53Z",
+      "updated_at": "2026-12-04T11:03:10Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13066",
       "labels": [],
       "draft": false
     },
@@ -20,8 +56,92 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-03T05:16:48Z",
-      "updated_at": "2026-12-03T07:08:28Z",
+      "updated_at": "2026-12-04T09:47:30Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13062",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12734,
+      "title": "[AMD]Support FP6 in Gluon on CDNA4",
+      "author": "knwng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T00:57:09Z",
+      "updated_at": "2026-12-04T06:35:17Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12734",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13008,
+      "title": "[AMD][Gluon] Add descriptor-based buffer atomic RMW/CAS Gluon APIs",
+      "author": "justinrosner",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-30T17:11:34Z",
+      "updated_at": "2026-12-04T06:12:43Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13008",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13021,
+      "title": "[AMD][Backend] Improve GL2 Prefetch Lowering",
+      "author": "sriakrish",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T05:59:51Z",
+      "updated_at": "2026-12-04T06:08:40Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13021",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13072,
+      "title": "[AMD][NFC] Clean up the FpToFpOp lowering",
+      "author": "umangyadav",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T18:06:15Z",
+      "updated_at": "2026-12-03T20:39:06Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13072",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13069,
+      "title": "[AMD] Convert bool loads and stores to buffer ops",
+      "author": "reger-men",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T16:46:55Z",
+      "updated_at": "2026-12-03T16:46:56Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13069",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12961,
+      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
+      "author": "PMylon",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T18:10:35Z",
+      "updated_at": "2026-12-03T12:31:30Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12961",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12782,
+      "title": "[AMD] Avoid hashing stale cluster iterators in initSchedule",
+      "author": "kazhang2",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T07:50:39Z",
+      "updated_at": "2026-12-03T08:58:54Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12782",
       "labels": [],
       "draft": false
     },
@@ -86,18 +206,6 @@
       "draft": false
     },
     {
-      "number": 13008,
-      "title": "[AMD][Gluon] Add descriptor-based buffer atomic RMW/CAS Gluon APIs",
-      "author": "justinrosner",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T17:11:34Z",
-      "updated_at": "2026-12-02T21:27:59Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13008",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13057,
       "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
       "author": "krzysz00",
@@ -106,18 +214,6 @@
       "created_at": "2026-12-02T21:06:31Z",
       "updated_at": "2026-12-02T21:06:33Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13057",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12961,
-      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T18:10:35Z",
-      "updated_at": "2026-12-02T18:41:15Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12961",
       "labels": [],
       "draft": false
     },
@@ -146,18 +242,6 @@
       "draft": false
     },
     {
-      "number": 12814,
-      "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T00:19:00Z",
-      "updated_at": "2026-12-02T17:32:47Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12814",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12929,
       "title": "[AMD] Support rank-reducing TDM stores",
       "author": "justinrosner",
@@ -168,30 +252,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12929",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 13021,
-      "title": "[AMD][Backend] Improve GL2 Prefetch Lowering",
-      "author": "sriakrish",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T05:59:51Z",
-      "updated_at": "2026-12-02T14:04:38Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13021",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12938,
-      "title": "[AMD] Fix multi-instruction partitioned TDM copies across CTAs",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T12:09:52Z",
-      "updated_at": "2026-12-02T12:22:43Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12938",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 12967,
@@ -250,18 +310,6 @@
       "created_at": "2026-11-17T23:22:03Z",
       "updated_at": "2026-11-30T18:03:43Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12813",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12943,
-      "title": "[AMD] Allow TDM loads into one piece of a partitioned buffer",
-      "author": "ppalaniappan-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T20:49:04Z",
-      "updated_at": "2026-11-30T17:23:06Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12943",
       "labels": [],
       "draft": false
     },
@@ -372,18 +420,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12233",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12734,
-      "title": "[AMD]Support FP6 in Gluon on CDNA4",
-      "author": "knwng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T00:57:09Z",
-      "updated_at": "2026-11-25T23:57:31Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12734",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12948,
@@ -614,18 +650,6 @@
       "draft": false
     },
     {
-      "number": 12804,
-      "title": "[AMD] Report backend compilation failures as BackendCompilationError",
-      "author": "jungpark-mlir",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T14:38:13Z",
-      "updated_at": "2026-11-17T16:25:30Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12804",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12715,
       "title": "[AMD] Expose AMD LDS allocation to LLVM with static shared memory",
       "author": "njriasan",
@@ -648,18 +672,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12656",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12115,
-      "title": "[AMD] Use native F8F6F4 MFMAs when scales are absent",
-      "author": "dhernandez0",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-05T10:00:49Z",
-      "updated_at": "2026-11-16T15:12:55Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12115",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12657,
@@ -706,18 +718,6 @@
       "created_at": "2026-11-03T00:25:32Z",
       "updated_at": "2026-11-13T00:48:07Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12596",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12633,
-      "title": "[AMD][CDNA5] Fix partition selection for transposing LDS loads",
-      "author": "PMylon",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-05T10:58:00Z",
-      "updated_at": "2026-11-12T22:01:59Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12633",
       "labels": [],
       "draft": false
     }

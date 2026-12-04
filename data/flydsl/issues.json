@@ -1,6 +1,56 @@
 {
-  "collected_at": "2026-12-03T09:32:49Z",
+  "collected_at": "2026-12-04T16:31:35Z",
   "issues": [
+    {
+      "number": 1544,
+      "title": "gfx950: packed FP32 ops with op_sel on src1 return wrong low halves next to MFMA waves; LLVM pin predates the fix (llvm/llvm-project#232016, #233970)",
+      "author": "benenzhu",
+      "state": "open",
+      "created_at": "2026-11-30T07:47:27Z",
+      "updated_at": "2026-12-04T11:15:48Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1544",
+      "labels": []
+    },
+    {
+      "number": 1545,
+      "title": "[Issue]: gfx950: wrong MFMA results after fx.rocdl.cvt_pk_bf16_f32 (inline asm): the MFMA reads the old register (0.5.4)",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-11-30T07:53:26Z",
+      "updated_at": "2026-12-04T08:18:48Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1545",
+      "labels": []
+    },
+    {
+      "number": 1570,
+      "title": "[Issue]: docs: kernel_tuning_guide.md calls a plain range() loop unrolled (it is a run-time loop); range_constexpr, the rsrc TypeError and help(flyc.compile) say too little",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-04T08:18:47Z",
+      "updated_at": "2026-12-04T08:18:47Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1570",
+      "labels": []
+    },
+    {
+      "number": 1569,
+      "title": "[Issue]: gfx950: AGPR placement with 512 threads per workgroup prints \"no registers from class available to allocate\", but flyc.compile returns wrong code",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-04T08:18:45Z",
+      "updated_at": "2026-12-04T08:18:45Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1569",
+      "labels": []
+    },
+    {
+      "number": 1568,
+      "title": "[Issue]: gfx942/gfx950: fx.rocdl.wave_id() aborts the process with \"LLVM ERROR: Cannot select: intrinsic %llvm.amdgcn.wave.id\"",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-04T08:18:43Z",
+      "updated_at": "2026-12-04T08:18:43Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1568",
+      "labels": []
+    },
     {
       "number": 1563,
       "title": "[Feature]:  Region modes: instruction order, register placement and instruction selection written in the kernel source and checked after code generation",
@@ -56,26 +106,6 @@
         "performance",
         "compiler"
       ]
-    },
-    {
-      "number": 1544,
-      "title": "gfx950: packed FP32 ops with op_sel on src1 return wrong low halves next to MFMA waves; LLVM pin predates the fix (llvm/llvm-project#232016, #233970)",
-      "author": "benenzhu",
-      "state": "open",
-      "created_at": "2026-11-30T07:47:27Z",
-      "updated_at": "2026-12-01T06:30:28Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1544",
-      "labels": []
-    },
-    {
-      "number": 1545,
-      "title": "[Issue]: gfx950: wrong MFMA results after fx.rocdl.cvt_pk_bf16_f32 (inline asm): the MFMA reads the old register (0.5.4)",
-      "author": "jhinpan",
-      "state": "open",
-      "created_at": "2026-11-30T07:53:26Z",
-      "updated_at": "2026-11-30T07:53:26Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1545",
-      "labels": []
     },
     {
       "number": 1339,
