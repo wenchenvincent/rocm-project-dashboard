@@ -1,6 +1,29 @@
 {
-  "collected_at": "2026-12-04T16:31:22Z",
+  "collected_at": "2026-12-05T16:40:21Z",
   "issues": [
+    {
+      "number": 4242,
+      "title": "[Perf Regression] 16 config(s) regressed @ 73442a39",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-05T14:09:54Z",
+      "updated_at": "2026-12-05T14:09:54Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4242",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 4121,
+      "title": "[MI455 A0] DeepSeek-V4-Pro needs a fallback when sparse prefill ASM is selected for decode",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-03T02:00:04Z",
+      "updated_at": "2026-12-04T21:57:40Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4121",
+      "labels": []
+    },
     {
       "number": 3231,
       "title": "[RFC] Decouple LMCache MP mode from ATOM",
@@ -95,16 +118,6 @@
       "created_at": "2026-12-03T02:00:06Z",
       "updated_at": "2026-12-03T02:43:30Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4122",
-      "labels": []
-    },
-    {
-      "number": 4121,
-      "title": "[MI455 A0] DeepSeek-V4-Pro needs a fallback when sparse prefill ASM is selected for decode",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-03T02:00:04Z",
-      "updated_at": "2026-12-03T02:43:29Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4121",
       "labels": []
     },
     {

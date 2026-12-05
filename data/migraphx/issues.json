@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T16:30:34Z",
+  "collected_at": "2026-12-05T16:39:43Z",
   "issues": [
     {
       "number": 5635,
@@ -7,7 +7,7 @@
       "author": "psakhamo",
       "state": "open",
       "created_at": "2026-12-02T16:53:32Z",
-      "updated_at": "2026-12-04T16:24:58Z",
+      "updated_at": "2026-12-04T23:13:12Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5635",
       "labels": []
     },

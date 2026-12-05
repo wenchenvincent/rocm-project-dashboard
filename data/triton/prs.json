@@ -1,6 +1,126 @@
 {
-  "collected_at": "2026-12-04T16:30:24Z",
+  "collected_at": "2026-12-05T16:39:36Z",
   "prs": [
+    {
+      "number": 13062,
+      "title": "[AMD] Saturate nested loop trip count in range analysis",
+      "author": "Liang-jianhao97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T05:16:48Z",
+      "updated_at": "2026-12-05T13:37:08Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13062",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13132,
+      "title": "[AMD][GLUON] Count ds_read_tr* bank conflicts on the addresses the lanes issue",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T09:48:43Z",
+      "updated_at": "2026-12-05T10:00:45Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13132",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12967,
+      "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
+      "author": "znwang-gpu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T08:59:44Z",
+      "updated_at": "2026-12-05T05:39:21Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12967",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13128,
+      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
+      "author": "djsaunde",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T04:28:59Z",
+      "updated_at": "2026-12-05T04:29:00Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13128",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13057,
+      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
+      "author": "krzysz00",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T21:06:31Z",
+      "updated_at": "2026-12-05T04:02:14Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13057",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12782,
+      "title": "[AMD] Avoid hashing stale cluster iterators in initSchedule",
+      "author": "kazhang2",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T07:50:39Z",
+      "updated_at": "2026-12-05T01:13:10Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12782",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13066,
+      "title": "[AMD][TRITON_KERNELS] Improve MXFP4 matmul_ogs config on CDNA3",
+      "author": "tnguyeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T14:07:53Z",
+      "updated_at": "2026-12-05T01:01:01Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13066",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13125,
+      "title": "[AMD][GSan] implement GSan for AMDGPU (single-gpu)",
+      "author": "willghatch",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T22:54:45Z",
+      "updated_at": "2026-12-04T22:54:45Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13125",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12943,
+      "title": "[AMD] Allow TDM loads into one piece of a partitioned buffer",
+      "author": "ppalaniappan-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T20:49:04Z",
+      "updated_at": "2026-12-04T20:40:41Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12943",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12961,
+      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
+      "author": "PMylon",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T18:10:35Z",
+      "updated_at": "2026-12-04T17:54:22Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12961",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12814,
       "title": "[AMD][NFC] Table-driven FpToFpOp lowering",
@@ -10,18 +130,6 @@
       "created_at": "2026-11-18T00:19:00Z",
       "updated_at": "2026-12-04T15:45:12Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12814",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12943,
-      "title": "[AMD] Allow TDM loads into one piece of a partitioned buffer",
-      "author": "ppalaniappan-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T20:49:04Z",
-      "updated_at": "2026-12-04T14:08:20Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12943",
       "labels": [],
       "draft": false
     },
@@ -36,30 +144,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12938",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13066,
-      "title": "[AMD][TRITON_KERNELS] Improve MXFP4 matmul_ogs config on CDNA3",
-      "author": "tnguyeng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T14:07:53Z",
-      "updated_at": "2026-12-04T11:03:10Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13066",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13062,
-      "title": "[AMD] Saturate nested loop trip count in range analysis",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T05:16:48Z",
-      "updated_at": "2026-12-04T09:47:30Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13062",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12734,
@@ -118,30 +202,6 @@
       "created_at": "2026-12-03T16:46:55Z",
       "updated_at": "2026-12-03T16:46:56Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13069",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12961,
-      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T18:10:35Z",
-      "updated_at": "2026-12-03T12:31:30Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12961",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 12782,
-      "title": "[AMD] Avoid hashing stale cluster iterators in initSchedule",
-      "author": "kazhang2",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-16T07:50:39Z",
-      "updated_at": "2026-12-03T08:58:54Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12782",
       "labels": [],
       "draft": false
     },
@@ -206,18 +266,6 @@
       "draft": false
     },
     {
-      "number": 13057,
-      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
-      "author": "krzysz00",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T21:06:31Z",
-      "updated_at": "2026-12-02T21:06:33Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13057",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12686,
       "title": "[AMD] Implement TargetFeatures with mlir::ROCDL::TargetInfo",
       "author": "krzysz00",
@@ -252,18 +300,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12929",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 12967,
-      "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
-      "author": "znwang-gpu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T08:59:44Z",
-      "updated_at": "2026-12-02T10:01:55Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12967",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 13040,
@@ -518,30 +554,6 @@
       "draft": false
     },
     {
-      "number": 12802,
-      "title": " [AMD] Add k_warp_bases to the WMMA layout for per-warp K order",
-      "author": "Dewei-Wang-sh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:20:56Z",
-      "updated_at": "2026-11-23T09:34:01Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12802",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 12286,
-      "title": "[AMD][membar] Prove slots of loop-carried views of multi-buffered all\u2026",
-      "author": "yanxuer-999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-14T06:43:05Z",
-      "updated_at": "2026-11-23T08:31:24Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12286",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12884,
       "title": "[AMD] Build LLVM @1cc8189160e9 for CodeGen",
       "author": "antiagainst",
@@ -610,18 +622,6 @@
       "created_at": "2026-11-19T04:08:31Z",
       "updated_at": "2026-11-19T17:42:31Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12836",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12759,
-      "title": "[AMD][Gluon] Add CDNA5 cooperative atomic ops",
-      "author": "efric",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-14T00:55:41Z",
-      "updated_at": "2026-11-19T05:20:14Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12759",
       "labels": [],
       "draft": false
     },

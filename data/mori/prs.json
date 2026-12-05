@@ -1,18 +1,6 @@
 {
-  "collected_at": "2026-12-04T16:31:27Z",
+  "collected_at": "2026-12-05T16:40:23Z",
   "prs": [
-    {
-      "number": 1170,
-      "title": "cco: fail fast when the UALink fabric is up on only some ranks",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T11:52:04Z",
-      "updated_at": "2026-12-04T11:53:29Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1170",
-      "labels": [],
-      "draft": false
-    },
     {
       "number": 1154,
       "title": "feat(cco): add ccoMemAllocEx, ccoMemIsUncached, and per-allocation cached option",
@@ -20,23 +8,9 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-02T18:59:18Z",
-      "updated_at": "2026-12-04T11:47:21Z",
+      "updated_at": "2026-12-05T08:55:12Z",
       "html_url": "https://github.com/ROCm/mori/pull/1154",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1120,
-      "title": "JAX inter-node EP support",
-      "author": "pemeliya",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T14:56:05Z",
-      "updated_at": "2026-12-04T11:15:31Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1120",
-      "labels": [
-        "ci:full"
-      ],
       "draft": false
     },
     {
@@ -46,8 +20,106 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-01T20:07:51Z",
-      "updated_at": "2026-12-04T10:43:53Z",
+      "updated_at": "2026-12-04T22:27:32Z",
       "html_url": "https://github.com/ROCm/mori/pull/1134",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1136,
+      "title": "feat(umbp): opt-in madvise THP for prefaulted anonymous host buffers",
+      "author": "seungrokj",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T04:51:12Z",
+      "updated_at": "2026-12-04T21:34:15Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1136",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1172,
+      "title": "feat(ep/v1): zero-copy combine for InterNodeV1 and InterNodeV1LL",
+      "author": "amirakb89",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T20:07:15Z",
+      "updated_at": "2026-12-04T21:01:46Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1172",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1171,
+      "title": "feat(ops): add CcoSdmaAllGather",
+      "author": "matthewygf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T19:22:02Z",
+      "updated_at": "2026-12-04T19:53:05Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1171",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1156,
+      "title": "feat(ops): add CcoSdmaOneHopAllGather and create_collectives",
+      "author": "matthewygf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T18:59:36Z",
+      "updated_at": "2026-12-04T19:53:05Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1156",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1155,
+      "title": "feat(ops): add CcoSdmaInbox and CcoSdmaReduceScatter",
+      "author": "matthewygf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T18:59:32Z",
+      "updated_at": "2026-12-04T19:53:05Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1155",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1120,
+      "title": "# JAX inter-node EP support + differentiable (training) dispatch/combine",
+      "author": "pemeliya",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T14:56:05Z",
+      "updated_at": "2026-12-04T19:08:12Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1120",
+      "labels": [
+        "ci:full"
+      ],
+      "draft": false
+    },
+    {
+      "number": 818,
+      "title": "Refactor GPU vector load/store primitives and WarpAccum functions",
+      "author": "pemeliya",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-20T16:13:56Z",
+      "updated_at": "2026-12-04T19:00:55Z",
+      "html_url": "https://github.com/ROCm/mori/pull/818",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1170,
+      "title": "cco: fail fast when the UALink fabric is up on only some ranks",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:52:04Z",
+      "updated_at": "2026-12-04T11:53:29Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1170",
       "labels": [],
       "draft": false
     },
@@ -368,30 +440,6 @@
       "draft": false
     },
     {
-      "number": 1156,
-      "title": "feat(ops): add CcoSdmaOneHopAllGather and create_collectives",
-      "author": "matthewygf",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T18:59:36Z",
-      "updated_at": "2026-12-03T09:08:54Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1156",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1155,
-      "title": "feat(ops): add CcoSdmaInbox, CcoSdmaReduceScatter, and CcoSdmaAllGather",
-      "author": "matthewygf",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T18:59:32Z",
-      "updated_at": "2026-12-03T09:08:54Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1155",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1158,
       "title": "feat(umbp): one ranged_locality setting for copies of remote ranged reads, and evict copies first",
       "author": "isytwu",
@@ -524,18 +572,6 @@
       "draft": true
     },
     {
-      "number": 1136,
-      "title": "feat(umbp): opt-in madvise THP for prefaulted anonymous host buffers",
-      "author": "seungrokj",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T04:51:12Z",
-      "updated_at": "2026-12-02T04:52:14Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1136",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1127,
       "title": "feat(umbp): BatchRemove drops copies under a master too",
       "author": "isytwu",
@@ -630,18 +666,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1069",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 818,
-      "title": "Refactor GPU vector load/store primitives and WarpAccum functions",
-      "author": "pemeliya",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-20T16:13:56Z",
-      "updated_at": "2026-11-26T14:32:56Z",
-      "html_url": "https://github.com/ROCm/mori/pull/818",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1102,

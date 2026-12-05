@@ -1,6 +1,77 @@
 {
-  "collected_at": "2026-12-04T16:31:37Z",
+  "collected_at": "2026-12-05T16:40:31Z",
   "prs": [
+    {
+      "number": 724,
+      "title": "[proof-of-concept] comm overlap microbenchmarks",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-31T21:11:44Z",
+      "updated_at": "2026-12-04T23:36:51Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/724",
+      "labels": [
+        "P2"
+      ],
+      "draft": true
+    },
+    {
+      "number": 811,
+      "title": "fix hipBLASLt autotuning issues",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T00:06:39Z",
+      "updated_at": "2026-12-04T23:33:35Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 825,
+      "title": "[gfx1250] Score NVFP4 4over6 candidates 8 values per conversion",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T00:19:17Z",
+      "updated_at": "2026-12-04T22:15:47Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/825",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-12-04T22:00:42Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 819,
+      "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attention kernels",
+      "author": "mhalk",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T14:59:05Z",
+      "updated_at": "2026-12-04T17:09:56Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/819",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
     {
       "number": 792,
       "title": "pin Triton RMSNorm/LayerNorm launch configs instead of autotuning",
@@ -14,35 +85,6 @@
         "ci-level 1"
       ],
       "draft": false
-    },
-    {
-      "number": 803,
-      "title": "NVFP4 UE5M3 support for gfx1250/gfx950",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T23:32:37Z",
-      "updated_at": "2026-12-04T16:06:34Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/803",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 825,
-      "title": "[gfx1250] Score NVFP4 4over6 candidates 8 values per conversion",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T00:19:17Z",
-      "updated_at": "2026-12-04T16:04:55Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/825",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": true
     },
     {
       "number": 762,
@@ -118,21 +160,6 @@
       "draft": false
     },
     {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-12-03T23:42:04Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
       "number": 824,
       "title": "Bump CK Tile for gfx1250 and gfx1250-strict support",
       "author": "aris134",
@@ -176,20 +203,6 @@
       "draft": false
     },
     {
-      "number": 819,
-      "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attentio\u2026",
-      "author": "mhalk",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T14:59:05Z",
-      "updated_at": "2026-12-03T18:27:26Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/819",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
       "number": 814,
       "title": "Install the CI test environment at runtime instead of a CI image",
       "author": "VeeraRajasekhar",
@@ -201,20 +214,6 @@
       "labels": [
         "ci-level 3",
         "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 811,
-      "title": "fix hipBLASLt autotuning issues",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T00:06:39Z",
-      "updated_at": "2026-12-02T23:27:01Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
-      "labels": [
-        "ci-level 1"
       ],
       "draft": false
     },
@@ -411,20 +410,6 @@
         "P2"
       ],
       "draft": false
-    },
-    {
-      "number": 724,
-      "title": "[proof-of-concept] comm overlap microbenchmarks",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-31T21:11:44Z",
-      "updated_at": "2026-11-10T21:41:28Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/724",
-      "labels": [
-        "P2"
-      ],
-      "draft": true
     },
     {
       "number": 717,
@@ -943,6 +928,21 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 803,
+      "title": "NVFP4 UE5M3 support for gfx1250/gfx950",
+      "author": "matthiasdiener",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-12T23:32:37Z",
+      "updated_at": "2026-12-04T21:18:11Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/803",
+      "labels": [
+        "ci-level 1",
+        "P1"
       ],
       "draft": false
     },
@@ -2098,20 +2098,6 @@
       "created_at": "2026-08-11T22:59:27Z",
       "updated_at": "2026-08-24T17:39:33Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/701",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 618,
-      "title": "Refactored reduction kernels",
-      "author": "Micky774",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-06-08T19:23:09Z",
-      "updated_at": "2026-08-24T15:14:39Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/618",
       "labels": [
         "ci-level 3"
       ],

@@ -1,42 +1,42 @@
 {
-  "collected_at": "2026-12-04T16:32:45Z",
+  "collected_at": "2026-12-05T16:41:21Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 34,
+      "opened": 36,
       "merged": 51,
       "closed": 10
     },
     "last_week": {
-      "opened": 29,
-      "merged": 17,
-      "closed": 1
+      "opened": 25,
+      "merged": 19,
+      "closed": 3
     },
     "median_time_to_merge_hours": 180.0,
-    "merge_count": 68,
+    "merge_count": 70,
     "stale_prs": 71
   },
   "contributors": {
-    "active_this_week": 31,
-    "total_contributors": 61,
+    "active_this_week": 32,
+    "total_contributors": 62,
     "top_contributors": [
       {
-        "author": "pfultz2",
-        "prs_submitted": 43,
-        "prs_merged": 8,
-        "commits": 16
+        "author": "klin-amd",
+        "prs_submitted": 44,
+        "prs_merged": 16,
+        "commits": 17
       },
       {
-        "author": "klin-amd",
-        "prs_submitted": 43,
-        "prs_merged": 15,
-        "commits": 16
+        "author": "pfultz2",
+        "prs_submitted": 40,
+        "prs_merged": 5,
+        "commits": 14
       },
       {
         "author": "VishalX",
         "prs_submitted": 15,
-        "prs_merged": 11,
+        "prs_merged": 15,
         "commits": 11
       },
       {
@@ -60,14 +60,8 @@
       {
         "author": "shivadbhavsar",
         "prs_submitted": 6,
-        "prs_merged": 0,
-        "commits": 1
-      },
-      {
-        "author": "anilmartha",
-        "prs_submitted": 6,
-        "prs_merged": 6,
-        "commits": 7
+        "prs_merged": 1,
+        "commits": 2
       },
       {
         "author": "SanjayAMD",
@@ -80,6 +74,12 @@
         "prs_submitted": 5,
         "prs_merged": 2,
         "commits": 2
+      },
+      {
+        "author": "anilmartha",
+        "prs_submitted": 5,
+        "prs_merged": 5,
+        "commits": 7
       }
     ],
     "bus_factor": 4
@@ -87,13 +87,13 @@
   "issue_health": {
     "total_open": 254,
     "opened_this_week": 3,
-    "closed_this_week": 2,
+    "closed_this_week": 1,
     "unanswered": 130
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 7.2,
+    "days_since_last": 8.2,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"
