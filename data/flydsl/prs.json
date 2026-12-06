@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-05T16:40:28Z",
+  "collected_at": "2026-12-06T16:41:04Z",
   "prs": [
+    {
+      "number": 1571,
+      "title": "[Kernel][Bugfix] Bound the MXFP8 8-wave scale readers to whole 32-row groups",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T08:44:07Z",
+      "updated_at": "2026-12-06T12:16:33Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1571",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1579,
       "title": "[Bugfix] Set LLVM CodeGenOptions (disable-machine-licm, ...) in llvm_options instead of dropping them",
@@ -8,20 +20,20 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-05T14:54:45Z",
-      "updated_at": "2026-12-05T15:00:36Z",
+      "updated_at": "2026-12-06T12:15:31Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1579",
       "labels": [],
       "draft": false
     },
     {
-      "number": 1578,
-      "title": "[Kernel][Bugfix] Round bf16 P to nearest on gfx950 in the generic flash-attention kernel",
+      "number": 1581,
+      "title": "[Kernel][Perf] Launch the bf16/f16 flash-attention kernels through compiled handles",
       "author": "Arist12",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-05T14:00:36Z",
-      "updated_at": "2026-12-05T14:00:36Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1578",
+      "created_at": "2026-12-06T07:02:20Z",
+      "updated_at": "2026-12-06T07:03:24Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1581",
       "labels": [],
       "draft": false
     },
@@ -86,18 +98,6 @@
       "draft": false
     },
     {
-      "number": 920,
-      "title": "[DSL] Preserve logical signedness of unsigned integer dtypes",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-07-28T19:32:56Z",
-      "updated_at": "2026-12-04T19:45:47Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/920",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1396,
       "title": "[Kernel][Perf] Add a small-M kernel to the FP8 8-wave GEMM",
       "author": "Arist12",
@@ -137,30 +137,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1567,
-      "title": "[LLVM] Backport the gfx950 v_pk_{add,mul,fma}_f32 op_sel fix",
-      "author": "Phil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T07:35:20Z",
-      "updated_at": "2026-12-04T11:16:12Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1567",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1571,
-      "title": "[Kernel][Bugfix] Bound the MXFP8 8-wave scale readers to whole 32-row groups",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T08:44:07Z",
-      "updated_at": "2026-12-04T08:44:07Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1571",
-      "labels": [],
       "draft": false
     },
     {
@@ -250,18 +226,6 @@
       "created_at": "2026-12-01T11:40:35Z",
       "updated_at": "2026-12-03T10:41:56Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1555",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1546,
-      "title": "950/mxfp8 port from aiter",
-      "author": "solinzby1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T12:07:19Z",
-      "updated_at": "2026-12-03T09:20:58Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1546",
       "labels": [],
       "draft": false
     },
@@ -1547,6 +1511,66 @@
       "draft": false
     },
     {
+      "number": 1582,
+      "title": "[Misc] Bump version to 0.6.0",
+      "author": "coderfeli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-06T12:59:00Z",
+      "updated_at": "2026-12-06T13:05:14Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1582",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1580,
+      "title": "[AOT] Use backend name instead of hardcoded HIP in load_module errors",
+      "author": "Peter9606",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T17:42:18Z",
+      "updated_at": "2026-12-06T12:57:52Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1580",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1567,
+      "title": "[LLVM] Backport the gfx950 v_pk_{add,mul,fma}_f32 op_sel fix",
+      "author": "Phil-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T07:35:20Z",
+      "updated_at": "2026-12-06T12:56:15Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1567",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1578,
+      "title": "[Kernel][Bugfix] Round bf16 P to nearest on gfx950 in the generic flash-attention kernel",
+      "author": "Arist12",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T14:00:36Z",
+      "updated_at": "2026-12-06T12:08:04Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1578",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1546,
+      "title": "950/mxfp8 port from aiter",
+      "author": "solinzby1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-30T12:07:19Z",
+      "updated_at": "2026-12-06T12:06:04Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1546",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1566,
       "title": "[Bugfix] Raise the errors a pass reports without failing",
       "author": "sjfeng1999",
@@ -2277,66 +2301,6 @@
       "created_at": "2026-11-16T08:13:17Z",
       "updated_at": "2026-11-17T09:03:25Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1419",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1399,
-      "title": "[Tests] Make the location, perftest and arch-detection tests pass on Windows",
-      "author": "Phil-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T02:36:27Z",
-      "updated_at": "2026-11-17T08:57:19Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1399",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1418,
-      "title": "[Feat] Support static slices in Vector indexing",
-      "author": "sjfeng1999",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-16T07:56:59Z",
-      "updated_at": "2026-11-17T07:53:04Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1418",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1415,
-      "title": "[Feat] Add the Float8E5M2FNUZ numeric type",
-      "author": "sjfeng1999",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-16T07:28:50Z",
-      "updated_at": "2026-11-17T07:45:06Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1415",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1416,
-      "title": "[CI] Keep forked PRs off linux-flydsl-navi-2",
-      "author": "vlluvia",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-16T07:29:45Z",
-      "updated_at": "2026-11-16T09:27:59Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1416",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1368,
-      "title": "[compiler][kernel] strict pin agpr feature and kernel example usage to replace inline_asm ",
-      "author": "jli-melchior",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-04T14:00:36Z",
-      "updated_at": "2026-11-16T06:35:56Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1368",
       "labels": [],
       "draft": false
     }

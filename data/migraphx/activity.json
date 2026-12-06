@@ -1,29 +1,29 @@
 {
-  "collected_at": "2026-12-05T16:41:21Z",
+  "collected_at": "2026-12-06T16:41:55Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 36,
-      "merged": 51,
-      "closed": 10
+      "opened": 42,
+      "merged": 48,
+      "closed": 9
     },
     "last_week": {
-      "opened": 25,
-      "merged": 19,
-      "closed": 3
+      "opened": 24,
+      "merged": 24,
+      "closed": 5
     },
     "median_time_to_merge_hours": 180.0,
-    "merge_count": 70,
-    "stale_prs": 71
+    "merge_count": 72,
+    "stale_prs": 72
   },
   "contributors": {
-    "active_this_week": 32,
+    "active_this_week": 29,
     "total_contributors": 62,
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 44,
+        "prs_submitted": 46,
         "prs_merged": 16,
         "commits": 17
       },
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 8.2,
+    "days_since_last": 9.2,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

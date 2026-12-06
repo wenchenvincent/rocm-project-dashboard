@@ -1,187 +1,959 @@
 {
-  "collected_at": "2026-12-05T16:39:18Z",
+  "collected_at": "2026-12-06T16:39:54Z",
   "prs": [
     {
-      "number": 69574,
-      "title": "[Quantization][Online] Support `--quantization-config.lm_head` and `--quantization-config.draft_lm_head` verifier/drafter-specific online quantization targets",
-      "author": "riceharvest",
+      "number": 67208,
+      "title": "[ROCm][Perf][GLM-5.3-Flash] Shard the kpool indexer prefill across TP",
+      "author": "phambinhfin",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-24T06:19:04Z",
-      "updated_at": "2026-12-05T16:38:00Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69574",
+      "created_at": "2026-11-12T10:00:13Z",
+      "updated_at": "2026-12-06T16:34:40Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/67208",
+      "labels": [
+        "rocm",
+        "ci/build",
+        "deepseek",
+        "glm"
+      ],
+      "draft": true
+    },
+    {
+      "number": 72230,
+      "title": "[Bugfix][ROCm] Octave KV: no scratch in RDNA decode kernels (gfx1151, ROCm 10), test it",
+      "author": "JartX",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T14:08:49Z",
+      "updated_at": "2026-12-06T16:31:41Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72230",
+      "labels": [
+        "bug",
+        "rocm"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69733,
+      "title": "[Bugfix][KV Connector] Delay LMCache block free only when a store was scheduled",
+      "author": "n33ll",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T19:33:14Z",
+      "updated_at": "2026-12-06T16:28:13Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69733",
+      "labels": [
+        "bug",
+        "kv-connector"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70260,
+      "title": "[Bugfix] Fix Responses API tool-call streaming when delta omits function.name",
+      "author": "themanoj-025",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T03:00:17Z",
+      "updated_at": "2026-12-06T16:27:35Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70260",
+      "labels": [
+        "bug",
+        "frontend"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71891,
+      "title": "[Recipe][ROCm] DeepSeek-V4.1-Flash MI355X AgentX PD disaggregation over Mooncake",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T15:35:08Z",
+      "updated_at": "2026-12-06T16:25:05Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71891",
+      "labels": [
+        "rocm",
+        "deepseek",
+        "kv-connector",
+        "mooncake",
+        "recipe"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57789,
+      "title": "[Feature][KVEvents] Add state snapshots support",
+      "author": "vMaroon",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-20T12:38:23Z",
+      "updated_at": "2026-12-06T16:23:59Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/57789",
       "labels": [
         "documentation",
-        "speculative-decoding",
         "ready",
+        "ci/build",
+        "rust"
+      ],
+      "draft": false
+    },
+    {
+      "number": 59102,
+      "title": "[Bugfix][NIXL] Re-save the block that straddles a chunked-prefill boundary in host-buffer mode",
+      "author": "sohom-cs",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-28T22:49:07Z",
+      "updated_at": "2026-12-06T16:19:01Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/59102",
+      "labels": [
+        "bug",
         "needs-rebase",
-        "qwen",
-        "quantization",
-        "mrv2",
-        "dflash"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70491,
-      "title": "[KV Offload] Reserve pool blocks for KV that arrives ahead of its request",
-      "author": "liteboy-bit",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-28T08:15:40Z",
-      "updated_at": "2026-12-05T16:37:03Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70491",
-      "labels": [
-        "kv-cache-manager"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70499,
-      "title": "[KV Offload] Act on prefetch hints instead of waiting for the request",
-      "author": "liteboy-bit",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-28T08:54:27Z",
-      "updated_at": "2026-12-05T16:36:43Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70499",
-      "labels": [
         "kv-connector",
-        "kv-cache-manager"
+        "nixl"
       ],
       "draft": false
     },
     {
-      "number": 67811,
-      "title": "[Scheduler][RFC] Opt-in adaptive prefill time budget",
-      "author": "matrixarkai",
+      "number": 72110,
+      "title": "[Perf][Qwen4Exp] FP8 weight-only kernels for FP8-quantized HyperConnection projections",
+      "author": "kirillbilchenko",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-15T22:00:20Z",
-      "updated_at": "2026-12-05T16:33:41Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67811",
+      "created_at": "2026-12-05T18:53:39Z",
+      "updated_at": "2026-12-06T16:10:22Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72110",
+      "labels": [
+        "documentation",
+        "qwen",
+        "quantization"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69415,
+      "title": "[ROCm][Feat] Initial support for amd-kernels integration and add routes for DeepSeek-V4.1-Flash DEP8 path",
+      "author": "shen-shanshan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T12:51:47Z",
+      "updated_at": "2026-12-06T16:02:11Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69415",
+      "labels": [
+        "documentation",
+        "rocm",
+        "ci/build",
+        "deepseek"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72068,
+      "title": "[ROCm][Perf][Qwen4Exp] Tune QSA sparse GQA launch profile on RDNA4 (gfx12)",
+      "author": "Shan2L",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T09:02:28Z",
+      "updated_at": "2026-12-06T15:56:21Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72068",
+      "labels": [
+        "rocm",
+        "qwen"
+      ],
+      "draft": true
+    },
+    {
+      "number": 72244,
+      "title": "[Recipe] Qwen4-35B-A3B: verify RTX 5090 (NVFP4 checkpoint, 498K context, tool calling)",
+      "author": "abtraore",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T15:54:18Z",
+      "updated_at": "2026-12-06T15:54:55Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72244",
+      "labels": [
+        "qwen",
+        "recipe"
+      ],
+      "draft": false
+    },
+    {
+      "number": 61644,
+      "title": "[Qwen3.5][XPU] Support sequence parallelism with fused all-gather/reduce-scatter GEMMs",
+      "author": "chaojun-zhang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-14T14:46:52Z",
+      "updated_at": "2026-12-06T15:54:54Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/61644",
       "labels": [
         "documentation",
         "performance",
+        "new-model",
+        "intel-gpu",
+        "ready",
         "needs-rebase",
+        "ci/build",
+        "qwen",
+        "nvidia",
+        "mrv2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 61102,
+      "title": "[Bugfix][Distributed] Prevent rendezvous hang in stateless DP on port collision (#61049)",
+      "author": "Lingbou",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-11T19:56:21Z",
+      "updated_at": "2026-12-06T15:49:14Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/61102",
+      "labels": [
+        "bug",
+        "ready"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70994,
+      "title": "[Core][Mamba] Normalize Mamba block-slot semantics with detached prefill checkpoints",
+      "author": "ZJY0516",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-01T07:05:48Z",
+      "updated_at": "2026-12-06T15:42:55Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70994",
+      "labels": [
+        "cpu",
+        "kv-connector",
+        "mrv2",
+        "kimi",
+        "scheduler",
+        "kv-cache-manager"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69792,
+      "title": "[MoE][FT] Add --all2all-timeout-ms to set the all2all GPU kernel timeout",
+      "author": "tzulingk",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T03:11:56Z",
+      "updated_at": "2026-12-06T15:36:42Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69792",
+      "labels": [
+        "documentation",
+        "kv-connector",
+        "nixl"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71322,
+      "title": "[EPD] Support Llama 4 image metadata-only inputs",
+      "author": "Xiang-Wang-Panda",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T13:36:39Z",
+      "updated_at": "2026-12-06T15:23:45Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71322",
+      "labels": [
+        "multi-modality",
+        "llama"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72023,
+      "title": "[ROCm][Perf][DSv4.1] Faster DSv4.1 mono decode: fp8_e4m3 KV, merged K2+K1, K2 seam, DSpark draft fusions, step glue and fused LM head",
+      "author": "Fangzhou-Ai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T03:23:57Z",
+      "updated_at": "2026-12-06T15:20:07Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72023",
+      "labels": [
+        "rocm",
+        "speculative-decoding",
+        "needs-rebase",
+        "ci/build",
+        "deepseek",
+        "mrv2",
+        "dflash"
+      ],
+      "draft": true
+    },
+    {
+      "number": 72130,
+      "title": "[Perf][Qwen4Exp] Implement get_packed_hybrid_block_size for BLNHC packed QSA+GDN caches",
+      "author": "shangrilar",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T01:44:16Z",
+      "updated_at": "2026-12-06T15:16:06Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72130",
+      "labels": [
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70125,
+      "title": "[Perf][Model] Gather the reduced HC head output for sequence-parallel DeepSeek-V4",
+      "author": "HaoyangPing0324",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T10:31:52Z",
+      "updated_at": "2026-12-06T15:15:39Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70125",
+      "labels": [
+        "deepseek"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70110,
+      "title": "[Perf][Frontend] Reduce history copies and retention in offline beam search",
+      "author": "HaoyangPing0324",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T09:45:14Z",
+      "updated_at": "2026-12-06T15:14:32Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70110",
+      "labels": [
+        "frontend"
+      ],
+      "draft": false
+    },
+    {
+      "number": 62690,
+      "title": "[Feature] Layered prefill: advance prefill one decoder layer group per iteration",
+      "author": "gunjunlee",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-20T11:38:57Z",
+      "updated_at": "2026-12-06T15:13:26Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/62690",
+      "labels": [
+        "documentation",
+        "performance",
+        "torch.compile",
+        "nvidia",
         "mrv2",
         "scheduler"
       ],
       "draft": false
     },
     {
-      "number": 65546,
-      "title": "[Frontend] Add endpoint plugin startup and cleanup hooks",
-      "author": "pdtgct",
+      "number": 60445,
+      "title": "[Perf][Gemma4][V1] Enable and optimize KV-sharing fast prefill and decode metadata",
+      "author": "lucianommartins",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-04T02:02:28Z",
-      "updated_at": "2026-12-05T16:29:52Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65546",
+      "created_at": "2026-10-07T17:25:17Z",
+      "updated_at": "2026-12-06T15:12:02Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/60445",
       "labels": [
-        "documentation",
-        "frontend",
-        "ready",
-        "ci/build",
-        "verified",
-        "rust"
+        "cpu",
+        "mrv2"
       ],
       "draft": false
     },
     {
-      "number": 66787,
-      "title": "[Model] Capture Qwen4Exp auxiliary states for PP speculative decoding",
-      "author": "mercant1982",
+      "number": 72063,
+      "title": "[ROCm] Skip the skinny GEMM by default on RDNA4",
+      "author": "maeehart",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-10T10:06:30Z",
-      "updated_at": "2026-12-05T16:29:18Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/66787",
+      "created_at": "2026-12-05T08:38:19Z",
+      "updated_at": "2026-12-06T15:04:31Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72063",
+      "labels": [
+        "rocm",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 58047,
+      "title": "Realtime/transcription logprobs",
+      "author": "ieaves",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-22T01:50:52Z",
+      "updated_at": "2026-12-06T15:02:25Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/58047",
+      "labels": [
+        "frontend"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72234,
+      "title": "[Perf][MoE] Prefer Humming over DeepGEMM for DeepSeek-V4 MXFP4 MoE on SM121",
+      "author": "TimRen01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T14:53:13Z",
+      "updated_at": "2026-12-06T14:53:51Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72234",
+      "labels": [
+        "deepseek"
+      ],
+      "draft": false
+    },
+    {
+      "number": 54209,
+      "title": "[Bugfix] Exclude the compilation peak from memory profiling",
+      "author": "almogtavor",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-28T12:58:29Z",
+      "updated_at": "2026-12-06T14:51:52Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/54209",
+      "labels": [
+        "bug",
+        "ready",
+        "torch.compile"
+      ],
+      "draft": false
+    },
+    {
+      "number": 63442,
+      "title": "[Bugfix][CPU] Point the short-node KV cache error at --gpu-memory-utilization",
+      "author": "junqiu-lei",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-24T03:55:53Z",
+      "updated_at": "2026-12-06T14:50:39Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/63442",
+      "labels": [
+        "bug",
+        "cpu"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72214,
+      "title": "[ROCm] Enable Octave KV on gfx1150",
+      "author": "tangzzycc",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T12:19:21Z",
+      "updated_at": "2026-12-06T14:50:36Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72214",
       "labels": [
         "documentation",
+        "rocm",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 66279,
+      "title": "[Bugfix][Model] Prefill DiffusionGemma image tokens bidirectionally",
+      "author": "peterzhang987723",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-07T16:02:10Z",
+      "updated_at": "2026-12-06T14:45:46Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/66279",
+      "labels": [
+        "bug",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71983,
+      "title": "[CI][XPU] Add a pip-compile hook for the XPU KV connector lock",
+      "author": "pylaterreur",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T22:49:34Z",
+      "updated_at": "2026-12-06T14:37:56Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71983",
+      "labels": [
+        "intel-gpu",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69042,
+      "title": "[CI][Eval] Add a logprob drift eval: record a reference, compare a candidate",
+      "author": "Theodore-Liu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T21:54:50Z",
+      "updated_at": "2026-12-06T14:36:02Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69042",
+      "labels": [
+        "ci/build",
+        "qwen"
+      ],
+      "draft": true
+    },
+    {
+      "number": 69851,
+      "title": "[Quantization][FP8] Expose input_quant_key on Fp8LinearMethod and Fp8PerTensorOnlineLinearMethod",
+      "author": "lnkerr",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T08:44:41Z",
+      "updated_at": "2026-12-06T14:35:32Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69851",
+      "labels": [
+        "quantization"
+      ],
+      "draft": false
+    },
+    {
+      "number": 64928,
+      "title": "[ROCm][Multimodal][MiniMax-M3, M3.1-Flash] FP8 ViT attention: opt-in AITER asm path for head_dim 80 (padded to 128); single-writer scale file",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-31T22:42:27Z",
+      "updated_at": "2026-12-06T14:28:33Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/64928",
+      "labels": [
+        "documentation",
+        "rocm",
+        "ready",
+        "nvidia",
+        "verified",
+        "minimax"
+      ],
+      "draft": false
+    },
+    {
+      "number": 67444,
+      "title": "[ROCm][Attention][Perf][Kimi-k3.1] Add a gfx942 FlyDSL sparse MLA kernel for fp8_ds_mla prefill",
+      "author": "xaguilar-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T09:29:12Z",
+      "updated_at": "2026-12-06T14:27:04Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/67444",
+      "labels": [
+        "rocm",
+        "kimi"
+      ],
+      "draft": true
+    },
+    {
+      "number": 65143,
+      "title": "[Metrics][Quantization] Let quantization configs report weight bytes for MFU",
+      "author": "varad-more",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-02T11:00:25Z",
+      "updated_at": "2026-12-06T14:15:12Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/65143",
+      "labels": [
+        "documentation",
+        "quantization"
+      ],
+      "draft": false
+    },
+    {
+      "number": 62916,
+      "title": "[Bugfix][KV Connector] Synchronize engine IDs across PCP ranks",
+      "author": "nwpu-zxr",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-21T14:36:48Z",
+      "updated_at": "2026-12-06T14:14:43Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/62916",
+      "labels": [
+        "bug",
+        "kv-connector"
+      ],
+      "draft": true
+    },
+    {
+      "number": 71381,
+      "title": "[Bugfix][Responses] Accept MCP tools without a description",
+      "author": "yunweili3",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T18:35:55Z",
+      "updated_at": "2026-12-06T14:14:03Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71381",
+      "labels": [
+        "bug",
+        "frontend",
+        "tool-calling"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72177,
+      "title": "[Bugfix][Kernel] Fix unreachable fused_moe config filenames and add static validation test",
+      "author": "gwokhou",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T06:55:11Z",
+      "updated_at": "2026-12-06T14:13:31Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72177",
+      "labels": [
+        "bug",
+        "ci/build",
+        "cpu"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72143,
+      "title": "[ROCm][Perf][Qwen4Exp] Add tuned FP8 MoE config for gfx1151",
+      "author": "weimin023",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-06T04:04:18Z",
+      "updated_at": "2026-12-06T14:09:06Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72143",
+      "labels": [
+        "performance",
+        "rocm",
+        "ready",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70595,
+      "title": "[Perf][DeepSeek-V4.1] Shard large prefill mHC boundaries on Hopper TP8 with EP",
+      "author": "positive666",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T06:48:16Z",
+      "updated_at": "2026-12-06T14:02:49Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70595",
+      "labels": [
+        "documentation",
+        "deepseek"
+      ],
+      "draft": true
+    },
+    {
+      "number": 70021,
+      "title": "[KV Offload] Keep per-request manager state out of ReqContext",
+      "author": "sssqqeer",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-26T02:33:02Z",
+      "updated_at": "2026-12-06T13:45:51Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70021",
+      "labels": [
+        "ready",
+        "nixl"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72223,
+      "title": "[Core] Bound default GPU request slots at long context lengths",
+      "author": "LUX-ETVERITAS",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T13:23:22Z",
+      "updated_at": "2026-12-06T13:23:58Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72223",
+      "labels": [
+        "documentation"
+      ],
+      "draft": true
+    },
+    {
+      "number": 60504,
+      "title": "[Perf][MoE] Add tuned Triton FusedMoE configs for Gemma 4 26B-A4B (E=128)",
+      "author": "lucianommartins",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-08T00:14:31Z",
+      "updated_at": "2026-12-06T13:18:50Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/60504",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 72211,
+      "title": "[Recipe] Qwen4-35B-A3B: verify RTX PRO 6000",
+      "author": "dkrisman",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-06T12:01:10Z",
+      "updated_at": "2026-12-06T13:16:57Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72211",
+      "labels": [
+        "ready",
+        "qwen",
+        "recipe"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72209,
+      "title": "[Test][Fast Start] Add DP2+EP serve e2e test and warm KV-block check",
+      "author": "Triwalt",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T11:51:41Z",
+      "updated_at": "2026-12-06T12:56:21Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72209",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 70209,
+      "title": "[ROCm][Perf] W4A16: per-dtype dense prefill threshold, bf16 from M=65",
+      "author": "zohaibm-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T18:30:46Z",
+      "updated_at": "2026-12-06T12:52:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70209",
+      "labels": [
+        "rocm",
+        "ready"
+      ],
+      "draft": false
+    },
+    {
+      "number": 63239,
+      "title": "[Perf][Spec Decode] Warm up the speculative variant of the Qwen GDN recurrent update kernel",
+      "author": "yuy-blip",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-23T01:33:06Z",
+      "updated_at": "2026-12-06T12:34:58Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/63239",
+      "labels": [
         "needs-rebase",
+        "qwen",
+        "mrv2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72215,
+      "title": "[Bugfix][KV Connector][Mooncake] Raise the ZMQ socket limit so many concurrent KV pulls don't fail with EMFILE",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T12:22:29Z",
+      "updated_at": "2026-12-06T12:23:06Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72215",
+      "labels": [
+        "bug",
+        "kv-connector",
+        "mooncake"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71075,
+      "title": "[Perf][GDN] Slice spec-prefix mixed batches to enable fused MTP decode",
+      "author": "wjinxu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T13:53:49Z",
+      "updated_at": "2026-12-06T12:06:42Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71075",
+      "labels": [
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 66160,
+      "title": "[ROCm][Perf] Skip the z copy in the Qwen GDN gated RMSNorm",
+      "author": "Rishab540",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T17:56:22Z",
+      "updated_at": "2026-12-06T10:55:24Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/66160",
+      "labels": [
+        "rocm",
+        "ready",
+        "needs-rebase",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71808,
+      "title": "[Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE decode",
+      "author": "sshlyapn",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T08:30:20Z",
+      "updated_at": "2026-12-06T10:44:49Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71808",
+      "labels": [
+        "rocm",
+        "ready",
+        "kv-connector",
+        "minimax",
+        "recipe"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51560,
+      "title": "[Bugfix][Model] Serve Inkling on SM12x via the Triton relative-attention path",
+      "author": "m4xkushnir",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-09T13:32:22Z",
+      "updated_at": "2026-12-06T10:29:21Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/51560",
+      "labels": [
+        "bug",
+        "documentation",
+        "nvidia",
+        "inkling"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71166,
+      "title": "[Qwen][GDN] Keep fp32 precision in GDN ReplaySSM with an fp32 SSM state",
+      "author": "vadiklyutiy",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-01T23:47:28Z",
+      "updated_at": "2026-12-06T10:24:09Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71166",
+      "labels": [
+        "documentation",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70176,
+      "title": "[Fast Start][ROCm] Share AITER's compiled kernels through one store bundle",
+      "author": "gchinora",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T14:58:40Z",
+      "updated_at": "2026-12-06T10:16:07Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70176",
+      "labels": [
+        "documentation",
+        "rocm",
+        "frontend",
+        "needs-rebase",
+        "ci/build",
+        "nvidia",
+        "verified"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69700,
+      "title": "[ROCm][Perf][gfx942] Use AITER's FlyDSL top-k for DSA indexer decode on gfx942",
+      "author": "xaguilar-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T15:59:55Z",
+      "updated_at": "2026-12-06T10:15:54Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69700",
+      "labels": [
+        "rocm",
+        "ready"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70251,
+      "title": "[KV Offload] Carry Request.session_id into ReqContext",
+      "author": "evan7ang",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-27T01:54:07Z",
+      "updated_at": "2026-12-06T08:48:29Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70251",
+      "labels": [
+        "ready",
+        "kv-connector",
+        "nixl"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69997,
+      "title": "[KV Offload] Initialize Tiering secondary tiers in the background",
+      "author": "AmitEtelis",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-25T21:24:51Z",
+      "updated_at": "2026-12-06T08:45:57Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69997",
+      "labels": [
+        "documentation",
+        "ready",
+        "kv-connector",
+        "nixl"
+      ],
+      "draft": false
+    },
+    {
+      "number": 60657,
+      "title": "[Perf][ROCm] Qwen4Exp: fused HyperConnection combine_and_mix on gfx1100",
+      "author": "JartX",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-08T15:09:53Z",
+      "updated_at": "2026-12-06T08:02:58Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/60657",
+      "labels": [
+        "rocm",
         "ci/build",
         "qwen"
       ],
       "draft": false
     },
     {
-      "number": 67060,
-      "title": " [Bugfix][Offload] Pin UVA-offloaded weights directly at their exact size",
-      "author": "francesco-bertolotti",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T16:35:51Z",
-      "updated_at": "2026-12-05T16:27:36Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67060",
+      "number": 71659,
+      "title": "[Model] Add Qwen4 MoE",
+      "author": "gau-nernst",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-03T18:41:02Z",
+      "updated_at": "2026-12-06T07:58:30Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71659",
       "labels": [
-        "bug",
-        "nvidia",
-        "nixl"
-      ],
-      "draft": false
-    },
-    {
-      "number": 60081,
-      "title": "[Bugfix] Reset stale cuMem error state at allocation entry",
-      "author": "jackLei0901",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-05T17:05:13Z",
-      "updated_at": "2026-12-05T16:26:39Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/60081",
-      "labels": [
-        "bug",
-        "needs-rebase"
-      ],
-      "draft": false
-    },
-    {
-      "number": 61031,
-      "title": "[Bugfix] Apply session.update language and prompt to Qwen3-ASR realtime",
-      "author": "tamerrkanak",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-10T22:17:28Z",
-      "updated_at": "2026-12-05T16:26:09Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/61031",
-      "labels": [
-        "bug",
         "documentation",
-        "frontend",
-        "needs-rebase",
+        "speculative-decoding",
+        "ci/build",
+        "tool-calling",
         "qwen",
-        "mistral"
+        "deepseek",
+        "nvidia",
+        "mrv2",
+        "rust",
+        "kimi",
+        "hisparse"
       ],
       "draft": false
     },
     {
-      "number": 70002,
-      "title": "[ROCm][Kernel] Migrate skinny gemms to libtorch stable",
+      "number": 69950,
+      "title": "[ROCm][Kernel] Migrate quick reduce to libtorch stable",
       "author": "giuseppegrossi",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-25T22:42:54Z",
-      "updated_at": "2026-12-05T16:25:53Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70002",
+      "created_at": "2026-11-25T17:14:03Z",
+      "updated_at": "2026-12-06T07:56:19Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69950",
       "labels": [
-        "rocm",
-        "needs-rebase",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65754,
-      "title": "[ROCm][RDNA][MoE] Add hybrid W4A16 MoE backend for gfx115x (HIP decode + Triton prefill)",
-      "author": "stoivonen-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T23:06:28Z",
-      "updated_at": "2026-12-05T16:21:55Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65754",
-      "labels": [
-        "documentation",
         "rocm",
         "ready",
         "needs-rebase",
@@ -190,20 +962,227 @@
       "draft": false
     },
     {
-      "number": 69177,
-      "title": "[Bugfix][Spec Decode] Use W8A16 for the fp8 draft lm_head on CUDA GPUs without FP8 GEMMs",
-      "author": "14H034160212",
+      "number": 65696,
+      "title": "[ROCm] OCTAVE KV on GFX1151",
+      "author": "wildwestoat",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-04T16:42:42Z",
+      "updated_at": "2026-12-06T07:17:39Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/65696",
+      "labels": [
+        "documentation",
+        "rocm",
+        "ready",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72178,
+      "title": "[Bugfix][Kernel] Fix --linear-backend kernel map omissions and fallback filtering",
+      "author": "gwokhou",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-21T20:55:26Z",
-      "updated_at": "2026-12-05T16:20:28Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69177",
+      "created_at": "2026-12-06T06:56:22Z",
+      "updated_at": "2026-12-06T07:12:11Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72178",
+      "labels": [
+        "bug"
+      ],
+      "draft": false
+    },
+    {
+      "number": 67971,
+      "title": "[Bugfix][ROCm] Make FlexAttention paged mask batch invariant on ROCm",
+      "author": "Koyingtw",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T16:29:52Z",
+      "updated_at": "2026-12-06T07:01:49Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/67971",
+      "labels": [
+        "bug",
+        "rocm",
+        "ready",
+        "verified",
+        "batch-invariance"
+      ],
+      "draft": false
+    },
+    {
+      "number": 68160,
+      "title": "[Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vLLM following AITER 0.1.29 bump",
+      "author": "fxmarty-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T12:37:04Z",
+      "updated_at": "2026-12-06T07:00:54Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/68160",
+      "labels": [
+        "documentation",
+        "rocm",
+        "needs-rebase",
+        "ci/build",
+        "deepseek",
+        "quantization",
+        "kimi",
+        "recipe"
+      ],
+      "draft": false
+    },
+    {
+      "number": 68124,
+      "title": "[ROCm][Perf][DSv4.1] Mono: tuned K1/K2 for every compress ratio at TP2",
+      "author": "ZhengGong-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T08:54:17Z",
+      "updated_at": "2026-12-06T07:00:44Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/68124",
+      "labels": [
+        "rocm",
+        "ready",
+        "needs-rebase",
+        "deepseek"
+      ],
+      "draft": false
+    },
+    {
+      "number": 67560,
+      "title": "[ROCm][DSv4.1] Enable Tensor scale FP8 KV Cache for Sparse MLA of Mono Kernel",
+      "author": "cagrikymk",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-13T21:31:14Z",
+      "updated_at": "2026-12-06T06:51:42Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/67560",
+      "labels": [
+        "rocm",
+        "ready",
+        "ci/build",
+        "deepseek"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70626,
+      "title": "[ROCm][Bugfix] Keep clamped FP8 MoE off AITER builds that drop swiglu_limit",
+      "author": "AndreasKaratzas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-29T12:05:16Z",
+      "updated_at": "2026-12-06T06:51:11Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70626",
       "labels": [
         "bug",
         "documentation",
+        "rocm"
+      ],
+      "draft": false
+    },
+    {
+      "number": 65419,
+      "title": "[ROCm][Perf][Attention] AITER Gluon paged attention reduce + output gate fusion (Qwen3.8-27B)",
+      "author": "eky-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-03T15:16:49Z",
+      "updated_at": "2026-12-06T06:47:38Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/65419",
+      "labels": [
+        "documentation",
+        "rocm",
+        "torch.compile",
         "needs-rebase",
-        "nvidia",
-        "quantization"
+        "qwen"
+      ],
+      "draft": true
+    },
+    {
+      "number": 69266,
+      "title": "[ROCm][Perf] QSA: run FP8 K/V sparse attention as FP8 MFMA on gfx942 and gfx950",
+      "author": "mjkvaak-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-22T16:33:24Z",
+      "updated_at": "2026-12-06T05:23:15Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69266",
+      "labels": [
+        "rocm",
+        "ready",
+        "needs-rebase",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 60650,
+      "title": "[ROCm][Model] Qwen4Exp: serve the AMD path in fp16",
+      "author": "JartX",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-08T14:45:06Z",
+      "updated_at": "2026-12-06T04:27:23Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/60650",
+      "labels": [
+        "rocm",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 68865,
+      "title": "[ROCm][Perf][DSpark] Stack the DeepSeek-V4/V4.1 context WKV projections on ROCm",
+      "author": "ZhengGong-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T05:15:44Z",
+      "updated_at": "2026-12-06T04:24:03Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/68865",
+      "labels": [
+        "rocm",
+        "needs-rebase",
+        "ci/build",
+        "deepseek",
+        "dflash"
+      ],
+      "draft": true
+    },
+    {
+      "number": 71967,
+      "title": "[Bugfix][ROCm][Qwen4Exp][1/N] MTP draft inherits the target's --quantization-config",
+      "author": "hongxiayang",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T21:19:20Z",
+      "updated_at": "2026-12-06T03:59:49Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71967",
+      "labels": [
+        "bug",
+        "rocm",
+        "speculative-decoding",
+        "ready",
+        "qwen",
+        "quantization",
+        "mrv2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71973,
+      "title": "[Perf][ROCm][Qwen4Exp][2/N] --monokernel: Qwen4-35B-A3B decode and MTP verify steps as persistent FlyDSL launches",
+      "author": "hongxiayang",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T21:49:38Z",
+      "updated_at": "2026-12-06T03:59:16Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71973",
+      "labels": [
+        "rocm",
+        "ready",
+        "ci/build",
+        "qwen"
       ],
       "draft": false
     },
@@ -211,10 +1190,10 @@
       "number": 72092,
       "title": "[Refactor][Models] Remove dead code from modeling files",
       "author": "ZJY0516",
-      "state": "open",
-      "merged": false,
+      "state": "closed",
+      "merged": true,
       "created_at": "2026-12-05T15:02:58Z",
-      "updated_at": "2026-12-05T16:18:13Z",
+      "updated_at": "2026-12-06T03:53:36Z",
       "html_url": "https://github.com/vllm-project/vllm/pull/72092",
       "labels": [
         "speculative-decoding",
@@ -234,13 +1213,454 @@
       "draft": false
     },
     {
+      "number": 70768,
+      "title": "[Performance][Multimodal] Fuse Triton kernel for `InterpolatedPosEmbedCache` and cleanup ",
+      "author": "Isotr0py",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T09:09:14Z",
+      "updated_at": "2026-12-06T03:51:21Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70768",
+      "labels": [
+        "needs-rebase",
+        "multi-modality",
+        "deepseek"
+      ],
+      "draft": true
+    },
+    {
+      "number": 71992,
+      "title": "[Perf][ROCm][Qwen4Exp][3/N] No Triton JIT during serving for GDN state gather/scatter and QSA index expand",
+      "author": "hongxiayang",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T23:15:15Z",
+      "updated_at": "2026-12-06T03:39:06Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71992",
+      "labels": [
+        "rocm",
+        "ready",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 50573,
+      "title": "[CPU] Added SVE128 and SVE256 support to vectorizer backend. ",
+      "author": "almayne",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-07-31T12:52:22Z",
+      "updated_at": "2026-12-06T03:36:04Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/50573",
+      "labels": [
+        "ready",
+        "ci/build",
+        "cpu"
+      ],
+      "draft": false
+    },
+    {
+      "number": 68540,
+      "title": "[KV Connector] Sync the builtin LMCache MP connector with LMCache v0.5.8",
+      "author": "deng451e",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-19T00:05:15Z",
+      "updated_at": "2026-12-06T02:28:05Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/68540",
+      "labels": [
+        "documentation",
+        "rocm",
+        "ready",
+        "ci/build",
+        "kv-connector"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71470,
+      "title": "[CI][ROCm] Use amd-smi instead of rocm-smi in CI scripts and collect_env",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T03:16:29Z",
+      "updated_at": "2026-12-06T01:36:49Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71470",
+      "labels": [
+        "rocm",
+        "ci/build",
+        "qwen",
+        "deepseek"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72103,
+      "title": "[ROCm] Write out the GPT-J RoPE FMAs so every RoPE kernel rounds the same way on ROCm 10.2+",
+      "author": "rasmith",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T17:28:33Z",
+      "updated_at": "2026-12-06T01:13:13Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72103",
+      "labels": [
+        "rocm"
+      ],
+      "draft": false
+    },
+    {
+      "number": 63199,
+      "title": "[ROCm] Add gfx1151 W8A8 blockscale skinny GEMM",
+      "author": "keneoneth",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-22T20:22:47Z",
+      "updated_at": "2026-12-06T01:12:42Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/63199",
+      "labels": [
+        "performance",
+        "rocm",
+        "needs-rebase",
+        "ci/build",
+        "deepseek",
+        "nvidia",
+        "quantization",
+        "mrv2",
+        "DSv4",
+        "dflash",
+        "rust"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71869,
+      "title": "[Perf][Qwen4Exp] Add SM120 low-latency skinny GEMM plans and lm_head padding",
+      "author": "hyudryu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T13:15:07Z",
+      "updated_at": "2026-12-06T01:02:55Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71869",
+      "labels": [
+        "ready",
+        "qwen"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72093,
+      "title": "[Bugfix][SleepMode] Lock CPU backups where the GPU uses host page tables",
+      "author": "aoshen02",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T15:08:30Z",
+      "updated_at": "2026-12-06T00:31:05Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72093",
+      "labels": [
+        "bug",
+        "nvidia"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72047,
+      "title": "[ROCm][Kernel] Add FP8 block-scaled MoE decode kernel for RDNA4 (gfx12)",
+      "author": "Shan2L",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T06:37:47Z",
+      "updated_at": "2026-12-06T00:07:42Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72047",
+      "labels": [
+        "rocm",
+        "ci/build"
+      ],
+      "draft": true
+    },
+    {
+      "number": 66967,
+      "title": "[ROCm][Perf] RDNA: head-first grid, vectorized stores and spill-free configs for GDN prefill kkt/solve_tril/fwd_h",
+      "author": "Shan2L",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-11T06:04:31Z",
+      "updated_at": "2026-12-06T00:00:49Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/66967",
+      "labels": [
+        "rocm"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69686,
+      "title": "[ROCm][RDNA][MoE] Hybrid W4A16 MoE: Triton 3.9 prep",
+      "author": "stoivonen-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T15:07:34Z",
+      "updated_at": "2026-12-05T23:58:33Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69686",
+      "labels": [
+        "rocm",
+        "needs-rebase",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71264,
+      "title": "[ROCm][gfx1201] Enable AiterPreshuffledPerTokenFp8ScaledMMLinearKernel on gfx1201",
+      "author": "Shan2L",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T08:38:55Z",
+      "updated_at": "2026-12-05T23:57:52Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71264",
+      "labels": [
+        "rocm"
+      ],
+      "draft": true
+    },
+    {
+      "number": 70754,
+      "title": "[ROCm][Perf] Use 64 split-KV segments for small decode batches on gfx950 (CDNA4)",
+      "author": "lohiaj",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T08:08:20Z",
+      "updated_at": "2026-12-05T23:39:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70754",
+      "labels": [
+        "rocm",
+        "needs-rebase"
+      ],
+      "draft": true
+    },
+    {
+      "number": 70848,
+      "title": "[ROCm][Model] Inkling 2 mini on RDNA",
+      "author": "GodRishUniverse",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T15:38:02Z",
+      "updated_at": "2026-12-05T22:18:29Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70848",
+      "labels": [
+        "documentation",
+        "rocm",
+        "ci/build",
+        "verified",
+        "dflash",
+        "scheduler",
+        "kv-cache-manager",
+        "inkling",
+        "recipe"
+      ],
+      "draft": false
+    },
+    {
+      "number": 63280,
+      "title": "[ROCm][Kernel] Add AITER W4A16 linear kernel (gemm_a16w4) for gfx942",
+      "author": "TwelveNights",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-23T06:18:28Z",
+      "updated_at": "2026-12-05T22:16:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/63280",
+      "labels": [
+        "rocm",
+        "quantization"
+      ],
+      "draft": false
+    },
+    {
+      "number": 63134,
+      "title": "[Bugfix][EPLB] Share one NIXL agent per worker across elastic EP reconfigurations, enable MI355 scaling test",
+      "author": "stefankoncarevic",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-22T14:23:45Z",
+      "updated_at": "2026-12-05T21:44:18Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/63134",
+      "labels": [
+        "bug",
+        "documentation",
+        "ready",
+        "ci/build",
+        "kv-connector",
+        "nixl"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71398,
+      "title": "[ROCm][Bugfix] Stop probing Mooncake EP on ROCm and shorten optional-import warnings",
+      "author": "afriedri-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-02T20:13:41Z",
+      "updated_at": "2026-12-05T21:33:19Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71398",
+      "labels": [
+        "bug",
+        "rocm",
+        "mooncake"
+      ],
+      "draft": false
+    },
+    {
+      "number": 69994,
+      "title": "[ROCm][Bugfix] Use expandable segments under the extensible KV cache's torch memory cap",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T21:04:59Z",
+      "updated_at": "2026-12-05T21:22:17Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/69994",
+      "labels": [
+        "bug",
+        "documentation",
+        "rocm",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70926,
+      "title": "[Bugfix][Hy4] Fix out-of-bounds M-RoPE read while capturing breakable CUDA graphs",
+      "author": "AndreasKaratzas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-30T23:42:02Z",
+      "updated_at": "2026-12-05T21:21:46Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70926",
+      "labels": [
+        "bug",
+        "nvidia"
+      ],
+      "draft": false
+    },
+    {
+      "number": 70550,
+      "title": "[Bugfix] Clear the pending CUDA/HIP error after a failed host (un)registration",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-28T22:30:20Z",
+      "updated_at": "2026-12-05T21:18:04Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/70550",
+      "labels": [
+        "bug",
+        "deepseek",
+        "nvidia"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71941,
+      "title": "[CI] Fix flaky test_add_lora on ROCm by measuring the preloaded run more than once",
+      "author": "djramic",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T18:34:53Z",
+      "updated_at": "2026-12-05T21:15:55Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71941",
+      "labels": [
+        "rocm",
+        "ready"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71915,
+      "title": "[Bugfix][CI] Exclude Pixtral image layout tokens from the multimodal PPL",
+      "author": "mirza-halilcevic",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T17:06:40Z",
+      "updated_at": "2026-12-05T21:13:48Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71915",
+      "labels": [
+        "bug",
+        "multi-modality",
+        "mistral"
+      ],
+      "draft": false
+    },
+    {
+      "number": 71949,
+      "title": "[CI][ROCm] Spawn the HiSparse E2E tests on ROCm",
+      "author": "AndreasKaratzas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T19:04:48Z",
+      "updated_at": "2026-12-05T20:50:02Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/71949",
+      "labels": [
+        "rocm",
+        "hisparse"
+      ],
+      "draft": false
+    },
+    {
+      "number": 72089,
+      "title": "[Perf][ROCm] RDNA3 W4A16 MoE: WMMA path for prefill",
+      "author": "JartX",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T13:54:04Z",
+      "updated_at": "2026-12-05T20:09:12Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/72089",
+      "labels": [
+        "rocm",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 64706,
+      "title": "[Kernel] Port fused_deepseek_v4_qnorm_rope_kv_insert to CuTe DSL",
+      "author": "elvircrn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T08:43:26Z",
+      "updated_at": "2026-12-05T20:00:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/64706",
+      "labels": [
+        "needs-rebase",
+        "ci/build",
+        "deepseek",
+        "cpu",
+        "DSv4",
+        "dflash",
+        "DSv4.1"
+      ],
+      "draft": true
+    },
+    {
+      "number": 63645,
+      "title": "[CI] Allowlist-shrink batch 3: wire 10 CPU-safe tests into one CPU job",
+      "author": "wjabbour",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-26T03:17:40Z",
+      "updated_at": "2026-12-05T19:53:17Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/63645",
+      "labels": [
+        "needs-rebase",
+        "ci/build"
+      ],
+      "draft": false
+    },
+    {
       "number": 71889,
       "title": "[ROCm][UMBP] Test and document UMBP KV offloading for GLM-5.3 and GLM-5.3-Flash",
       "author": "haoshan98",
       "state": "open",
       "merged": false,
       "created_at": "2026-12-04T15:27:52Z",
-      "updated_at": "2026-12-05T16:17:29Z",
+      "updated_at": "2026-12-05T18:49:52Z",
       "html_url": "https://github.com/vllm-project/vllm/pull/71889",
       "labels": [
         "documentation",
@@ -252,91 +1672,36 @@
       "draft": false
     },
     {
-      "number": 71856,
-      "title": "[CI] Fix silently skipped Buildkite jobs and right-size mithril-h100-pool steps",
-      "author": "ZJY0516",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:05:13Z",
-      "updated_at": "2026-12-05T16:17:18Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71856",
-      "labels": [
-        "speculative-decoding",
-        "ci/build",
-        "deepseek",
-        "gpt-oss"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57023,
-      "title": "[Model][Engram] Add node-sharded Mooncake storage",
-      "author": "zxpdemonio",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-15T14:41:42Z",
-      "updated_at": "2026-12-05T16:16:49Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/57023",
-      "labels": [
-        "documentation",
-        "needs-rebase",
-        "ci/build",
-        "qwen",
-        "deepseek",
-        "DSv4.1",
-        "mooncake"
-      ],
-      "draft": true
-    },
-    {
-      "number": 69723,
-      "title": "[Model] Add NemotronForDecision: bidirectional decision reads, one per question or packed",
-      "author": "vanshilshah97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T18:19:45Z",
-      "updated_at": "2026-12-05T16:13:00Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69723",
-      "labels": [
-        "documentation",
-        "new-model",
-        "frontend",
-        "ci/build",
-        "llama",
-        "mrv2",
-        "mistral"
-      ],
-      "draft": false
-    },
-    {
-      "number": 60650,
-      "title": "[ROCm][Model] Qwen4Exp: serve the AMD path in fp16",
-      "author": "JartX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-08T14:45:06Z",
-      "updated_at": "2026-12-05T16:06:40Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/60650",
-      "labels": [
-        "rocm",
-        "qwen"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65696,
-      "title": "[ROCm] OCTAVE KV on GFX1151",
-      "author": "wildwestoat",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T16:42:42Z",
-      "updated_at": "2026-12-05T16:05:17Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65696",
+      "number": 67381,
+      "title": "[ROCm][Muse Spark] Online fp8_per_channel dense linears on gfx950",
+      "author": "mawong-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-13T04:35:43Z",
+      "updated_at": "2026-12-05T18:29:41Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/67381",
       "labels": [
         "documentation",
         "rocm",
-        "ready",
         "ci/build"
+      ],
+      "draft": false
+    },
+    {
+      "number": 67793,
+      "title": "[ROCm][MiniMax-M3.1] Serve NVFP4 routed experts natively on gfx950 (AITER moe_nvfp4) + NIXL whole-row KV transfer for non-MLA BLHNC",
+      "author": "sshlyapn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-15T17:16:48Z",
+      "updated_at": "2026-12-05T17:21:55Z",
+      "html_url": "https://github.com/vllm-project/vllm/pull/67793",
+      "labels": [
+        "rocm",
+        "needs-rebase",
+        "kv-connector",
+        "minimax",
+        "nixl"
       ],
       "draft": false
     },
@@ -346,7 +1711,7 @@
       "author": "zohaibm-amd",
       "state": "closed",
       "merged": true,
-      "created_at": "2026-10-23T19:46:03Z",
+      "created_at": "2026-10-23T19:46:04Z",
       "updated_at": "2026-12-05T15:57:51Z",
       "html_url": "https://github.com/vllm-project/vllm/pull/63402",
       "labels": [
@@ -355,217 +1720,6 @@
         "ready",
         "ci/build",
         "quantization"
-      ],
-      "draft": false
-    },
-    {
-      "number": 72065,
-      "title": "[ROCm][DSv4.1] Cache compiled launchers in gfx942 large-step MoE",
-      "author": "maeehart",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T08:44:43Z",
-      "updated_at": "2026-12-05T15:47:15Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72065",
-      "labels": [
-        "rocm",
-        "ci/build",
-        "deepseek"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71983,
-      "title": "[CI][XPU] Add a pip-compile hook for the XPU KV connector lock",
-      "author": "pylaterreur",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T22:49:34Z",
-      "updated_at": "2026-12-05T15:45:44Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71983",
-      "labels": [
-        "intel-gpu",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
-      "number": 72093,
-      "title": "[Bugfix][SleepMode] Lock CPU backups where the GPU uses host page tables",
-      "author": "aoshen02",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T15:08:30Z",
-      "updated_at": "2026-12-05T15:42:44Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72093",
-      "labels": [
-        "bug",
-        "needs-rebase",
-        "nvidia"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65143,
-      "title": "[Metrics][Quantization] Let quantization configs report weight bytes for MFU",
-      "author": "varad-more",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-02T11:00:25Z",
-      "updated_at": "2026-12-05T15:42:12Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65143",
-      "labels": [
-        "documentation",
-        "quantization"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70497,
-      "title": "[Core] Add topology-aware --moe-dp-mode to avoid cross-DP MoE-TP on non-NVLink GPUs",
-      "author": "wsj040303",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-28T08:46:20Z",
-      "updated_at": "2026-12-05T15:41:01Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70497",
-      "labels": [
-        "documentation",
-        "needs-rebase"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69160,
-      "title": "[Perf][Kernel] Defer GDN spec decode state stores in the fused CUDA MTP kernel",
-      "author": "ZacharyZcR",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T17:27:45Z",
-      "updated_at": "2026-12-05T15:40:09Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69160",
-      "labels": [
-        "needs-rebase",
-        "qwen",
-        "nvidia"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55993,
-      "title": "[Examples] Fix ghost demo.py Usage in offline LLM examples",
-      "author": "imitater-dou",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-09T03:10:03Z",
-      "updated_at": "2026-12-05T15:40:09Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/55993",
-      "labels": [
-        "documentation",
-        "tool-calling",
-        "mistral"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69344,
-      "title": "[CP] Keep resident per-rank indexer K replica across PCP+DCP prefill chunks",
-      "author": "Heisenberg-Yin",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T06:08:47Z",
-      "updated_at": "2026-12-05T15:37:33Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69344",
-      "labels": [
-        "documentation",
-        "needs-rebase",
-        "ci/build",
-        "deepseek",
-        "nvidia",
-        "mrv2"
-      ],
-      "draft": true
-    },
-    {
-      "number": 69343,
-      "title": "[CP] Fetch only selected-row union in DCP KV prefetch for top-k reusing layers",
-      "author": "Heisenberg-Yin",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T06:08:43Z",
-      "updated_at": "2026-12-05T15:37:32Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69343",
-      "labels": [
-        "documentation",
-        "needs-rebase",
-        "ci/build",
-        "deepseek",
-        "nvidia",
-        "mrv2"
-      ],
-      "draft": true
-    },
-    {
-      "number": 69340,
-      "title": "[CP] Overlap DCP historical MLA KV gather with zero-SM copy-engine prefetch",
-      "author": "Heisenberg-Yin",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T06:03:36Z",
-      "updated_at": "2026-12-05T15:37:31Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69340",
-      "labels": [
-        "documentation",
-        "needs-rebase",
-        "ci/build",
-        "deepseek",
-        "nvidia",
-        "mrv2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71381,
-      "title": "[Bugfix][Responses] Accept MCP tools without a description",
-      "author": "yunweili3",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T18:35:55Z",
-      "updated_at": "2026-12-05T15:37:13Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71381",
-      "labels": [
-        "bug",
-        "frontend",
-        "tool-calling"
-      ],
-      "draft": false
-    },
-    {
-      "number": 62916,
-      "title": "[Bugfix][KV Connector] Synchronize engine IDs across PCP ranks",
-      "author": "nwpu-zxr",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-21T14:36:48Z",
-      "updated_at": "2026-12-05T15:36:32Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/62916",
-      "labels": [
-        "bug",
-        "kv-connector"
-      ],
-      "draft": true
-    },
-    {
-      "number": 72090,
-      "title": "[Perf][Qwen4] Fuse the shared expert add into HC under DP without EP",
-      "author": "00z5a",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T14:26:12Z",
-      "updated_at": "2026-12-05T15:30:08Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72090",
-      "labels": [
-        "qwen"
       ],
       "draft": false
     },
@@ -582,194 +1736,6 @@
         "bug",
         "ready",
         "nvidia"
-      ],
-      "draft": false
-    },
-    {
-      "number": 72097,
-      "title": "[Bugfix][Qwen4Exp] Implement Qwen4ExpQSABackend.customize_spec for NVFP4 and register owner before indexer",
-      "author": "shangrilar",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T15:23:24Z",
-      "updated_at": "2026-12-05T15:24:01Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72097",
-      "labels": [
-        "bug",
-        "qwen"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69861,
-      "title": "[Model][HY4 Flash] Load compressed-tensors W4A16 expert shape metadata",
-      "author": "123123213weqw",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T09:21:53Z",
-      "updated_at": "2026-12-05T15:23:22Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69861",
-      "labels": [
-        "documentation",
-        "needs-rebase"
-      ],
-      "draft": false
-    },
-    {
-      "number": 62913,
-      "title": "[ROCm][Attention] Accelerate ROCm Prefill Attention with FP8 Triton Kernels",
-      "author": "phambinhfin",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-21T14:04:00Z",
-      "updated_at": "2026-12-05T15:22:35Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/62913",
-      "labels": [
-        "documentation",
-        "rocm",
-        "needs-rebase"
-      ],
-      "draft": true
-    },
-    {
-      "number": 62951,
-      "title": "[Cleanup][Attention] Remove unused slot_mapping from 4 backend metadata classes",
-      "author": "PulkitRaju",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-21T18:02:51Z",
-      "updated_at": "2026-12-05T15:21:23Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/62951",
-      "labels": [
-        "rocm",
-        "intel-gpu",
-        "ready",
-        "torch.compile",
-        "multi-modality",
-        "nvidia",
-        "mistral"
-      ],
-      "draft": false
-    },
-    {
-      "number": 61607,
-      "title": "[XPU] Add Qwen4Exp (Qwen3.8-Flash-Next) model architecture support",
-      "author": "zhaohb",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-14T10:22:13Z",
-      "updated_at": "2026-12-05T15:04:54Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/61607",
-      "labels": [
-        "intel-gpu",
-        "speculative-decoding",
-        "needs-rebase",
-        "qwen",
-        "quantization",
-        "mrv2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71466,
-      "title": "[Core] Add parallelism groups for per-layer TP, PCP and DCP sizes",
-      "author": "LucasWilkinson",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T03:05:23Z",
-      "updated_at": "2026-12-05T14:55:31Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71466",
-      "labels": [
-        "documentation",
-        "rocm",
-        "speculative-decoding",
-        "needs-rebase",
-        "ci/build",
-        "llama",
-        "deepseek",
-        "kv-connector",
-        "nvidia",
-        "mrv2",
-        "mistral",
-        "dflash",
-        "kimi",
-        "scheduler",
-        "kv-cache-manager",
-        "glm",
-        "mooncake",
-        "nixl"
-      ],
-      "draft": true
-    },
-    {
-      "number": 69979,
-      "title": "[Perf][Distributed] Opt-in pinned-host all-reduce for small messages on two GPUs without peer access",
-      "author": "LDD19",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T19:49:57Z",
-      "updated_at": "2026-12-05T14:52:27Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69979",
-      "labels": [
-        "documentation",
-        "performance",
-        "ci/build",
-        "nvidia"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70230,
-      "title": "[ROCm] ShardQ in ROCM_AITER_MLA_SPARSE",
-      "author": "simondanielsson",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T22:01:10Z",
-      "updated_at": "2026-12-05T14:49:39Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70230",
-      "labels": [
-        "rocm",
-        "ready",
-        "needs-rebase",
-        "ci/build",
-        "deepseek",
-        "mistral",
-        "kimi",
-        "glm"
-      ],
-      "draft": false
-    },
-    {
-      "number": 72089,
-      "title": "[Perf][ROCm] RDNA3 W4A16 MoE: WMMA path for prefill",
-      "author": "JartX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T13:54:04Z",
-      "updated_at": "2026-12-05T14:49:10Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72089",
-      "labels": [
-        "rocm",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69479,
-      "title": "[ROCm][Qwen4Exp] Support PLE disk offload on ROCm",
-      "author": "amd-satre",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T21:04:31Z",
-      "updated_at": "2026-12-05T14:46:56Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69479",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ready",
-        "needs-rebase",
-        "qwen",
-        "recipe"
       ],
       "draft": false
     },
@@ -847,144 +1813,6 @@
       "draft": false
     },
     {
-      "number": 70789,
-      "title": "[Bugfix][KV Cache] Keep torch's allocator within gpu_memory_utilization",
-      "author": "dmitryryabkov",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T10:26:50Z",
-      "updated_at": "2026-12-05T14:12:22Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70789",
-      "labels": [
-        "bug"
-      ],
-      "draft": false
-    },
-    {
-      "number": 45819,
-      "title": "[Feature] Add batch invariance support to GDN_ATTN backend",
-      "author": "yuvalluria",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-06-16T12:59:48Z",
-      "updated_at": "2026-12-05T14:07:41Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/45819",
-      "labels": [
-        "v1",
-        "qwen",
-        "batch-invariance"
-      ],
-      "draft": false
-    },
-    {
-      "number": 72088,
-      "title": "[ROCm][Perf][Qwen4Exp] Use AITER two-stage HyperConnection kernels on RDNA4",
-      "author": "Shan2L",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T13:50:59Z",
-      "updated_at": "2026-12-05T13:51:37Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72088",
-      "labels": [
-        "rocm",
-        "qwen"
-      ],
-      "draft": true
-    },
-    {
-      "number": 72085,
-      "title": "[Perf][ROCm] W4A16 group-32 MoE on CDNA3 (MFMA)",
-      "author": "JartX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T13:32:09Z",
-      "updated_at": "2026-12-05T13:32:45Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72085",
-      "labels": [
-        "rocm",
-        "ci/build"
-      ],
-      "draft": true
-    },
-    {
-      "number": 71554,
-      "title": "[ROCm][Perf] Quantized TP all-reduce over RCCL for multi-root-complex PCIe boxes",
-      "author": "JartX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T09:45:03Z",
-      "updated_at": "2026-12-05T13:11:40Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71554",
-      "labels": [
-        "rocm",
-        "ci/build",
-        "nvidia",
-        "quantization"
-      ],
-      "draft": true
-    },
-    {
-      "number": 69176,
-      "title": "[Bugfix][Kernel] Do not split strided logits in `top_k_per_row_decode`",
-      "author": "xaguilar-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T20:42:31Z",
-      "updated_at": "2026-12-05T13:04:54Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69176",
-      "labels": [
-        "bug",
-        "ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71858,
-      "title": "[Weight Transfer] Add built-in Mooncake one-sided RDMA/TCP weight transfer backend",
-      "author": "aoshen02",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:35:20Z",
-      "updated_at": "2026-12-05T13:00:30Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71858",
-      "labels": [
-        "documentation",
-        "needs-rebase",
-        "ci/build",
-        "mooncake"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57925,
-      "title": "[ROCm][DO NOT MERGE] RDNA3 (gfx1100) full inference stack \u2014 tracking branch for splitting into landable PRs",
-      "author": "JartX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-21T10:24:28Z",
-      "updated_at": "2026-12-05T12:53:46Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/57925",
-      "labels": [
-        "documentation",
-        "performance",
-        "rocm",
-        "speculative-decoding",
-        "torch.compile",
-        "needs-rebase",
-        "ci/build",
-        "tool-calling",
-        "qwen",
-        "kv-connector",
-        "nvidia",
-        "quantization",
-        "mrv2",
-        "scheduler",
-        "kv-cache-manager",
-        "batch-invariance"
-      ],
-      "draft": true
-    },
-    {
       "number": 59419,
       "title": "[Bugfix][Frontend] Strip `x-anthropic-billing-header` billing header from `/v1/chatcompletions`",
       "author": "vMaroon",
@@ -1001,81 +1829,6 @@
       "draft": false
     },
     {
-      "number": 67507,
-      "title": "[ROCm][Bugfix][Kimi-K3] Label the fused MLA fp8 outputs with the platform fp8 dtype",
-      "author": "xaguilar-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T15:35:43Z",
-      "updated_at": "2026-12-05T10:53:10Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67507",
-      "labels": [
-        "bug",
-        "rocm",
-        "ci/build",
-        "kimi"
-      ],
-      "draft": true
-    },
-    {
-      "number": 71659,
-      "title": "[Model] Add Qwen4 MoE",
-      "author": "gau-nernst",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-03T18:41:02Z",
-      "updated_at": "2026-12-05T10:37:32Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71659",
-      "labels": [
-        "documentation",
-        "speculative-decoding",
-        "ci/build",
-        "tool-calling",
-        "qwen",
-        "deepseek",
-        "nvidia",
-        "mrv2",
-        "rust",
-        "kimi",
-        "hisparse"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71460,
-      "title": "[FT][ROCm] Classify GPU faults and report unrecoverable ones as dead (CUDA and ROCm)",
-      "author": "indianspeedster",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T02:38:03Z",
-      "updated_at": "2026-12-05T10:28:21Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71460",
-      "labels": [
-        "documentation",
-        "rocm",
-        "needs-rebase",
-        "nvidia"
-      ],
-      "draft": true
-    },
-    {
-      "number": 65280,
-      "title": "[XPU] Support Extensible KV cache",
-      "author": "zhenwei-intel",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-03T02:55:06Z",
-      "updated_at": "2026-12-05T10:21:49Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65280",
-      "labels": [
-        "frontend",
-        "intel-gpu",
-        "needs-rebase",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
       "number": 71565,
       "title": "[Perf][Model Loader] Enable direct weight reload by default in VLLM_RELOAD_MODE=auto",
       "author": "aoshen02",
@@ -1085,83 +1838,6 @@
       "updated_at": "2026-12-05T09:36:02Z",
       "html_url": "https://github.com/vllm-project/vllm/pull/71565",
       "labels": [
-        "ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70714,
-      "title": "[Perf][CPU] Save Gated DeltaNet checkpoints during BF16 prefill",
-      "author": "Sahil170595",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T02:29:47Z",
-      "updated_at": "2026-12-05T09:06:15Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70714",
-      "labels": [
-        "documentation",
-        "ready",
-        "qwen",
-        "cpu"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70223,
-      "title": "[ROCm][Perf] Default GPU_MAX_HW_QUEUES=2 for single-GPU engines on RDNA4",
-      "author": "Bye-legumes",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T21:45:58Z",
-      "updated_at": "2026-12-05T09:05:14Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70223",
-      "labels": [
-        "documentation",
-        "rocm"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69797,
-      "title": "[ROCm] ViT: fall back from FLASH_ATTN when flash_attn cannot run on the GPU",
-      "author": "Shan2L",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T03:39:31Z",
-      "updated_at": "2026-12-05T09:05:12Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69797",
-      "labels": [
-        "rocm"
-      ],
-      "draft": false
-    },
-    {
-      "number": 61848,
-      "title": "[ROCm][Distributed] Enable custom all-reduce on RDNA4 over PCIe peer-to-peer",
-      "author": "umarkovi-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-15T15:02:48Z",
-      "updated_at": "2026-12-05T09:04:02Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/61848",
-      "labels": [
-        "rocm",
-        "ready",
-        "nvidia"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70454,
-      "title": "[Bugfix][Core] Tag MultiprocExecutor RPCs with call_id to discard stale worker replies",
-      "author": "aoshen02",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-28T02:20:51Z",
-      "updated_at": "2026-12-05T08:54:05Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70454",
-      "labels": [
-        "bug",
         "ready"
       ],
       "draft": false
@@ -1182,139 +1858,6 @@
       "draft": false
     },
     {
-      "number": 71789,
-      "title": "[ROCm][Muse Spark] Fused all-reduces and a fused qkv GEMM epilogue for TEP decode",
-      "author": "mawong-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T06:36:24Z",
-      "updated_at": "2026-12-05T06:52:00Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71789",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ci/build",
-        "nvidia"
-      ],
-      "draft": true
-    },
-    {
-      "number": 72047,
-      "title": "[ROCm][Kernel] Add FP8 block-scaled MoE decode kernel for RDNA4 (gfx12)",
-      "author": "Shan2L",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T06:37:47Z",
-      "updated_at": "2026-12-05T06:38:22Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72047",
-      "labels": [
-        "rocm",
-        "ci/build"
-      ],
-      "draft": true
-    },
-    {
-      "number": 72046,
-      "title": "[ROCm] Keep the D2H output copies on the producer stream on RDNA4",
-      "author": "Shan2L",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T06:37:00Z",
-      "updated_at": "2026-12-05T06:37:39Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/72046",
-      "labels": [
-        "rocm",
-        "mrv2"
-      ],
-      "draft": true
-    },
-    {
-      "number": 67353,
-      "title": "[Bugfix][Multimodal] Count encoder profiling items from the processed dummy",
-      "author": "subhashpolisetti",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-13T01:57:24Z",
-      "updated_at": "2026-12-05T06:36:05Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67353",
-      "labels": [
-        "bug",
-        "documentation",
-        "ready",
-        "multi-modality",
-        "cpu",
-        "mrv2",
-        "scheduler"
-      ],
-      "draft": false
-    },
-    {
-      "number": 59437,
-      "title": "[ROCm][Perf] AITER FlyDSL kernels for the QSA indexer and sparse GQA",
-      "author": "mjkvaak-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-30T13:53:46Z",
-      "updated_at": "2026-12-05T06:19:16Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/59437",
-      "labels": [
-        "rocm",
-        "needs-rebase",
-        "ci/build",
-        "qwen"
-      ],
-      "draft": true
-    },
-    {
-      "number": 71264,
-      "title": "[ROCm][gfx1201] Enable AiterPreshuffledPerTokenFp8ScaledMMLinearKernel on gfx1201",
-      "author": "Shan2L",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T08:38:55Z",
-      "updated_at": "2026-12-05T05:58:17Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71264",
-      "labels": [
-        "rocm",
-        "needs-rebase"
-      ],
-      "draft": true
-    },
-    {
-      "number": 67381,
-      "title": "[ROCm][Muse Spark] Online fp8_per_channel dense linears on gfx950",
-      "author": "mawong-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-13T04:35:43Z",
-      "updated_at": "2026-12-05T05:22:18Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67381",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
-      "number": 54347,
-      "title": "[Kimi K3] Support sequence parallelism with pipeline parallelism",
-      "author": "gcanlin",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-29T11:03:50Z",
-      "updated_at": "2026-12-05T03:49:21Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/54347",
-      "labels": [
-        "ready",
-        "nvidia",
-        "mrv2",
-        "kimi",
-        "k3"
-      ],
-      "draft": false
-    },
-    {
       "number": 66927,
       "title": "[Core][DP] Add a cost-based cross-DP prefill hold",
       "author": "Yiranwu",
@@ -1329,48 +1872,6 @@
         "ci/build",
         "verified",
         "scheduler"
-      ],
-      "draft": false
-    },
-    {
-      "number": 70843,
-      "title": "[Model][SpecDecode] Support GLM-5.3-Flash DFly2 drafter (DFlyGlm53DraftModel)",
-      "author": "JaredforReal",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T15:00:28Z",
-      "updated_at": "2026-12-05T03:08:21Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/70843",
-      "labels": [
-        "rocm",
-        "speculative-decoding",
-        "ready",
-        "needs-rebase",
-        "mrv2",
-        "glm"
-      ],
-      "draft": false
-    },
-    {
-      "number": 63199,
-      "title": "[ROCm] Add gfx1151 W8A8 blockscale skinny GEMM",
-      "author": "keneoneth",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-22T20:22:47Z",
-      "updated_at": "2026-12-05T02:49:09Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/63199",
-      "labels": [
-        "performance",
-        "rocm",
-        "ci/build",
-        "deepseek",
-        "nvidia",
-        "quantization",
-        "mrv2",
-        "DSv4",
-        "dflash",
-        "rust"
       ],
       "draft": false
     },
@@ -1409,88 +1910,6 @@
       "draft": false
     },
     {
-      "number": 68124,
-      "title": "[ROCm][Perf][DSv4.1] Mono: tuned K1/K2 for every compress ratio at TP2",
-      "author": "ZhengGong-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T08:54:17Z",
-      "updated_at": "2026-12-05T01:25:33Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/68124",
-      "labels": [
-        "rocm",
-        "ready",
-        "deepseek"
-      ],
-      "draft": false
-    },
-    {
-      "number": 67327,
-      "title": "[Feat] [AMD] ultraquant: Add MTP verify decode",
-      "author": "amd-preetesh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T21:57:39Z",
-      "updated_at": "2026-12-05T01:20:31Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67327",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ready",
-        "ci/build",
-        "quantization"
-      ],
-      "draft": false
-    },
-    {
-      "number": 67139,
-      "title": "[Bugfix][Frontend] Refuse new /v1/realtime sessions during shutdown.",
-      "author": "pdtgct",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T02:24:00Z",
-      "updated_at": "2026-12-05T00:01:08Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67139",
-      "labels": [
-        "bug",
-        "documentation",
-        "frontend",
-        "ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69501,
-      "title": "[Bugfix][ROCm] Pad K to 64 in the hipBLASLt per-token FP8 linear kernel",
-      "author": "frida-andersson",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T23:27:04Z",
-      "updated_at": "2026-12-04T23:43:58Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69501",
-      "labels": [
-        "bug",
-        "rocm"
-      ],
-      "draft": true
-    },
-    {
-      "number": 52869,
-      "title": "[ROCm] Enable safe AITER MoE dispatch for Qwen3.6 on gfx12",
-      "author": "keneoneth",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-19T04:31:24Z",
-      "updated_at": "2026-12-04T22:56:52Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/52869",
-      "labels": [
-        "rocm",
-        "ready",
-        "qwen"
-      ],
-      "draft": false
-    },
-    {
       "number": 71783,
       "title": "[Perf][Qwen4Exp] Use the small-M HC up/gate/mix kernel on SM120",
       "author": "beanscrack",
@@ -1502,58 +1921,6 @@
       "labels": [
         "ready",
         "qwen"
-      ],
-      "draft": false
-    },
-    {
-      "number": 58962,
-      "title": "[ROCM][KVConnector][MoRIIO] Add WRITE-mode consumer timeout",
-      "author": "amirakb89",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-28T03:20:17Z",
-      "updated_at": "2026-12-04T22:41:22Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/58962",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ready",
-        "kv-connector"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71842,
-      "title": "[Build][MoE] Add accelerator-agnostic async CPU MoE worker (_C_cpu_moe)",
-      "author": "riceharvest",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T10:58:00Z",
-      "updated_at": "2026-12-04T22:31:57Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71842",
-      "labels": [
-        "ci/build",
-        "cpu"
-      ],
-      "draft": true
-    },
-    {
-      "number": 68160,
-      "title": "[Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vLLM following AITER 0.1.29 bump",
-      "author": "fxmarty-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T12:37:04Z",
-      "updated_at": "2026-12-04T22:25:54Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/68160",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ci/build",
-        "deepseek",
-        "quantization",
-        "kimi",
-        "recipe"
       ],
       "draft": false
     },
@@ -1573,316 +1940,6 @@
         "ci/build",
         "minimax",
         "batch-invariance"
-      ],
-      "draft": false
-    },
-    {
-      "number": 67296,
-      "title": "[Bugfix] Keep extensible KV cache headroom for measured allocator fragmentation",
-      "author": "njhill",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T19:04:09Z",
-      "updated_at": "2026-12-04T21:46:03Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/67296",
-      "labels": [
-        "bug",
-        "ready",
-        "mrv2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65169,
-      "title": "[Bugfix][Reasoning] kimi_k3: return the reply as content when the think channel is skipped",
-      "author": "Jasen2201",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-02T14:08:51Z",
-      "updated_at": "2026-12-04T21:31:51Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65169",
-      "labels": [
-        "bug",
-        "ready",
-        "tool-calling",
-        "kimi",
-        "k3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69927,
-      "title": "[Bugfix] Measure a step of many short prompts when sizing the extensible KV cache",
-      "author": "djramic",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-25T14:54:28Z",
-      "updated_at": "2026-12-04T21:28:48Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69927",
-      "labels": [
-        "bug",
-        "ready",
-        "mrv2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69734,
-      "title": "[ROCm][Perf][MiniMax-M3.1] Mono decode over the NVFP4 K/V and index caches",
-      "author": "micah-wil",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-24T19:41:59Z",
-      "updated_at": "2026-12-04T20:48:00Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69734",
-      "labels": [
-        "rocm",
-        "minimax",
-        "recipe"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71689,
-      "title": "[ROCm][CI] Add GPQA eval entries for gfx1151 (Strix Halo) and gfx1201 (R9700/Navi48)",
-      "author": "aarushjain29",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-03T21:10:32Z",
-      "updated_at": "2026-12-04T20:44:11Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71689",
-      "labels": [
-        "rocm",
-        "ready",
-        "ci/build",
-        "gpt-oss"
-      ],
-      "draft": false
-    },
-    {
-      "number": 63139,
-      "title": "[Attention] Run SM90 FP8-KV attention on FA4 native FP8",
-      "author": "jhaotingc",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-22T15:35:15Z",
-      "updated_at": "2026-12-04T20:21:01Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/63139",
-      "labels": [
-        "speculative-decoding",
-        "ready",
-        "ci/build",
-        "mrv2",
-        "verified"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65756,
-      "title": "[Bugfix] Ship vllm/utils/numa_wrapper.sh in the wheel",
-      "author": "csahithi",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-04T23:11:08Z",
-      "updated_at": "2026-12-04T19:16:44Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65756",
-      "labels": [
-        "bug",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
-      "number": 64766,
-      "title": "[Bugfix][Kernel] Plan b12x NVFP4 W4A16 linear token counts at load time",
-      "author": "puririshi98",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-30T16:22:39Z",
-      "updated_at": "2026-12-04T18:13:13Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/64766",
-      "labels": [
-        "bug",
-        "documentation",
-        "ready",
-        "quantization"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65254,
-      "title": "[MoE][RL] MegaMoE NVFP4: load each scale on its own, combine after loading",
-      "author": "hao-aaron",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-02T23:30:39Z",
-      "updated_at": "2026-12-04T17:23:57Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65254",
-      "labels": [
-        "ready",
-        "minimax"
-      ],
-      "draft": false
-    },
-    {
-      "number": 63800,
-      "title": "[ROCm] Route AITER Triton MXFP4 MoE over local experts under EP",
-      "author": "Rohan138",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-26T17:33:10Z",
-      "updated_at": "2026-12-04T17:18:00Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/63800",
-      "labels": [
-        "rocm",
-        "ready",
-        "gpt-oss"
-      ],
-      "draft": false
-    },
-    {
-      "number": 69945,
-      "title": "[Bugfix] Fix NVFP4 weight loading under NVIDIA Confidential Computing",
-      "author": "dmitryryabkov",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-25T16:22:17Z",
-      "updated_at": "2026-12-04T17:04:13Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69945",
-      "labels": [
-        "bug",
-        "ready",
-        "nvidia"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71234,
-      "title": "[Bugfix][Anthropic] Isolate multimodal cache for token counting",
-      "author": "123123213weqw",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-02T06:38:40Z",
-      "updated_at": "2026-12-04T17:00:35Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71234",
-      "labels": [
-        "bug",
-        "frontend",
-        "ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 66721,
-      "title": "[Docs][ROCm] Add AMD verified ricursiveAI/Ripple-65B-Preview recipe",
-      "author": "indivats",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T05:07:04Z",
-      "updated_at": "2026-12-04T16:57:28Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/66721",
-      "labels": [
-        "rocm",
-        "ready",
-        "recipe"
-      ],
-      "draft": false
-    },
-    {
-      "number": 71892,
-      "title": "[ROCm][CI] Run the MXFP4 null-activation online test on the AITER Triton backend",
-      "author": "stefankoncarevic",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-04T15:36:20Z",
-      "updated_at": "2026-12-04T16:56:20Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/71892",
-      "labels": [
-        "rocm",
-        "ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 54478,
-      "title": "[Bugfix][CPU] Extract per-ISA _C variants for precompiled CPU wheels",
-      "author": "alexanderlzhu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-31T01:16:46Z",
-      "updated_at": "2026-12-04T16:54:56Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/54478",
-      "labels": [
-        "bug",
-        "ready",
-        "ci/build"
-      ],
-      "draft": false
-    },
-    {
-      "number": 64792,
-      "title": "[Docs][ROCm] Mistral Large 4 recipe: adds TP4 and lowest-latency presets ",
-      "author": "indivats",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-30T18:50:54Z",
-      "updated_at": "2026-12-04T16:27:30Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/64792",
-      "labels": [
-        "rocm",
-        "ready",
-        "mistral",
-        "recipe"
-      ],
-      "draft": false
-    },
-    {
-      "number": 65968,
-      "title": "[Docs][ROCm] Fix stale AMD recipe images for GLM-5 and GLM-5.1",
-      "author": "indivats",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-05T18:41:34Z",
-      "updated_at": "2026-12-04T16:27:26Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/65968",
-      "labels": [
-        "rocm",
-        "ready",
-        "glm",
-        "recipe"
-      ],
-      "draft": false
-    },
-    {
-      "number": 66689,
-      "title": "[Docs][ROCm] Add AMD verified inclusionAI/Ming-3.0-asr-tiny recipe",
-      "author": "indivats",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T02:26:26Z",
-      "updated_at": "2026-12-04T16:27:21Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/66689",
-      "labels": [
-        "rocm",
-        "ready",
-        "recipe"
-      ],
-      "draft": false
-    },
-    {
-      "number": 66625,
-      "title": "[Docs][ROCm] Add AMD verified autotrust/JEV-27B-VL recipe",
-      "author": "indivats",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-09T19:15:47Z",
-      "updated_at": "2026-12-04T16:27:16Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/66625",
-      "labels": [
-        "rocm",
-        "ready",
-        "rust",
-        "recipe"
       ],
       "draft": false
     },
@@ -1909,30 +1966,6 @@
         "inkling",
         "recipe"
       ],
-      "draft": false
-    },
-    {
-      "number": 68801,
-      "title": "[Kernel][MoE] Run the fused top-k kernel for any expert count up to 512",
-      "author": "mgoin",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T22:11:09Z",
-      "updated_at": "2026-12-04T16:03:37Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/68801",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 69645,
-      "title": "[1/9][byog] Add execution contracts and plugin/launcher interfaces",
-      "author": "khluu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-24T11:49:45Z",
-      "updated_at": "2026-12-04T16:02:17Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/69645",
-      "labels": [],
       "draft": false
     },
     {
@@ -2355,26 +2388,6 @@
       "labels": [
         "rocm",
         "verified"
-      ],
-      "draft": false
-    },
-    {
-      "number": 62536,
-      "title": "[ROCm] Update ROCm to 10.1 and MORI to v1.2.4 and amd-smi fixes",
-      "author": "rasmith",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-19T18:25:14Z",
-      "updated_at": "2026-11-27T20:57:36Z",
-      "html_url": "https://github.com/vllm-project/vllm/pull/62536",
-      "labels": [
-        "documentation",
-        "rocm",
-        "ready",
-        "ci/build",
-        "kv-connector",
-        "mooncake",
-        "nixl"
       ],
       "draft": false
     }

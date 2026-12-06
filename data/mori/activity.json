@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-05T16:43:26Z",
+  "collected_at": "2026-12-06T16:43:56Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 57,
+      "opened": 54,
       "merged": 25,
       "closed": 7
     },
     "last_week": {
-      "opened": 40,
+      "opened": 41,
       "merged": 32,
       "closed": 5
     },
     "median_time_to_merge_hours": 60.5,
     "merge_count": 57,
-    "stale_prs": 38
+    "stale_prs": 41
   },
   "contributors": {
     "active_this_week": 25,
@@ -25,13 +25,13 @@
         "author": "TianDi101",
         "prs_submitted": 35,
         "prs_merged": 21,
-        "commits": 23
+        "commits": 22
       },
       {
         "author": "jhchouuu",
         "prs_submitted": 34,
         "prs_merged": 15,
-        "commits": 28
+        "commits": 27
       },
       {
         "author": "isytwu",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 29.3,
+    "days_since_last": 30.3,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

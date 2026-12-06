@@ -1,6 +1,42 @@
 {
-  "collected_at": "2026-12-05T16:39:36Z",
+  "collected_at": "2026-12-06T16:40:12Z",
   "prs": [
+    {
+      "number": 13142,
+      "title": "[AMD] Order replicated global loads before owner-only stores to the same memory",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T09:16:14Z",
+      "updated_at": "2026-12-06T10:45:28Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13142",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12887,
+      "title": "[LLVM] Update LLVM to 1de6d576 and AMD CodeGen to 1cc81891",
+      "author": "antiagainst",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-21T05:16:54Z",
+      "updated_at": "2026-12-05T23:31:02Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12887",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12992,
+      "title": "[AMD] Make acquire atomics invalidate every wave's L0 in WGP mode",
+      "author": "antiagainst",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-28T23:15:40Z",
+      "updated_at": "2026-12-05T22:54:19Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12992",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 13062,
       "title": "[AMD] Saturate nested loop trip count in range analysis",
@@ -206,18 +242,6 @@
       "draft": false
     },
     {
-      "number": 12887,
-      "title": "[LLVM] Update LLVM to 293a85c0 and AMD CodeGen to 1cc81891",
-      "author": "antiagainst",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T05:16:54Z",
-      "updated_at": "2026-12-03T06:42:11Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12887",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12809,
       "title": "[AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950",
       "author": "leonling-ll",
@@ -360,18 +384,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12838",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12992,
-      "title": "[AMD] Make acquire atomics invalidate every wave's L0 in WGP mode",
-      "author": "antiagainst",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-28T23:15:40Z",
-      "updated_at": "2026-11-28T23:15:40Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12992",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12964,
@@ -526,18 +538,6 @@
       "created_at": "2026-11-13T12:15:43Z",
       "updated_at": "2026-11-24T19:41:13Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12747",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12755,
-      "title": "[Autotuner][AMD] Prune compiled configs before benchmarking and skip unmet waves_per_eu",
-      "author": "CRobeck",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T19:45:35Z",
-      "updated_at": "2026-11-24T14:10:23Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12755",
       "labels": [],
       "draft": false
     },
