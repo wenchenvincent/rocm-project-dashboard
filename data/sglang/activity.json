@@ -1,127 +1,127 @@
 {
-  "collected_at": "2026-12-06T16:41:50Z",
+  "collected_at": "2026-12-07T21:08:12Z",
   "project": "sglang",
   "repo": "sgl-project/sglang",
   "pr_velocity": {
     "this_week": {
-      "opened": 66,
-      "merged": 59,
+      "opened": 78,
+      "merged": 52,
       "closed": 0
     },
     "last_week": {
-      "opened": 18,
+      "opened": 12,
       "merged": 0,
       "closed": 0
     },
-    "median_time_to_merge_hours": 71.1,
-    "merge_count": 59,
+    "median_time_to_merge_hours": 84.3,
+    "merge_count": 52,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 72,
-    "total_contributors": 72,
+    "active_this_week": 53,
+    "total_contributors": 53,
     "top_contributors": [
       {
-        "author": "alphabetc1",
+        "author": "vpremseth23",
+        "prs_submitted": 9,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "yuychang",
         "prs_submitted": 7,
-        "prs_merged": 6,
+        "prs_merged": 2,
         "commits": 0
       },
       {
         "author": "BBuf",
-        "prs_submitted": 6,
-        "prs_merged": 6,
+        "prs_submitted": 7,
+        "prs_merged": 7,
         "commits": 0
       },
       {
-        "author": "ch-wan",
+        "author": "zichengwang48",
         "prs_submitted": 6,
-        "prs_merged": 6,
+        "prs_merged": 0,
         "commits": 0
       },
       {
         "author": "mickqian",
-        "prs_submitted": 4,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "radwivedula",
-        "prs_submitted": 4,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "zx3xyy",
-        "prs_submitted": 4,
+        "prs_submitted": 6,
         "prs_merged": 4,
         "commits": 0
       },
       {
-        "author": "LongCatchen",
-        "prs_submitted": 3,
-        "prs_merged": 0,
+        "author": "hnyls2002",
+        "prs_submitted": 5,
+        "prs_merged": 4,
         "commits": 0
       },
       {
-        "author": "kkHuang-amd",
-        "prs_submitted": 3,
-        "prs_merged": 0,
+        "author": "JustinTong0323",
+        "prs_submitted": 4,
+        "prs_merged": 2,
         "commits": 0
       },
       {
         "author": "rystewart-nvidia",
-        "prs_submitted": 2,
-        "prs_merged": 1,
+        "prs_submitted": 3,
+        "prs_merged": 2,
         "commits": 0
       },
       {
-        "author": "yz-wqf",
-        "prs_submitted": 2,
-        "prs_merged": 2,
+        "author": "radwivedula",
+        "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "zcnrex",
+        "prs_submitted": 3,
+        "prs_merged": 3,
         "commits": 0
       }
     ],
-    "bus_factor": 8
+    "bus_factor": 7
   },
   "issue_health": {
-    "total_open": 61,
-    "opened_this_week": 14,
-    "closed_this_week": 109,
-    "unanswered": 3
+    "total_open": 60,
+    "opened_this_week": 11,
+    "closed_this_week": 118,
+    "unanswered": 2
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 6,
-      "failed": 14,
-      "success_rate": 30.0
+      "succeeded": 7,
+      "failed": 13,
+      "success_rate": 35.0
     },
     "cuda": {
       "total_runs": 20,
-      "succeeded": 1,
-      "failed": 15,
-      "success_rate": 5.0
+      "succeeded": 0,
+      "failed": 19,
+      "success_rate": 0.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 269.5,
-      "p90_minutes": 2648.5,
+      "median_minutes": 562.8,
+      "p90_minutes": 2864.2,
       "min_minutes": 143.2,
-      "max_minutes": 2864.2
+      "max_minutes": 3491.2
     },
     "cuda": {
-      "sample_size": 20,
-      "median_minutes": 0.3,
-      "p90_minutes": 0.4,
-      "min_minutes": 0.1,
-      "max_minutes": 0.5
+      "sample_size": 19,
+      "median_minutes": 0.4,
+      "p90_minutes": 0.5,
+      "min_minutes": 0.3,
+      "max_minutes": 11.5
     }
   },
   "release_cadence": {
-    "days_since_last": 1.8,
+    "days_since_last": 2.9,
     "avg_interval_days": 19.2,
     "total_releases": 5,
     "latest_tag": "v1.0.0"

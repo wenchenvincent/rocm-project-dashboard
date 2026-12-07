@@ -1,14 +1,78 @@
 {
-  "collected_at": "2026-12-06T16:40:10Z",
+  "collected_at": "2026-12-07T21:06:44Z",
   "issues": [
+    {
+      "number": 45847,
+      "title": "[Failure Tracker] PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-10-22T16:44:47Z",
+      "updated_at": "2026-12-07T20:40:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
+      "labels": [
+        "ci-failure-tracker"
+      ]
+    },
     {
       "number": 17050,
       "title": "[Tracking] CI Test Failures and Fixes",
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-06T15:56:28Z",
+      "updated_at": "2026-12-07T20:10:37Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-07T18:38:56Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 50045,
+      "title": "SGLang 1.0 Release Tracker",
+      "author": "hnyls2002",
+      "state": "open",
+      "created_at": "2026-11-12T07:42:20Z",
+      "updated_at": "2026-12-07T15:44:36Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
+      "labels": [
+        "roadmap"
+      ]
+    },
+    {
+      "number": 50241,
+      "title": "[Tracking] Deterministic inference on AMD Instinct MI350X / MI355X (gfx950)",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-11-13T06:02:06Z",
+      "updated_at": "2026-12-07T12:31:36Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50241",
+      "labels": []
+    },
+    {
+      "number": 50083,
+      "title": "[Tracking] Deterministic inference for GLM-5.3 on AMD MI350X / MI355X",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-11-12T10:50:10Z",
+      "updated_at": "2026-12-07T12:25:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50083",
+      "labels": []
+    },
+    {
+      "number": 55973,
+      "title": "[RFC] Zero-patch frontier-model onboarding for out-of-tree platforms",
+      "author": "devanshi-code18",
+      "state": "open",
+      "created_at": "2026-12-07T11:40:23Z",
+      "updated_at": "2026-12-07T11:40:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55973",
       "labels": []
     },
     {
@@ -17,21 +81,29 @@
       "author": "JackChuang",
       "state": "open",
       "created_at": "2026-12-04T19:14:53Z",
-      "updated_at": "2026-12-06T12:52:56Z",
+      "updated_at": "2026-12-07T09:03:38Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/55419",
       "labels": []
     },
     {
-      "number": 45847,
-      "title": "[Failure Tracker] PR Test (AMD)",
-      "author": "bingxche",
+      "number": 49944,
+      "title": "[Tracking] Unified Memory Roadmap",
+      "author": "ch-wan",
       "state": "open",
-      "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-06T09:34:10Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
-      "labels": [
-        "ci-failure-tracker"
-      ]
+      "created_at": "2026-11-11T23:03:07Z",
+      "updated_at": "2026-12-07T07:17:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49944",
+      "labels": []
+    },
+    {
+      "number": 55340,
+      "title": "[Roadmap] Simulation-Accelerated Framework for Closed-Loop Auto-Optimization of LLM Inference",
+      "author": "hzh0425",
+      "state": "open",
+      "created_at": "2026-12-04T10:44:07Z",
+      "updated_at": "2026-12-07T06:04:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55340",
+      "labels": []
     },
     {
       "number": 46900,
@@ -44,18 +116,6 @@
       "labels": []
     },
     {
-      "number": 50045,
-      "title": "SGLang 1.0 Release Tracker",
-      "author": "hnyls2002",
-      "state": "open",
-      "created_at": "2026-11-12T07:42:20Z",
-      "updated_at": "2026-12-06T02:30:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
-      "labels": [
-        "roadmap"
-      ]
-    },
-    {
       "number": 52720,
       "title": "[Bug] Hybrid cache: the second turn of a chat prefills the whole prompt again on Qwen3.5 / Qwen3.8",
       "author": "ruiling-smartbear",
@@ -63,16 +123,6 @@
       "created_at": "2026-11-24T03:13:49Z",
       "updated_at": "2026-12-05T23:53:51Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/52720",
-      "labels": []
-    },
-    {
-      "number": 55340,
-      "title": "[Roadmap] Simulation-Accelerated Framework for Closed-Loop Auto-Optimization of LLM Inference",
-      "author": "hzh0425",
-      "state": "open",
-      "created_at": "2026-12-04T10:44:07Z",
-      "updated_at": "2026-12-05T11:52:33Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55340",
       "labels": []
     },
     {
@@ -149,16 +199,6 @@
       "labels": []
     },
     {
-      "number": 54979,
-      "title": "[CI] [AMD] Runner maintenance switch for PR Test (AMD)",
-      "author": "bingxche",
-      "state": "open",
-      "created_at": "2026-12-03T08:37:57Z",
-      "updated_at": "2026-12-04T09:05:08Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54979",
-      "labels": []
-    },
-    {
       "number": 54075,
       "title": "[Feature] [RFC] diffusion: IC-LoRA (reference-video conditioning) for LTX-2.x",
       "author": "raghavgoyal14",
@@ -211,26 +251,6 @@
       "labels": []
     },
     {
-      "number": 50083,
-      "title": "[Tracking] Deterministic inference for GLM-5.3 on AMD MI350X / MI355X",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-11-12T10:50:10Z",
-      "updated_at": "2026-12-03T07:33:33Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50083",
-      "labels": []
-    },
-    {
-      "number": 50241,
-      "title": "[Tracking] Deterministic inference on AMD Instinct MI350X / MI355X (gfx950)",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-11-13T06:02:06Z",
-      "updated_at": "2026-12-03T07:32:47Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50241",
-      "labels": []
-    },
-    {
       "number": 54928,
       "title": "[Bug][NPU] logprob_processor selects CUDA-only paths on Ascend because Tensor.is_cuda is aliased to NPU",
       "author": "ychy7001",
@@ -238,16 +258,6 @@
       "created_at": "2026-12-03T05:40:58Z",
       "updated_at": "2026-12-03T05:49:05Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/54928",
-      "labels": []
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-03T02:32:43Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
       "labels": []
     },
     {
@@ -381,13 +391,13 @@
       "labels": []
     },
     {
-      "number": 49944,
-      "title": "[Tracking] Unified Memory Roadmap",
-      "author": "ch-wan",
+      "number": 53571,
+      "title": "[Bug] mxfp4: the SM120 CUTLASS preprocessing assumes GPT-OSS pair-wise w13 rows and hardcodes its SwiGLU scalars",
+      "author": "xulunfan",
       "state": "open",
-      "created_at": "2026-11-11T23:03:07Z",
-      "updated_at": "2026-11-30T05:27:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49944",
+      "created_at": "2026-11-27T14:20:31Z",
+      "updated_at": "2026-11-30T02:05:31Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53571",
       "labels": []
     },
     {
@@ -471,16 +481,6 @@
       "created_at": "2026-11-17T03:29:15Z",
       "updated_at": "2026-11-20T05:17:01Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50920",
-      "labels": []
-    },
-    {
-      "number": 49274,
-      "title": "Silent deterministic output corruption: first token id 0 (\"!\") then [PAD] (id 163839) loop, spec accept-length pinned at 1.00, zero errors \u2014 Kimi-K3.1-Pro (hybrid mamba + DFlash2 draft) on AMD MI300X/AITER, fp8 KV, v0.5.23.dev20261104 (e67b2062e2)",
-      "author": "ziliangpeng",
-      "state": "open",
-      "created_at": "2026-11-09T08:55:31Z",
-      "updated_at": "2026-11-19T11:42:28Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49274",
       "labels": []
     },
     {
@@ -611,16 +611,6 @@
       "created_at": "2026-10-27T11:17:43Z",
       "updated_at": "2026-10-30T13:42:15Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/46831",
-      "labels": []
-    },
-    {
-      "number": 47167,
-      "title": "[Bug] Tools + JSON-schema format cannot be combined: Kimi-K3 returns 400, glm47 / DeepSeek silently drop tool calls and invent the answer (breaks Codex --output-schema)",
-      "author": "Monstertail",
-      "state": "open",
-      "created_at": "2026-10-29T01:39:05Z",
-      "updated_at": "2026-10-29T02:01:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47167",
       "labels": []
     }
   ]

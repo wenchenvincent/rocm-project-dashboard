@@ -1,6 +1,147 @@
 {
-  "collected_at": "2026-12-06T16:41:07Z",
+  "collected_at": "2026-12-07T21:07:46Z",
   "prs": [
+    {
+      "number": 770,
+      "title": "Dynamic WS sizing",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-20T15:31:00Z",
+      "updated_at": "2026-12-07T21:03:46Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/770",
+      "labels": [
+        "ci-level 1",
+        "P3"
+      ],
+      "draft": true
+    },
+    {
+      "number": 762,
+      "title": "Ipanfilo/security scaning",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-16T00:00:37Z",
+      "updated_at": "2026-12-07T20:32:45Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
+      "labels": [
+        "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 830,
+      "title": "[TE] Cherry-pick upstream #3739: None sentinels on the custom op device",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T20:19:10Z",
+      "updated_at": "2026-12-07T20:19:18Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/830",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 829,
+      "title": "[TE] Mark Unfused attention BMM views for CPU offload",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T20:05:27Z",
+      "updated_at": "2026-12-07T20:07:41Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/829",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 828,
+      "title": "[TE] Cherry-pick upstream #3862: CUDA graph cleanup on failure",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T18:50:32Z",
+      "updated_at": "2026-12-07T20:04:42Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/828",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 826,
+      "title": "[TE] Gate tests on missing backends and gfx1250 limits",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T18:24:09Z",
+      "updated_at": "2026-12-07T20:02:51Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/826",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 823,
+      "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T23:38:29Z",
+      "updated_at": "2026-12-07T19:18:32Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 827,
+      "title": "[TE] Fix JAX Triton block size on wave32 GPUs",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T18:28:54Z",
+      "updated_at": "2026-12-07T18:56:35Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/827",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-12-07T17:39:15Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 794,
+      "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T00:53:24Z",
+      "updated_at": "2026-12-07T16:49:39Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
     {
       "number": 724,
       "title": "[proof-of-concept] comm overlap microbenchmarks",
@@ -44,21 +185,6 @@
       "draft": false
     },
     {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-12-04T22:00:42Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
       "number": 819,
       "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attention kernels",
       "author": "mhalk",
@@ -83,34 +209,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/792",
       "labels": [
         "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 762,
-      "title": "Ipanfilo/security scaning",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-16T00:00:37Z",
-      "updated_at": "2026-12-04T15:52:09Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
-      "labels": [
-        "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 801,
-      "title": "[gfx1250] MXFP8 quantize: 2D block scaling and GEMM-swizzled scales",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T01:27:27Z",
-      "updated_at": "2026-12-04T06:10:28Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/801",
-      "labels": [
-        "ci-level 3"
       ],
       "draft": false
     },
@@ -145,21 +243,6 @@
       "draft": false
     },
     {
-      "number": 816,
-      "title": "[ROCm] Fix JAX CI OOM flake: drain stale HIP last-error state before checking it",
-      "author": "VeeraRajasekhar",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T07:27:57Z",
-      "updated_at": "2026-12-04T04:33:48Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/816",
-      "labels": [
-        "ci-level 3",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
       "number": 824,
       "title": "Bump CK Tile for gfx1250 and gfx1250-strict support",
       "author": "aris134",
@@ -172,35 +255,6 @@
         "ci-level 1"
       ],
       "draft": true
-    },
-    {
-      "number": 794,
-      "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T00:53:24Z",
-      "updated_at": "2026-12-03T23:00:39Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 823,
-      "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T23:38:29Z",
-      "updated_at": "2026-12-03T19:00:23Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
     },
     {
       "number": 814,
@@ -451,21 +505,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/780",
       "labels": [
         "ci-level 1"
-      ],
-      "draft": true
-    },
-    {
-      "number": 770,
-      "title": "Dynamic WS sizing",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-20T15:31:00Z",
-      "updated_at": "2026-10-23T03:36:16Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/770",
-      "labels": [
-        "ci-level 1",
-        "P2"
       ],
       "draft": true
     },
@@ -928,6 +967,35 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 816,
+      "title": "[ROCm] Fix JAX CI OOM flake: drain stale HIP last-error state before checking it",
+      "author": "VeeraRajasekhar",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-25T07:27:57Z",
+      "updated_at": "2026-12-07T20:59:58Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/816",
+      "labels": [
+        "ci-level 3",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 801,
+      "title": "[gfx1250] MXFP8 quantize: 2D block scaling and GEMM-swizzled scales",
+      "author": "AllenFarcas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-12T01:27:27Z",
+      "updated_at": "2026-12-07T16:16:48Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/801",
+      "labels": [
+        "ci-level 3"
       ],
       "draft": false
     },
@@ -2072,32 +2140,6 @@
       "created_at": "2026-08-13T21:29:03Z",
       "updated_at": "2026-08-27T15:06:47Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/704",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 714,
-      "title": "microbenchmarks: extend all to additional low-precision dtypes, restructure GEMM",
-      "author": "matthiasdiener",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-24T22:11:17Z",
-      "updated_at": "2026-08-26T02:57:13Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/714",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 701,
-      "title": "Fix CK grouped-GEMM fallback for fused wgrad accumulation (BF16 in / FP32 out)",
-      "author": "sudhu2k",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-11T22:59:27Z",
-      "updated_at": "2026-08-24T17:39:33Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/701",
       "labels": [
         "ci-level 3"
       ],

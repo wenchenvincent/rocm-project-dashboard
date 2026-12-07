@@ -1,37 +1,37 @@
 {
-  "collected_at": "2026-12-06T16:44:04Z",
+  "collected_at": "2026-12-07T21:10:41Z",
   "project": "flydsl",
   "repo": "ROCm/FlyDSL",
   "pr_velocity": {
     "this_week": {
-      "opened": 29,
-      "merged": 16,
-      "closed": 7
+      "opened": 34,
+      "merged": 17,
+      "closed": 9
     },
     "last_week": {
-      "opened": 60,
-      "merged": 30,
-      "closed": 14
+      "opened": 51,
+      "merged": 28,
+      "closed": 6
     },
     "median_time_to_merge_hours": 36.4,
-    "merge_count": 46,
-    "stale_prs": 23
+    "merge_count": 45,
+    "stale_prs": 43
   },
   "contributors": {
     "active_this_week": 19,
-    "total_contributors": 51,
+    "total_contributors": 53,
     "top_contributors": [
       {
         "author": "coderfeli",
-        "prs_submitted": 19,
+        "prs_submitted": 20,
         "prs_merged": 16,
-        "commits": 21
+        "commits": 20
       },
       {
         "author": "sjfeng1999",
-        "prs_submitted": 17,
+        "prs_submitted": 18,
         "prs_merged": 11,
-        "commits": 22
+        "commits": 24
       },
       {
         "author": "thechenli",
@@ -48,8 +48,8 @@
       {
         "author": "Arist12",
         "prs_submitted": 12,
-        "prs_merged": 4,
-        "commits": 4
+        "prs_merged": 5,
+        "commits": 5
       },
       {
         "author": "jhinpan",
@@ -66,8 +66,8 @@
       {
         "author": "jli-melchior",
         "prs_submitted": 8,
-        "prs_merged": 3,
-        "commits": 5
+        "prs_merged": 4,
+        "commits": 6
       },
       {
         "author": "merrittttt",
@@ -85,15 +85,15 @@
     "bus_factor": 3
   },
   "issue_health": {
-    "total_open": 66,
-    "opened_this_week": 7,
+    "total_open": 69,
+    "opened_this_week": 9,
     "closed_this_week": 5,
-    "unanswered": 27
+    "unanswered": 26
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 7.1,
+    "days_since_last": 8.3,
     "avg_interval_days": 7.6,
     "total_releases": 5,
     "latest_tag": "v0.5.4"

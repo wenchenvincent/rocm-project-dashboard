@@ -1,14 +1,84 @@
 {
-  "collected_at": "2026-12-06T16:40:45Z",
+  "collected_at": "2026-12-07T21:07:22Z",
   "issues": [
     {
-      "number": 9328,
-      "title": "[FlyDSL] [Bug] gfx950 mxmoe gemm2 scatter: the A prefetch at odd K tiles can overwrite an LDS slot other waves still read",
-      "author": "jgong5",
+      "number": 9400,
+      "title": "[JIT] No prebuilt-only mode: a missing module builds on first call, and a read-only JIT dir fails at build/lock_<module>",
+      "author": "Arist12",
       "state": "open",
-      "created_at": "2026-12-06T10:45:11Z",
-      "updated_at": "2026-12-06T14:14:15Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9328",
+      "created_at": "2026-12-07T20:21:08Z",
+      "updated_at": "2026-12-07T20:21:08Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9400",
+      "labels": []
+    },
+    {
+      "number": 5407,
+      "title": "[Issue]: arch_info fails to import with no GPU present, and blames JAX for it",
+      "author": "amd-vivekag",
+      "state": "open",
+      "created_at": "2026-09-10T13:23:07Z",
+      "updated_at": "2026-12-07T20:21:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/5407",
+      "labels": []
+    },
+    {
+      "number": 9252,
+      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-04T19:22:46Z",
+      "updated_at": "2026-12-07T20:21:04Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9252",
+      "labels": []
+    },
+    {
+      "number": 9399,
+      "title": "[Feature]: Faster small-M (decode) path for gemm_a16w4 on gfx942",
+      "author": "manit2004",
+      "state": "open",
+      "created_at": "2026-12-07T20:03:49Z",
+      "updated_at": "2026-12-07T20:03:49Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9399",
+      "labels": []
+    },
+    {
+      "number": 9270,
+      "title": "[Issue]: gfx1250 Gluon unified attention with one warp: the TDM output store reads LDS before the ds_stores are complete",
+      "author": "azaidy",
+      "state": "open",
+      "created_at": "2026-12-04T23:00:54Z",
+      "updated_at": "2026-12-07T15:53:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9270",
+      "labels": []
+    },
+    {
+      "number": 8734,
+      "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "created_at": "2026-11-26T06:03:37Z",
+      "updated_at": "2026-12-07T15:40:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8734",
+      "labels": []
+    },
+    {
+      "number": 9166,
+      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-V4.1-Flash gemm_a16w16 configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:38Z",
+      "updated_at": "2026-12-07T14:58:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9166",
+      "labels": []
+    },
+    {
+      "number": 9368,
+      "title": "[Triton/Gluon] [Bug] Silent OOB write on yscale and OOB read on xscale in SmoothQuant/DynamicQuant RMSNorm and LayerNorm",
+      "author": "Zhu-Jingwen",
+      "state": "open",
+      "created_at": "2026-12-07T08:17:53Z",
+      "updated_at": "2026-12-07T09:26:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9368",
       "labels": []
     },
     {
@@ -17,11 +87,51 @@
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-06T07:16:58Z",
+      "updated_at": "2026-12-07T07:28:44Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
         "triton-nightly"
       ]
+    },
+    {
+      "number": 9328,
+      "title": "[FlyDSL] [Bug] gfx950 mxmoe gemm2 scatter: the A prefetch at odd K tiles can overwrite an LDS slot other waves still read",
+      "author": "jgong5",
+      "state": "open",
+      "created_at": "2026-12-06T10:45:11Z",
+      "updated_at": "2026-12-07T02:26:38Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9328",
+      "labels": []
+    },
+    {
+      "number": 9160,
+      "title": "[Triton/Gluon] [Tune] gfx1250: GLM-5.3 gemm_a8w8_blockscale_preshuffled configs",
+      "author": "Boss2002n",
+      "state": "open",
+      "created_at": "2026-12-03T18:30:08Z",
+      "updated_at": "2026-12-07T02:10:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9160",
+      "labels": []
+    },
+    {
+      "number": 9338,
+      "title": "gfx942: `fmoe_stage1_bf16_pertokenFp8_blockscale_g1u1_*` reads MFMA results before the required wait states, giving wrong, run-to-run varying MoE output on MI300X",
+      "author": "dk-blackfuel",
+      "state": "open",
+      "created_at": "2026-12-06T20:33:12Z",
+      "updated_at": "2026-12-06T20:33:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9338",
+      "labels": []
+    },
+    {
+      "number": 9188,
+      "title": "[fused_moe] MXFP4 stage-1 silently drops an active swiglu_limit for non-SiLU/non-SwiGLU activations",
+      "author": "jatseng-ai",
+      "state": "open",
+      "created_at": "2026-12-03T23:29:26Z",
+      "updated_at": "2026-12-06T17:35:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9188",
+      "labels": []
     },
     {
       "number": 9323,
@@ -96,26 +206,6 @@
       "labels": []
     },
     {
-      "number": 7776,
-      "title": "[Issue]: test_triton_unified_attn_3d case never completes on gfx1250 and leaves the GPU busy",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-10T23:11:38Z",
-      "updated_at": "2026-12-04T23:02:20Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7776",
-      "labels": []
-    },
-    {
-      "number": 9270,
-      "title": "[Issue]: gfx1250 Gluon unified attention with one warp: the TDM output store reads LDS before the ds_stores are complete",
-      "author": "azaidy",
-      "state": "open",
-      "created_at": "2026-12-04T23:00:54Z",
-      "updated_at": "2026-12-04T23:01:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9270",
-      "labels": []
-    },
-    {
       "number": 7777,
       "title": "[Issue]: pa_decode_sparse fp8 and v4-unified paths wrong at kv_len=136 on gfx1250; with_extra fails",
       "author": "andyluo7",
@@ -133,16 +223,6 @@
       "created_at": "2026-11-17T03:01:53Z",
       "updated_at": "2026-12-04T21:47:56Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8078",
-      "labels": []
-    },
-    {
-      "number": 9252,
-      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-04T19:22:46Z",
-      "updated_at": "2026-12-04T19:22:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9252",
       "labels": []
     },
     {
@@ -236,16 +316,6 @@
       "created_at": "2026-12-03T21:54:16Z",
       "updated_at": "2026-12-04T01:42:58Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9184",
-      "labels": []
-    },
-    {
-      "number": 9188,
-      "title": "[fused_moe] MXFP4 stage-1 silently drops an active swiglu_limit for non-SiLU/non-SwiGLU activations",
-      "author": "jatseng-ai",
-      "state": "open",
-      "created_at": "2026-12-03T23:29:26Z",
-      "updated_at": "2026-12-04T01:42:54Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9188",
       "labels": []
     },
     {
@@ -369,16 +439,6 @@
       "labels": []
     },
     {
-      "number": 9166,
-      "title": "[Triton/Gluon] [Tune] gfx1250: DeepSeek-V4.1-Flash gemm_a16w16 configs",
-      "author": "Boss2002n",
-      "state": "open",
-      "created_at": "2026-12-03T18:30:38Z",
-      "updated_at": "2026-12-03T18:30:40Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9166",
-      "labels": []
-    },
-    {
       "number": 9165,
       "title": "[Triton/Gluon] [Tune] gfx1250: Muse-Spark-Open gemm_a16w16 configs",
       "author": "Boss2002n",
@@ -426,26 +486,6 @@
       "created_at": "2026-12-03T18:30:12Z",
       "updated_at": "2026-12-03T18:30:16Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9161",
-      "labels": []
-    },
-    {
-      "number": 9160,
-      "title": "[Triton/Gluon] [Tune] gfx1250: GLM-5.3 gemm_a8w8_blockscale_preshuffled configs",
-      "author": "Boss2002n",
-      "state": "open",
-      "created_at": "2026-12-03T18:30:08Z",
-      "updated_at": "2026-12-03T18:30:10Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9160",
-      "labels": []
-    },
-    {
-      "number": 8734,
-      "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "created_at": "2026-11-26T06:03:37Z",
-      "updated_at": "2026-12-03T15:30:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8734",
       "labels": []
     },
     {
@@ -760,16 +800,6 @@
       "created_at": "2026-11-29T07:35:42Z",
       "updated_at": "2026-12-03T06:31:10Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8891",
-      "labels": []
-    },
-    {
-      "number": 7781,
-      "title": "[Issue]: test_mla_flydsl page-faults on gfx1250 when the GPU is initialized before aiter is imported",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-10T23:11:45Z",
-      "updated_at": "2026-12-03T02:34:50Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7781",
       "labels": []
     },
     {
@@ -1188,16 +1218,6 @@
       "labels": []
     },
     {
-      "number": 5954,
-      "title": "[Bug] gfx950 OPUS persistent BF16 kid 300 output depends on partial-K row padding",
-      "author": "harsh-nod",
-      "state": "open",
-      "created_at": "2026-09-29T19:14:51Z",
-      "updated_at": "2026-11-27T14:01:27Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5954",
-      "labels": []
-    },
-    {
       "number": 5265,
       "title": "One infeasible tune candidate fails every kernel in the module (ninja aborts the whole build)",
       "author": "ThomasNing",
@@ -1215,16 +1235,6 @@
       "created_at": "2025-07-07T10:20:30Z",
       "updated_at": "2026-11-27T08:20:07Z",
       "html_url": "https://github.com/ROCm/aiter/issues/620",
-      "labels": []
-    },
-    {
-      "number": 8614,
-      "title": "[HIP] `fused_qk_norm_rope_cache_quant_shuffle` / `minimax_qk_norm_rope`: NeoX partial RoPE rotates the wrong pairs when rotary_dim / 2 is not a power-of-two number of lanes",
-      "author": "merrittttt",
-      "state": "open",
-      "created_at": "2026-11-24T22:23:04Z",
-      "updated_at": "2026-11-27T08:20:02Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8614",
       "labels": []
     },
     {
@@ -2746,16 +2756,6 @@
       "created_at": "2026-09-10T18:10:09Z",
       "updated_at": "2026-11-23T13:04:19Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5413",
-      "labels": []
-    },
-    {
-      "number": 5407,
-      "title": "[Issue]: arch_info fails to import with no GPU present, and blames JAX for it",
-      "author": "amd-vivekag",
-      "state": "open",
-      "created_at": "2026-09-10T13:23:07Z",
-      "updated_at": "2026-11-23T13:04:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5407",
       "labels": []
     },
     {

@@ -1,6 +1,38 @@
 {
-  "collected_at": "2026-12-06T16:41:01Z",
+  "collected_at": "2026-12-07T21:07:40Z",
   "issues": [
+    {
+      "number": 952,
+      "title": "RFC [feature]: MORI M2N \u2014 NCCL-inspired mesh-to-mesh tensor resharding over MORI-CCO",
+      "author": "i-chaochen",
+      "state": "open",
+      "created_at": "2026-11-09T16:34:28Z",
+      "updated_at": "2026-12-07T20:15:05Z",
+      "html_url": "https://github.com/ROCm/mori/issues/952",
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "number": 1124,
+      "title": "RFC [feature]: Serve UMBP's RPC services over brpc, with gRPC as a build-time fallback",
+      "author": "charxwu",
+      "state": "open",
+      "created_at": "2026-12-01T03:31:35Z",
+      "updated_at": "2026-12-07T14:21:12Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1124",
+      "labels": []
+    },
+    {
+      "number": 1160,
+      "title": "[Feature]: [RFC]: UMBP backend observability roadmap",
+      "author": "Flink-ddd",
+      "state": "open",
+      "created_at": "2026-12-03T07:08:26Z",
+      "updated_at": "2026-12-07T07:49:23Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1160",
+      "labels": []
+    },
     {
       "number": 811,
       "title": "[roadmap][feature] : MORI RAS: per-process reliability, availability, and serviceability runtime",
@@ -12,16 +44,6 @@
       "labels": [
         "enhancement"
       ]
-    },
-    {
-      "number": 1160,
-      "title": "[Feature]: [RFC]: UMBP backend observability roadmap",
-      "author": "Flink-ddd",
-      "state": "open",
-      "created_at": "2026-12-03T07:08:26Z",
-      "updated_at": "2026-12-05T22:54:21Z",
-      "html_url": "https://github.com/ROCm/mori/issues/1160",
-      "labels": []
     },
     {
       "number": 1169,
@@ -53,18 +75,6 @@
       "created_at": "2026-11-09T17:06:40Z",
       "updated_at": "2026-12-03T16:10:34Z",
       "html_url": "https://github.com/ROCm/mori/issues/953",
-      "labels": [
-        "enhancement"
-      ]
-    },
-    {
-      "number": 952,
-      "title": "RFC [feature]: MORI M2N \u2014 NCCL-inspired mesh-to-mesh tensor resharding over MORI-CCO",
-      "author": "i-chaochen",
-      "state": "open",
-      "created_at": "2026-11-09T16:34:28Z",
-      "updated_at": "2026-12-03T16:09:17Z",
-      "html_url": "https://github.com/ROCm/mori/issues/952",
       "labels": [
         "enhancement"
       ]
@@ -107,16 +117,6 @@
       "created_at": "2026-12-02T15:49:16Z",
       "updated_at": "2026-12-02T15:49:16Z",
       "html_url": "https://github.com/ROCm/mori/issues/1151",
-      "labels": []
-    },
-    {
-      "number": 1124,
-      "title": "RFC [feature]: Serve UMBP's RPC services over brpc, with gRPC as a build-time fallback",
-      "author": "charxwu",
-      "state": "open",
-      "created_at": "2026-12-01T03:31:35Z",
-      "updated_at": "2026-12-01T08:27:09Z",
-      "html_url": "https://github.com/ROCm/mori/issues/1124",
       "labels": []
     },
     {

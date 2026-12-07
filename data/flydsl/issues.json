@@ -1,6 +1,69 @@
 {
-  "collected_at": "2026-12-06T16:41:05Z",
+  "collected_at": "2026-12-07T21:07:44Z",
   "issues": [
+    {
+      "number": 1595,
+      "title": "[Issue]: gfx950: block_m=256 generic flash attention cannot trace its K/V row guard",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-07T20:21:23Z",
+      "updated_at": "2026-12-07T20:21:23Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1595",
+      "labels": []
+    },
+    {
+      "number": 1594,
+      "title": "[Issue]: gfx950: FLYDSL_FLASH_ATTN_FUNC_ENABLE_DMA=1 gives wrong output in the generic flash-attention kernel at D=64 and D=256",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-07T20:21:21Z",
+      "updated_at": "2026-12-07T20:21:21Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1594",
+      "labels": []
+    },
+    {
+      "number": 1536,
+      "title": "[Bug] A kernel that ran on one GPU fails on another GPU in the same process (hipErrorInvalidDevice)",
+      "author": "vedenev-amd",
+      "state": "open",
+      "created_at": "2026-11-26T16:37:33Z",
+      "updated_at": "2026-12-07T20:21:20Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1536",
+      "labels": []
+    },
+    {
+      "number": 1592,
+      "title": "[Issue]: gfx950: a kernel whose inline asm has AGPR outputs (`=a`) fails to compile with more than 256 threads per workgroup since 0.5.5 (`amdgpu-agpr-alloc=0` default from #1431)",
+      "author": "josh-schell-amd",
+      "state": "open",
+      "created_at": "2026-12-07T13:37:24Z",
+      "updated_at": "2026-12-07T13:37:24Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1592",
+      "labels": []
+    },
+    {
+      "number": 1591,
+      "title": "[Issue]: [gfx1250] Greedy RA splits a loop-carried `ds_load` result at the loop header, forcing a full `s_wait_dscnt 0x0` that drains a software-pipelined LDS prefetch",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-12-07T10:19:10Z",
+      "updated_at": "2026-12-07T10:19:44Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1591",
+      "labels": [
+        "performance",
+        "compiler"
+      ]
+    },
+    {
+      "number": 1563,
+      "title": "[Feature]:  Region modes: instruction order, register placement and instruction selection written in the kernel source and checked after code generation",
+      "author": "Phil-amd",
+      "state": "open",
+      "created_at": "2026-12-03T07:36:05Z",
+      "updated_at": "2026-12-07T03:59:49Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1563",
+      "labels": []
+    },
     {
       "number": 1576,
       "title": "[CI] labeler workflow fails at startup on every pull request since Dec 3",
@@ -32,16 +95,6 @@
       "labels": []
     },
     {
-      "number": 1569,
-      "title": "[Issue]: gfx950: AGPR placement with 512 threads per workgroup prints \"no registers from class available to allocate\", but flyc.compile returns wrong code",
-      "author": "jhinpan",
-      "state": "open",
-      "created_at": "2026-12-04T08:18:45Z",
-      "updated_at": "2026-12-04T20:14:52Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1569",
-      "labels": []
-    },
-    {
       "number": 1568,
       "title": "[Issue]: gfx942/gfx950: fx.rocdl.wave_id() aborts the process with \"LLVM ERROR: Cannot select: intrinsic %llvm.amdgcn.wave.id\"",
       "author": "jhinpan",
@@ -49,16 +102,6 @@
       "created_at": "2026-12-04T08:18:43Z",
       "updated_at": "2026-12-04T20:14:20Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1568",
-      "labels": []
-    },
-    {
-      "number": 1563,
-      "title": "[Feature]:  Region modes: instruction order, register placement and instruction selection written in the kernel source and checked after code generation",
-      "author": "Phil-amd",
-      "state": "open",
-      "created_at": "2026-12-03T07:36:05Z",
-      "updated_at": "2026-12-03T07:43:44Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1563",
       "labels": []
     },
     {
@@ -115,16 +158,6 @@
       "created_at": "2026-10-28T02:56:30Z",
       "updated_at": "2026-11-29T11:25:01Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1339",
-      "labels": []
-    },
-    {
-      "number": 1536,
-      "title": "[Bug] A kernel that ran on one GPU fails on another GPU in the same process (hipErrorInvalidDevice)",
-      "author": "vedenev-amd",
-      "state": "open",
-      "created_at": "2026-11-26T16:37:33Z",
-      "updated_at": "2026-11-26T16:37:33Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1536",
       "labels": []
     },
     {
