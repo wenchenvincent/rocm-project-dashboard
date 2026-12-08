@@ -1,6 +1,134 @@
 {
-  "collected_at": "2026-12-07T21:07:22Z",
+  "collected_at": "2026-12-08T19:52:46Z",
   "issues": [
+    {
+      "number": 9469,
+      "title": "[Issue]: fused_moe FP8 blockscale (per_1x128): the one-stage asm kernels are not repeatable, also at top-k 1 and 2 (gfx950)",
+      "author": "djramic",
+      "state": "open",
+      "created_at": "2026-12-08T14:47:33Z",
+      "updated_at": "2026-12-08T14:47:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9469",
+      "labels": []
+    },
+    {
+      "number": 8080,
+      "title": "[Issue]: gfx1250 Gluon moe_gemm_a8w4 reads weight scales as 0 with GFX1250_SCALE + unpadded_N / unpadded_K (wrong gpt-oss decode output)",
+      "author": "YingZhang-ML",
+      "state": "open",
+      "created_at": "2026-11-17T04:19:49Z",
+      "updated_at": "2026-12-08T14:26:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8080",
+      "labels": []
+    },
+    {
+      "number": 9338,
+      "title": "gfx942: `fmoe_stage1_bf16_pertokenFp8_blockscale_g1u1_*` reads MFMA results before the required wait states, giving wrong, run-to-run varying MoE output on MI300X",
+      "author": "dk-blackfuel",
+      "state": "open",
+      "created_at": "2026-12-06T20:33:12Z",
+      "updated_at": "2026-12-08T09:59:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9338",
+      "labels": []
+    },
+    {
+      "number": 9281,
+      "title": "[Bug] gfx950: ASM fp8gemm_bf16_blockscale_BpreShuffle kernels truncate the fp32 result to bf16 (and truncate each split-K partial)",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-05T01:31:04Z",
+      "updated_at": "2026-12-08T09:59:42Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9281",
+      "labels": []
+    },
+    {
+      "number": 9189,
+      "title": "[Triton] clip() inline-asm v_min_f32 reads an MFMA result too early on gfx942 (a16w4 MoE SwiGLU clamp)",
+      "author": "Qam1ng",
+      "state": "open",
+      "created_at": "2026-12-04T00:24:30Z",
+      "updated_at": "2026-12-08T09:59:39Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9189",
+      "labels": []
+    },
+    {
+      "number": 9191,
+      "title": "FlyDSL: add ReLU2/gate-only support for a8w4 (MXFP8xMXFP4) MoE to enable CK fallback",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-04T02:11:52Z",
+      "updated_at": "2026-12-08T09:59:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9191",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-08T09:59:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9252,
+      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-04T19:22:46Z",
+      "updated_at": "2026-12-08T09:59:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9252",
+      "labels": []
+    },
+    {
+      "number": 9443,
+      "title": "[Aiter Test] Low-confidence culprit candidate aca0bb3c6a: [FlyDSL] MegaMoEV2: combine_wire option that every route honours (#8922)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-08T07:14:01Z",
+      "updated_at": "2026-12-08T07:14:01Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9443",
+      "labels": []
+    },
+    {
+      "number": 9441,
+      "title": "[Tests] op_tests/test_gemm_group32_interface.py: three cases fail on main (gfx950)",
+      "author": "MengqingCao",
+      "state": "open",
+      "created_at": "2026-12-08T06:36:03Z",
+      "updated_at": "2026-12-08T06:36:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9441",
+      "labels": []
+    },
+    {
+      "number": 9434,
+      "title": "[gfx1151] non-stage1 deepgemm_fp8_paged_mqa_logits fails on current Triton stack for block-flat C4A decode",
+      "author": "keneoneth",
+      "state": "open",
+      "created_at": "2026-12-08T04:45:25Z",
+      "updated_at": "2026-12-08T05:11:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9434",
+      "labels": []
+    },
+    {
+      "number": 9071,
+      "title": "[Bug] MI355X (gfx950): asm_gemm_a16w16 get_heuristic_kernel cannot find bf16gemm kernel \u2192 CUDA graph capture fails",
+      "author": "kangwangamd",
+      "state": "open",
+      "created_at": "2026-12-02T10:21:43Z",
+      "updated_at": "2026-12-08T00:52:24Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9071",
+      "labels": [
+        "bug",
+        "High Priority",
+        "HIP",
+        "Config",
+        "ASM"
+      ]
+    },
     {
       "number": 9400,
       "title": "[JIT] No prebuilt-only mode: a missing module builds on first call, and a read-only JIT dir fails at build/lock_<module>",
@@ -19,16 +147,6 @@
       "created_at": "2026-09-10T13:23:07Z",
       "updated_at": "2026-12-07T20:21:05Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5407",
-      "labels": []
-    },
-    {
-      "number": 9252,
-      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-04T19:22:46Z",
-      "updated_at": "2026-12-07T20:21:04Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9252",
       "labels": []
     },
     {
@@ -82,18 +200,6 @@
       "labels": []
     },
     {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-07T07:28:44Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
-    },
-    {
       "number": 9328,
       "title": "[FlyDSL] [Bug] gfx950 mxmoe gemm2 scatter: the A prefetch at odd K tiles can overwrite an LDS slot other waves still read",
       "author": "jgong5",
@@ -111,16 +217,6 @@
       "created_at": "2026-12-03T18:30:08Z",
       "updated_at": "2026-12-07T02:10:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9160",
-      "labels": []
-    },
-    {
-      "number": 9338,
-      "title": "gfx942: `fmoe_stage1_bf16_pertokenFp8_blockscale_g1u1_*` reads MFMA results before the required wait states, giving wrong, run-to-run varying MoE output on MI300X",
-      "author": "dk-blackfuel",
-      "state": "open",
-      "created_at": "2026-12-06T20:33:12Z",
-      "updated_at": "2026-12-06T20:33:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9338",
       "labels": []
     },
     {
@@ -164,22 +260,6 @@
       "labels": []
     },
     {
-      "number": 9071,
-      "title": "[Bug] MI355X (gfx950): asm_gemm_a16w16 get_heuristic_kernel cannot find bf16gemm kernel \u2192 CUDA graph capture fails",
-      "author": "kangwangamd",
-      "state": "open",
-      "created_at": "2026-12-02T10:21:43Z",
-      "updated_at": "2026-12-05T10:37:24Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9071",
-      "labels": [
-        "bug",
-        "High Priority",
-        "HIP",
-        "Config",
-        "ASM"
-      ]
-    },
-    {
       "number": 9070,
       "title": "[Bug] MI355X (gfx950): fused MoE 2-stage drops the addend \u2014 accumulating stage2 returns wrong result (bf16)",
       "author": "kangwangamd",
@@ -194,16 +274,6 @@
         "Config",
         "ASM"
       ]
-    },
-    {
-      "number": 9281,
-      "title": "[Bug] gfx950: ASM fp8gemm_bf16_blockscale_BpreShuffle kernels truncate the fp32 result to bf16 (and truncate each split-K partial)",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-05T01:31:04Z",
-      "updated_at": "2026-12-05T01:31:04Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9281",
-      "labels": []
     },
     {
       "number": 7777,
@@ -253,16 +323,6 @@
       "created_at": "2026-09-29T07:51:48Z",
       "updated_at": "2026-12-04T13:08:08Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5931",
-      "labels": []
-    },
-    {
-      "number": 9191,
-      "title": "FlyDSL: add ReLU2/gate-only support for a8w4 (MXFP8xMXFP4) MoE to enable CK fallback",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-04T02:11:52Z",
-      "updated_at": "2026-12-04T02:11:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9191",
       "labels": []
     },
     {
@@ -316,16 +376,6 @@
       "created_at": "2026-12-03T21:54:16Z",
       "updated_at": "2026-12-04T01:42:58Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9184",
-      "labels": []
-    },
-    {
-      "number": 9189,
-      "title": "[Triton] clip() inline-asm v_min_f32 reads an MFMA result too early on gfx942 (a16w4 MoE SwiGLU clamp)",
-      "author": "Qam1ng",
-      "state": "open",
-      "created_at": "2026-12-04T00:24:30Z",
-      "updated_at": "2026-12-04T00:24:30Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9189",
       "labels": []
     },
     {
@@ -1018,16 +1068,6 @@
       "labels": []
     },
     {
-      "number": 3964,
-      "title": "[Issue]: CK stage2 fp4 MoE kernel returns non-finite output (nan/inf) for M<=4 on gfx950 (a4w4 per_1x32)",
-      "author": "jhinpan",
-      "state": "open",
-      "created_at": "2026-06-26T21:09:32Z",
-      "updated_at": "2026-12-01T06:52:08Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/3964",
-      "labels": []
-    },
-    {
       "number": 2424,
       "title": "[Issue]: fused_moe uses wrong quantizations for mxfp4",
       "author": "Epliz",
@@ -1671,16 +1711,6 @@
       "created_at": "2026-11-23T22:39:11Z",
       "updated_at": "2026-11-24T01:17:36Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8521",
-      "labels": []
-    },
-    {
-      "number": 8080,
-      "title": "[Issue]: gfx1250 Gluon moe_gemm_a8w4 reads weight scales as 0 with GFX1250_SCALE + unpadded_N / unpadded_K (wrong gpt-oss decode output)",
-      "author": "YingZhang-ML",
-      "state": "open",
-      "created_at": "2026-11-17T04:19:49Z",
-      "updated_at": "2026-11-23T22:38:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8080",
       "labels": []
     },
     {
@@ -2566,16 +2596,6 @@
       "created_at": "2026-08-12T03:53:10Z",
       "updated_at": "2026-11-23T13:04:32Z",
       "html_url": "https://github.com/ROCm/aiter/issues/4701",
-      "labels": []
-    },
-    {
-      "number": 5000,
-      "title": "[Test] Expand FP8 MHA harness coverage beyond 128x128",
-      "author": "jhinpan",
-      "state": "open",
-      "created_at": "2026-08-25T23:39:15Z",
-      "updated_at": "2026-11-23T13:04:31Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5000",
       "labels": []
     },
     {

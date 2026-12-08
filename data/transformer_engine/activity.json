@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-07T21:10:51Z",
+  "collected_at": "2026-12-08T19:56:58Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
     "this_week": {
-      "opened": 9,
-      "merged": 6,
+      "opened": 7,
+      "merged": 7,
       "closed": 1
     },
     "last_week": {
-      "opened": 5,
-      "merged": 4,
+      "opened": 6,
+      "merged": 3,
       "closed": 0
     },
-    "median_time_to_merge_hours": 380.2,
-    "merge_count": 10,
-    "stale_prs": 34
+    "median_time_to_merge_hours": 286.3,
+    "merge_count": 11,
+    "stale_prs": 35
   },
   "contributors": {
     "active_this_week": 8,
@@ -29,14 +29,14 @@
       },
       {
         "author": "AllenFarcas",
-        "prs_submitted": 20,
-        "prs_merged": 12,
-        "commits": 2
+        "prs_submitted": 19,
+        "prs_merged": 13,
+        "commits": 4
       },
       {
         "author": "ipanfilo",
-        "prs_submitted": 16,
-        "prs_merged": 13,
+        "prs_submitted": 15,
+        "prs_merged": 12,
         "commits": 0
       },
       {
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 26.8,
+    "days_since_last": 27.8,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

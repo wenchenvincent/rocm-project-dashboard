@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-12-07T21:06:32Z",
+  "collected_at": "2026-12-08T19:51:42Z",
   "releases": [
+    {
+      "tag_name": "v0.35.0",
+      "name": "v0.35.0",
+      "published_at": "2026-12-08T11:07:57Z",
+      "html_url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "prerelease": false
+    },
     {
       "tag_name": "v0.34.0",
       "name": "v0.34.0",
@@ -27,13 +34,6 @@
       "name": "v0.31.0",
       "published_at": "2026-10-05T06:44:55Z",
       "html_url": "https://github.com/vllm-project/vllm/releases/tag/v0.31.0",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v0.30.0",
-      "name": "v0.30.0",
-      "published_at": "2026-09-22T05:20:54Z",
-      "html_url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
       "prerelease": false
     }
   ]

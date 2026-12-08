@@ -1,101 +1,101 @@
 {
-  "collected_at": "2026-12-07T21:08:12Z",
+  "collected_at": "2026-12-08T19:53:48Z",
   "project": "sglang",
   "repo": "sgl-project/sglang",
   "pr_velocity": {
     "this_week": {
-      "opened": 78,
-      "merged": 52,
-      "closed": 0
+      "opened": 76,
+      "merged": 58,
+      "closed": 1
     },
     "last_week": {
-      "opened": 12,
+      "opened": 13,
       "merged": 0,
       "closed": 0
     },
-    "median_time_to_merge_hours": 84.3,
-    "merge_count": 52,
+    "median_time_to_merge_hours": 159.7,
+    "merge_count": 58,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 53,
-    "total_contributors": 53,
+    "active_this_week": 72,
+    "total_contributors": 72,
     "top_contributors": [
       {
-        "author": "vpremseth23",
-        "prs_submitted": 9,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "yuychang",
-        "prs_submitted": 7,
-        "prs_merged": 2,
-        "commits": 0
-      },
-      {
-        "author": "BBuf",
-        "prs_submitted": 7,
-        "prs_merged": 7,
-        "commits": 0
-      },
-      {
-        "author": "zichengwang48",
-        "prs_submitted": 6,
+        "author": "zijiexia",
+        "prs_submitted": 15,
         "prs_merged": 0,
         "commits": 0
       },
       {
         "author": "mickqian",
+        "prs_submitted": 8,
+        "prs_merged": 4,
+        "commits": 0
+      },
+      {
+        "author": "kkHuang-amd",
         "prs_submitted": 6,
+        "prs_merged": 5,
+        "commits": 0
+      },
+      {
+        "author": "ch-wan",
+        "prs_submitted": 4,
         "prs_merged": 4,
         "commits": 0
       },
       {
         "author": "hnyls2002",
-        "prs_submitted": 5,
-        "prs_merged": 4,
-        "commits": 0
-      },
-      {
-        "author": "JustinTong0323",
         "prs_submitted": 4,
-        "prs_merged": 2,
-        "commits": 0
-      },
-      {
-        "author": "rystewart-nvidia",
-        "prs_submitted": 3,
-        "prs_merged": 2,
+        "prs_merged": 4,
         "commits": 0
       },
       {
         "author": "radwivedula",
         "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "amd-pedghazi",
+        "prs_submitted": 3,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "zcnrex",
-        "prs_submitted": 3,
-        "prs_merged": 3,
+        "author": "neilkg",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "vincentzed",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "JustinTong0323",
+        "prs_submitted": 2,
+        "prs_merged": 1,
         "commits": 0
       }
     ],
-    "bus_factor": 7
+    "bus_factor": 11
   },
   "issue_health": {
-    "total_open": 60,
-    "opened_this_week": 11,
-    "closed_this_week": 118,
-    "unanswered": 2
+    "total_open": 59,
+    "opened_this_week": 10,
+    "closed_this_week": 111,
+    "unanswered": 3
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 7,
-      "failed": 13,
-      "success_rate": 35.0
+      "succeeded": 8,
+      "failed": 12,
+      "success_rate": 40.0
     },
     "cuda": {
       "total_runs": 20,
@@ -107,21 +107,21 @@
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 562.8,
+      "median_minutes": 633.4,
       "p90_minutes": 2864.2,
-      "min_minutes": 143.2,
+      "min_minutes": 46.7,
       "max_minutes": 3491.2
     },
     "cuda": {
-      "sample_size": 19,
+      "sample_size": 20,
       "median_minutes": 0.4,
-      "p90_minutes": 0.5,
+      "p90_minutes": 10.5,
       "min_minutes": 0.3,
-      "max_minutes": 11.5
+      "max_minutes": 11.3
     }
   },
   "release_cadence": {
-    "days_since_last": 2.9,
+    "days_since_last": 3.9,
     "avg_interval_days": 19.2,
     "total_releases": 5,
     "latest_tag": "v1.0.0"

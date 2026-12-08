@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-12-07T21:07:36Z",
+  "collected_at": "2026-12-08T19:53:02Z",
   "releases": [
+    {
+      "tag_name": "atomesh-v0.2.0.dev202612080744",
+      "name": "ATOMesh 0.2.0.dev202612080744",
+      "published_at": "2026-12-08T12:27:35Z",
+      "html_url": "https://github.com/ROCm/ATOM/releases/tag/atomesh-v0.2.0.dev202612080744",
+      "prerelease": true
+    },
     {
       "tag_name": "v0.1.11",
       "name": "ATOM v0.1.11",
@@ -27,13 +34,6 @@
       "name": "ATOM v0.1.8",
       "published_at": "2026-10-19T06:39:20Z",
       "html_url": "https://github.com/ROCm/ATOM/releases/tag/v0.1.8",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v0.1.7",
-      "name": "ATOM v0.1.7",
-      "published_at": "2026-10-08T02:13:03Z",
-      "html_url": "https://github.com/ROCm/ATOM/releases/tag/v0.1.7",
       "prerelease": false
     }
   ]

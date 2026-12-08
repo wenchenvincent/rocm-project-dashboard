@@ -1,6 +1,19 @@
 {
-  "collected_at": "2026-12-07T21:07:44Z",
+  "collected_at": "2026-12-08T19:53:15Z",
   "issues": [
+    {
+      "number": 1602,
+      "title": "[Issue]: [gfx1250] RA reuses an SMEM `soffset` register one instruction after the load, forcing `s_wait_xcnt 0x0` with 40 SGPRs free",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-12-08T09:16:40Z",
+      "updated_at": "2026-12-08T09:16:56Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1602",
+      "labels": [
+        "performance",
+        "compiler"
+      ]
+    },
     {
       "number": 1595,
       "title": "[Issue]: gfx950: block_m=256 generic flash attention cannot trace its K/V row guard",

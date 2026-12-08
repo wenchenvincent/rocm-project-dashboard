@@ -1,6 +1,26 @@
 {
-  "collected_at": "2026-12-07T21:07:40Z",
+  "collected_at": "2026-12-08T19:53:09Z",
   "issues": [
+    {
+      "number": 1160,
+      "title": "[Feature]: [RFC]: UMBP backend observability roadmap",
+      "author": "Flink-ddd",
+      "state": "open",
+      "created_at": "2026-12-03T07:08:26Z",
+      "updated_at": "2026-12-08T02:28:33Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1160",
+      "labels": []
+    },
+    {
+      "number": 1179,
+      "title": "RFC [feature]: MORI shared optimization infrastructure: topology model, performance model, scheduler and execution runtime, starting with M2N",
+      "author": "i-chaochen",
+      "state": "open",
+      "created_at": "2026-12-08T00:29:21Z",
+      "updated_at": "2026-12-08T02:15:33Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1179",
+      "labels": []
+    },
     {
       "number": 952,
       "title": "RFC [feature]: MORI M2N \u2014 NCCL-inspired mesh-to-mesh tensor resharding over MORI-CCO",
@@ -21,16 +41,6 @@
       "created_at": "2026-12-01T03:31:35Z",
       "updated_at": "2026-12-07T14:21:12Z",
       "html_url": "https://github.com/ROCm/mori/issues/1124",
-      "labels": []
-    },
-    {
-      "number": 1160,
-      "title": "[Feature]: [RFC]: UMBP backend observability roadmap",
-      "author": "Flink-ddd",
-      "state": "open",
-      "created_at": "2026-12-03T07:08:26Z",
-      "updated_at": "2026-12-07T07:49:23Z",
-      "html_url": "https://github.com/ROCm/mori/issues/1160",
       "labels": []
     },
     {
