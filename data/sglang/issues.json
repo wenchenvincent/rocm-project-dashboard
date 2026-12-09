@@ -1,24 +1,24 @@
 {
-  "collected_at": "2026-12-08T19:51:58Z",
+  "collected_at": "2026-12-09T22:51:45Z",
   "issues": [
+    {
+      "number": 48766,
+      "title": "[RFC] Support SID-based generative retrieval with constrained decoding and optimized beam search",
+      "author": "vedantjh2",
+      "state": "open",
+      "created_at": "2026-11-06T01:42:25Z",
+      "updated_at": "2026-12-09T22:37:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/48766",
+      "labels": []
+    },
     {
       "number": 17050,
       "title": "[Tracking] CI Test Failures and Fixes",
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-08T19:24:47Z",
+      "updated_at": "2026-12-09T22:25:15Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
-      "labels": []
-    },
-    {
-      "number": 53151,
-      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
-      "author": "gettsw",
-      "state": "open",
-      "created_at": "2026-11-25T18:32:30Z",
-      "updated_at": "2026-12-08T19:24:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
       "labels": []
     },
     {
@@ -27,7 +27,7 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-08T19:19:58Z",
+      "updated_at": "2026-12-09T21:20:56Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -39,8 +39,102 @@
       "author": "nvpohanh",
       "state": "open",
       "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-08T14:28:41Z",
+      "updated_at": "2026-12-09T18:27:06Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 50045,
+      "title": "SGLang 1.0 Release Tracker",
+      "author": "hnyls2002",
+      "state": "open",
+      "created_at": "2026-11-12T07:42:20Z",
+      "updated_at": "2026-12-09T14:10:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
+      "labels": [
+        "roadmap"
+      ]
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2026-12-09T11:41:44Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
+      "labels": []
+    },
+    {
+      "number": 56686,
+      "title": "[Feature] Share the offloaded Qwen4-Exp PLE n-gram table across instances on one node",
+      "author": "YunChen1227",
+      "state": "open",
+      "created_at": "2026-12-09T09:24:48Z",
+      "updated_at": "2026-12-09T09:24:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56686",
+      "labels": []
+    },
+    {
+      "number": 43098,
+      "title": "Agentic Cache Scheduling System Roadmap (Q4)",
+      "author": "hzh0425",
+      "state": "open",
+      "created_at": "2026-10-08T11:44:11Z",
+      "updated_at": "2026-12-09T08:26:53Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/43098",
+      "labels": []
+    },
+    {
+      "number": 55419,
+      "title": "[Tracking] Qwen3.8-Flash-Next (qwen4_exp) performance optimization on Hopper (SM90)",
+      "author": "JackChuang",
+      "state": "open",
+      "created_at": "2026-12-04T19:14:53Z",
+      "updated_at": "2026-12-09T07:25:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55419",
+      "labels": []
+    },
+    {
+      "number": 56595,
+      "title": "[Bug] QwenSparseAttnBackend fails on pre-Hopper CUDA without flash_attn / ignores --attention-backend triton, and QSA prefill divides by zero on empty rows",
+      "author": "Shadowell",
+      "state": "open",
+      "created_at": "2026-12-09T06:59:48Z",
+      "updated_at": "2026-12-09T06:59:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56595",
+      "labels": []
+    },
+    {
+      "number": 37519,
+      "title": "[Roadmap][Feature] Support T-Head PPU",
+      "author": "Vinsmoke86",
+      "state": "open",
+      "created_at": "2026-09-02T02:58:18Z",
+      "updated_at": "2026-12-09T06:35:03Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/37519",
+      "labels": [
+        "highest-priority"
+      ]
+    },
+    {
+      "number": 47830,
+      "title": "[Bug] Hybrid Mamba model + EAGLE: KV-cache sizing error says to raise --mem-fraction-static when the Mamba state cache is what fills memory",
+      "author": "victrgao",
+      "state": "open",
+      "created_at": "2026-11-02T03:43:23Z",
+      "updated_at": "2026-12-09T05:52:59Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/47830",
+      "labels": []
+    },
+    {
+      "number": 53151,
+      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
+      "author": "gettsw",
+      "state": "open",
+      "created_at": "2026-11-25T18:32:30Z",
+      "updated_at": "2026-12-08T19:24:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
       "labels": []
     },
     {
@@ -84,16 +178,6 @@
       "labels": []
     },
     {
-      "number": 55419,
-      "title": "[Tracking] Qwen3.8-Flash-Next (qwen4_exp) performance optimization on Hopper (SM90)",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-12-04T19:14:53Z",
-      "updated_at": "2026-12-08T02:57:31Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55419",
-      "labels": []
-    },
-    {
       "number": 48483,
       "title": "[Bug] [AMD] moe: GLM Gluon EP>1 32K prefill reads codes past the 2-GiB buffer-op window",
       "author": "jhinpan",
@@ -112,18 +196,6 @@
       "updated_at": "2026-12-07T22:18:22Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/21302",
       "labels": []
-    },
-    {
-      "number": 50045,
-      "title": "SGLang 1.0 Release Tracker",
-      "author": "hnyls2002",
-      "state": "open",
-      "created_at": "2026-11-12T07:42:20Z",
-      "updated_at": "2026-12-07T15:44:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
-      "labels": [
-        "roadmap"
-      ]
     },
     {
       "number": 55973,
@@ -259,18 +331,6 @@
       "labels": []
     },
     {
-      "number": 37519,
-      "title": "[Roadmap][Feature] Support T-Head PPU",
-      "author": "Vinsmoke86",
-      "state": "open",
-      "created_at": "2026-09-02T02:58:18Z",
-      "updated_at": "2026-12-03T21:36:11Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/37519",
-      "labels": [
-        "highest-priority"
-      ]
-    },
-    {
       "number": 48968,
       "title": "[Bug] [AMD] --enable-deterministic-inference fails at startup on RDNA: batch-invariant matmul needs 99 KB LDS (64 KB available)",
       "author": "twoask",
@@ -331,16 +391,6 @@
       "labels": []
     },
     {
-      "number": 43098,
-      "title": "Agentic Cache Scheduling System Roadmap (Q4)",
-      "author": "hzh0425",
-      "state": "open",
-      "created_at": "2026-10-08T11:44:11Z",
-      "updated_at": "2026-12-02T09:08:56Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/43098",
-      "labels": []
-    },
-    {
       "number": 50553,
       "title": "[Bug] HiCache write_back: TP ranks diverge on reclaim victims with MiniMax-M3.1-Flash TP4 on MI355X",
       "author": "michaelzhang-ai",
@@ -351,16 +401,6 @@
       "labels": []
     },
     {
-      "number": 46803,
-      "title": "[Bug] FlashInfer `cascade` module JIT-compiles inside the first prefixed request (~4.5 s) on pip installs",
-      "author": "AgentHan115",
-      "state": "open",
-      "created_at": "2026-10-27T09:07:20Z",
-      "updated_at": "2026-12-02T00:58:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46803",
-      "labels": []
-    },
-    {
       "number": 54290,
       "title": "[Bug] Baichuan2-13B-Base silently drops ALiBi on CUDA under default attention selection",
       "author": "sha7doww",
@@ -368,16 +408,6 @@
       "created_at": "2026-12-01T02:53:30Z",
       "updated_at": "2026-12-01T04:54:38Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/54290",
-      "labels": []
-    },
-    {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-12-01T00:52:25Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
       "labels": []
     },
     {
@@ -564,16 +594,6 @@
       "labels": []
     },
     {
-      "number": 47830,
-      "title": "[Bug] Hybrid Mamba model + EAGLE: KV-cache sizing error says to raise --mem-fraction-static when the Mamba state cache is what fills memory",
-      "author": "victrgao",
-      "state": "open",
-      "created_at": "2026-11-02T03:43:23Z",
-      "updated_at": "2026-11-02T05:43:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47830",
-      "labels": []
-    },
-    {
       "number": 37372,
       "title": "[Feature] [RFC] [HiCache] Out-of-process HiCache data plane with device-memory IPC",
       "author": "imReese",
@@ -581,26 +601,6 @@
       "created_at": "2026-09-01T07:22:04Z",
       "updated_at": "2026-11-01T16:43:17Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/37372",
-      "labels": []
-    },
-    {
-      "number": 46831,
-      "title": "[Bug] ROCm DCP-PD allocator reserve growth precedes HIP resource aborts under burst load",
-      "author": "dorado269",
-      "state": "open",
-      "created_at": "2026-10-27T11:17:43Z",
-      "updated_at": "2026-10-30T13:42:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46831",
-      "labels": []
-    },
-    {
-      "number": 47167,
-      "title": "[Bug] Tools + JSON-schema format cannot be combined: Kimi-K3 returns 400, glm47 / DeepSeek silently drop tool calls and invent the answer (breaks Codex --output-schema)",
-      "author": "Monstertail",
-      "state": "open",
-      "created_at": "2026-10-29T01:39:05Z",
-      "updated_at": "2026-10-29T02:01:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47167",
       "labels": []
     }
   ]

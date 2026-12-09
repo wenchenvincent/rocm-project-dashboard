@@ -1,60 +1,60 @@
 {
-  "collected_at": "2026-12-08T19:56:58Z",
+  "collected_at": "2026-12-09T22:55:27Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
     "this_week": {
-      "opened": 7,
-      "merged": 7,
-      "closed": 1
+      "opened": 11,
+      "merged": 10,
+      "closed": 2
     },
     "last_week": {
-      "opened": 6,
-      "merged": 3,
-      "closed": 0
+      "opened": 4,
+      "merged": 4,
+      "closed": 1
     },
-    "median_time_to_merge_hours": 286.3,
-    "merge_count": 11,
-    "stale_prs": 35
+    "median_time_to_merge_hours": 242.2,
+    "merge_count": 14,
+    "stale_prs": 34
   },
   "contributors": {
     "active_this_week": 8,
-    "total_contributors": 29,
+    "total_contributors": 28,
     "top_contributors": [
       {
         "author": "matthiasdiener",
-        "prs_submitted": 32,
-        "prs_merged": 21,
+        "prs_submitted": 31,
+        "prs_merged": 19,
         "commits": 7
       },
       {
         "author": "AllenFarcas",
         "prs_submitted": 19,
-        "prs_merged": 13,
-        "commits": 4
-      },
-      {
-        "author": "ipanfilo",
-        "prs_submitted": 15,
-        "prs_merged": 12,
-        "commits": 0
+        "prs_merged": 15,
+        "commits": 6
       },
       {
         "author": "VeeraRajasekhar",
         "prs_submitted": 14,
         "prs_merged": 9,
-        "commits": 4
+        "commits": 3
       },
       {
-        "author": "alextmagro",
-        "prs_submitted": 12,
-        "prs_merged": 9,
-        "commits": 2
+        "author": "ipanfilo",
+        "prs_submitted": 13,
+        "prs_merged": 11,
+        "commits": 0
       },
       {
         "author": "aris134",
-        "prs_submitted": 10,
-        "prs_merged": 6,
+        "prs_submitted": 11,
+        "prs_merged": 7,
+        "commits": 3
+      },
+      {
+        "author": "alextmagro",
+        "prs_submitted": 11,
+        "prs_merged": 8,
         "commits": 2
       },
       {
@@ -65,9 +65,9 @@
       },
       {
         "author": "wangye805",
-        "prs_submitted": 6,
-        "prs_merged": 1,
-        "commits": 0
+        "prs_submitted": 7,
+        "prs_merged": 2,
+        "commits": 1
       },
       {
         "author": "sudhu2k",
@@ -87,13 +87,13 @@
   "issue_health": {
     "total_open": 10,
     "opened_this_week": 0,
-    "closed_this_week": 1,
+    "closed_this_week": 0,
     "unanswered": 3
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 27.8,
+    "days_since_last": 28.9,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

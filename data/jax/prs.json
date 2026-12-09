@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-08T19:51:21Z",
+  "collected_at": "2026-12-09T22:51:21Z",
   "prs": [
+    {
+      "number": 43305,
+      "title": "[jax-buildcop] Accept OCI manifests and retry GHCR lookup in ROCm CI.",
+      "author": "copybara-service[bot]",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T22:50:29Z",
+      "updated_at": "2026-12-08T23:22:03Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/43305",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 43252,
       "title": "[ROCm] Accept OCI manifests when resolving the RBE image digest",
@@ -566,20 +578,6 @@
       "created_at": "2026-10-01T16:02:46Z",
       "updated_at": "2026-10-01T19:09:45Z",
       "html_url": "https://github.com/jax-ml/jax/pull/41187",
-      "labels": [
-        "pull ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 40877,
-      "title": "[ROCM] Added gfx1250 and gfx1250-strict targets",
-      "author": "zahiqbal",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-09-22T16:24:52Z",
-      "updated_at": "2026-09-30T17:24:53Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/40877",
       "labels": [
         "pull ready"
       ],

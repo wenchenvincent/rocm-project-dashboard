@@ -1,58 +1,171 @@
 {
-  "collected_at": "2026-12-08T19:52:54Z",
+  "collected_at": "2026-12-09T22:52:25Z",
   "prs": [
     {
-      "number": 4336,
-      "title": "Engram tables in driver-owned GTT buffers, model runners off userptr host memory (decode freezes under memory compaction)",
-      "author": "yifehuan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T19:14:14Z",
-      "updated_at": "2026-12-08T19:14:33Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4336",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3006,
-      "title": "perf(kimi-k3): mono MLA post / prep folds into K2 (ATOM_MONO_MLA_POST, ATOM_MONO_MLA_PREP)",
-      "author": "chelnnexy",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T19:07:45Z",
-      "updated_at": "2026-12-08T18:18:41Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3006",
-      "labels": [
-        "ci:atom",
-        "LGTM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3895,
-      "title": "[Kimi-K3.1] Mono decode: K1 / K2 hand-offs",
+      "number": 4365,
+      "title": "[Kimi-K3.1] Fused KDA decode: two waves, launched lean past the first",
       "author": "whx-sjtu",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-26T11:16:23Z",
-      "updated_at": "2026-12-08T18:07:14Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3895",
-      "labels": [
-        "ci:atom"
-      ],
+      "created_at": "2026-12-09T15:04:43Z",
+      "updated_at": "2026-12-09T22:38:03Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4365",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4373,
+      "title": "perf(dsa-indexer): dense HIP prefill scoring for the packed FP8 indexer (ATOM_DSA_PREFILL_DENSE_HIP, default off)",
+      "author": "rbrugaro-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T22:11:25Z",
+      "updated_at": "2026-12-09T22:37:32Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4373",
+      "labels": [],
       "draft": false
     },
     {
-      "number": 4295,
-      "title": "[atomrl] NeMo-RL v0.8's GRPO on the Ray path with Megatron native, and the 261125 release image",
-      "author": "xysheng-AMD",
+      "number": 4094,
+      "title": "[Kimi-K3.1] recipe: agentic serving configuration (draft)",
+      "author": "whx-sjtu",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-08T03:57:57Z",
-      "updated_at": "2026-12-08T17:08:27Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4295",
+      "created_at": "2026-12-02T08:31:36Z",
+      "updated_at": "2026-12-09T21:35:48Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4094",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4372,
+      "title": "Scheduler: keep waiting prefixes and prompt-end state checkpoints for agentic reuse (off by default)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T21:06:06Z",
+      "updated_at": "2026-12-09T21:06:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4372",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4244,
+      "title": "[Kimi-K3.1] Mono K1: cached in_proj weight loads at one x slab (bf16)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T22:47:50Z",
+      "updated_at": "2026-12-09T20:36:13Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4244",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4363,
+      "title": "feat(mesh): agentic prices a load from the store and caps a request's prefill charge (--agentic-store-load-cost, --agentic-prefill-charge-cap)",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:49:07Z",
+      "updated_at": "2026-12-09T20:36:02Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4363",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4362,
+      "title": "feat(mesh): a worker's KV event sources can be declared to the router, so a gRPC worker's KV events are followed (--kv-event-source)",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:41:25Z",
+      "updated_at": "2026-12-09T20:36:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4362",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4217,
+      "title": "feat(mesh): a declared store's key rule is held to its readers' own block hashes (rule_check of /kv_storage/sources)",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T12:52:40Z",
+      "updated_at": "2026-12-09T20:35:59Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4217",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4216,
+      "title": "feat(mesh): a store vLLM engines share is declared to the router, asked by their keys and counted by cache_aware and agentic (--kv-storage-source)",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T12:52:38Z",
+      "updated_at": "2026-12-09T20:35:57Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4216",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4215,
+      "title": "feat(mesh): the keys vLLM's Mooncake Store connector gives a prompt's blocks",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T12:52:36Z",
+      "updated_at": "2026-12-09T20:35:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4215",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4214,
+      "title": "feat(mesh): KV events follow a hybrid model's full-attention group (DeepSeek-V4.1 on vLLM)",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T12:52:34Z",
+      "updated_at": "2026-12-09T20:35:55Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4214",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4061,
+      "title": "[Kimi-K3.1] DCP sparse prefill: owned-slot filter reads each top-k row as one tile",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T19:30:50Z",
+      "updated_at": "2026-12-09T20:21:58Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4061",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4357,
+      "title": "feat(mesh): follow the KV events of ATOM gRPC workers",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:14:53Z",
+      "updated_at": "2026-12-09T20:08:42Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4357",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4360,
+      "title": "feat(mesh): the gRPC routers record their dispatches and reconcile the cached tokens ATOM reports",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:34:43Z",
+      "updated_at": "2026-12-09T20:08:41Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4360",
       "labels": [],
       "draft": false
     },
@@ -63,56 +176,476 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-08T16:47:19Z",
-      "updated_at": "2026-12-08T16:47:39Z",
+      "updated_at": "2026-12-09T19:41:19Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4335",
       "labels": [],
       "draft": true
     },
     {
-      "number": 4094,
-      "title": "[Kimi-K3.1] recipe: agentic serving configuration (draft)",
-      "author": "whx-sjtu",
+      "number": 4213,
+      "title": "feat(mesh): power_of_two reads each instance's engine load (ATOM, vLLM) and cache_aware follows native vLLM KV events (continues #3566, #3890, #3991)",
+      "author": "wanzhenchn",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-02T08:31:36Z",
-      "updated_at": "2026-12-08T16:47:36Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4094",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4334,
-      "title": "[Kimi-K3.1] Mono K2: peek the down batch's ug flags and place the early ug rounds",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T15:52:47Z",
-      "updated_at": "2026-12-08T16:35:29Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4334",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4181,
-      "title": "[Kimi-K3.1] Mono K1: lean staging where the default spills (K4 batch 5 / 9, bf16)",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T05:10:07Z",
-      "updated_at": "2026-12-08T16:35:27Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4181",
+      "created_at": "2026-12-04T12:52:32Z",
+      "updated_at": "2026-12-09T19:39:49Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4213",
       "labels": [],
       "draft": false
     },
     {
-      "number": 4289,
-      "title": "feat(pd): a P/D producer keeps deferred output, also with recurrent state",
-      "author": "ZhangLirong-amd",
+      "number": 4371,
+      "title": "fix(mesh): the prefix tree's eviction deadlocks with an insert that splits the node it removes",
+      "author": "wanzhenchn",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-08T00:15:32Z",
-      "updated_at": "2026-12-08T16:20:47Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4289",
+      "created_at": "2026-12-09T17:57:39Z",
+      "updated_at": "2026-12-09T19:35:31Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4371",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4370,
+      "title": "feat(mesh): the gRPC routers tell a policy of the request they send and of the worker that fails it",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T17:34:32Z",
+      "updated_at": "2026-12-09T19:15:22Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4370",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4369,
+      "title": "Metrics: per-stage PP time, P/D send phases, deferred-free seconds, admission stops, GC pauses",
+      "author": "Jasen2201",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T17:06:52Z",
+      "updated_at": "2026-12-09T18:12:05Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4369",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4102,
+      "title": "[Kimi-K3.1] Run the released DSpark drafter: sliding-window GQA with its KV in a window ring",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T10:05:50Z",
+      "updated_at": "2026-12-09T17:49:04Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4102",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3637,
+      "title": "Merge Kimi BF16 MoE front and combine its reductions",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T09:08:42Z",
+      "updated_at": "2026-12-09T17:48:14Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3637",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3593,
+      "title": "feat(mesh): add native vLLM MoRI READ and WRITE routing",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T12:37:04Z",
+      "updated_at": "2026-12-09T17:13:24Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3593",
+      "labels": [
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4091,
+      "title": "fix(mesh): MoRI-IO READ stops dispatching to an unreadable prefill pool; WRITE keeps serve-config pods for legacy peers",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T07:57:19Z",
+      "updated_at": "2026-12-09T17:13:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4091",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4090,
+      "title": "feat(mesh): vLLM MoRI-IO prefill DP, heterogeneous TP and spanning DP pools",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T07:57:16Z",
+      "updated_at": "2026-12-09T17:13:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4090",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4367,
+      "title": "fix(mesh): the ATOM gRPC client's flow-control windows are fixed, not adaptive",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T15:18:15Z",
+      "updated_at": "2026-12-09T17:01:05Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4367",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4284,
+      "title": "fix(mesh): charge the first worker a pair selects while the second is selected",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T09:37:55Z",
+      "updated_at": "2026-12-09T16:54:00Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4284",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4300,
+      "title": "perf(minimax-m3): DSpark draft context write: split fc across TP, cache writes in one launch",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T04:56:36Z",
+      "updated_at": "2026-12-09T16:53:58Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4300",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4299,
+      "title": "perf(minimax-m3): mono decode up to 8 rows and mono LM head up to 32 rows, as model constants (folds in #3784)",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T04:56:34Z",
+      "updated_at": "2026-12-09T16:53:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4299",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4296,
+      "title": "[MiniMax-M3] TP MegaMoE: pick the decode-size chain by row count only (DSpark taps, last layer)",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T04:35:03Z",
+      "updated_at": "2026-12-09T16:53:55Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4296",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4344,
+      "title": "feat(sglang): add explicit HIP rejection-sampling opt-out",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T05:12:21Z",
+      "updated_at": "2026-12-09T16:53:54Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4344",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3895,
+      "title": "[Kimi-K3.1] Mono decode: K1 / K2 hand-offs",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T11:16:23Z",
+      "updated_at": "2026-12-09T16:52:43Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3895",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3727,
+      "title": "Fix FP8 block MoE loading for TP shards smaller than a quantization block",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T05:21:46Z",
+      "updated_at": "2026-12-09T16:52:36Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3727",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4185,
+      "title": "MiniMax-M3: keep 1/TP of the index K cache per rank under ATOM_M3_INDEX_CACHE_SPLIT",
+      "author": "georgelin0825",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T06:44:04Z",
+      "updated_at": "2026-12-09T16:49:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4185",
+      "labels": [
+        "ci:atom",
+        "LGTM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3980,
+      "title": "[AtomRL] Add score centering for vLLM rollout, plus Megatron trainer memory fixes",
+      "author": "wenchenvincent",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T05:02:01Z",
+      "updated_at": "2026-12-09T16:48:51Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3980",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3431,
+      "title": "[Sgl Atom][Native][perf] cut Qwen4Exp prefill host overhead: HC, GDN, output-gate, QSA and q/k-norm Triton wrappers on aiter's fast_launch",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T16:25:42Z",
+      "updated_at": "2026-12-09T16:46:22Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3431",
+      "labels": [
+        "ci:sglang"
+      ],
+      "draft": false
+    },
+    {
+      "number": 2994,
+      "title": "feat(kimi-k3): fuse o_proj's E8M0 activation quant into the MLA out gate",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-04T12:33:37Z",
+      "updated_at": "2026-12-09T16:46:19Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/2994",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3991,
+      "title": "feat(mesh): follow native vLLM workers' KV events for cache_aware --kv-events",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T08:59:41Z",
+      "updated_at": "2026-12-09T16:35:16Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3991",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3890,
+      "title": "feat(mesh): power_of_two reads vLLM /metrics load per url@rank",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T09:18:23Z",
+      "updated_at": "2026-12-09T16:35:15Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3890",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3566,
+      "title": "fix(mesh): sample power_of_two load per instance and drop failures",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T07:40:31Z",
+      "updated_at": "2026-12-09T16:35:13Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3566",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4135,
+      "title": "[atomrl] Kimi K3 DSpark draft distillation in bf16",
+      "author": "ZhuoBohang-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T09:22:30Z",
+      "updated_at": "2026-12-09T16:10:54Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4135",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4356,
+      "title": "feat(mesh): UMBP L1 + DRAM tier \u2014 cache_aware counts prefixes a DP rank loads from the DRAM store under its share group",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:10:31Z",
+      "updated_at": "2026-12-09T16:01:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4356",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3006,
+      "title": "perf(kimi-k3): mono MLA post / prep folds into K2 (ATOM_MONO_MLA_POST, ATOM_MONO_MLA_PREP)",
+      "author": "chelnnexy",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-04T19:07:45Z",
+      "updated_at": "2026-12-09T15:52:32Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3006",
+      "labels": [
+        "ci:atom",
+        "LGTM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4368,
+      "title": "tests: lay out test_compact_moves_weights_out_of_segments_with_gaps in its own pool",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T15:48:28Z",
+      "updated_at": "2026-12-09T15:48:46Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4368",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4366,
+      "title": "lmcache_mp worker: keep interprocess event destroys off the save step's path (ATOM_OFFLOAD_ASYNC_PREFILL_SAVE, off)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T15:11:57Z",
+      "updated_at": "2026-12-09T15:12:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4366",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4364,
+      "title": "test(replayssm): launch-config fixture undoes its patches before atom_under_stubs restores the module",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:53:20Z",
+      "updated_at": "2026-12-09T15:04:24Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4364",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3620,
+      "title": "feat(mesh): UMBP share groups 2/2 \u2014 cache_aware counts prefixes a DP rank copies in from its share group",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T05:30:50Z",
+      "updated_at": "2026-12-09T14:57:13Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3620",
+      "labels": [
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4117,
+      "title": "[DSV4.1 Mono] standalone paged indexer: multi-CTA long-row selection, wide steps, TP fixes",
+      "author": "junhaha666",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T16:38:20Z",
+      "updated_at": "2026-12-09T14:47:42Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4117",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4348,
+      "title": "Engine tracepoints: per-request P/D and PP notes an external profiler can arm",
+      "author": "Jasen2201",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T08:52:53Z",
+      "updated_at": "2026-12-09T14:46:41Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4348",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4083,
+      "title": "feat(mesh): --least-load-order requests places decode by in-flight requests first",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T06:44:11Z",
+      "updated_at": "2026-12-09T14:46:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4083",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4359,
+      "title": "test(ci-gate): tracked_files works on a copy of the tree with no .git",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:32:22Z",
+      "updated_at": "2026-12-09T14:46:02Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4359",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4358,
+      "title": "fix(quant): blockscale FP8 constants import with no GPU, from the declared arch",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T14:28:28Z",
+      "updated_at": "2026-12-09T14:45:07Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4358",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4270,
+      "title": "[ATOM gRPC] P/D early handoff over gRPC: the prefill answers its handoff when P schedules it",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T02:53:39Z",
+      "updated_at": "2026-12-09T14:42:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4270",
       "labels": [
         "ci:atom",
         "ci:mesh"
@@ -120,50 +653,356 @@
       "draft": false
     },
     {
-      "number": 4031,
-      "title": "[atomrl] Qwen3-8B and Qwen3-30B-A3B train-inference logprob consistency",
-      "author": "WuLei-AMD",
+      "number": 3946,
+      "title": "feat(mesh): UMBP share groups 1/2 \u2014 ATOM reports each rank's shared pool and the blocks it copies in",
+      "author": "wanzhenchn",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-01T06:59:20Z",
-      "updated_at": "2026-12-08T15:41:42Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4031",
+      "created_at": "2026-11-27T12:21:58Z",
+      "updated_at": "2026-12-09T14:36:47Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3946",
+      "labels": [
+        "ci:atom",
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4183,
+      "title": "[DeepSeek-V4.1] Share H64 work plans across eligible fused FP8 decode layers",
+      "author": "yzhou103",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T06:14:16Z",
+      "updated_at": "2026-12-09T14:32:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4183",
       "labels": [],
       "draft": false
     },
     {
-      "number": 3961,
-      "title": "[feat] pause_generation(mode=\"drain\") and CoreManager.drained(): running requests finish, new ones are held",
-      "author": "demonsan",
+      "number": 3206,
+      "title": "feat(mesh): session affinity 3/4 \u2014 configurable session keys, TTL and table size for dp_sticky",
+      "author": "MengqingCao",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-29T09:08:30Z",
-      "updated_at": "2026-12-08T15:27:36Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3961",
+      "created_at": "2026-11-11T08:50:19Z",
+      "updated_at": "2026-12-09T14:12:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3206",
+      "labels": [
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4095,
+      "title": "[MiniMax-M3.1] TP1 prefill: MoE per-route rows summed in the next layer's norm, MXFP4 MoE input from the post norm",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T09:53:47Z",
+      "updated_at": "2026-12-09T14:15:40Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4095",
+      "labels": [
+        "ci:atom",
+        "agent-team/hold-landing"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3567,
+      "title": "feat(mesh): charge decode least_load when the request is selected",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T07:40:33Z",
+      "updated_at": "2026-12-09T13:50:54Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3567",
+      "labels": [
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3953,
+      "title": "test(mesh): decode least_load on vLLM P/D streaming",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-28T14:11:40Z",
+      "updated_at": "2026-12-09T13:50:29Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3953",
       "labels": [],
       "draft": false
     },
     {
-      "number": 4000,
-      "title": "[feat] dp_sync: a utility command that runs the model's collectives runs in the same busy-loop round on every DP engine",
-      "author": "demonsan",
+      "number": 3568,
+      "title": "ci(mesh): select agentic prefill and least_load decode on two DPA cases",
+      "author": "MengqingCao",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-30T10:55:03Z",
-      "updated_at": "2026-12-08T15:22:25Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4000",
+      "created_at": "2026-11-19T07:40:36Z",
+      "updated_at": "2026-12-09T13:50:29Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3568",
       "labels": [],
       "draft": false
     },
     {
-      "number": 4080,
-      "title": "[feat] recapture: drain, record the CUDA graphs again in place, all-engines vote; a failed capture degrades to eager and is recoverable",
-      "author": "demonsan",
+      "number": 4310,
+      "title": "Store only the local DP LM head weight shard for DeepSeek-V4.1",
+      "author": "junhaha666",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-02T05:50:53Z",
-      "updated_at": "2026-12-08T15:22:22Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4080",
+      "created_at": "2026-12-08T07:36:40Z",
+      "updated_at": "2026-12-09T13:43:43Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4310",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4351,
+      "title": "feat(kv-transfer): MoRIIO \u652f\u6301 PP prefill \u5230 TP+DCP decode \u7684 KV/\u72b6\u6001\u4f20\u8f93\u4e0e DSpark token \u91cd\u6392",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T11:10:25Z",
+      "updated_at": "2026-12-09T13:37:52Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4351",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4323,
+      "title": "MLA prefill host prep: numpy-staged pinned uploads; skip dense cached-prefix metadata on sparse-only steps",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T09:15:10Z",
+      "updated_at": "2026-12-09T13:37:52Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4323",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 3775,
+      "title": "[Scheduler] Opt-in prefill policies for decode-heavy serving: prefill caps, duty cycle, finish/ITL-risk holds, generated-block demotion",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T08:53:22Z",
+      "updated_at": "2026-12-09T13:11:32Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3775",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4354,
+      "title": "perf(runner): skip the TP id broadcast on all-greedy steps",
+      "author": "LiuYinfeng01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T12:51:58Z",
+      "updated_at": "2026-12-09T13:08:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4354",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4353,
+      "title": "perf(dsv41): split-KV for few-token window-only sparse attention steps",
+      "author": "LiuYinfeng01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T12:41:58Z",
+      "updated_at": "2026-12-09T13:01:48Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4353",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3831,
+      "title": "perf(deepseek-v41): fuse and capture quantized prefill attention",
+      "author": "yzhou103",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T07:23:25Z",
+      "updated_at": "2026-12-09T12:57:40Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3831",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4295,
+      "title": "[atomrl] NeMo-RL v0.8's GRPO on the Ray path with Megatron native, and the 261125 release image",
+      "author": "xysheng-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T03:57:57Z",
+      "updated_at": "2026-12-09T12:51:36Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4295",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4350,
+      "title": "perf(atomesh): prepare the decode leg's structured output while P prefills",
+      "author": "wanzhenchn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T10:38:30Z",
+      "updated_at": "2026-12-09T12:30:31Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4350",
+      "labels": [
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4340,
+      "title": "[rollout] Requantize MXFP8 weights in an RL weight sync, and pass IPC buckets along an ATOM engine's GPUs",
+      "author": "xysheng-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T01:54:49Z",
+      "updated_at": "2026-12-09T12:18:18Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4340",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 2629,
+      "title": "follow-up(#2535): mono review items that need no GPU",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-19T06:21:32Z",
+      "updated_at": "2026-12-09T11:27:00Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/2629",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 2995,
+      "title": "feat(kimi-k3): fuse down_proj's E8M0 activation quant into SiTUv2",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-04T12:33:40Z",
+      "updated_at": "2026-12-09T11:23:47Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/2995",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4312,
+      "title": "[Scheduler] ATOM_PREFILL_DELAYER_MIN_NEW_TOKENS: hold prefill until N new tokens before interrupting decode",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T07:55:23Z",
+      "updated_at": "2026-12-09T11:20:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4312",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3053,
+      "title": "feat(kimi-k3): fuse o_proj's E8M0 activation quant into the KDA gated norm",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T04:59:52Z",
+      "updated_at": "2026-12-09T11:19:47Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3053",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4324,
+      "title": "DSA indexer: aiter's sampled stable top-k for wide prefill bands",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T09:15:12Z",
+      "updated_at": "2026-12-09T11:15:59Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4324",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4337,
+      "title": "[MiniMax-M3] SP prefill: SP-prefill MegaMoE steps ignore the FlyDSL chain's 3072-token floor",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T20:57:00Z",
+      "updated_at": "2026-12-09T11:14:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4337",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4308,
+      "title": "[MiniMax-M3] QKV chain: shuffled activation for the split tier's 129-512 rows",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T07:17:54Z",
+      "updated_at": "2026-12-09T11:13:12Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4308",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4298,
+      "title": "[MiniMax-M3] QKV chain: take the preshuffled MXFP8 activation from the input AR",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T04:38:39Z",
+      "updated_at": "2026-12-09T11:00:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4298",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4349,
+      "title": "feat(kv): SWA window KV pool beside the Mooncake Store offload, with bounded save pinning, pinned-host TCP slots and a non-draining dense upload",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T09:52:29Z",
+      "updated_at": "2026-12-09T10:50:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4349",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4190,
+      "title": "Fix gfx1250 fused A8W4 attention for DeepSeek-V4.1",
+      "author": "junhaha666",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T08:16:01Z",
+      "updated_at": "2026-12-09T10:25:37Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4190",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4209,
+      "title": "[k3-455-dev] Kimi-K3 latent MoE: router gate + latent down-projection as one GEMM",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T10:49:55Z",
+      "updated_at": "2026-12-09T10:23:16Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4209",
       "labels": [],
       "draft": false
     },
@@ -174,9 +1013,911 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-05T04:19:51Z",
-      "updated_at": "2026-12-08T15:08:09Z",
+      "updated_at": "2026-12-09T10:16:01Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4238",
       "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4181,
+      "title": "[Kimi-K3.1] Mono K1: lean staging where the default spills (K4 batch 5 / 9, bf16)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T05:10:07Z",
+      "updated_at": "2026-12-09T09:37:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4181",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3545,
+      "title": "fix(compile): a non-first PP stage marks its received tensors dynamic",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T03:32:40Z",
+      "updated_at": "2026-12-09T08:53:32Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3545",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4031,
+      "title": "[atomrl] Qwen3-8B and Qwen3-30B-A3B train-inference logprob consistency",
+      "author": "WuLei-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T06:59:20Z",
+      "updated_at": "2026-12-09T08:50:45Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4031",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3752,
+      "title": "perf(pp): a PP stage posts a frame's RCCL receives without a gloo round trip",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T14:14:43Z",
+      "updated_at": "2026-12-09T08:42:22Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3752",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3747,
+      "title": "fix(rapidserve): an eager decode process compiles its model before READY",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T12:42:38Z",
+      "updated_at": "2026-12-09T08:42:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3747",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3746,
+      "title": "fix(runner): the startup memory profile covers a DP group's unsplit TBO prefill",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T12:40:18Z",
+      "updated_at": "2026-12-09T08:42:19Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3746",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4346,
+      "title": "fix(pd): a Mooncake producer connects to each consumer before its first KV write",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T07:34:52Z",
+      "updated_at": "2026-12-09T08:38:30Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4346",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4347,
+      "title": "feat(weight_cache): load another checkpoint with mono kernels serving and a drafter",
+      "author": "HaonanWang98",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T08:31:37Z",
+      "updated_at": "2026-12-09T08:31:52Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4347",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 3961,
+      "title": "[feat] pause_generation(mode=\"drain\") and CoreManager.drained(): running requests finish, new ones are held",
+      "author": "demonsan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T09:08:30Z",
+      "updated_at": "2026-12-09T08:27:07Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3961",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4345,
+      "title": "Opt into local MXFP8 shared experts on gfx1250 MoRI v2",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T07:33:28Z",
+      "updated_at": "2026-12-09T08:25:52Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4345",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 3937,
+      "title": "[DO NOT MERGE] AtomRL running NeMo-RL v0.8's GRPO on MI355X: all changes in one place, for reference",
+      "author": "xysheng-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T08:51:24Z",
+      "updated_at": "2026-12-09T08:21:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3937",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4128,
+      "title": "perf(minimax-m3): take the greedy Markov block at TP 1 too",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T06:06:34Z",
+      "updated_at": "2026-12-09T07:52:14Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4128",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3495,
+      "title": "perf(minimax-m3): plan cached sparse prefill by prefix saturation",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T05:18:45Z",
+      "updated_at": "2026-12-09T07:52:11Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3495",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3996,
+      "title": "fix(compile): key the torch.compile cache on the traced graph",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T09:52:00Z",
+      "updated_at": "2026-12-09T07:52:07Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3996",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4113,
+      "title": "fix(triton): keep a runtime eps FP32 in every Triton kernel under torch.compile",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T14:20:00Z",
+      "updated_at": "2026-12-09T07:52:04Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4113",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4328,
+      "title": "[Scheduler] Promote a landed P/D receive to its first decode before the prefill delayer",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T12:23:30Z",
+      "updated_at": "2026-12-09T07:30:11Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4328",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4080,
+      "title": "[feat] recapture: drain, record the CUDA graphs again in place, all-engines vote; a failed capture degrades to eager and is recoverable",
+      "author": "demonsan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T05:50:53Z",
+      "updated_at": "2026-12-09T07:29:45Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4080",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3719,
+      "title": "[vLLM] Make the FlyDSL GDN opt-in require its dependency",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T04:06:02Z",
+      "updated_at": "2026-12-09T06:46:10Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3719",
+      "labels": [
+        "ci:vllm"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4000,
+      "title": "[feat] dp_sync: a utility command that runs the model's collectives runs in the same busy-loop round on every DP engine",
+      "author": "demonsan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T10:55:03Z",
+      "updated_at": "2026-12-09T06:30:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4000",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4297,
+      "title": "feat: enable Kimi-K3 pipeline prefill token graphs",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T04:35:38Z",
+      "updated_at": "2026-12-09T06:17:46Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4297",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3559,
+      "title": "test(gfx1250): skip pa_fwd_asm and gfx950-only FP4 / GLM-5.2 kernel tests on other GPUs",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T06:11:18Z",
+      "updated_at": "2026-12-09T05:16:55Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3559",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3977,
+      "title": "fix(openai): abort a stream whose client leaves while it waits in send",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T03:47:54Z",
+      "updated_at": "2026-12-09T05:16:51Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3977",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4309,
+      "title": "perf(deepseek-v41): gather final-layer CSR row pointers in one launch",
+      "author": "yzhou103",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T07:19:00Z",
+      "updated_at": "2026-12-09T05:16:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4309",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4315,
+      "title": "perf(quant): use power-of-two scales for MXFP4 to E4M3FNUZ experts",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T08:46:39Z",
+      "updated_at": "2026-12-09T05:16:27Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4315",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4343,
+      "title": "spec_decode(mtp): make MTP index sharing take effect under torch.compile",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T04:23:13Z",
+      "updated_at": "2026-12-09T04:58:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4343",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3460,
+      "title": "feat(v4): enable prefill TBO for mixed batches",
+      "author": "jiayyu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T07:04:31Z",
+      "updated_at": "2026-12-09T04:57:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3460",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3196,
+      "title": "fix(scheduler): a DP prefill rank whose cost sets the step's target prefills its chunk whole",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-11T06:41:12Z",
+      "updated_at": "2026-12-09T04:39:05Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3196",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3200,
+      "title": "fix(models): the Qwen3.5 MTP drafter loads on a dense target",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-11T06:47:14Z",
+      "updated_at": "2026-12-09T04:38:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3200",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3201,
+      "title": "fix(kv): an abort before decode's pull retires prefill's send claim",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-11T06:59:57Z",
+      "updated_at": "2026-12-09T04:38:51Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3201",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3541,
+      "title": "fix(pd): a producer's staged state-slot gather waits only for the forwards before its request's publication",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T03:20:17Z",
+      "updated_at": "2026-12-09T04:38:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3541",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3543,
+      "title": "fix(kv): a MoRIIO decode that ends before its transfer frees prefill's blocks",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T03:21:08Z",
+      "updated_at": "2026-12-09T04:38:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3543",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3546,
+      "title": "fix(config): DeepSeek-V4 refuses pipeline parallelism by name at startup",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T03:33:07Z",
+      "updated_at": "2026-12-09T04:38:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3546",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3548,
+      "title": "fix(rapidserve): a request receives the token prefill sampled",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T03:33:33Z",
+      "updated_at": "2026-12-09T04:38:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3548",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3691,
+      "title": "fix(offload): an early-load take-back gives back the tier hit its admission spent",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-22T03:18:51Z",
+      "updated_at": "2026-12-09T04:37:51Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3691",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3740,
+      "title": "fix(kv): a MoRIIO prefill frees an unread request's blocks after ATOM_MORIIO_SEND_TIMEOUT_S",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T11:06:18Z",
+      "updated_at": "2026-12-09T04:37:40Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3740",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3743,
+      "title": "fix(tbo): a released UBatchWrapper's workers stop and join",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T11:30:24Z",
+      "updated_at": "2026-12-09T08:53:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3743",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3745,
+      "title": "perf(gdn): an MTP verify lays its metadata out from the previous verdict on the device",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T12:39:45Z",
+      "updated_at": "2026-12-09T04:37:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3745",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3749,
+      "title": "fix(engine): ATOM_WARMUP_PREFILL_BUCKETS=1 builds every prefill row count's kernels at startup",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T13:12:48Z",
+      "updated_at": "2026-12-09T04:36:41Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3749",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3751,
+      "title": "fix(models): each PP stage builds only the embedding, norm and LM head it uses",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T13:41:14Z",
+      "updated_at": "2026-12-09T04:36:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3751",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4269,
+      "title": "Profile EngineCore alongside ModelRunner and merge their traces",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T02:28:17Z",
+      "updated_at": "2026-12-09T04:35:42Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4269",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4301,
+      "title": "Keep decode reservations from restarting the prefill stall timer",
+      "author": "jiayyu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T05:18:37Z",
+      "updated_at": "2026-12-09T04:32:31Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4301",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4311,
+      "title": "mono(glm52): serve 128x128 block-FP8 attention checkpoints as stored",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T07:49:52Z",
+      "updated_at": "2026-12-09T04:31:36Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4311",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3444,
+      "title": "perf(h2d): upload only the block-table rows the device lacks, only as wide as they are",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T18:30:26Z",
+      "updated_at": "2026-12-09T04:31:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3444",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4313,
+      "title": "perf(dsv41): speed up long-prompt CSA and BF16 output projection on MI308X",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T08:37:05Z",
+      "updated_at": "2026-12-09T04:31:20Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4313",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4314,
+      "title": "fix(dspark): respect the device LDS budget for wide draft attention",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T08:46:32Z",
+      "updated_at": "2026-12-09T04:31:10Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4314",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4316,
+      "title": "perf(attention): tune MI308X CSA splits and warps for decode and DSpark verify",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T08:46:46Z",
+      "updated_at": "2026-12-09T04:31:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4316",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4318,
+      "title": "perf(dsv41): fold inverse RoPE into the split-KV combine",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T08:47:07Z",
+      "updated_at": "2026-12-09T04:30:50Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4318",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4207,
+      "title": "perf(dsv41): A8W4 attention adopts aiter's fused Q/O ASM contract (ROCm/aiter#8809)",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T10:20:00Z",
+      "updated_at": "2026-12-09T04:29:48Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4207",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4202,
+      "title": "perf(spec): shorter lossless-sampling launches for the DSpark draft and ratio verify",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T09:17:37Z",
+      "updated_at": "2026-12-09T04:29:46Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4202",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4319,
+      "title": "perf(dsv41): feed per-token FP8 from the mHC seam to attention on gfx942",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T08:48:36Z",
+      "updated_at": "2026-12-09T04:29:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4319",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4199,
+      "title": "perf(dsv4): issue the router GEMM before forking the shared expert",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T09:17:02Z",
+      "updated_at": "2026-12-09T04:29:45Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4199",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4325,
+      "title": "fix(pp): keep a dynamic chunk whose root rounds a few ulp off an aligned size",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T12:02:24Z",
+      "updated_at": "2026-12-09T04:29:27Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4325",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4327,
+      "title": "fix(sglang): expose Native weights_mapping on the Qwen4Exp wrapper (BF16 experts were silently dropped)",
+      "author": "zovonoir",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T12:19:09Z",
+      "updated_at": "2026-12-09T04:29:20Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4327",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3194,
+      "title": "[Offload] umbp_store: KV offload over a Mori UMBP standalone server",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-11T06:28:15Z",
+      "updated_at": "2026-12-09T04:22:05Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3194",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3455,
+      "title": "feat(umbp_store): server-side group eviction \u2014 LinkGroup + pattern cascade",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T04:19:22Z",
+      "updated_at": "2026-12-09T04:21:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3455",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3421,
+      "title": "[Offload] Extend UMBP Store with shared-prefix routing and early load",
+      "author": "ZhangLirong-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T09:23:08Z",
+      "updated_at": "2026-12-09T04:21:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3421",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 3760,
+      "title": "[DSV4.1] FP8 KV cache on gfx942 without AITER MXFP8 sparse attention",
+      "author": "bobofang11235",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T01:33:54Z",
+      "updated_at": "2026-12-09T04:17:41Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3760",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4306,
+      "title": "perf(offload): share_cache P-side stack: deferred Store unpack, side-stream copy, prompt-chain promote, #4188 load pipeline (all default off)",
+      "author": "ZhangLirong-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T06:53:04Z",
+      "updated_at": "2026-12-09T03:53:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4306",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": true
+    },
+    {
+      "number": 3443,
+      "title": "perf(dsv41): write the DSpark input taps straight into the drafter's aux buffer (level 0)",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T18:30:23Z",
+      "updated_at": "2026-12-09T03:42:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3443",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4070,
+      "title": "[MiniMax-M3.1] TP1 prefill: MXFP8 GEMMs read preshuffled e8m0 activation and weight scales",
+      "author": "MengqingCao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T03:12:56Z",
+      "updated_at": "2026-12-09T03:27:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4070",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4201,
+      "title": "perf(loader): return the pinned staging once the batched MoE load is done",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T09:17:25Z",
+      "updated_at": "2026-12-09T03:25:05Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4201",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4200,
+      "title": "perf(engram): unmap the checkpoint from the ranks after filling the DP-shared tables",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T09:17:14Z",
+      "updated_at": "2026-12-09T03:25:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4200",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3881,
+      "title": "Budget and retain eager mixed caches before graph capture",
+      "author": "jiayyu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T06:07:58Z",
+      "updated_at": "2026-12-09T03:07:53Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3881",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3741,
+      "title": "perf(dp): the per-step DP sync packs and reads its rows in one call each",
+      "author": "PerryZhang01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T11:15:55Z",
+      "updated_at": "2026-12-09T03:06:20Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3741",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4342,
+      "title": "feat(minimax-m3): NVFP4 sparse KV on gfx1250 with plan-free sparse prefill by default",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T02:33:16Z",
+      "updated_at": "2026-12-09T02:52:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4342",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4277,
+      "title": "Fix dropped DPA prefill batches with mixed scheduling",
+      "author": "jiayyu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T06:36:15Z",
+      "updated_at": "2026-12-09T02:35:00Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4277",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3971,
+      "title": " fix(moe): run 128x128 block-FP8 experts on aiter's Triton MoE GEMM on gfx1250",
+      "author": "hubertlu-tw",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T02:06:53Z",
+      "updated_at": "2026-12-09T02:18:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3971",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 2274,
+      "title": "[atom-rl] Enable Rollout Router Replay (R3)",
+      "author": "sudhu2k",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-17T21:03:54Z",
+      "updated_at": "2026-12-09T02:06:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/2274",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4334,
+      "title": "[Kimi-K3.1] Mono K2: peek the down batch's ug flags and place the early ug rounds",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T15:52:47Z",
+      "updated_at": "2026-12-09T00:37:26Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4334",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 4338,
+      "title": "[MiniMax-M3] SP prefill MegaMoE: MXFP8 reduce-scatter partials",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T23:50:07Z",
+      "updated_at": "2026-12-08T23:54:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4338",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 3550,
+      "title": "feat(dp): optional RCCL backend for the per-step DP metadata all_gather",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T03:44:12Z",
+      "updated_at": "2026-12-08T23:08:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3550",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 3770,
+      "title": "fix(eplb): bring up the migration communicator at the first migration, not before graph capture",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T06:16:02Z",
+      "updated_at": "2026-12-08T23:08:16Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3770",
+      "labels": [
+        "ci:atom"
+      ],
       "draft": true
     },
     {
@@ -190,20 +1931,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/4333",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 4310,
-      "title": "Store only the local DP LM head weight shard for DeepSeek-V4.1",
-      "author": "junhaha666",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T07:36:40Z",
-      "updated_at": "2026-12-08T14:16:20Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4310",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
     },
     {
       "number": 4332,
@@ -230,83 +1957,6 @@
       "draft": true
     },
     {
-      "number": 4095,
-      "title": "[MiniMax-M3.1] TP1 prefill: MoE per-route rows summed in the next layer's norm, MXFP4 MoE input from the post norm",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T09:53:47Z",
-      "updated_at": "2026-12-08T13:38:15Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4095",
-      "labels": [
-        "ci:atom",
-        "agent-team/hold-landing"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3637,
-      "title": "Merge Kimi BF16 MoE front and combine its reductions",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T09:08:42Z",
-      "updated_at": "2026-12-08T13:36:19Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3637",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3541,
-      "title": "fix(pd): a producer's staged state-slot gather waits only for the forwards before its request's publication",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:20:17Z",
-      "updated_at": "2026-12-08T13:27:54Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3541",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3749,
-      "title": "fix(engine): ATOM_WARMUP_PREFILL_BUCKETS=1 builds every prefill row count's kernels at startup",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T13:12:48Z",
-      "updated_at": "2026-12-08T13:10:47Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3749",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3740,
-      "title": "fix(kv): a MoRIIO prefill frees an unread request's blocks after ATOM_MORIIO_SEND_TIMEOUT_S",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T11:06:18Z",
-      "updated_at": "2026-12-08T13:07:21Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3740",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3746,
-      "title": "fix(runner): the startup memory profile covers a DP group's unsplit TBO prefill",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T12:40:18Z",
-      "updated_at": "2026-12-08T13:03:59Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3746",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4294,
       "title": "Replay native DeepSeek V4.1 mixed batches with prefill token graphs",
       "author": "jiayyu",
@@ -315,42 +1965,6 @@
       "created_at": "2026-12-08T03:51:39Z",
       "updated_at": "2026-12-08T13:00:55Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4294",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3745,
-      "title": "perf(gdn): an MTP verify lays its metadata out from the previous verdict on the device",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T12:39:45Z",
-      "updated_at": "2026-12-08T13:00:18Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3745",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4327,
-      "title": "fix(sglang): expose Native weights_mapping on the Qwen4Exp wrapper (BF16 experts were silently dropped)",
-      "author": "zovonoir",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T12:19:09Z",
-      "updated_at": "2026-12-08T12:58:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4327",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3543,
-      "title": "fix(kv): a MoRIIO decode that ends before its transfer frees prefill's blocks",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:21:08Z",
-      "updated_at": "2026-12-08T12:57:02Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3543",
       "labels": [],
       "draft": false
     },
@@ -393,174 +2007,6 @@
       "draft": false
     },
     {
-      "number": 4325,
-      "title": "fix(pp): keep a dynamic chunk whose root rounds a few ulp off an aligned size",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T12:02:24Z",
-      "updated_at": "2026-12-08T12:33:46Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4325",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3977,
-      "title": "fix(openai): abort a stream whose client leaves while it waits in send",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T03:47:54Z",
-      "updated_at": "2026-12-08T12:31:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3977",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3201,
-      "title": "fix(kv): an abort before decode's pull retires prefill's send claim",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T06:59:57Z",
-      "updated_at": "2026-12-08T12:29:49Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3201",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4102,
-      "title": "[Kimi-K3.1] Run the released DSpark drafter: sliding-window GQA with its KV in a window ring",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T10:05:50Z",
-      "updated_at": "2026-12-08T12:25:58Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4102",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4328,
-      "title": "[Scheduler] Promote a landed P/D receive to its first decode before the prefill delayer",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T12:23:30Z",
-      "updated_at": "2026-12-08T12:23:45Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4328",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3752,
-      "title": "perf(pp): a PP stage posts a frame's RCCL receives without a gloo round trip",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T14:14:43Z",
-      "updated_at": "2026-12-08T12:19:21Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3752",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3691,
-      "title": "fix(offload): an early-load take-back gives back the tier hit its admission spent",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-22T03:18:51Z",
-      "updated_at": "2026-12-08T12:17:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3691",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3751,
-      "title": "fix(models): each PP stage builds only the embedding, norm and LM head it uses",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T13:41:14Z",
-      "updated_at": "2026-12-08T12:14:45Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3751",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3747,
-      "title": "fix(rapidserve): an eager decode process compiles its model before READY",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T12:42:38Z",
-      "updated_at": "2026-12-08T12:11:52Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3747",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3548,
-      "title": "fix(rapidserve): a request receives the token prefill sampled",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:33:33Z",
-      "updated_at": "2026-12-08T12:11:32Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3548",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3743,
-      "title": "fix(tbo): a released UBatchWrapper's workers stop and join",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T11:30:24Z",
-      "updated_at": "2026-12-08T12:10:47Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3743",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3545,
-      "title": "fix(compile): a non-first PP stage marks its received tensors dynamic",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:32:40Z",
-      "updated_at": "2026-12-08T12:10:08Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3545",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3546,
-      "title": "fix(config): DeepSeek-V4 refuses pipeline parallelism by name at startup",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:33:07Z",
-      "updated_at": "2026-12-08T12:07:44Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3546",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3559,
-      "title": "test(gfx1250): skip pa_fwd_asm and gfx950-only FP4 / GLM-5.2 kernel tests on other GPUs",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T06:11:18Z",
-      "updated_at": "2026-12-08T12:07:16Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3559",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 3978,
       "title": "recipes: the M3.1 P/D Store recipe runs in an image without iproute2",
       "author": "PerryZhang01",
@@ -569,54 +2015,6 @@
       "created_at": "2026-11-30T03:48:54Z",
       "updated_at": "2026-12-08T12:03:32Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/3978",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3200,
-      "title": "fix(models): the Qwen3.5 MTP drafter loads on a dense target",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T06:47:14Z",
-      "updated_at": "2026-12-08T11:53:33Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3200",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3196,
-      "title": "fix(scheduler): a DP prefill rank whose cost sets the step's target prefills its chunk whole",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T06:41:12Z",
-      "updated_at": "2026-12-08T11:53:31Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3196",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 2995,
-      "title": "feat(kimi-k3): fuse down_proj's E8M0 activation quant into SiTUv2",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T12:33:40Z",
-      "updated_at": "2026-12-08T11:48:33Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/2995",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 2994,
-      "title": "feat(kimi-k3): fuse o_proj's E8M0 activation quant into the MLA out gate",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T12:33:37Z",
-      "updated_at": "2026-12-08T11:48:31Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/2994",
       "labels": [],
       "draft": false
     },
@@ -645,170 +2043,6 @@
       "draft": false
     },
     {
-      "number": 3593,
-      "title": "feat(mesh): add native vLLM MoRI READ and WRITE routing",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T12:37:04Z",
-      "updated_at": "2026-12-08T11:01:19Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3593",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4091,
-      "title": "fix(mesh): MoRI-IO READ stops dispatching to an unreadable prefill pool; WRITE keeps serve-config pods for legacy peers",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T07:57:19Z",
-      "updated_at": "2026-12-08T10:56:33Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4091",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4090,
-      "title": "feat(mesh): vLLM MoRI-IO prefill DP, heterogeneous TP and spanning DP pools",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T07:57:16Z",
-      "updated_at": "2026-12-08T10:56:29Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4090",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4061,
-      "title": "[Kimi-K3.1] DCP sparse prefill: one-tile owned-slot filter, cast-only q tail, device whole-row work plan",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T19:30:50Z",
-      "updated_at": "2026-12-08T10:52:52Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4061",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3628,
-      "title": "Fuse Kimi ReplaySSM decode and verify with convolution and gate projection",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T06:47:51Z",
-      "updated_at": "2026-12-08T10:36:14Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3628",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4311,
-      "title": "mono(glm52): serve 128x128 block-FP8 attention checkpoints as stored",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T07:49:52Z",
-      "updated_at": "2026-12-08T10:29:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4311",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3431,
-      "title": "[Sgl Atom][Native][perf] cut Qwen4Exp prefill host overhead: HC, GDN, output-gate, QSA and q/k-norm Triton wrappers on aiter's fast_launch",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-16T16:25:42Z",
-      "updated_at": "2026-12-08T10:16:55Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3431",
-      "labels": [
-        "ci:sglang"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4299,
-      "title": "perf(mono): cap the rows the shared mono LM head serves (ATOM_MONO_LM_HEAD_MAX_ROWS)",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T04:56:34Z",
-      "updated_at": "2026-12-08T10:16:51Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4299",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4296,
-      "title": "[MiniMax-M3] TP MegaMoE: pick the decode-size chain by row count only (DSpark taps, last layer)",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T04:35:03Z",
-      "updated_at": "2026-12-08T10:16:45Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4296",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4300,
-      "title": "perf(minimax-m3): DSpark draft context write: split fc across TP, cache writes in one launch",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T04:56:36Z",
-      "updated_at": "2026-12-08T10:16:44Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4300",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3719,
-      "title": "[vLLM] Make the FlyDSL GDN opt-in require its dependency",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T04:06:02Z",
-      "updated_at": "2026-12-08T10:09:54Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3719",
-      "labels": [
-        "ci:vllm"
-      ],
-      "draft": false
-    },
-    {
-      "number": 2629,
-      "title": "follow-up(#2535): mono review items that need no GPU",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-19T06:21:32Z",
-      "updated_at": "2026-12-08T09:42:34Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/2629",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4274,
-      "title": "ci(accuracy): diagnose Kimi runs where every request hits max_gen_toks (output length, samples, state checksums)",
-      "author": "MeiFei-May",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T05:27:38Z",
-      "updated_at": "2026-12-08T09:28:10Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4274",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
       "number": 4293,
       "title": "feat(weight_cache): post_load hooks run again after a load, checked when the launch starts",
       "author": "HaonanWang98",
@@ -821,78 +2055,6 @@
       "draft": true
     },
     {
-      "number": 4315,
-      "title": "perf(quant): use power-of-two scales for MXFP4 to E4M3FNUZ experts",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T08:46:39Z",
-      "updated_at": "2026-12-08T09:21:49Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4315",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4324,
-      "title": "DSA indexer: aiter's sampled stable top-k for wide prefill bands",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T09:15:12Z",
-      "updated_at": "2026-12-08T09:15:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4324",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4323,
-      "title": "MLA prefill host prep: numpy-staged pinned uploads; skip dense cached-prefix metadata on sparse-only steps",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T09:15:10Z",
-      "updated_at": "2026-12-08T09:15:26Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4323",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4318,
-      "title": "perf(dsv41): fold inverse RoPE into the split-KV combine",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T08:47:07Z",
-      "updated_at": "2026-12-08T09:15:11Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4318",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4319,
-      "title": "perf(dsv41): feed per-token FP8 from the mHC seam to attention on gfx942",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T08:48:36Z",
-      "updated_at": "2026-12-08T09:14:08Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4319",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4314,
-      "title": "fix(dspark): respect the device LDS budget for wide draft attention",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T08:46:32Z",
-      "updated_at": "2026-12-08T09:11:35Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4314",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4320,
       "title": "perf(dsv41): fuse mHC gates and RMSNorm on gfx942",
       "author": "ZhiweiYan-96",
@@ -901,42 +2063,6 @@
       "created_at": "2026-12-08T08:48:44Z",
       "updated_at": "2026-12-08T09:09:57Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4320",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4322,
-      "title": "[DSV4.1 Mono] (draft) standalone indexer with the V4 indexer pieces shared in the mono framework (#4117 + refactor)",
-      "author": "junhaha666",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T09:02:30Z",
-      "updated_at": "2026-12-08T09:09:29Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4322",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4316,
-      "title": "perf(attention): tune MI308X CSA splits and warps for decode and DSpark verify",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T08:46:46Z",
-      "updated_at": "2026-12-08T09:03:43Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4316",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4313,
-      "title": "perf(dsv41): speed up long-prompt CSA and BF16 output projection on MI308X",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T08:37:05Z",
-      "updated_at": "2026-12-08T09:00:16Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4313",
       "labels": [],
       "draft": false
     },
@@ -953,32 +2079,6 @@
       "draft": true
     },
     {
-      "number": 3831,
-      "title": "perf(deepseek-v41): fuse and capture quantized prefill attention",
-      "author": "yzhou103",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T07:23:25Z",
-      "updated_at": "2026-12-08T08:44:38Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3831",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 2274,
-      "title": "[atom-rl] Enable Rollout Router Replay (R3)",
-      "author": "sudhu2k",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-17T21:03:54Z",
-      "updated_at": "2026-12-08T08:39:59Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/2274",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
       "number": 3054,
       "title": "feat(kimi-k3): fold the consumer's E8M0 activation quant into the attention residual",
       "author": "qichu-yun",
@@ -987,45 +2087,6 @@
       "created_at": "2026-11-06T04:59:56Z",
       "updated_at": "2026-12-08T08:11:41Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/3054",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3053,
-      "title": "feat(kimi-k3): fuse o_proj's E8M0 activation quant into the KDA gated norm",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T04:59:52Z",
-      "updated_at": "2026-12-08T08:11:41Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3053",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4070,
-      "title": "[MiniMax-M3.1] TP1 prefill: MXFP8 GEMMs read preshuffled e8m0 activation and weight scales",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T03:12:56Z",
-      "updated_at": "2026-12-08T07:58:56Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4070",
-      "labels": [
-        "ci:atom",
-        "agent-team/hold-landing"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4312,
-      "title": "[Scheduler] ATOM_PREFILL_DELAYER_MIN_NEW_TOKENS: hold prefill until N new tokens before interrupting decode",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T07:55:23Z",
-      "updated_at": "2026-12-08T07:58:53Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4312",
       "labels": [],
       "draft": true
     },
@@ -1042,20 +2103,6 @@
       "draft": false
     },
     {
-      "number": 4301,
-      "title": "Keep decode reservations from restarting the prefill stall timer",
-      "author": "jiayyu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T05:18:37Z",
-      "updated_at": "2026-12-08T07:44:05Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4301",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
       "number": 3922,
       "title": "Perf/kda conv1d opt",
       "author": "yanxuer-999",
@@ -1066,72 +2113,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/3922",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 4308,
-      "title": "[MiniMax-M3] QKV chain: shuffled activation for the split tier's 129-512 rows",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T07:17:54Z",
-      "updated_at": "2026-12-08T07:33:16Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4308",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4309,
-      "title": "perf(deepseek-v41): gather final-layer CSR row pointers in one launch",
-      "author": "yzhou103",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T07:19:00Z",
-      "updated_at": "2026-12-08T07:32:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4309",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4277,
-      "title": "Fix dropped DPA prefill batches with mixed scheduling",
-      "author": "jiayyu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T06:36:15Z",
-      "updated_at": "2026-12-08T07:29:54Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4277",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3460,
-      "title": "feat(v4): enable TBO for mixed prefill/decode batches",
-      "author": "jiayyu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T07:04:31Z",
-      "updated_at": "2026-12-08T07:29:52Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3460",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3881,
-      "title": "Budget and retain eager mixed caches before graph capture",
-      "author": "jiayyu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T06:07:58Z",
-      "updated_at": "2026-12-08T07:29:51Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3881",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
     },
     {
       "number": 2961,
@@ -1146,42 +2127,6 @@
       "draft": false
     },
     {
-      "number": 4298,
-      "title": "[MiniMax-M3] QKV chain: take the preshuffled MXFP8 activation from the input AR",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T04:38:39Z",
-      "updated_at": "2026-12-08T07:11:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4298",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4304,
-      "title": "[MiniMax-M3] AR + Gemma RMSNorm helpers: MXFP8 output in the preshuffled GEMM operand layout",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T06:12:46Z",
-      "updated_at": "2026-12-08T07:01:50Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4304",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4128,
-      "title": "perf(minimax-m3): take the greedy Markov block at TP 1 too",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T06:06:34Z",
-      "updated_at": "2026-12-08T07:01:31Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4128",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 3896,
       "title": "Kimi-K3.1 KDA prefill: paged FlashKDA state, aiter tile conv, checkpoint split",
       "author": "whx-sjtu",
@@ -1192,33 +2137,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/3896",
       "labels": [
         "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4306,
-      "title": "perf(offload): deferred Store unpack with non-blocking reap + opt-in side-stream copy (ATOM_STORE_DEFER_UNPACK / ATOM_STORE_SIDE_STREAM_COPY, default off)",
-      "author": "ZhangLirong-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T06:53:04Z",
-      "updated_at": "2026-12-08T06:54:26Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4306",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4185,
-      "title": "MiniMax-M3: keep 1/TP of the index K cache per rank under ATOM_M3_INDEX_CACHE_SPLIT",
-      "author": "georgelin0825",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T06:44:04Z",
-      "updated_at": "2026-12-08T06:09:11Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4185",
-      "labels": [
-        "ci:atom",
-        "LGTM"
       ],
       "draft": false
     },
@@ -1243,106 +2161,6 @@
       "created_at": "2026-12-07T08:06:20Z",
       "updated_at": "2026-12-08T05:58:43Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4281",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4284,
-      "title": "fix(mesh): charge a planned prefill while its pair's decode is selected",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T09:37:55Z",
-      "updated_at": "2026-12-08T05:58:38Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4284",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3495,
-      "title": "perf(minimax-m3): plan cached sparse prefill by prefix saturation",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T05:18:45Z",
-      "updated_at": "2026-12-08T05:51:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3495",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4190,
-      "title": "Fix gfx1250 fused A8W4 attention for DeepSeek-V4.1",
-      "author": "junhaha666",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T08:16:01Z",
-      "updated_at": "2026-12-08T05:41:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4190",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3980,
-      "title": "[AtomRL] Add score centering for vLLM rollout, plus Megatron trainer memory fixes",
-      "author": "wenchenvincent",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T05:02:01Z",
-      "updated_at": "2026-12-08T05:24:10Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3980",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4297,
-      "title": "feat: enable Kimi-K3 pipeline prefill token graphs",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T04:35:38Z",
-      "updated_at": "2026-12-08T05:15:48Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4297",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3727,
-      "title": "Fix FP8 block MoE loading for TP shards smaller than a quantization block",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T05:21:46Z",
-      "updated_at": "2026-12-08T05:04:01Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3727",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4135,
-      "title": "[atomrl] Kimi K3 DSpark draft distillation in bf16",
-      "author": "ZhuoBohang-AMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T09:22:30Z",
-      "updated_at": "2026-12-08T04:43:51Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4135",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4117,
-      "title": "[DSV4.1 Mono] standalone paged indexer: multi-CTA long-row selection, wide steps, TP fixes",
-      "author": "junhaha666",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T16:38:20Z",
-      "updated_at": "2026-12-08T04:40:20Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4117",
       "labels": [],
       "draft": false
     },
@@ -1398,18 +2216,6 @@
       "draft": false
     },
     {
-      "number": 4269,
-      "title": "Profile EngineCore alongside ModelRunner and merge their traces",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T02:28:17Z",
-      "updated_at": "2026-12-08T03:08:58Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4269",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4191,
       "title": "Support native eager mixed prefill and decode on DeepSeek V4.1",
       "author": "jiayyu",
@@ -1448,70 +2254,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/3988",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 3971,
-      "title": " fix(moe): run 128x128 block-FP8 experts on aiter's Triton MoE GEMM on gfx1250",
-      "author": "hubertlu-tw",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T02:06:53Z",
-      "updated_at": "2026-12-08T02:56:40Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3971",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3550,
-      "title": "feat(dp): optional RCCL backend for the per-step DP metadata all_gather",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:44:12Z",
-      "updated_at": "2026-12-08T02:51:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3550",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3770,
-      "title": "fix(eplb): bring up the migration communicator at the first migration, not before graph capture",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T06:16:02Z",
-      "updated_at": "2026-12-08T02:51:14Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3770",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": true
-    },
-    {
-      "number": 3206,
-      "title": "feat(mesh): session affinity 3/4 \u2014 configurable session keys, TTL and table size for dp_sticky",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T08:50:19Z",
-      "updated_at": "2026-12-08T02:44:40Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3206",
-      "labels": [
-        "ci:mesh"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4183,
-      "title": "[DeepSeek-V4.1] Share H64 work plans across eligible fused FP8 decode layers",
-      "author": "yzhou103",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T06:14:16Z",
-      "updated_at": "2026-12-08T02:37:35Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4183",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 4068,
@@ -1564,18 +2306,6 @@
       "draft": true
     },
     {
-      "number": 3937,
-      "title": "[wip][atomrl] GRPOPerf: NeMo-RL v0.8's GRPO performance cases on MI355X, running NeMo-RL's GRPO",
-      "author": "xysheng-AMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T08:51:24Z",
-      "updated_at": "2026-12-07T23:07:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3937",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4288,
       "title": "feat(mesh): a vLLM gRPC model profile that renders and reads DeepSeek-V4.1 as vLLM does",
       "author": "whx-sjtu",
@@ -1612,18 +2342,6 @@
       "draft": true
     },
     {
-      "number": 4150,
-      "title": "fix(mla): a captured verify gives each request q keys, not one (TP1 / DP-attention spec decode)",
-      "author": "rbrugaro-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T18:58:33Z",
-      "updated_at": "2026-12-07T17:30:43Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4150",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4003,
       "title": "feat(umbp): enable M3 canonical PP-DP HBM and DRAM sharing",
       "author": "wuyl1",
@@ -1648,33 +2366,6 @@
       "draft": false
     },
     {
-      "number": 3946,
-      "title": "feat(mesh): UMBP share groups 1/2 \u2014 ATOM reports each rank's shared pool and the blocks it copies in",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T12:21:58Z",
-      "updated_at": "2026-12-07T14:34:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3946",
-      "labels": [
-        "ci:atom",
-        "ci:mesh"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4244,
-      "title": "[Kimi-K3.1] Mono K1: whole-line in_proj weight loads at one token group",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T22:47:50Z",
-      "updated_at": "2026-12-07T13:36:50Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4244",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 4271,
       "title": "[feat] Extensions: load ATOM_EXTENSIONS and key compile caches in vLLM, SGLang, and RTP-LLM plugin mode",
       "author": "demonsan",
@@ -1697,32 +2388,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/3882",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 3620,
-      "title": "feat(mesh): UMBP share groups 2/2 \u2014 cache_aware counts prefixes a DP rank copies in from its share group",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T05:30:50Z",
-      "updated_at": "2026-12-07T09:11:10Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3620",
-      "labels": [
-        "ci:mesh"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4113,
-      "title": "fix(triton): keep a runtime eps FP32 in every Triton kernel under torch.compile",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T14:20:00Z",
-      "updated_at": "2026-12-07T08:20:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4113",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 4192,
@@ -1763,18 +2428,6 @@
       "draft": false
     },
     {
-      "number": 3775,
-      "title": "[Scheduler] Opt-in prefill policies for decode-heavy serving: prefill caps, duty cycle, finish/ITL-risk holds, generated-block demotion",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T08:53:22Z",
-      "updated_at": "2026-12-07T08:09:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3775",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4188,
       "title": "[Offload] Opt-in pipelined Mooncake Store loads (ATOM_STORE_LOAD_PIPELINE)",
       "author": "MengqingCao",
@@ -1786,32 +2439,6 @@
       "labels": [
         "ci:atom"
       ],
-      "draft": false
-    },
-    {
-      "number": 3567,
-      "title": "feat(mesh): charge decode least_load when the request is selected",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T07:40:33Z",
-      "updated_at": "2026-12-07T08:06:42Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3567",
-      "labels": [
-        "ci:mesh"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3996,
-      "title": "fix(compile): key the torch.compile cache on the traced graph",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T09:52:00Z",
-      "updated_at": "2026-12-07T07:25:29Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3996",
-      "labels": [],
       "draft": false
     },
     {
@@ -1829,57 +2456,6 @@
       "draft": false
     },
     {
-      "number": 4083,
-      "title": "feat(mesh): --least-load-order requests places decode by in-flight requests first",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T06:44:11Z",
-      "updated_at": "2026-12-07T05:55:16Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4083",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3953,
-      "title": "test(mesh): decode least_load on vLLM P/D streaming",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-28T14:11:40Z",
-      "updated_at": "2026-12-07T05:37:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3953",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3568,
-      "title": "ci(mesh): select agentic prefill and least_load decode on two DPA cases",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T07:40:36Z",
-      "updated_at": "2026-12-07T05:37:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3568",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4270,
-      "title": "[ATOM gRPC] P/D early handoff over gRPC: the prefill answers its handoff when P schedules it",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T02:53:39Z",
-      "updated_at": "2026-12-07T03:51:19Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4270",
-      "labels": [
-        "ci:atom",
-        "ci:mesh"
-      ],
-      "draft": false
-    },
-    {
       "number": 4186,
       "title": "[Muse][Perf] Integrate the gfx1250 AITER and FlyDSL operators",
       "author": "junhaha666",
@@ -1888,18 +2464,6 @@
       "created_at": "2026-12-04T06:59:41Z",
       "updated_at": "2026-12-07T03:24:26Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4186",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4224,
-      "title": "perf(atomesh): the decode leg's structured output is prepared while P prefills",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T15:20:29Z",
-      "updated_at": "2026-12-07T02:21:52Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4224",
       "labels": [],
       "draft": true
     },
@@ -2112,18 +2676,6 @@
       "draft": false
     },
     {
-      "number": 4235,
-      "title": "recipes: DeepSeek-V4.1-Flash P/D deployment recipe for MI355X (SemiAnalysis InferenceX AgentX)",
-      "author": "ZhangLirong-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T02:25:43Z",
-      "updated_at": "2026-12-07T01:21:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4235",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 4081,
       "title": "[KV offload] lmcache_mp: backend protocol (mp/api.py), in-repo LMCache backend, conformance kit",
       "author": "yhl-amd",
@@ -2159,76 +2711,6 @@
       "updated_at": "2026-12-07T01:13:02Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/4187",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4199,
-      "title": "perf(dsv4): issue the router GEMM before forking the shared expert",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T09:17:02Z",
-      "updated_at": "2026-12-07T01:12:22Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4199",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4200,
-      "title": "perf(engram): unmap the checkpoint from the ranks after filling the DP-shared tables",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T09:17:14Z",
-      "updated_at": "2026-12-07T01:12:18Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4200",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4201,
-      "title": "perf(loader): return the pinned staging once the batched MoE load is done",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T09:17:25Z",
-      "updated_at": "2026-12-07T01:12:08Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4201",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4202,
-      "title": "perf(spec): shorter lossless-sampling launches for the DSpark draft and ratio verify (bit-exact)",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T09:17:37Z",
-      "updated_at": "2026-12-07T01:12:03Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4202",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4207,
-      "title": "perf(dsv41): A8W4 attention adopts aiter's fused Q/O ASM contract (ROCm/aiter#8809)",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T10:20:00Z",
-      "updated_at": "2026-12-07T01:11:58Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4207",
-      "labels": [
-        "ci:atom"
-      ],
       "draft": false
     },
     {
@@ -2340,20 +2822,6 @@
       "draft": false
     },
     {
-      "number": 3784,
-      "title": "[MiniMax-M3] ATOM_MONO_MAX_ROWS caps the decode rows routed to Mono",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T13:28:23Z",
-      "updated_at": "2026-12-05T09:40:06Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3784",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
       "number": 4239,
       "title": "feat(moe): ATOM_MORI_ZERO_COPY writes the routed experts' output into\u2026",
       "author": "amirakb89",
@@ -2364,44 +2832,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/4239",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 3194,
-      "title": "[Offload] umbp_store: KV offload over a Mori UMBP standalone server",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T06:28:15Z",
-      "updated_at": "2026-12-05T05:12:53Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3194",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3421,
-      "title": "[Offload] Extend UMBP Store with shared-prefix routing and early load",
-      "author": "ZhangLirong-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-16T09:23:08Z",
-      "updated_at": "2026-12-05T05:12:15Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3421",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3455,
-      "title": "feat(umbp_store): server-side group eviction \u2014 LinkGroup + pattern cascade",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T04:19:22Z",
-      "updated_at": "2026-12-05T05:12:14Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3455",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 3724,
@@ -2440,68 +2870,6 @@
       "draft": false
     },
     {
-      "number": 4215,
-      "title": "feat(mesh): the keys vLLM's Mooncake Store connector gives a prompt's blocks",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:52:36Z",
-      "updated_at": "2026-12-04T16:33:56Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4215",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4217,
-      "title": "feat(mesh): a declared store's key rule is held to its readers' own block hashes (rule_check of /kv_storage/sources)",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:52:40Z",
-      "updated_at": "2026-12-04T16:33:51Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4217",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4214,
-      "title": "feat(mesh): KV events follow a hybrid model's full-attention group (DeepSeek-V4.1 on vLLM)",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:52:34Z",
-      "updated_at": "2026-12-04T16:28:06Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4214",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4216,
-      "title": "feat(mesh): a store vLLM engines share is declared to the router, asked by their keys and counted by cache_aware and agentic (--kv-storage-source)",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:52:38Z",
-      "updated_at": "2026-12-04T16:27:41Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4216",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4182,
-      "title": "fix(mesh): a vLLM prefill ends length-capped, so its blocks reach decode",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T05:35:31Z",
-      "updated_at": "2026-12-04T16:08:48Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4182",
-      "labels": [
-        "ci:mesh"
-      ],
-      "draft": false
-    },
-    {
       "number": 4220,
       "title": "[Qwen4] Apply the qwen4_moe aliases before SGLang parses the checkpoint",
       "author": "zovonoir",
@@ -2522,42 +2890,6 @@
       "created_at": "2026-08-28T07:40:37Z",
       "updated_at": "2026-12-04T12:56:26Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/2074",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4213,
-      "title": "chore(mesh): main merged with #3991, the base of the vLLM KV stack (carrier, not for review)",
-      "author": "wanzhenchn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T12:52:32Z",
-      "updated_at": "2026-12-04T12:52:48Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4213",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 4212,
-      "title": "[455-CI] bootbatch.sh: native voltage reads alike, a voltage difference is a NOTE, 60 min load window",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T11:11:18Z",
-      "updated_at": "2026-12-04T12:39:48Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4212",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 4209,
-      "title": "[k3-455-dev] Kimi-K3 latent MoE: router gate + latent down-projection as one GEMM",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T10:49:55Z",
-      "updated_at": "2026-12-04T11:13:22Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4209",
       "labels": [],
       "draft": true
     },
@@ -2594,32 +2926,6 @@
       "created_at": "2026-11-30T08:26:45Z",
       "updated_at": "2026-12-04T06:54:00Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/3989",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 3443,
-      "title": "perf(dsv41): write the DSpark input taps straight into the drafter's aux buffer (level 0)",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-16T18:30:23Z",
-      "updated_at": "2026-12-04T06:45:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3443",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4175,
-      "title": "[ATOM gRPC] Session: less work per request in the API process (prompt ids, hash chain, KV block ids)",
-      "author": "Yuechguo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T04:27:23Z",
-      "updated_at": "2026-12-04T04:43:44Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4175",
       "labels": [],
       "draft": false
     },
@@ -3034,20 +3340,6 @@
       "draft": false
     },
     {
-      "number": 3444,
-      "title": "perf(h2d): upload only the block-table rows the device lacks, only as wide as they are",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-16T18:30:26Z",
-      "updated_at": "2026-12-03T03:00:40Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3444",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
       "number": 3876,
       "title": "perf(dsv41): run gfx942 prefill mHC seams on a row kernel and one hipBLASLt GEMM",
       "author": "bobofang11235",
@@ -3202,20 +3494,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/4107",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 3760,
-      "title": "[DSV4.1] FP8 KV cache on gfx942 without AITER MXFP8 sparse attention",
-      "author": "bobofang11235",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T01:33:54Z",
-      "updated_at": "2026-12-02T10:38:51Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3760",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
     },
     {
       "number": 4062,
@@ -3638,18 +3916,6 @@
       "draft": false
     },
     {
-      "number": 3566,
-      "title": "fix(mesh): sample power_of_two load per instance and drop failures",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T07:40:31Z",
-      "updated_at": "2026-12-01T04:34:04Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3566",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 3582,
       "title": "Split qualified Kimi KDA prefill input projections",
       "author": "whx-sjtu",
@@ -3786,18 +4052,6 @@
       "draft": true
     },
     {
-      "number": 3991,
-      "title": "feat(mesh): follow native vLLM workers' KV events for cache_aware --kv-events",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T08:59:41Z",
-      "updated_at": "2026-11-30T10:18:25Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3991",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 3625,
       "title": "feat(kimi-k3.1): stage a PP stage's MLA rows and KDA state for a DCP decode",
       "author": "MengqingCao",
@@ -3908,18 +4162,6 @@
       "draft": true
     },
     {
-      "number": 3890,
-      "title": "feat(mesh): power_of_two reads vLLM /metrics load per url@rank",
-      "author": "MengqingCao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T09:18:23Z",
-      "updated_at": "2026-11-28T16:23:53Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3890",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 2959,
       "title": "[Kimi-K3] Midstep KDA state checkpoints from the FlashKDA recurrence",
       "author": "davzhuAMD",
@@ -3990,18 +4232,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/3931",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 3828,
-      "title": "feat(kv): opt into native L1 FABRIC sharing across trays",
-      "author": "wuyl1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T05:44:38Z",
-      "updated_at": "2026-11-27T06:56:45Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3828",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 3367,
@@ -4598,18 +4828,6 @@
       "draft": true
     },
     {
-      "number": 3741,
-      "title": "perf(dp): the per-step DP sync packs and reads its rows in one call each",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T11:15:55Z",
-      "updated_at": "2026-11-24T11:18:05Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3741",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 3164,
       "title": "[DSV4.1] Fuse the FP8 shared expert into the MXFP4 MoE under ATOM_FUSE_MXFP8_SHARED_INTO_MXFP4",
       "author": "JiaoliangYu",
@@ -4682,30 +4900,6 @@
       "created_at": "2026-11-24T03:24:37Z",
       "updated_at": "2026-11-24T07:15:06Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/3766",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3767,
-      "title": "fix(utils): resolve ROCm GPU UUIDs in *_VISIBLE_DEVICES to the physical index",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T03:50:14Z",
-      "updated_at": "2026-11-24T04:00:28Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3767",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3655,
-      "title": "fix(pd): Mooncake registers a rank on the HCA behind its GPU's PCIe switch, not rdma<HIP ordinal>",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T07:13:52Z",
-      "updated_at": "2026-11-24T02:20:36Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3655",
       "labels": [],
       "draft": true
     },
@@ -4808,18 +5002,6 @@
       "html_url": "https://github.com/ROCm/ATOM/pull/3694",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 3538,
-      "title": "fix(frontend): a non-streamed chat or completion response renders its prompt ids with msgspec",
-      "author": "PerryZhang01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T03:06:45Z",
-      "updated_at": "2026-11-23T11:29:23Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3538",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 3560,
@@ -7727,13 +7909,158 @@
       "draft": true
     },
     {
+      "number": 4274,
+      "title": "ci(accuracy): diagnose Kimi zero scores (output length, samples, per-step weight checksums)",
+      "author": "MeiFei-May",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T05:27:38Z",
+      "updated_at": "2026-12-09T16:43:33Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4274",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4150,
+      "title": "fix(mla): a captured verify gives each request q keys, not one (TP1 / DP-attention spec decode)",
+      "author": "rbrugaro-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-03T18:58:33Z",
+      "updated_at": "2026-12-09T16:41:20Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4150",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4352,
+      "title": "fix(pd): restore the pre-#4289 producer defer default (DSv4.1 P/D c2048 -17% y); #4289 rule behind ATOM_PD_PRODUCER_DEFER_OUTPUT",
+      "author": "ZhangLirong-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-09T11:16:45Z",
+      "updated_at": "2026-12-09T14:52:02Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4352",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4361,
+      "title": "[455-CI] 2026-12-09 GSM8K session: all 8 models pass on the 20261209 image",
+      "author": "qichu-yun",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-09T14:37:51Z",
+      "updated_at": "2026-12-09T14:39:35Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4361",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4336,
+      "title": "Model runners off userptr host memory: GPU-mapped host memory and DP Engram tables in GTT (decode freezes under memory compaction)",
+      "author": "yifehuan",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T19:14:14Z",
+      "updated_at": "2026-12-09T08:42:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4336",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4235,
+      "title": "recipes: DeepSeek-V4.1-Flash P/D deployment recipe for MI355X (SemiAnalysis InferenceX AgentX)",
+      "author": "ZhangLirong-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T02:25:43Z",
+      "updated_at": "2026-12-09T07:40:15Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4235",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3628,
+      "title": "Fuse Kimi ReplaySSM decode and verify with convolution and gate projection",
+      "author": "whx-sjtu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-20T06:47:51Z",
+      "updated_at": "2026-12-09T07:33:26Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3628",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4289,
+      "title": "feat(pd): a P/D producer keeps deferred output, also with recurrent state",
+      "author": "ZhangLirong-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T00:15:32Z",
+      "updated_at": "2026-12-09T07:01:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4289",
+      "labels": [
+        "ci:atom",
+        "ci:mesh"
+      ],
+      "draft": false
+    },
+    {
+      "number": 3828,
+      "title": "feat(kv): opt into native L1 FABRIC sharing across trays",
+      "author": "wuyl1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-25T05:44:38Z",
+      "updated_at": "2026-12-09T07:00:13Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/3828",
+      "labels": [
+        "ci:atom"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4212,
+      "title": "[455-CI] bootbatch.sh: native voltage reads alike, a voltage difference is a NOTE, 60 min load window",
+      "author": "qichu-yun",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T11:11:18Z",
+      "updated_at": "2026-12-09T05:51:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4212",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 4339,
+      "title": "review-pr: update Atom Bot allowlist",
+      "author": "zufayu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-09T01:32:48Z",
+      "updated_at": "2026-12-09T02:05:53Z",
+      "html_url": "https://github.com/ROCm/ATOM/pull/4339",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 3929,
       "title": "[rollout] Requantize FP8 experts in an RL weight sync",
       "author": "xysheng-AMD",
       "state": "closed",
       "merged": true,
       "created_at": "2026-11-27T06:58:24Z",
-      "updated_at": "2026-12-08T16:45:20Z",
+      "updated_at": "2026-12-08T23:43:35Z",
       "html_url": "https://github.com/ROCm/ATOM/pull/3929",
       "labels": [],
       "draft": false
@@ -8390,115 +8717,6 @@
       "labels": [
         "ci:atom"
       ],
-      "draft": false
-    },
-    {
-      "number": 3619,
-      "title": "perf(minimax-m3): fuse SwiGLU-OAI with the down projection's MXFP8 quant",
-      "author": "XiaobingSuper",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-20T05:17:04Z",
-      "updated_at": "2026-12-04T13:39:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3619",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3611,
-      "title": "perf(minimax-m3): feed native MXFP8 linears from the fused AR + RMSNorm + MXFP8 quant",
-      "author": "XiaobingSuper",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-20T02:58:43Z",
-      "updated_at": "2026-12-04T13:38:59Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3611",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4001,
-      "title": "[DeepSeek-V4.1] Mono TP8: run kernel, Engram projection in the layer before, plain index lists, L20 compressor projection",
-      "author": "yifehuan",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T11:46:15Z",
-      "updated_at": "2026-12-04T13:01:05Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4001",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4140,
-      "title": "[P/D] PP producer: keep no saved prefill on a stage",
-      "author": "Jasen2201",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-03T11:04:44Z",
-      "updated_at": "2026-12-04T11:22:05Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4140",
-      "labels": [
-        "LGTM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 3877,
-      "title": "feat(weight_cache): one daemon entry, stop / load / restore in place, EPLB placement",
-      "author": "HaonanWang98",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-26T03:58:05Z",
-      "updated_at": "2026-12-04T11:09:41Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/3877",
-      "labels": [
-        "ci:atom"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4208,
-      "title": "[455-CI] Qwen3.6 recipe: review follow-up to #4193",
-      "author": "qichu-yun",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-04T10:45:26Z",
-      "updated_at": "2026-12-04T11:09:01Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4208",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 2616,
-      "title": "fix(moe): keep the shared expert unfused on MegaMoE's MoRI dispatch",
-      "author": "XiaobingSuper",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-16T13:58:39Z",
-      "updated_at": "2026-12-04T10:57:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/2616",
-      "labels": [
-        "ci:atom",
-        "LGTM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4193,
-      "title": "[455-CI] Test Qwen3.6-35B-A3B on 4 GPUs instead of Qwen3.5 on 1",
-      "author": "qichu-yun",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-04T08:51:56Z",
-      "updated_at": "2026-12-04T10:45:49Z",
-      "html_url": "https://github.com/ROCm/ATOM/pull/4193",
-      "labels": [],
       "draft": false
     }
   ]

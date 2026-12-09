@@ -1,6 +1,144 @@
 {
-  "collected_at": "2026-12-08T19:52:46Z",
+  "collected_at": "2026-12-09T22:52:20Z",
   "issues": [
+    {
+      "number": 9533,
+      "title": "[FlyDSL] QuickAllReduce INT4 saturates BF16 inputs above 65504; a real model hits it (spec-decode draft)",
+      "author": "ajassani",
+      "state": "open",
+      "created_at": "2026-12-09T22:04:00Z",
+      "updated_at": "2026-12-09T22:04:00Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9533",
+      "labels": []
+    },
+    {
+      "number": 8734,
+      "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "created_at": "2026-11-26T06:03:37Z",
+      "updated_at": "2026-12-09T21:48:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8734",
+      "labels": []
+    },
+    {
+      "number": 6732,
+      "title": "[Bug] gfx942: fp8 MLA decode mla_a8w8_qh64_qseqlen4_gqaratio16_ps does not apply kv_scale to V",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-10-20T18:44:00Z",
+      "updated_at": "2026-12-09T16:27:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6732",
+      "labels": []
+    },
+    {
+      "number": 9528,
+      "title": "[MLA] test_mla_persistent_round_robin.py: unit FP8 scales and no failing output check",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:06:03Z",
+      "updated_at": "2026-12-09T16:06:03Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9528",
+      "labels": []
+    },
+    {
+      "number": 9527,
+      "title": "[MLA] gfx942 FP8 decode mla_a8w8_qh8_qseqlen1_gqaratio8_v1: intermittent illegal memory access at ctx >= 4096",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:06:01Z",
+      "updated_at": "2026-12-09T16:06:01Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9527",
+      "labels": []
+    },
+    {
+      "number": 9526,
+      "title": "[MLA] gfx950 FP8 non-persistent decode mla_a8w8_qh64_qseqlen4_gqaratio16 returns wrong output depending on memory state",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:03:07Z",
+      "updated_at": "2026-12-09T16:03:07Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9526",
+      "labels": []
+    },
+    {
+      "number": 9070,
+      "title": "[Bug] MI355X (gfx950): fused MoE 2-stage drops the addend \u2014 accumulating stage2 returns wrong result (bf16)",
+      "author": "kangwangamd",
+      "state": "open",
+      "created_at": "2026-12-02T10:21:19Z",
+      "updated_at": "2026-12-09T08:14:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9070",
+      "labels": [
+        "bug",
+        "High Priority",
+        "HIP",
+        "Config",
+        "ASM"
+      ]
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-09T07:26:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9503,
+      "title": "[Aiter Test] Low-confidence culprit candidate d898e795fa: [FlyDSL] [MoE] moev2 PR3: MoeEngine and the multi-GPU MoE classes as v2 segments (not graduated) (#9209)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-09T07:20:35Z",
+      "updated_at": "2026-12-09T07:20:35Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9503",
+      "labels": []
+    },
+    {
+      "number": 9492,
+      "title": "[Issue]: gfx1250 bf16 FMHA forward (D64/D128): K/V offset clamp zeroes the TDM descriptor type; FFM aborts with the default s_opt=0x7",
+      "author": "riptide-compute",
+      "state": "open",
+      "created_at": "2026-12-09T02:00:26Z",
+      "updated_at": "2026-12-09T02:18:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9492",
+      "labels": []
+    },
+    {
+      "number": 9180,
+      "title": "gfx950: gemm_a8w8_CK and ASM gemm_a8w8_blockscale_bpreshuffle are run-to-run nondeterministic (split-K bf16 atomics)",
+      "author": "ajassani",
+      "state": "open",
+      "created_at": "2026-12-03T20:09:17Z",
+      "updated_at": "2026-12-09T01:19:18Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9180",
+      "labels": []
+    },
+    {
+      "number": 9184,
+      "title": "gemm_a8w8 (per-token): tuned CK split-K configs on gfx950 add partials in the output dtype, 2.5x error and nondeterministic",
+      "author": "KHassanQazi",
+      "state": "open",
+      "created_at": "2026-12-03T21:54:16Z",
+      "updated_at": "2026-12-09T01:19:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9184",
+      "labels": []
+    },
+    {
+      "number": 9483,
+      "title": "[Triton] GDN / KDA l2norm_fwd and l2norm_bwd still ignore non-contiguous 2D strides after #5624 (wrong reads / OOB on expanded views) and GDN lacks int64 offset widening",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-08T22:10:04Z",
+      "updated_at": "2026-12-08T23:13:59Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9483",
+      "labels": []
+    },
     {
       "number": 9469,
       "title": "[Issue]: fused_moe FP8 blockscale (per_1x128): the one-stage asm kernels are not repeatable, also at top-k 1 and 2 (gfx950)",
@@ -62,18 +200,6 @@
       "labels": []
     },
     {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-08T09:59:33Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
-    },
-    {
       "number": 9252,
       "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
       "author": "Arist12",
@@ -91,16 +217,6 @@
       "created_at": "2026-12-08T07:14:01Z",
       "updated_at": "2026-12-08T07:14:01Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9443",
-      "labels": []
-    },
-    {
-      "number": 9441,
-      "title": "[Tests] op_tests/test_gemm_group32_interface.py: three cases fail on main (gfx950)",
-      "author": "MengqingCao",
-      "state": "open",
-      "created_at": "2026-12-08T06:36:03Z",
-      "updated_at": "2026-12-08T06:36:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9441",
       "labels": []
     },
     {
@@ -167,16 +283,6 @@
       "created_at": "2026-12-04T23:00:54Z",
       "updated_at": "2026-12-07T15:53:32Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9270",
-      "labels": []
-    },
-    {
-      "number": 8734,
-      "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "created_at": "2026-11-26T06:03:37Z",
-      "updated_at": "2026-12-07T15:40:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8734",
       "labels": []
     },
     {
@@ -260,22 +366,6 @@
       "labels": []
     },
     {
-      "number": 9070,
-      "title": "[Bug] MI355X (gfx950): fused MoE 2-stage drops the addend \u2014 accumulating stage2 returns wrong result (bf16)",
-      "author": "kangwangamd",
-      "state": "open",
-      "created_at": "2026-12-02T10:21:19Z",
-      "updated_at": "2026-12-05T02:16:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9070",
-      "labels": [
-        "bug",
-        "High Priority",
-        "HIP",
-        "Config",
-        "ASM"
-      ]
-    },
-    {
       "number": 7777,
       "title": "[Issue]: pa_decode_sparse fp8 and v4-unified paths wrong at kv_len=136 on gfx1250; with_extra fails",
       "author": "andyluo7",
@@ -357,26 +447,6 @@
         "bug",
         "ASM"
       ]
-    },
-    {
-      "number": 9180,
-      "title": "gfx950: gemm_a8w8_CK and ASM gemm_a8w8_blockscale_bpreshuffle are run-to-run nondeterministic (split-K bf16 atomics)",
-      "author": "ajassani",
-      "state": "open",
-      "created_at": "2026-12-03T20:09:17Z",
-      "updated_at": "2026-12-04T01:43:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9180",
-      "labels": []
-    },
-    {
-      "number": 9184,
-      "title": "gemm_a8w8 (per-token): tuned CK split-K configs on gfx950 add partials in the output dtype, 2.5x error and nondeterministic",
-      "author": "KHassanQazi",
-      "state": "open",
-      "created_at": "2026-12-03T21:54:16Z",
-      "updated_at": "2026-12-04T01:42:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9184",
-      "labels": []
     },
     {
       "number": 6643,
@@ -2978,16 +3048,6 @@
       "created_at": "2026-10-12T04:53:42Z",
       "updated_at": "2026-11-23T13:04:00Z",
       "html_url": "https://github.com/ROCm/aiter/issues/6413",
-      "labels": []
-    },
-    {
-      "number": 6732,
-      "title": "[Bug] gfx942: fp8 MLA decode mla_a8w8_qh64_qseqlen4_gqaratio16_ps does not apply kv_scale to V",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-10-20T18:44:00Z",
-      "updated_at": "2026-11-23T13:03:59Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6732",
       "labels": []
     },
     {

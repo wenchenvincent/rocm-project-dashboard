@@ -1,6 +1,42 @@
 {
-  "collected_at": "2026-12-08T19:52:01Z",
+  "collected_at": "2026-12-09T22:51:47Z",
   "prs": [
+    {
+      "number": 13128,
+      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
+      "author": "djsaunde",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T04:28:59Z",
+      "updated_at": "2026-12-09T21:46:45Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13128",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13062,
+      "title": "[AMD] Saturate nested loop trip count in range analysis",
+      "author": "Liang-jianhao97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T05:16:48Z",
+      "updated_at": "2026-12-09T19:17:36Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13062",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13040,
+      "title": "[AMD] Fix dot_scaled with fp4 not packed along K",
+      "author": "hamzaqureshi5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T07:35:14Z",
+      "updated_at": "2026-12-09T19:09:53Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13040",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12734,
       "title": "[AMD]Support FP6 in Gluon on CDNA4",
@@ -8,10 +44,118 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-13T00:57:09Z",
-      "updated_at": "2026-12-08T19:32:50Z",
+      "updated_at": "2026-12-09T18:55:42Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12734",
       "labels": [],
       "draft": true
+    },
+    {
+      "number": 12133,
+      "title": "[AMD] Allow chain-dot detection across one level of scf.if",
+      "author": "amd-sonsingh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-05T22:44:04Z",
+      "updated_at": "2026-12-09T18:47:49Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12133",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13173,
+      "title": "[AMD] Account for native MXFP4 accuracy in gfx1250 matmul tests",
+      "author": "erizheng-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T23:26:31Z",
+      "updated_at": "2026-12-09T18:03:32Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13173",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13174,
+      "title": "[AMD] Prevent overflow when checking buffer offsets",
+      "author": "hgl71964",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T23:35:45Z",
+      "updated_at": "2026-12-09T18:00:08Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13174",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12938,
+      "title": "[AMD] Fix multi-instruction partitioned TDM copies across CTAs",
+      "author": "PMylon",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-24T12:09:52Z",
+      "updated_at": "2026-12-09T16:37:30Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12938",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12233,
+      "title": "[AMD] Support scheduling and LDS prefetch for sliced GEMM kernels ",
+      "author": "plognjen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-12T18:14:37Z",
+      "updated_at": "2026-12-09T16:29:41Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12233",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13072,
+      "title": "[AMD][NFC] Clean up the FpToFpOp lowering",
+      "author": "umangyadav",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-03T18:06:15Z",
+      "updated_at": "2026-12-09T15:57:48Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13072",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13183,
+      "title": "[AMD] Scale CDNA3 software MXFP4 upcast in f32 before the single bf16 truncation",
+      "author": "tnguyeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T13:44:29Z",
+      "updated_at": "2026-12-09T14:40:16Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13183",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12887,
+      "title": "[LLVM] Update LLVM to 7c265aff and AMD CodeGen to 1cc81891",
+      "author": "antiagainst",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-21T05:16:54Z",
+      "updated_at": "2026-12-09T00:52:37Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12887",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13057,
+      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
+      "author": "krzysz00",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T21:06:31Z",
+      "updated_at": "2026-12-08T23:31:30Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13057",
+      "labels": [],
+      "draft": false
     },
     {
       "number": 13166,
@@ -22,18 +166,6 @@
       "created_at": "2026-12-08T16:31:13Z",
       "updated_at": "2026-12-08T17:19:35Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13166",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13072,
-      "title": "[AMD][NFC] Clean up the FpToFpOp lowering",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T18:06:15Z",
-      "updated_at": "2026-12-08T16:51:05Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13072",
       "labels": [],
       "draft": false
     },
@@ -94,30 +226,6 @@
       "created_at": "2026-11-24T20:49:04Z",
       "updated_at": "2026-12-07T14:51:46Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12943",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13057,
-      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
-      "author": "krzysz00",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T21:06:31Z",
-      "updated_at": "2026-12-07T14:36:47Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13057",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12938,
-      "title": "[AMD] Fix multi-instruction partitioned TDM copies across CTAs",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T12:09:52Z",
-      "updated_at": "2026-12-07T14:36:02Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12938",
       "labels": [],
       "draft": false
     },
@@ -194,30 +302,6 @@
       "draft": false
     },
     {
-      "number": 12887,
-      "title": "[LLVM] Update LLVM to 1de6d576 and AMD CodeGen to 1cc81891",
-      "author": "antiagainst",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T05:16:54Z",
-      "updated_at": "2026-12-05T23:31:02Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12887",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 13062,
-      "title": "[AMD] Saturate nested loop trip count in range analysis",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T05:16:48Z",
-      "updated_at": "2026-12-05T13:37:08Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13062",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12967,
       "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
       "author": "znwang-gpu",
@@ -226,18 +310,6 @@
       "created_at": "2026-11-27T08:59:44Z",
       "updated_at": "2026-12-05T05:39:21Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12967",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13128,
-      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
-      "author": "djsaunde",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T04:28:59Z",
-      "updated_at": "2026-12-05T04:29:00Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13128",
       "labels": [],
       "draft": false
     },
@@ -348,18 +420,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12929",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 13040,
-      "title": "[AMD] Fix dot_scaled with fp4 not packed along K",
-      "author": "hamzaqureshi5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T07:35:14Z",
-      "updated_at": "2026-12-02T07:35:15Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13040",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 12781,
@@ -478,18 +538,6 @@
       "created_at": "2026-11-19T02:59:54Z",
       "updated_at": "2026-11-26T19:05:32Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12835",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12233,
-      "title": "[AMD] Support scheduling and LDS prefetch for sliced GEMM kernels ",
-      "author": "plognjen",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-12T18:14:37Z",
-      "updated_at": "2026-11-26T15:38:43Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12233",
       "labels": [],
       "draft": false
     },
@@ -670,54 +718,6 @@
       "created_at": "2026-11-18T22:53:49Z",
       "updated_at": "2026-11-19T22:12:11Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12833",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12836,
-      "title": "[AMD] Avoid importing torch for pointer range specialization",
-      "author": "ThomasRaoux",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T04:08:31Z",
-      "updated_at": "2026-11-19T17:42:31Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12836",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12759,
-      "title": "[AMD][Gluon] Add CDNA5 cooperative atomic ops",
-      "author": "efric",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-14T00:55:41Z",
-      "updated_at": "2026-11-19T05:20:14Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12759",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12810,
-      "title": "[AMD] Drop the workaround for swizzle reorder",
-      "author": "borontion",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-17T22:02:24Z",
-      "updated_at": "2026-11-18T05:03:30Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12810",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12714,
-      "title": "[AMD] Preserve store coalescing when bypassing epilogue relayouts",
-      "author": "leonling-ll",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-11T18:29:50Z",
-      "updated_at": "2026-11-18T04:03:41Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12714",
       "labels": [],
       "draft": false
     }

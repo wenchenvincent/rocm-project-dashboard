@@ -1,30 +1,30 @@
 {
-  "collected_at": "2026-12-08T19:53:52Z",
+  "collected_at": "2026-12-09T22:53:09Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 11,
-      "merged": 10,
+      "opened": 12,
+      "merged": 11,
       "closed": 0
     },
     "last_week": {
       "opened": 9,
-      "merged": 11,
+      "merged": 10,
       "closed": 0
     },
-    "median_time_to_merge_hours": 126.6,
+    "median_time_to_merge_hours": 156.7,
     "merge_count": 30,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 24,
-    "total_contributors": 41,
+    "active_this_week": 26,
+    "total_contributors": 42,
     "top_contributors": [
       {
         "author": "umangyadav",
         "prs_submitted": 4,
-        "prs_merged": 3,
+        "prs_merged": 4,
         "commits": 0
       },
       {
@@ -34,19 +34,19 @@
         "commits": 0
       },
       {
-        "author": "alefimov-amd",
-        "prs_submitted": 3,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
         "author": "antiagainst",
         "prs_submitted": 3,
         "prs_merged": 2,
         "commits": 0
       },
       {
-        "author": "krzysz00",
+        "author": "alefimov-amd",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "Liang-jianhao97",
         "prs_submitted": 2,
         "prs_merged": 1,
         "commits": 0
@@ -54,11 +54,17 @@
       {
         "author": "PMylon",
         "prs_submitted": 2,
-        "prs_merged": 0,
+        "prs_merged": 1,
         "commits": 0
       },
       {
-        "author": "Liang-jianhao97",
+        "author": "tnguyeng",
+        "prs_submitted": 2,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "krzysz00",
         "prs_submitted": 2,
         "prs_merged": 1,
         "commits": 0
@@ -70,24 +76,18 @@
         "commits": 0
       },
       {
-        "author": "leonling-ll",
+        "author": "lijinpei-amd",
         "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "borontion",
-        "prs_submitted": 2,
-        "prs_merged": 1,
+        "prs_merged": 2,
         "commits": 0
       }
     ],
-    "bus_factor": 7
+    "bus_factor": 6
   },
   "issue_health": {
     "total_open": 28,
     "opened_this_week": 3,
-    "closed_this_week": 3,
+    "closed_this_week": 5,
     "unanswered": 9
   },
   "ci_health": {
@@ -104,7 +104,7 @@
     "cuda": null
   },
   "release_cadence": {
-    "days_since_last": 42.0,
+    "days_since_last": 43.2,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"

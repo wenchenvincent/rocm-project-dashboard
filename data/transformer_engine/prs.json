@@ -1,14 +1,100 @@
 {
-  "collected_at": "2026-12-08T19:53:18Z",
+  "collected_at": "2026-12-09T22:52:43Z",
   "prs": [
     {
+      "number": 823,
+      "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T23:38:29Z",
+      "updated_at": "2026-12-09T22:10:39Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-12-09T20:17:08Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 755,
+      "title": "[TE] CK fused attention: return max_logit",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-07T15:54:41Z",
+      "updated_at": "2026-12-09T17:48:18Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/755",
+      "labels": [
+        "ci-level 3",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 834,
+      "title": "[FlyDSL] Reduce gfx950 dense GEMM compile time with runtime K loops",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T17:04:24Z",
+      "updated_at": "2026-12-09T17:05:45Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/834",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 762,
+      "title": "Ipanfilo/security scaning",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-16T00:00:37Z",
+      "updated_at": "2026-12-09T17:03:14Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
+      "labels": [
+        "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 833,
+      "title": "IFU dev 20261117 v2.22",
+      "author": "wangye805",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T05:35:10Z",
+      "updated_at": "2026-12-09T15:23:32Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/833",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
       "number": 724,
-      "title": "[proof-of-concept] comm overlap microbenchmarks",
+      "title": "Comm overlap microbenchmarks",
       "author": "matthiasdiener",
       "state": "open",
       "merged": false,
       "created_at": "2026-08-31T21:11:44Z",
-      "updated_at": "2026-12-08T19:52:42Z",
+      "updated_at": "2026-12-08T21:54:48Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/724",
       "labels": [
         "P2"
@@ -16,18 +102,18 @@
       "draft": true
     },
     {
-      "number": 830,
-      "title": "[TE] Cherry-pick upstream #3739: None sentinels on the custom op device",
-      "author": "AllenFarcas",
+      "number": 831,
+      "title": "[gfx1250] optimize NT hipblaslt GEMM, enable mxfp8 recipe",
+      "author": "matthiasdiener",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-07T20:19:10Z",
-      "updated_at": "2026-12-08T17:39:47Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/830",
+      "created_at": "2026-12-08T20:02:24Z",
+      "updated_at": "2026-12-08T20:03:04Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/831",
       "labels": [
-        "ci-level 3"
+        "ci-level 1"
       ],
-      "draft": false
+      "draft": true
     },
     {
       "number": 794,
@@ -59,21 +145,6 @@
       "draft": false
     },
     {
-      "number": 788,
-      "title": "[TE][HipKittens] Require K % 128 for blockwise FP8 GEMMs",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T20:41:51Z",
-      "updated_at": "2026-12-08T16:35:14Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/788",
-      "labels": [
-        "ci-level 3",
-        "P2"
-      ],
-      "draft": false
-    },
-    {
       "number": 827,
       "title": "[TE] Fix JAX Triton block size on wave32 GPUs",
       "author": "AllenFarcas",
@@ -84,21 +155,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/827",
       "labels": [
         "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 755,
-      "title": "[TE] CK fused attention: return max_logit",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-07T15:54:41Z",
-      "updated_at": "2026-12-08T01:23:33Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/755",
-      "labels": [
-        "ci-level 3",
-        "P1"
       ],
       "draft": false
     },
@@ -116,49 +172,6 @@
         "P3"
       ],
       "draft": true
-    },
-    {
-      "number": 762,
-      "title": "Ipanfilo/security scaning",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-16T00:00:37Z",
-      "updated_at": "2026-12-07T20:32:45Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
-      "labels": [
-        "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 823,
-      "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T23:38:29Z",
-      "updated_at": "2026-12-07T19:18:32Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-12-07T17:39:15Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
     },
     {
       "number": 811,
@@ -215,20 +228,6 @@
         "ci-level 1"
       ],
       "draft": false
-    },
-    {
-      "number": 824,
-      "title": "Bump CK Tile for gfx1250 and gfx1250-strict support",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T23:17:19Z",
-      "updated_at": "2026-12-03T23:19:00Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/824",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": true
     },
     {
       "number": 814,
@@ -386,18 +385,6 @@
       "draft": false
     },
     {
-      "number": 802,
-      "title": "[WIP] IFU dev 20261110 v2.22 (upstream 1f251a125)",
-      "author": "wangye805",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T15:18:20Z",
-      "updated_at": "2026-11-18T15:10:43Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/802",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 796,
       "title": "add warmup to hipblaslt tuning",
       "author": "matthiasdiener",
@@ -467,20 +454,6 @@
         "P2"
       ],
       "draft": false
-    },
-    {
-      "number": 780,
-      "title": "Enforce using of source CI image",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-24T05:38:14Z",
-      "updated_at": "2026-10-24T06:07:27Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/780",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": true
     },
     {
       "number": 336,
@@ -941,6 +914,63 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 824,
+      "title": "Bump CK Tile for gfx1250 and gfx1250-strict support",
+      "author": "aris134",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-03T23:17:19Z",
+      "updated_at": "2026-12-09T21:40:35Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/824",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 832,
+      "title": "[ROCm] Respect the noop flag in the two-stage amax final reduce",
+      "author": "wangye805",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T23:45:57Z",
+      "updated_at": "2026-12-09T20:21:37Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/832",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 788,
+      "title": "[TE][HipKittens] Require K % 128 for blockwise FP8 GEMMs",
+      "author": "AllenFarcas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-30T20:41:51Z",
+      "updated_at": "2026-12-09T16:19:06Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/788",
+      "labels": [
+        "ci-level 3",
+        "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 830,
+      "title": "[TE] Cherry-pick upstream #3739: None sentinels on the custom op device",
+      "author": "AllenFarcas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T20:19:10Z",
+      "updated_at": "2026-12-08T20:14:14Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/830",
+      "labels": [
+        "ci-level 3"
       ],
       "draft": false
     },
@@ -2046,76 +2076,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/728",
       "labels": [
         "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 727,
-      "title": "Backport fixes from dev",
-      "author": "ipanfilo",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-09-01T16:53:40Z",
-      "updated_at": "2026-09-02T19:58:53Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/727",
-      "labels": [
-        "ci-level 2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 699,
-      "title": "[Fix] add rocm10 te core package support",
-      "author": "GeneDer",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-10T15:35:22Z",
-      "updated_at": "2026-09-01T15:15:32Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/699",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 713,
-      "title": "Bulk AG Overlap for bf16 on gfx950",
-      "author": "alextmagro",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-24T18:19:13Z",
-      "updated_at": "2026-08-30T00:54:50Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/713",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 719,
-      "title": "CI: parallel download steps, bump {up,down}load-artifacts versions",
-      "author": "matthiasdiener",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-27T17:58:44Z",
-      "updated_at": "2026-08-29T04:05:34Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/719",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 720,
-      "title": "Ifu dev 20260803 v2.18 merge",
-      "author": "matthiasdiener",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-27T21:49:39Z",
-      "updated_at": "2026-08-28T03:54:10Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/720",
-      "labels": [
-        "ci-level 1"
       ],
       "draft": false
     }

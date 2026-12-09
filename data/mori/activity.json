@@ -1,35 +1,35 @@
 {
-  "collected_at": "2026-12-08T19:56:34Z",
+  "collected_at": "2026-12-09T22:55:11Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 45,
-      "merged": 15,
-      "closed": 3
+      "opened": 35,
+      "merged": 6,
+      "closed": 2
     },
     "last_week": {
-      "opened": 41,
-      "merged": 33,
-      "closed": 9
+      "opened": 56,
+      "merged": 31,
+      "closed": 10
     },
-    "median_time_to_merge_hours": 46.8,
-    "merge_count": 48,
-    "stale_prs": 43
+    "median_time_to_merge_hours": 47.0,
+    "merge_count": 37,
+    "stale_prs": 46
   },
   "contributors": {
-    "active_this_week": 24,
-    "total_contributors": 56,
+    "active_this_week": 27,
+    "total_contributors": 58,
     "top_contributors": [
       {
         "author": "TianDi101",
-        "prs_submitted": 36,
+        "prs_submitted": 41,
         "prs_merged": 22,
-        "commits": 23
+        "commits": 22
       },
       {
         "author": "jhchouuu",
-        "prs_submitted": 34,
+        "prs_submitted": 35,
         "prs_merged": 16,
         "commits": 28
       },
@@ -37,7 +37,7 @@
         "author": "isytwu",
         "prs_submitted": 21,
         "prs_merged": 8,
-        "commits": 11
+        "commits": 10
       },
       {
         "author": "kawhil-amd",
@@ -49,7 +49,7 @@
         "author": "i-chaochen",
         "prs_submitted": 10,
         "prs_merged": 2,
-        "commits": 3
+        "commits": 2
       },
       {
         "author": "amirakb89",
@@ -64,16 +64,16 @@
         "commits": 2
       },
       {
+        "author": "yangyuhuiling",
+        "prs_submitted": 6,
+        "prs_merged": 2,
+        "commits": 4
+      },
+      {
         "author": "BadrBasowid",
         "prs_submitted": 6,
         "prs_merged": 1,
         "commits": 1
-      },
-      {
-        "author": "yangyuhuiling",
-        "prs_submitted": 6,
-        "prs_merged": 2,
-        "commits": 5
       },
       {
         "author": "BKP",
@@ -86,14 +86,14 @@
   },
   "issue_health": {
     "total_open": 46,
-    "opened_this_week": 5,
+    "opened_this_week": 3,
     "closed_this_week": 0,
-    "unanswered": 15
+    "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 32.5,
+    "days_since_last": 33.6,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

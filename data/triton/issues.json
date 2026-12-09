@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-08T19:52:02Z",
+  "collected_at": "2026-12-09T22:51:47Z",
   "issues": [
+    {
+      "number": 13059,
+      "title": "[AMD][gfx950] Silent wrong results: software-pipelined tl.dot inside 3-level nested dynamic-bound tl.range (num_stages >= 2)",
+      "author": "umechand-amd",
+      "state": "open",
+      "created_at": "2026-12-03T00:32:43Z",
+      "updated_at": "2026-12-09T19:07:56Z",
+      "html_url": "https://github.com/triton-lang/triton/issues/13059",
+      "labels": [
+        "bug"
+      ]
+    },
     {
       "number": 13155,
       "title": "[AMD] do_bench's 256 MiB cache flush leaves MI355X's 256 MB Infinity Cache warm",
@@ -10,18 +22,6 @@
       "updated_at": "2026-12-07T16:55:58Z",
       "html_url": "https://github.com/triton-lang/triton/issues/13155",
       "labels": []
-    },
-    {
-      "number": 13059,
-      "title": "[AMD][gfx950] Silent wrong results: software-pipelined tl.dot inside 3-level nested dynamic-bound tl.range (num_stages >= 2)",
-      "author": "umechand-amd",
-      "state": "open",
-      "created_at": "2026-12-03T00:32:43Z",
-      "updated_at": "2026-12-05T13:04:56Z",
-      "html_url": "https://github.com/triton-lang/triton/issues/13059",
-      "labels": [
-        "bug"
-      ]
     },
     {
       "number": 13120,

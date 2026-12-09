@@ -1,51 +1,76 @@
 {
-  "collected_at": "2026-12-08T19:51:16Z",
+  "collected_at": "2026-12-09T22:51:19Z",
   "issues": [
     {
-      "number": 201017,
-      "title": "FlexAttention backward derives Delta from the rounded bf16 output, giving nonzero gradients where the exact gradient is zero",
-      "author": "zhihuidu-amd",
+      "number": 208911,
+      "title": "Release 2.16 validations checklist and cherry-picks",
+      "author": "atalman",
       "state": "open",
-      "created_at": "2026-10-15T05:26:28Z",
-      "updated_at": "2026-12-08T19:30:28Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/201017",
+      "created_at": "2026-12-09T20:59:47Z",
+      "updated_at": "2026-12-09T22:06:28Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208911",
       "labels": [
-        "triaged",
-        "needs design",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: inductor",
-        "module: flex attention",
-        "bot-triaged",
-        "release triage"
+        "oncall: releng"
       ]
     },
     {
-      "number": 208372,
-      "title": "Compiled backward ignores the negative bit of the incoming gradient, silently flipping the gradient's sign",
-      "author": "ad8e",
+      "number": 208535,
+      "title": "ShapesSpec - wrapper functions torch.compile compatibility",
+      "author": "asglover",
       "state": "open",
-      "created_at": "2026-12-07T01:13:06Z",
-      "updated_at": "2026-12-08T19:13:43Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208372",
+      "created_at": "2026-12-08T03:09:49Z",
+      "updated_at": "2026-12-09T19:52:37Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208535",
       "labels": [
-        "module: complex",
+        "actionable",
+        "oncall: pt2",
+        "dynamic-shapes-core"
+      ]
+    },
+    {
+      "number": 208804,
+      "title": "Inductor crashes on scalar index_fill with an unbacked index length",
+      "author": "alanhdu",
+      "state": "open",
+      "created_at": "2026-12-09T18:11:21Z",
+      "updated_at": "2026-12-09T19:31:15Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208804",
+      "labels": [
         "oncall: pt2"
       ]
     },
     {
-      "number": 208371,
-      "title": "double backward silently returns a wrong second derivative instead of raising \"does not currently support double backward\"",
-      "author": "ad8e",
+      "number": 202458,
+      "title": "ModuleTracker backward on XPU can SIGABRT during interpreter shutdown",
+      "author": "nscottnichols",
       "state": "open",
-      "created_at": "2026-12-07T01:10:48Z",
-      "updated_at": "2026-12-08T19:12:14Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208371",
+      "created_at": "2026-10-28T22:35:54Z",
+      "updated_at": "2026-12-09T19:15:55Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/202458",
       "labels": [
-        "module: correctness (silent)",
+        "module: crash",
+        "module: autograd",
+        "triaged",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 205624,
+      "title": "[inductor] Mix-order reduction asserts \"3072 v.s. 192\" when ordinary fusion merges split reductions with different original shapes",
+      "author": "MogicianWu",
+      "state": "open",
+      "created_at": "2026-11-19T05:28:35Z",
+      "updated_at": "2026-12-09T18:46:30Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/205624",
+      "labels": [
+        "triaged",
+        "module: regression",
+        "has workaround",
+        "module: reductions",
         "oncall: pt2",
-        "module: aotdispatch",
-        "module: pt2-dispatcher"
+        "module: inductor",
+        "bot-triaged"
       ]
     },
     {
@@ -54,7 +79,7 @@
       "author": "pytorch-bot[bot]",
       "state": "open",
       "created_at": "2026-09-25T06:57:58Z",
-      "updated_at": "2026-12-08T18:41:27Z",
+      "updated_at": "2026-12-09T18:41:35Z",
       "html_url": "https://github.com/pytorch/pytorch/issues/198596",
       "labels": [
         "triaged",
@@ -70,7 +95,7 @@
       "author": "pytorch-bot[bot]",
       "state": "open",
       "created_at": "2026-09-25T06:57:53Z",
-      "updated_at": "2026-12-08T18:41:24Z",
+      "updated_at": "2026-12-09T18:41:32Z",
       "html_url": "https://github.com/pytorch/pytorch/issues/198595",
       "labels": [
         "module: tests",
@@ -82,12 +107,167 @@
       ]
     },
     {
+      "number": 208536,
+      "title": "ShapesSpec Out-of-range error incorrect attribution",
+      "author": "asglover",
+      "state": "open",
+      "created_at": "2026-12-08T03:18:38Z",
+      "updated_at": "2026-12-09T18:16:41Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208536",
+      "labels": [
+        "triage review",
+        "module: error checking",
+        "enhancement",
+        "actionable",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: compile ux",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 205658,
+      "title": "[CPU] relu, clamp, hardtanh and relu6 are 1.6-3x slower on main since #200101",
+      "author": "federicosfriso05-dotcom",
+      "state": "open",
+      "created_at": "2026-11-19T10:19:34Z",
+      "updated_at": "2026-12-09T17:47:34Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/205658",
+      "labels": [
+        "triage review",
+        "module: performance",
+        "module: cpu",
+        "module: vectorization",
+        "module: regression",
+        "module: arm",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 206817,
+      "title": "[SDPA] cuDNN backward still returns NaN dQ on B200 (sm_100) with 2.15.0 / cuDNN 9.26 and nightly / cuDNN 9.28: head_dim=256, bool attn_mask, short sequences",
+      "author": "ElenaViewSynthesis",
+      "state": "open",
+      "created_at": "2026-11-26T16:39:42Z",
+      "updated_at": "2026-12-09T17:06:04Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/206817",
+      "labels": [
+        "triage review",
+        "module: cudnn",
+        "module: autograd",
+        "module: nn",
+        "module: cuda",
+        "module: NaNs and Infs",
+        "has workaround",
+        "module: correctness (silent)",
+        "module: sdpa",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 104593,
+      "title": "Bug in Conv/BN fuser with torch.fx",
+      "author": "youkaichao",
+      "state": "open",
+      "created_at": "2023-07-04T09:50:40Z",
+      "updated_at": "2026-12-09T15:48:17Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/104593",
+      "labels": [
+        "triaged",
+        "module: fx",
+        "oncall: fx"
+      ]
+    },
+    {
+      "number": 207155,
+      "title": "[v.2.16.0] Release Tracker",
+      "author": "atalman",
+      "state": "open",
+      "created_at": "2026-11-30T18:13:12Z",
+      "updated_at": "2026-12-09T15:47:25Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207155",
+      "labels": [
+        "triaged",
+        "release tracker",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 142815,
+      "title": "torch.linalg.solve fails on CPU with multiple threads and batch dimension",
+      "author": "iganichev",
+      "state": "open",
+      "created_at": "2024-12-10T23:03:11Z",
+      "updated_at": "2026-12-09T14:42:28Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/142815",
+      "labels": [
+        "triaged",
+        "module: mkl",
+        "module: linear algebra",
+        "actionable"
+      ]
+    },
+    {
+      "number": 208779,
+      "title": "[ROCm] torch.linalg.svd float32/complex64 loses accuracy at condition number ~1e3, below the #199396 recompute threshold",
+      "author": "demandal25",
+      "state": "open",
+      "created_at": "2026-12-09T14:12:59Z",
+      "updated_at": "2026-12-09T14:32:02Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208779",
+      "labels": [
+        "triage review",
+        "module: numerical-stability",
+        "module: rocm",
+        "module: linear algebra",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 208780,
+      "title": "[Inductor] pre-grad unbind_stack_pass (UnbindCatRemover) replaces torch.stack(torch.unbind(x)) with an input view and silently corrupts inputs on mutation",
+      "author": "pinpinpoo",
+      "state": "open",
+      "created_at": "2026-12-09T14:14:36Z",
+      "updated_at": "2026-12-09T14:17:08Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208780",
+      "labels": [
+        "triage review",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 208768,
+      "title": "[Dynamo][Python 3.14t] SIGSEGV in torch.compile with the 2.15.0 CPU wheel: inlined tlbc_index offset differs from runtime",
+      "author": "mengph",
+      "state": "open",
+      "created_at": "2026-12-09T12:47:07Z",
+      "updated_at": "2026-12-09T12:50:22Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208768",
+      "labels": [
+        "triage review",
+        "module: binaries",
+        "module: crash",
+        "module: multithreading",
+        "oncall: pt2",
+        "module: dynamo",
+        "module: python version",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
       "number": 191009,
       "title": "DISABLED test_index_propagation_to_dtype_inf_cpu_halide (__main__.HalideCpuTests)",
       "author": "pytorch-bot[bot]",
       "state": "open",
       "created_at": "2026-07-24T13:06:20Z",
-      "updated_at": "2026-12-08T18:41:21Z",
+      "updated_at": "2026-12-09T12:47:55Z",
       "html_url": "https://github.com/pytorch/pytorch/issues/191009",
       "labels": [
         "triaged",
@@ -95,6 +275,481 @@
         "skipped",
         "oncall: pt2",
         "module: inductor"
+      ]
+    },
+    {
+      "number": 191746,
+      "title": "DISABLED test_synchronize_event_threads_all_prior_sync_data (__main__.TestUserStreamCompile)",
+      "author": "pytorch-bot[bot]",
+      "state": "open",
+      "created_at": "2026-07-31T13:14:45Z",
+      "updated_at": "2026-12-09T12:47:48Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/191746",
+      "labels": [
+        "triaged",
+        "module: flaky-tests",
+        "skipped",
+        "oncall: pt2",
+        "module: inductor"
+      ]
+    },
+    {
+      "number": 204810,
+      "title": "[XPU] `torch._weight_int8pack_mm` is much slower than the equivalent eager computation",
+      "author": "draghan",
+      "state": "open",
+      "created_at": "2026-11-13T16:02:00Z",
+      "updated_at": "2026-12-09T12:23:43Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/204810",
+      "labels": [
+        "module: performance",
+        "module: crash",
+        "module: windows",
+        "triaged",
+        "module: mkldnn",
+        "module: linear algebra",
+        "module: empty tensor",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 185185,
+      "title": "torch.compile(fullgraph=True) fails with PendingUnbackedSymbolNotFound when tensor-derived scalar values are used as slice bounds",
+      "author": "tinywisdom",
+      "state": "open",
+      "created_at": "2026-05-26T02:56:34Z",
+      "updated_at": "2026-12-09T09:36:13Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/185185",
+      "labels": [
+        "triaged",
+        "oncall: pt2",
+        "module: dynamic shapes"
+      ]
+    },
+    {
+      "number": 207492,
+      "title": "DISABLED test_host_tma_keeps_dynamic_epilogue_access_in_kernel (__main__.TestMaxAutotuneBlackwell)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-12-02T11:02:52Z",
+      "updated_at": "2026-12-09T09:33:23Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207492",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "skipped",
+        "oncall: pt2",
+        "module: inductor",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 208618,
+      "title": "aarch64 CUDA wheels (NVPL BLAS): `torch.bmm` 15x slower with 2-4 threads than with 1 on a CPU-only Neoverse V1 (Graviton3) host",
+      "author": "mimakaev",
+      "state": "open",
+      "created_at": "2026-12-08T16:28:32Z",
+      "updated_at": "2026-12-09T09:30:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208618",
+      "labels": [
+        "triage review",
+        "module: performance",
+        "module: cpu",
+        "module: multithreading",
+        "module: linear algebra",
+        "module: arm",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 204891,
+      "title": "[Windows][LibTorch] set_num_threads(2) can hang at process exit in pthreadpool C11 mutex path (2.14.1, 2.15.0, nightly)",
+      "author": "guojin-yan",
+      "state": "open",
+      "created_at": "2026-11-14T02:48:55Z",
+      "updated_at": "2026-12-09T09:24:32Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/204891",
+      "labels": [
+        "module: dependency bug",
+        "needs reproduction",
+        "module: windows",
+        "module: cpp",
+        "triaged",
+        "module: deadlock",
+        "module: multithreading",
+        "has workaround",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 201179,
+      "title": "[PyTorch Nightly] [Windows] [CUDA]: 'fcntl' module is required (but non-existent in Windows)",
+      "author": "jovan2009",
+      "state": "open",
+      "created_at": "2026-10-16T12:29:00Z",
+      "updated_at": "2026-12-09T09:24:05Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/201179",
+      "labels": [
+        "module: windows",
+        "triaged",
+        "has workaround",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 208747,
+      "title": "[dynamo] torch.as_tensor on a list containing a tensor fails to compile",
+      "author": "markc-614",
+      "state": "open",
+      "created_at": "2026-12-09T08:36:30Z",
+      "updated_at": "2026-12-09T09:15:03Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208747",
+      "labels": [
+        "oncall: pt2"
+      ]
+    },
+    {
+      "number": 206860,
+      "title": "DISABLED test_index_put_sorted_contiguous_size_one_stride_accumulate_True_xpu (__main__.TestIndexingDeviceXPU)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-11-27T05:25:29Z",
+      "updated_at": "2026-12-09T08:53:53Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/206860",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "skipped",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 206807,
+      "title": "DISABLED test_index_put_sorted_contiguous_size_one_stride_accumulate_False_xpu (__main__.TestIndexingDeviceXPU)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-11-26T15:00:55Z",
+      "updated_at": "2026-12-09T08:53:29Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/206807",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "module: advanced indexing",
+        "skipped",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 198205,
+      "title": "[aoti][windows] Destroying an AOTI runner right after a run crashes the process (access violation) whenever the model has an OpenMP-parallel kernel (output \u2265 4096 elements): the model DLL is unloaded while its OpenMP worker threads are still spinning",
+      "author": "cuiliaomei-beep",
+      "state": "open",
+      "created_at": "2026-09-22T13:45:43Z",
+      "updated_at": "2026-12-09T07:46:36Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/198205",
+      "labels": [
+        "module: crash",
+        "module: windows",
+        "triaged",
+        "module: openmp",
+        "oncall: pt2",
+        "oncall: export",
+        "module: aotinductor",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 197103,
+      "title": "[inductor][cpu][windows] `max_autotune`: bmm C++ template kernel is not exported (`extern \"C\"` without `__declspec(dllexport)`) \u2192 `AttributeError: function 'cpp_CppMicroGemmFP32Vec' not found`",
+      "author": "cuiliaomei-beep",
+      "state": "open",
+      "created_at": "2026-09-15T12:10:07Z",
+      "updated_at": "2026-12-09T07:44:01Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/197103",
+      "labels": [
+        "module: windows",
+        "module: cpu",
+        "triaged",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 163502,
+      "title": "at::Tensor::to_sparse_csr() does not produce correct result in Debug configuration when tensor is big sparse CSC on CUDA device in LibTorch 2.8.0",
+      "author": "marek-racev",
+      "state": "open",
+      "created_at": "2025-09-22T09:18:55Z",
+      "updated_at": "2026-12-09T07:42:46Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/163502",
+      "labels": [
+        "module: sparse",
+        "module: windows",
+        "module: cpp",
+        "module: cuda",
+        "triaged",
+        "module: debug-build"
+      ]
+    },
+    {
+      "number": 208585,
+      "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_float16 (__main__.TestUnaryUfuncsXPU)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-12-08T13:32:44Z",
+      "updated_at": "2026-12-09T07:40:24Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208585",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "skipped",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 208584,
+      "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_bfloat16 (__main__.TestUnaryUfuncsXPU)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-12-08T13:32:40Z",
+      "updated_at": "2026-12-09T07:40:16Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208584",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "skipped",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 123339,
+      "title": "Inconsistency: BCELoss asserts target in [0, 1], BCEWithLogitsLoss does not",
+      "author": "gabiteodoru",
+      "state": "open",
+      "created_at": "2024-04-04T12:08:18Z",
+      "updated_at": "2026-12-09T07:02:12Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/123339",
+      "labels": [
+        "module: loss",
+        "triaged"
+      ]
+    },
+    {
+      "number": 208681,
+      "title": "DISABLED test_vjpvjp_linalg_householder_product_cuda_float32 (__main__.TestOperatorsDeviceCUDA)",
+      "author": "pytorch-bot[bot]",
+      "state": "open",
+      "created_at": "2026-12-09T00:51:56Z",
+      "updated_at": "2026-12-09T06:53:54Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208681",
+      "labels": [
+        "module: rocm",
+        "module: tests",
+        "triaged",
+        "module: flaky-tests",
+        "module: linear algebra",
+        "skipped",
+        "module: functorch",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 176384,
+      "title": "Output difference anomaly under equivalent migration in erfinv operator",
+      "author": "whitephilomel",
+      "state": "open",
+      "created_at": "2026-03-04T05:04:58Z",
+      "updated_at": "2026-12-09T06:31:37Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/176384",
+      "labels": [
+        "triaged",
+        "module: python frontend",
+        "module: edge cases",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 170016,
+      "title": "Conv2d produces numerically inconsistent results compared to other DL frameworks (TensorFlow / Paddle / MindSpore)",
+      "author": "tingPetty",
+      "state": "open",
+      "created_at": "2025-12-10T00:49:22Z",
+      "updated_at": "2026-12-09T06:20:37Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/170016",
+      "labels": [
+        "needs reproduction",
+        "module: convolution",
+        "triaged"
+      ]
+    },
+    {
+      "number": 199711,
+      "title": "Windows Smart App Control blocks \"caffe2_nvrtc.dll\" from official PyTorch 2.13.0+cu132 wheel",
+      "author": "Joetests",
+      "state": "open",
+      "created_at": "2026-10-04T23:04:14Z",
+      "updated_at": "2026-12-09T05:54:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/199711",
+      "labels": [
+        "module: binaries",
+        "module: windows",
+        "triaged",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 208542,
+      "title": "[ROCm] rocm-origami is used only if TORCHINDUCTOR_MAX_AUTOTUNE=1 is set, not with mode=\"max-autotune\" alone",
+      "author": "menglcai-amd",
+      "state": "open",
+      "created_at": "2026-12-08T04:06:53Z",
+      "updated_at": "2026-12-09T05:38:29Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208542",
+      "labels": [
+        "module: performance",
+        "module: rocm",
+        "triaged",
+        "has workaround",
+        "actionable",
+        "oncall: pt2",
+        "module: inductor",
+        "module: compile-time",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 177906,
+      "title": "CPU: 2x CPU utilization regression in 2.9+ with no proportional wall-clock improvement",
+      "author": "Yozer",
+      "state": "open",
+      "created_at": "2026-03-19T21:50:11Z",
+      "updated_at": "2026-12-09T04:32:19Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/177906",
+      "labels": [
+        "needs reproduction",
+        "module: performance",
+        "module: windows",
+        "module: cpu",
+        "triaged",
+        "module: openmp",
+        "module: multithreading",
+        "module: regression",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 131774,
+      "title": "Different Cholesky results between Windows & Linux",
+      "author": "grimulkan",
+      "state": "open",
+      "created_at": "2024-07-25T16:38:08Z",
+      "updated_at": "2026-12-09T03:39:48Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/131774",
+      "labels": [
+        "module: windows",
+        "triaged",
+        "module: linear algebra"
+      ]
+    },
+    {
+      "number": 109770,
+      "title": "Slow performance when running torch.jit traced model with Flash Attention using libtorch on Windows",
+      "author": "wjyoon",
+      "state": "open",
+      "created_at": "2023-09-21T04:47:05Z",
+      "updated_at": "2026-12-09T03:37:03Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/109770",
+      "labels": [
+        "module: windows",
+        "triaged",
+        "module: sdpa"
+      ]
+    },
+    {
+      "number": 203165,
+      "title": "[XPU][Known Issue]: Corruption with `UR_RESULT_ERROR_OUT_OF_RESOURCES` or `UR_RESULT_ERROR_OUT_OF_DEVICE_MEMORY`",
+      "author": "Stonepia",
+      "state": "open",
+      "created_at": "2026-11-03T03:33:37Z",
+      "updated_at": "2026-12-09T01:22:17Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/203165",
+      "labels": [
+        "module: dependency bug",
+        "module: windows",
+        "triaged",
+        "has workaround",
+        "module: known issue",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 208663,
+      "title": "[ROCm] Inductor keeps only the lowest-ranked occupancy per tile from rocm-origami's top-K, so max-autotune benchmarks duplicate kernels",
+      "author": "menglcai-amd",
+      "state": "open",
+      "created_at": "2026-12-08T22:28:17Z",
+      "updated_at": "2026-12-08T22:30:15Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/208663",
+      "labels": [
+        "module: performance",
+        "module: rocm",
+        "triaged",
+        "module: linear algebra",
+        "oncall: pt2",
+        "module: inductor",
+        "module: compile-time",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 207821,
+      "title": "[RFC] Opt-in GPU oversubscription for compile-bound GPU unit tests (PYTORCH_TEST_GPU_OVERSUBSCRIPTION)",
+      "author": "xinyazhang",
+      "state": "open",
+      "created_at": "2026-12-03T20:59:09Z",
+      "updated_at": "2026-12-08T22:25:37Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207821",
+      "labels": [
+        "module: performance",
+        "module: rocm",
+        "module: ci",
+        "module: tests",
+        "triaged",
+        "enhancement",
+        "needs design",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 198734,
+      "title": "[Inductor] FP contraction applied unevenly to two numerically-equal evaluations in one kernel gives silently wrong results",
+      "author": "demandal25",
+      "state": "open",
+      "created_at": "2026-09-26T21:57:20Z",
+      "updated_at": "2026-12-08T19:53:21Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/198734",
+      "labels": [
+        "high priority",
+        "triaged",
+        "has workaround",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
       ]
     },
     {
@@ -117,144 +772,6 @@
       ]
     },
     {
-      "number": 208620,
-      "title": "[MPS] non_blocking copy from MPS to a CPU tensor with different strides returns wrong values",
-      "author": "AneeshGidda",
-      "state": "open",
-      "created_at": "2026-12-08T16:41:24Z",
-      "updated_at": "2026-12-08T16:43:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208620",
-      "labels": [
-        "triage review",
-        "module: correctness (silent)",
-        "module: mps",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208542,
-      "title": "[ROCm] rocm-origami is used only if TORCHINDUCTOR_MAX_AUTOTUNE=1 is set, not with mode=\"max-autotune\" alone",
-      "author": "menglcai-amd",
-      "state": "open",
-      "created_at": "2026-12-08T04:06:53Z",
-      "updated_at": "2026-12-08T16:34:30Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208542",
-      "labels": [
-        "module: performance",
-        "module: rocm",
-        "triaged",
-        "has workaround",
-        "oncall: pt2",
-        "module: inductor",
-        "module: compile-time",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208618,
-      "title": "aarch64 CUDA wheels (NVPL BLAS): `torch.bmm` 15x slower with 2-4 threads than with 1 on a CPU-only Neoverse V1 (Graviton3) host",
-      "author": "mimakaev",
-      "state": "open",
-      "created_at": "2026-12-08T16:28:32Z",
-      "updated_at": "2026-12-08T16:30:36Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208618",
-      "labels": [
-        "triage review",
-        "module: performance",
-        "module: cpu",
-        "module: multithreading",
-        "module: linear algebra",
-        "module: arm",
-        "bot-triaged",
-        "release triage"
-      ]
-    },
-    {
-      "number": 207729,
-      "title": "DISABLED test_no_match_message_when_a_guard_answers_inconsistently (__main__.TestAOTCompile)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-03T07:00:15Z",
-      "updated_at": "2026-12-08T16:26:55Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207729",
-      "labels": [
-        "triaged",
-        "module: flaky-tests",
-        "skipped",
-        "oncall: pt2",
-        "module: dynamo",
-        "dynamo-triaged"
-      ]
-    },
-    {
-      "number": 207437,
-      "title": "DISABLED test_module_dispatch_serves_a_call_the_guard_tree_accepts (__main__.TestAOTCompile)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-02T06:59:26Z",
-      "updated_at": "2026-12-08T16:26:51Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207437",
-      "labels": [
-        "triaged",
-        "module: flaky-tests",
-        "skipped",
-        "oncall: pt2",
-        "module: dynamo",
-        "dynamo-triaged"
-      ]
-    },
-    {
-      "number": 198734,
-      "title": "[Inductor] FP contraction applied unevenly to two numerically-equal evaluations in one kernel gives silently wrong results",
-      "author": "demandal25",
-      "state": "open",
-      "created_at": "2026-09-26T21:57:20Z",
-      "updated_at": "2026-12-08T15:28:42Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/198734",
-      "labels": [
-        "high priority",
-        "triaged",
-        "has workaround",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: inductor",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208354,
-      "title": "[CI] Linux CUDA nightly wheel builds fail in native-AOT stage 2 since the ONNX 1.21 bump",
-      "author": "zklaus",
-      "state": "open",
-      "created_at": "2026-12-06T15:30:57Z",
-      "updated_at": "2026-12-08T14:42:05Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208354",
-      "labels": [
-        "triage review",
-        "module: dependency bug",
-        "module: binaries",
-        "module: build",
-        "module: ci",
-        "module: regression",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208580,
-      "title": "PyTorch 2.15 CPU wheels bundle (unnecessary?) libgfortran.so.5 in torch/lib",
-      "author": "jatkinson1000",
-      "state": "open",
-      "created_at": "2026-12-08T12:00:37Z",
-      "updated_at": "2026-12-08T14:29:59Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208580",
-      "labels": [
-        "module: binaries",
-        "triaged",
-        "bot-triaged",
-        "release triage"
-      ]
-    },
-    {
       "number": 26340,
       "title": "CPU version of PyTorch on PyPI",
       "author": "severinsimmler",
@@ -268,68 +785,6 @@
         "oncall: releng",
         "module: cpu",
         "triaged"
-      ]
-    },
-    {
-      "number": 208585,
-      "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_float16 (__main__.TestUnaryUfuncsXPU)",
-      "author": "chuanqi129",
-      "state": "open",
-      "created_at": "2026-12-08T13:32:44Z",
-      "updated_at": "2026-12-08T13:34:50Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208585",
-      "labels": [
-        "module: tests",
-        "triaged",
-        "skipped",
-        "module: xpu",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208584,
-      "title": "DISABLED test_activation_backward_reduced_precision_op_sigmoid_xpu_bfloat16 (__main__.TestUnaryUfuncsXPU)",
-      "author": "chuanqi129",
-      "state": "open",
-      "created_at": "2026-12-08T13:32:40Z",
-      "updated_at": "2026-12-08T13:34:49Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208584",
-      "labels": [
-        "module: tests",
-        "triaged",
-        "skipped",
-        "module: xpu",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 207274,
-      "title": "DISABLED test_profiler_experimental_tree (__main__.TestProfilerTreeXPU)",
-      "author": "chuanqi129",
-      "state": "open",
-      "created_at": "2026-12-01T12:18:35Z",
-      "updated_at": "2026-12-08T13:32:35Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207274",
-      "labels": [
-        "skipped",
-        "module: xpu"
-      ]
-    },
-    {
-      "number": 205293,
-      "title": "[XPU][Windows] torch.where returns empty indices for a valid boolean mask on Intel Arc 140T",
-      "author": "LuisTbx",
-      "state": "open",
-      "created_at": "2026-11-17T12:48:11Z",
-      "updated_at": "2026-12-08T11:50:07Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/205293",
-      "labels": [
-        "module: windows",
-        "triaged",
-        "module: advanced indexing",
-        "module: correctness (silent)",
-        "module: xpu",
-        "bot-triaged"
       ]
     },
     {
@@ -350,92 +805,6 @@
         "module: aotinductor",
         "module: PrivateUse1",
         "module: accelerator",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208419,
-      "title": "[RFC][Inductor] Unified non-invasive per-kernel minimal FX subgraph capture",
-      "author": "rogerchen838",
-      "state": "open",
-      "created_at": "2026-12-07T11:07:34Z",
-      "updated_at": "2026-12-08T10:20:42Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208419",
-      "labels": [
-        "feature",
-        "triaged",
-        "oncall: pt2",
-        "module: inductor",
-        "module: compile ux",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208556,
-      "title": "tools/nightly.py environment cannot run test_nn.py: expecttest is not installed",
-      "author": "FarahAbdo",
-      "state": "open",
-      "created_at": "2026-12-08T08:42:00Z",
-      "updated_at": "2026-12-08T08:44:05Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208556",
-      "labels": [
-        "module: windows",
-        "module: tests",
-        "triaged",
-        "module: devx",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 195993,
-      "title": "run_decompositions() returns the same node twice when a tensor is both mutated in place and returned",
-      "author": "groundwater98",
-      "state": "open",
-      "created_at": "2026-09-04T08:09:13Z",
-      "updated_at": "2026-12-08T06:49:37Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/195993",
-      "labels": [
-        "oncall: pt2",
-        "oncall: export",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208550,
-      "title": "DISABLED test__int8_mm_large_m_mps (__main__.TestGroupedMMMPS)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-08T06:46:23Z",
-      "updated_at": "2026-12-08T06:48:38Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208550",
-      "labels": [
-        "module: tests",
-        "triaged",
-        "module: flaky-tests",
-        "module: macos",
-        "module: linear algebra",
-        "skipped",
-        "module: mps",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208549,
-      "title": "DISABLED test_noncontiguous_samples_nn_functional_linear_cross_entropy_chunked_none_mps_float32 (__main__.TestCommonMPS)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-08T06:46:20Z",
-      "updated_at": "2026-12-08T06:48:11Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208549",
-      "labels": [
-        "module: loss",
-        "module: tests",
-        "triaged",
-        "module: flaky-tests",
-        "module: macos",
-        "skipped",
-        "module: unknown",
-        "module: mps",
         "bot-triaged"
       ]
     },
@@ -471,50 +840,6 @@
         "skipped",
         "oncall: pt2",
         "module: dynamo"
-      ]
-    },
-    {
-      "number": 204469,
-      "title": "DISABLED test_event_record_after_input_mutation_non_escaping_removed_from_container_container_set_cuda (__main__.TestStreamsCUDA)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-11-11T18:41:36Z",
-      "updated_at": "2026-12-08T06:46:09Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/204469",
-      "labels": [
-        "triaged",
-        "module: flaky-tests",
-        "skipped",
-        "oncall: pt2",
-        "module: dynamo"
-      ]
-    },
-    {
-      "number": 205474,
-      "title": "DISABLED test_event_record_after_input_mutation_non_escaping_generator_finally_cuda (__main__.TestStreamsCUDA)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-11-18T06:44:31Z",
-      "updated_at": "2026-12-08T06:46:08Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/205474",
-      "labels": [
-        "triaged",
-        "module: flaky-tests",
-        "skipped",
-        "oncall: pt2",
-        "module: dynamo"
-      ]
-    },
-    {
-      "number": 208547,
-      "title": "[Inductor] memory planning ignores storage aliases of fallback-kernel view outputs",
-      "author": "markc-614",
-      "state": "open",
-      "created_at": "2026-12-08T06:20:42Z",
-      "updated_at": "2026-12-08T06:20:47Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208547",
-      "labels": [
-        "oncall: pt2"
       ]
     },
     {
@@ -603,298 +928,6 @@
         "module: mkl",
         "has workaround",
         "module: fft",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 207424,
-      "title": "[CPU] Changing float32 group_norm input to channels_last increases maximum absolute error to 0.742",
-      "author": "ourui0",
-      "state": "open",
-      "created_at": "2026-12-02T05:52:50Z",
-      "updated_at": "2026-12-07T05:50:11Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207424",
-      "labels": [
-        "oncall: pt2"
-      ]
-    },
-    {
-      "number": 195547,
-      "title": "\u2602\ufe0f Missing shape checks result in out-of-bounds access of Tensor data",
-      "author": "malfet",
-      "state": "open",
-      "created_at": "2026-09-01T06:12:53Z",
-      "updated_at": "2026-12-06T21:36:05Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/195547",
-      "labels": [
-        "module: crash",
-        "module: distributions",
-        "module: nn",
-        "module: optimizer",
-        "module: cuda",
-        "module: cpu",
-        "module: error checking",
-        "triaged",
-        "module: sanitizers",
-        "module: correctness (silent)",
-        "module: edge cases",
-        "module: empty tensor",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208361,
-      "title": "`torch.export.draft_export` fails when `getpass.getuser()` cannot resolve a user name",
-      "author": "qin-yu",
-      "state": "open",
-      "created_at": "2026-12-06T17:58:24Z",
-      "updated_at": "2026-12-06T18:00:23Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208361",
-      "labels": [
-        "oncall: pt2",
-        "oncall: export",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 207083,
-      "title": "[TunableOp] LoadTuningResults rejects valid results and accepts invalid ones",
-      "author": "menglcai-amd",
-      "state": "open",
-      "created_at": "2026-11-30T03:32:35Z",
-      "updated_at": "2026-12-06T16:54:41Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207083",
-      "labels": [
-        "module: cpp",
-        "module: cuda",
-        "module: rocm",
-        "module: error checking",
-        "triaged",
-        "actionable",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208337,
-      "title": "[ROCm] float64 softmax over the last dim is only float32-accurate for rows longer than 1024",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-06T06:39:01Z",
-      "updated_at": "2026-12-06T12:36:29Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208337",
-      "labels": [
-        "triage review",
-        "module: numerical-stability",
-        "module: nn",
-        "module: rocm",
-        "module: correctness (silent)",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208331,
-      "title": "construct_register_size in gen_mobile_upgraders.py prints \"{type(...)}\" literally in its error message",
-      "author": "ElkhoumaniAhmed",
-      "state": "open",
-      "created_at": "2026-12-06T02:52:11Z",
-      "updated_at": "2026-12-06T09:17:58Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208331",
-      "labels": [
-        "oncall: mobile",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 203165,
-      "title": "[XPU][Known Issue]: Corruption with `UR_RESULT_ERROR_OUT_OF_RESOURCES` or `UR_RESULT_ERROR_OUT_OF_DEVICE_MEMORY`",
-      "author": "Stonepia",
-      "state": "open",
-      "created_at": "2026-11-03T03:33:37Z",
-      "updated_at": "2026-12-05T09:25:48Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/203165",
-      "labels": [
-        "module: dependency bug",
-        "module: windows",
-        "triaged",
-        "has workaround",
-        "module: known issue",
-        "module: xpu",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 206699,
-      "title": "[CUDA][cuBLAS][ROCm][rocBLAS] Remove cached matmul workspaces",
-      "author": "eqy",
-      "state": "open",
-      "created_at": "2026-11-26T01:14:59Z",
-      "updated_at": "2026-12-05T00:58:42Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/206699",
-      "labels": [
-        "module: bc-breaking",
-        "module: cuda",
-        "module: rocm",
-        "triaged",
-        "enhancement",
-        "module: cublas",
-        "module: linear algebra",
-        "module: deprecation",
-        "actionable",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 206558,
-      "title": "[ROCm] 16-bit elementwise ops on inner-contiguous views are up to 2x slower than on contiguous tensors",
-      "author": "Shan2L",
-      "state": "open",
-      "created_at": "2026-11-25T03:19:27Z",
-      "updated_at": "2026-12-05T00:19:58Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/206558",
-      "labels": [
-        "module: performance",
-        "module: rocm",
-        "triaged",
-        "enhancement",
-        "module: TensorIterator",
-        "actionable",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 206557,
-      "title": "[ROCm] torch.cat of last-dim slices runs at 25-55% of copy bandwidth",
-      "author": "Shan2L",
-      "state": "open",
-      "created_at": "2026-11-25T03:19:21Z",
-      "updated_at": "2026-12-05T00:07:02Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/206557",
-      "labels": [
-        "module: performance",
-        "module: rocm",
-        "triaged",
-        "enhancement",
-        "actionable",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 205745,
-      "title": "[Build] Add AOTRITON_RUNTIME_FROM_SOURCE flag for AOTriton runtime-only source build",
-      "author": "benrichard-amd",
-      "state": "open",
-      "created_at": "2026-11-19T20:04:41Z",
-      "updated_at": "2026-12-04T23:41:53Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/205745",
-      "labels": [
-        "module: build",
-        "module: rocm",
-        "triaged",
-        "enhancement",
-        "module: POWER",
-        "actionable",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 201879,
-      "title": "[CUDA] Build fails with cuDSS 1.0+: cudssMatrixCreateCsr API mismatch",
-      "author": "z-a-f",
-      "state": "open",
-      "created_at": "2026-10-23T20:07:22Z",
-      "updated_at": "2026-12-04T23:41:11Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/201879",
-      "labels": [
-        "module: sparse",
-        "module: build",
-        "triaged",
-        "actionable",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 205642,
-      "title": "DISABLED test_aliasing (__main__.ForeachTests)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-11-19T06:46:03Z",
-      "updated_at": "2026-12-04T21:48:33Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/205642",
-      "labels": [
-        "module: rocm",
-        "triaged",
-        "module: flaky-tests",
-        "skipped",
-        "oncall: pt2",
-        "module: inductor"
-      ]
-    },
-    {
-      "number": 206876,
-      "title": "DataLoader's pin-memory thread sets the process-wide thread count to 1, so torch.compile regions under checkpoint recompile in backward",
-      "author": "eilamc14",
-      "state": "open",
-      "created_at": "2026-11-27T09:42:20Z",
-      "updated_at": "2026-12-04T18:05:41Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/206876",
-      "labels": [
-        "module: dataloader",
-        "triaged",
-        "oncall: pt2"
-      ]
-    },
-    {
-      "number": 204634,
-      "title": "[ROCm] torch._int_mm uses hipBLASLt on GPUs without hipBLASLt support (e.g. gfx906)",
-      "author": "anaathan",
-      "state": "open",
-      "created_at": "2026-11-12T19:00:41Z",
-      "updated_at": "2026-12-04T17:20:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/204634",
-      "labels": [
-        "module: rocm",
-        "triaged",
-        "module: linear algebra",
-        "actionable",
-        "matrix multiplication",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 198484,
-      "title": "[inductor][cpu] torch.isin returns False for a present inf when the test set contains nan",
-      "author": "CaelusHu",
-      "state": "open",
-      "created_at": "2026-09-24T11:18:33Z",
-      "updated_at": "2026-12-04T14:08:15Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/198484",
-      "labels": [
-        "high priority",
-        "triaged",
-        "module: NaNs and Infs",
-        "actionable",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: decompositions",
-        "module: inductor",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 207112,
-      "title": "[Inductor][ROCm] convolution backward ATen autotune wrappers use output keywords inconsistent with schema",
-      "author": "Zyq-gg",
-      "state": "open",
-      "created_at": "2026-11-30T09:57:31Z",
-      "updated_at": "2026-12-03T21:49:00Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207112",
-      "labels": [
-        "module: rocm",
-        "module: convolution",
-        "triaged",
-        "actionable",
-        "oncall: pt2",
-        "module: inductor",
         "bot-triaged"
       ]
     }
