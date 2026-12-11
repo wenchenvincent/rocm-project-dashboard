@@ -1,6 +1,154 @@
 {
-  "collected_at": "2026-12-09T22:52:35Z",
+  "collected_at": "2026-12-11T00:49:10Z",
   "prs": [
+    {
+      "number": 818,
+      "title": "Refactor GPU vector load/store primitives and WarpAccum functions",
+      "author": "pemeliya",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-20T16:13:56Z",
+      "updated_at": "2026-12-10T15:33:15Z",
+      "html_url": "https://github.com/ROCm/mori/pull/818",
+      "labels": [
+        "ci:full"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1154,
+      "title": "feat(cco): add ccoMemAllocEx, ccoMemIsUncached, and per-allocation cached option",
+      "author": "matthewygf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T18:59:18Z",
+      "updated_at": "2026-12-10T15:17:16Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1154",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1200,
+      "title": "perf(umbp-l1): DRAM-tier loads copy to all of a pool's GPUs at once",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T12:52:05Z",
+      "updated_at": "2026-12-10T14:06:14Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1200",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1199,
+      "title": "feat(cco/flydsl): bind the GDA window signal, counters, narrow put_value and team queries",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T08:22:13Z",
+      "updated_at": "2026-12-10T13:55:30Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1199",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1189,
+      "title": "fix(cco/flydsl): fused ops trace their kernels once on FlyDSL >= 0.5.1",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T12:03:01Z",
+      "updated_at": "2026-12-10T13:55:28Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1189",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1198,
+      "title": "fix(topology): stop the NIC sysfs BDF walk at the root",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T03:40:01Z",
+      "updated_at": "2026-12-10T13:55:26Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1198",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1170,
+      "title": "cco: fail fast when a UALink vPOD that spans hosts is missing ranks",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:52:04Z",
+      "updated_at": "2026-12-10T13:55:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1170",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 997,
+      "title": "feat(sdma): plan gfx942/gfx950 SDMA engines per link and skip full engines",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T03:38:35Z",
+      "updated_at": "2026-12-10T10:07:36Z",
+      "html_url": "https://github.com/ROCm/mori/pull/997",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1178,
+      "title": "fix(cco): the drain re-rings an SDMA queue whose last doorbell was lost",
+      "author": "yangyuhuiling",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T20:57:15Z",
+      "updated_at": "2026-12-10T10:03:12Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1178",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1120,
+      "title": "# JAX inter-node EP support + differentiable (training) dispatch/combine",
+      "author": "pemeliya",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T14:56:05Z",
+      "updated_at": "2026-12-10T08:14:00Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1120",
+      "labels": [
+        "ci:full"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1187,
+      "title": "UMBP: add eager sparse KV refill for engine-owned slots",
+      "author": "ChongHu1123",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T08:46:20Z",
+      "updated_at": "2026-12-10T06:40:14Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1187",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1173,
+      "title": "perf(umbp): relay the SDMA batch copy over other GPUs' copy engines and the destination's own (UMBP_HBM_COPY_HSA_RELAY)",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T16:55:20Z",
+      "updated_at": "2026-12-10T06:23:17Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1173",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 1191,
       "title": "feat(io/xgmi): strided batch reads as 2D copy batches",
@@ -8,10 +156,34 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-09T17:41:58Z",
-      "updated_at": "2026-12-09T22:34:32Z",
+      "updated_at": "2026-12-10T03:51:33Z",
       "html_url": "https://github.com/ROCm/mori/pull/1191",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 1194,
+      "title": "feat(umbp-l1): refresh a deduplicated write and recheck a stored last copy before it goes",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T19:46:42Z",
+      "updated_at": "2026-12-09T23:47:14Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1194",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1192,
+      "title": "feat(umbp): load-and-remove for the L1 pools' backing store",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T18:27:23Z",
+      "updated_at": "2026-12-09T22:53:58Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1192",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 1196,
@@ -38,42 +210,6 @@
       "draft": true
     },
     {
-      "number": 1194,
-      "title": "feat(umbp-l1): refresh a deduplicated write and recheck a stored last copy before it goes",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:46:42Z",
-      "updated_at": "2026-12-09T19:46:42Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1194",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1158,
-      "title": "feat(umbp): one cache_remote_range_fetches setting for copies of remote ranged reads",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T06:40:07Z",
-      "updated_at": "2026-12-09T19:19:58Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1158",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1189,
-      "title": "fix(cco/flydsl): fused ops trace their kernels once on FlyDSL >= 0.5.1",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T12:03:01Z",
-      "updated_at": "2026-12-09T18:40:36Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1189",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1193,
       "title": "feat(umbp-l1): UMBP_L1_DRAM_WRITE=off for pools that never write to the store",
       "author": "TianDi101",
@@ -84,46 +220,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1193",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1192,
-      "title": "feat(umbp): load-and-remove for the L1 pools' backing store",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T18:27:23Z",
-      "updated_at": "2026-12-09T18:27:23Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1192",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 818,
-      "title": "Refactor GPU vector load/store primitives and WarpAccum functions",
-      "author": "pemeliya",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-20T16:13:56Z",
-      "updated_at": "2026-12-09T17:54:42Z",
-      "html_url": "https://github.com/ROCm/mori/pull/818",
-      "labels": [
-        "ci:full"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1120,
-      "title": "# JAX inter-node EP support + differentiable (training) dispatch/combine",
-      "author": "pemeliya",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T14:56:05Z",
-      "updated_at": "2026-12-09T16:17:50Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1120",
-      "labels": [
-        "ci:full"
-      ],
-      "draft": false
     },
     {
       "number": 1157,
@@ -138,30 +234,6 @@
       "draft": false
     },
     {
-      "number": 1187,
-      "title": "UMBP: add eager sparse KV refill for engine-owned slots",
-      "author": "ChongHu1123",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T08:46:20Z",
-      "updated_at": "2026-12-09T15:09:50Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1187",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1154,
-      "title": "feat(cco): add ccoMemAllocEx, ccoMemIsUncached, and per-allocation cached option",
-      "author": "matthewygf",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T18:59:18Z",
-      "updated_at": "2026-12-09T15:04:13Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1154",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1190,
       "title": "feat(ep/v2): KIWI as an EPv2 internode kernel family (#935 step 3, stages 1-3)",
       "author": "charlifu",
@@ -172,18 +244,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1190",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1178,
-      "title": "fix(cco): the drain re-rings an SDMA queue whose last doorbell was lost",
-      "author": "yangyuhuiling",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T20:57:15Z",
-      "updated_at": "2026-12-09T14:50:52Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1178",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 911,
@@ -234,18 +294,6 @@
       "draft": false
     },
     {
-      "number": 997,
-      "title": "feat(sdma): plan gfx942/gfx950 SDMA engines per link and skip full engines",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T03:38:35Z",
-      "updated_at": "2026-12-09T07:10:31Z",
-      "html_url": "https://github.com/ROCm/mori/pull/997",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1186,
       "title": "fix(umbp): map a standalone client's GPU to the server's ordinal by PCI bus id",
       "author": "ChengYM5685",
@@ -282,18 +330,6 @@
       "draft": true
     },
     {
-      "number": 1183,
-      "title": "perf(umbp): cheaper SDMA batch copy: reuse the op arrays, 4096 entries per op, fan-out mode.",
-      "author": "kawhil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T02:28:06Z",
-      "updated_at": "2026-12-09T02:31:30Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1183",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1161,
       "title": "feat(m2n): executor within and across nodes, and the torch front end (RFC #952)",
       "author": "yangyuhuiling",
@@ -304,18 +340,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1161",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1170,
-      "title": "cco: fail fast when a UALink vPOD that spans hosts is missing ranks",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T11:52:04Z",
-      "updated_at": "2026-12-08T14:48:30Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1170",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1134,
@@ -458,18 +482,6 @@
       "created_at": "2026-12-02T18:59:36Z",
       "updated_at": "2026-12-07T10:55:03Z",
       "html_url": "https://github.com/ROCm/mori/pull/1156",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1173,
-      "title": "perf(umbp): relay the SDMA batch copy over other GPUs' copy engines (UMBP_HBM_COPY_HSA_RELAY) (GFX950)",
-      "author": "kawhil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T16:55:20Z",
-      "updated_at": "2026-12-07T10:10:46Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1173",
       "labels": [],
       "draft": true
     },
@@ -1100,18 +1112,6 @@
       "draft": false
     },
     {
-      "number": 1068,
-      "title": "feat(umbp): make complete ranged-read caching optional",
-      "author": "YukioZzz",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-22T10:32:37Z",
-      "updated_at": "2026-11-22T10:33:09Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1068",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1058,
       "title": "docs(umbp): RFC for role-independent KV lifetime and handoff",
       "author": "GL-AMD",
@@ -1628,18 +1628,6 @@
       "draft": true
     },
     {
-      "number": 698,
-      "title": "feat(ep): support precompiled active QP subsets",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-22T17:34:20Z",
-      "updated_at": "2026-10-08T07:30:07Z",
-      "html_url": "https://github.com/ROCm/mori/pull/698",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 712,
       "title": "feat(ep): add opt-in gfx1201 EP2/EP4 support",
       "author": "dongdongzhao1121",
@@ -1924,6 +1912,42 @@
       "created_at": "2026-08-24T11:05:14Z",
       "updated_at": "2026-08-31T08:43:14Z",
       "html_url": "https://github.com/ROCm/mori/pull/598",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1197,
+      "title": "ci: restore MI355X-AINIC internode jobs on mi355-gpu-49/50",
+      "author": "QizhouZhang97",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T02:56:04Z",
+      "updated_at": "2026-12-10T13:35:08Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1197",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1183,
+      "title": "perf(umbp): cheaper SDMA batch copy: reuse the op arrays, 4096 entries per op, fan-out mode.",
+      "author": "kawhil-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T02:28:06Z",
+      "updated_at": "2026-12-10T05:52:44Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1183",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1158,
+      "title": "feat(umbp): one cache_remote_range_fetches setting for copies of remote ranged reads",
+      "author": "isytwu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-03T06:40:07Z",
+      "updated_at": "2026-12-10T04:16:37Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1158",
       "labels": [],
       "draft": false
     },
@@ -2876,42 +2900,6 @@
       "created_at": "2026-11-10T05:01:35Z",
       "updated_at": "2026-11-17T09:25:34Z",
       "html_url": "https://github.com/ROCm/mori/pull/967",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 979,
-      "title": "fix(fused-ops): make supports() and the tile check match construction; fix two doc errors",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T14:03:04Z",
-      "updated_at": "2026-11-17T08:30:07Z",
-      "html_url": "https://github.com/ROCm/mori/pull/979",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1021,
-      "title": "feat(io): batch Fabric copies and report why Fabric is not used",
-      "author": "maning00",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-17T03:20:11Z",
-      "updated_at": "2026-11-17T07:19:42Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1021",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1010,
-      "title": "docs(readme): add a MORI-FUSED GEMM + all-reduce benchmark",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-16T06:01:14Z",
-      "updated_at": "2026-11-17T06:56:41Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1010",
       "labels": [],
       "draft": false
     }

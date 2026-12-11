@@ -1,6 +1,36 @@
 {
-  "collected_at": "2026-12-09T22:51:21Z",
+  "collected_at": "2026-12-11T00:47:39Z",
   "prs": [
+    {
+      "number": 43159,
+      "title": "[ROCm] Add amd internal rbe config that can be used within amd network without certs",
+      "author": "alekstheod",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T14:36:15Z",
+      "updated_at": "2026-12-10T18:47:37Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/43159",
+      "labels": [
+        "pull ready",
+        "AMD GPU"
+      ],
+      "draft": false
+    },
+    {
+      "number": 42746,
+      "title": "[ROCm] Edit testScaledMatmul against an fp32 accumulation bound on GPUs gfx11",
+      "author": "shurale-nkn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T22:46:23Z",
+      "updated_at": "2026-12-10T15:58:11Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42746",
+      "labels": [
+        "pull ready",
+        "AMD GPU"
+      ],
+      "draft": false
+    },
     {
       "number": 43305,
       "title": "[jax-buildcop] Accept OCI manifests and retry GHCR lookup in ROCm CI.",
@@ -83,18 +113,6 @@
       "draft": false
     },
     {
-      "number": 43159,
-      "title": "[ROCm] Add amd internal rbe config that can be used within amd network without certs",
-      "author": "alekstheod",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T14:36:15Z",
-      "updated_at": "2026-12-03T14:59:38Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/43159",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 42753,
       "title": " ROCm-from-pip install in the top-level install docs",
       "author": "AratiGanesh",
@@ -171,20 +189,6 @@
       "html_url": "https://github.com/jax-ml/jax/pull/42735",
       "labels": [
         "pull ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 42746,
-      "title": "[ROCm] Edit testScaledMatmul against an fp32 accumulation bound on GPUs gfx11",
-      "author": "shurale-nkn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T22:46:23Z",
-      "updated_at": "2026-11-20T15:47:46Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/42746",
-      "labels": [
-        "AMD GPU"
       ],
       "draft": false
     },

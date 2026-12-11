@@ -1,29 +1,29 @@
 {
-  "collected_at": "2026-12-09T22:53:09Z",
+  "collected_at": "2026-12-11T00:50:00Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 12,
-      "merged": 11,
+      "opened": 11,
+      "merged": 13,
       "closed": 0
     },
     "last_week": {
-      "opened": 9,
-      "merged": 10,
+      "opened": 10,
+      "merged": 9,
       "closed": 0
     },
-    "median_time_to_merge_hours": 156.7,
+    "median_time_to_merge_hours": 179.3,
     "merge_count": 30,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 26,
-    "total_contributors": 42,
+    "active_this_week": 24,
+    "total_contributors": 40,
     "top_contributors": [
       {
         "author": "umangyadav",
-        "prs_submitted": 4,
+        "prs_submitted": 5,
         "prs_merged": 4,
         "commits": 0
       },
@@ -31,6 +31,12 @@
         "author": "justinrosner",
         "prs_submitted": 4,
         "prs_merged": 3,
+        "commits": 0
+      },
+      {
+        "author": "tnguyeng",
+        "prs_submitted": 3,
+        "prs_merged": 1,
         "commits": 0
       },
       {
@@ -46,27 +52,15 @@
         "commits": 0
       },
       {
+        "author": "plognjen",
+        "prs_submitted": 2,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
         "author": "Liang-jianhao97",
         "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "PMylon",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "tnguyeng",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "krzysz00",
-        "prs_submitted": 2,
-        "prs_merged": 1,
+        "prs_merged": 2,
         "commits": 0
       },
       {
@@ -76,17 +70,23 @@
         "commits": 0
       },
       {
-        "author": "lijinpei-amd",
+        "author": "PMylon",
         "prs_submitted": 2,
-        "prs_merged": 2,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "krzysz00",
+        "prs_submitted": 2,
+        "prs_merged": 1,
         "commits": 0
       }
     ],
     "bus_factor": 6
   },
   "issue_health": {
-    "total_open": 28,
-    "opened_this_week": 3,
+    "total_open": 29,
+    "opened_this_week": 4,
     "closed_this_week": 5,
     "unanswered": 9
   },
@@ -104,7 +104,7 @@
     "cuda": null
   },
   "release_cadence": {
-    "days_since_last": 43.2,
+    "days_since_last": 44.2,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"

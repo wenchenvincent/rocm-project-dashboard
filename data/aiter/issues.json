@@ -1,64 +1,24 @@
 {
-  "collected_at": "2026-12-09T22:52:20Z",
+  "collected_at": "2026-12-11T00:48:51Z",
   "issues": [
-    {
-      "number": 9533,
-      "title": "[FlyDSL] QuickAllReduce INT4 saturates BF16 inputs above 65504; a real model hits it (spec-decode draft)",
-      "author": "ajassani",
-      "state": "open",
-      "created_at": "2026-12-09T22:04:00Z",
-      "updated_at": "2026-12-09T22:04:00Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9533",
-      "labels": []
-    },
     {
       "number": 8734,
       "title": "[MegaMoE gfx1250] MoRI dispatch gives wrong output for LOCAL_REPLICA fused shared experts",
       "author": "XiaobingSuper",
       "state": "open",
       "created_at": "2026-11-26T06:03:37Z",
-      "updated_at": "2026-12-09T21:48:34Z",
+      "updated_at": "2026-12-10T21:53:23Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8734",
       "labels": []
     },
     {
-      "number": 6732,
-      "title": "[Bug] gfx942: fp8 MLA decode mla_a8w8_qh64_qseqlen4_gqaratio16_ps does not apply kv_scale to V",
-      "author": "AndreasKaratzas",
+      "number": 9567,
+      "title": "[Triton] FA dao_ai: causal dropout backward aborts or returns wrong gradients on Triton 3.9",
+      "author": "micmelesse",
       "state": "open",
-      "created_at": "2026-10-20T18:44:00Z",
-      "updated_at": "2026-12-09T16:27:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6732",
-      "labels": []
-    },
-    {
-      "number": 9528,
-      "title": "[MLA] test_mla_persistent_round_robin.py: unit FP8 scales and no failing output check",
-      "author": "alexioslyrakis-amd",
-      "state": "open",
-      "created_at": "2026-12-09T16:06:03Z",
-      "updated_at": "2026-12-09T16:06:03Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9528",
-      "labels": []
-    },
-    {
-      "number": 9527,
-      "title": "[MLA] gfx942 FP8 decode mla_a8w8_qh8_qseqlen1_gqaratio8_v1: intermittent illegal memory access at ctx >= 4096",
-      "author": "alexioslyrakis-amd",
-      "state": "open",
-      "created_at": "2026-12-09T16:06:01Z",
-      "updated_at": "2026-12-09T16:06:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9527",
-      "labels": []
-    },
-    {
-      "number": 9526,
-      "title": "[MLA] gfx950 FP8 non-persistent decode mla_a8w8_qh64_qseqlen4_gqaratio16 returns wrong output depending on memory state",
-      "author": "alexioslyrakis-amd",
-      "state": "open",
-      "created_at": "2026-12-09T16:03:07Z",
-      "updated_at": "2026-12-09T16:03:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9526",
+      "created_at": "2026-12-10T16:17:19Z",
+      "updated_at": "2026-12-10T17:03:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9567",
       "labels": []
     },
     {
@@ -67,7 +27,7 @@
       "author": "kangwangamd",
       "state": "open",
       "created_at": "2026-12-02T10:21:19Z",
-      "updated_at": "2026-12-09T08:14:09Z",
+      "updated_at": "2026-12-10T16:32:50Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9070",
       "labels": [
         "bug",
@@ -78,25 +38,115 @@
       ]
     },
     {
+      "number": 8773,
+      "title": "[Issue]: fused_moe MXFP8 (per_1x32) on gfx950: wrong output for hidden % 256 != 0 and for w2 > 4 GiB; SIGABRT for hidden > 8192 at small batch",
+      "author": "jjuvonen-amd",
+      "state": "open",
+      "created_at": "2026-11-26T14:51:30Z",
+      "updated_at": "2026-12-10T16:22:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8773",
+      "labels": []
+    },
+    {
+      "number": 9252,
+      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-04T19:22:46Z",
+      "updated_at": "2026-12-10T08:55:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9252",
+      "labels": []
+    },
+    {
       "number": 9218,
       "title": "Triton nightly status",
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-09T07:26:56Z",
+      "updated_at": "2026-12-10T07:40:16Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
         "triton-nightly"
       ]
     },
     {
-      "number": 9503,
-      "title": "[Aiter Test] Low-confidence culprit candidate d898e795fa: [FlyDSL] [MoE] moev2 PR3: MoeEngine and the multi-GPU MoE classes as v2 segments (not graduated) (#9209)",
+      "number": 8984,
+      "title": "[Tracking] Zero-size GEMM inputs (M=0/N=0) across AITER: empty = no-op, never hang",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-01T06:17:57Z",
+      "updated_at": "2026-12-10T03:49:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8984",
+      "labels": []
+    },
+    {
+      "number": 9368,
+      "title": "[Triton/Gluon] [Bug] Silent OOB write on yscale and OOB read on xscale in SmoothQuant/DynamicQuant RMSNorm and LayerNorm",
+      "author": "Zhu-Jingwen",
+      "state": "open",
+      "created_at": "2026-12-07T08:17:53Z",
+      "updated_at": "2026-12-10T02:23:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9368",
+      "labels": []
+    },
+    {
+      "number": 9399,
+      "title": "[Feature]: Faster small-M (decode) path for gemm_a16w4 on gfx942",
+      "author": "manit2004",
+      "state": "open",
+      "created_at": "2026-12-07T20:03:49Z",
+      "updated_at": "2026-12-10T02:23:44Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9399",
+      "labels": []
+    },
+    {
+      "number": 9400,
+      "title": "[JIT] No prebuilt-only mode: a missing module builds on first call, and a read-only JIT dir fails at build/lock_<module>",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-07T20:21:08Z",
+      "updated_at": "2026-12-10T02:23:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9400",
+      "labels": []
+    },
+    {
+      "number": 9434,
+      "title": "[gfx1151] non-stage1 deepgemm_fp8_paged_mqa_logits fails on current Triton stack for block-flat C4A decode",
+      "author": "keneoneth",
+      "state": "open",
+      "created_at": "2026-12-08T04:45:25Z",
+      "updated_at": "2026-12-10T02:23:39Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9434",
+      "labels": []
+    },
+    {
+      "number": 9443,
+      "title": "[Aiter Test] Low-confidence culprit candidate aca0bb3c6a: [FlyDSL] MegaMoEV2: combine_wire option that every route honours (#8922)",
       "author": "aiter-bot",
       "state": "open",
-      "created_at": "2026-12-09T07:20:35Z",
-      "updated_at": "2026-12-09T07:20:35Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9503",
+      "created_at": "2026-12-08T07:14:01Z",
+      "updated_at": "2026-12-10T02:23:37Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9443",
+      "labels": []
+    },
+    {
+      "number": 9469,
+      "title": "[Issue]: fused_moe FP8 blockscale (per_1x128): the one-stage asm kernels are not repeatable, also at top-k 1 and 2 (gfx950)",
+      "author": "djramic",
+      "state": "open",
+      "created_at": "2026-12-08T14:47:33Z",
+      "updated_at": "2026-12-10T02:23:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9469",
+      "labels": []
+    },
+    {
+      "number": 9483,
+      "title": "[Triton] GDN / KDA l2norm_fwd and l2norm_bwd still ignore non-contiguous 2D strides after #5624 (wrong reads / OOB on expanded views) and GDN lacks int64 offset widening",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-08T22:10:04Z",
+      "updated_at": "2026-12-10T02:23:31Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9483",
       "labels": []
     },
     {
@@ -105,8 +155,78 @@
       "author": "riptide-compute",
       "state": "open",
       "created_at": "2026-12-09T02:00:26Z",
-      "updated_at": "2026-12-09T02:18:30Z",
+      "updated_at": "2026-12-10T02:23:29Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9492",
+      "labels": []
+    },
+    {
+      "number": 9503,
+      "title": "[Aiter Test] Low-confidence culprit candidate d898e795fa: [FlyDSL] [MoE] moev2 PR3: MoeEngine and the multi-GPU MoE classes as v2 segments (not graduated) (#9209)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-09T07:20:35Z",
+      "updated_at": "2026-12-10T02:23:27Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9503",
+      "labels": []
+    },
+    {
+      "number": 9526,
+      "title": "[MLA] gfx950 FP8 non-persistent decode mla_a8w8_qh64_qseqlen4_gqaratio16 returns wrong output depending on memory state",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:03:07Z",
+      "updated_at": "2026-12-10T02:23:25Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9526",
+      "labels": []
+    },
+    {
+      "number": 9527,
+      "title": "[MLA] gfx942 FP8 decode mla_a8w8_qh8_qseqlen1_gqaratio8_v1: intermittent illegal memory access at ctx >= 4096",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:06:01Z",
+      "updated_at": "2026-12-10T02:23:22Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9527",
+      "labels": []
+    },
+    {
+      "number": 9528,
+      "title": "[MLA] test_mla_persistent_round_robin.py: unit FP8 scales and no failing output check",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:06:03Z",
+      "updated_at": "2026-12-10T02:23:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9528",
+      "labels": []
+    },
+    {
+      "number": 9533,
+      "title": "[FlyDSL] QuickAllReduce INT4 saturates BF16 inputs above 65504; a real model hits it (spec-decode draft)",
+      "author": "ajassani",
+      "state": "open",
+      "created_at": "2026-12-09T22:04:00Z",
+      "updated_at": "2026-12-10T02:23:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9533",
+      "labels": []
+    },
+    {
+      "number": 9323,
+      "title": "[Aiter Test] Low-confidence culprit candidate ab1d4e6903: [FlyDSL] MegaMoe EP optimizations (#9116)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-06T07:13:48Z",
+      "updated_at": "2026-12-10T02:23:15Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9323",
+      "labels": []
+    },
+    {
+      "number": 6732,
+      "title": "[Bug] gfx942: fp8 MLA decode mla_a8w8_qh64_qseqlen4_gqaratio16_ps does not apply kv_scale to V",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-10-20T18:44:00Z",
+      "updated_at": "2026-12-09T16:27:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/6732",
       "labels": []
     },
     {
@@ -127,26 +247,6 @@
       "created_at": "2026-12-03T21:54:16Z",
       "updated_at": "2026-12-09T01:19:16Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9184",
-      "labels": []
-    },
-    {
-      "number": 9483,
-      "title": "[Triton] GDN / KDA l2norm_fwd and l2norm_bwd still ignore non-contiguous 2D strides after #5624 (wrong reads / OOB on expanded views) and GDN lacks int64 offset widening",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-08T22:10:04Z",
-      "updated_at": "2026-12-08T23:13:59Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9483",
-      "labels": []
-    },
-    {
-      "number": 9469,
-      "title": "[Issue]: fused_moe FP8 blockscale (per_1x128): the one-stage asm kernels are not repeatable, also at top-k 1 and 2 (gfx950)",
-      "author": "djramic",
-      "state": "open",
-      "created_at": "2026-12-08T14:47:33Z",
-      "updated_at": "2026-12-08T14:47:33Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9469",
       "labels": []
     },
     {
@@ -200,36 +300,6 @@
       "labels": []
     },
     {
-      "number": 9252,
-      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-04T19:22:46Z",
-      "updated_at": "2026-12-08T09:59:30Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9252",
-      "labels": []
-    },
-    {
-      "number": 9443,
-      "title": "[Aiter Test] Low-confidence culprit candidate aca0bb3c6a: [FlyDSL] MegaMoEV2: combine_wire option that every route honours (#8922)",
-      "author": "aiter-bot",
-      "state": "open",
-      "created_at": "2026-12-08T07:14:01Z",
-      "updated_at": "2026-12-08T07:14:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9443",
-      "labels": []
-    },
-    {
-      "number": 9434,
-      "title": "[gfx1151] non-stage1 deepgemm_fp8_paged_mqa_logits fails on current Triton stack for block-flat C4A decode",
-      "author": "keneoneth",
-      "state": "open",
-      "created_at": "2026-12-08T04:45:25Z",
-      "updated_at": "2026-12-08T05:11:45Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9434",
-      "labels": []
-    },
-    {
       "number": 9071,
       "title": "[Bug] MI355X (gfx950): asm_gemm_a16w16 get_heuristic_kernel cannot find bf16gemm kernel \u2192 CUDA graph capture fails",
       "author": "kangwangamd",
@@ -246,16 +316,6 @@
       ]
     },
     {
-      "number": 9400,
-      "title": "[JIT] No prebuilt-only mode: a missing module builds on first call, and a read-only JIT dir fails at build/lock_<module>",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-07T20:21:08Z",
-      "updated_at": "2026-12-07T20:21:08Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9400",
-      "labels": []
-    },
-    {
       "number": 5407,
       "title": "[Issue]: arch_info fails to import with no GPU present, and blames JAX for it",
       "author": "amd-vivekag",
@@ -263,16 +323,6 @@
       "created_at": "2026-09-10T13:23:07Z",
       "updated_at": "2026-12-07T20:21:05Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5407",
-      "labels": []
-    },
-    {
-      "number": 9399,
-      "title": "[Feature]: Faster small-M (decode) path for gemm_a16w4 on gfx942",
-      "author": "manit2004",
-      "state": "open",
-      "created_at": "2026-12-07T20:03:49Z",
-      "updated_at": "2026-12-07T20:03:49Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9399",
       "labels": []
     },
     {
@@ -293,16 +343,6 @@
       "created_at": "2026-12-03T18:30:38Z",
       "updated_at": "2026-12-07T14:58:54Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9166",
-      "labels": []
-    },
-    {
-      "number": 9368,
-      "title": "[Triton/Gluon] [Bug] Silent OOB write on yscale and OOB read on xscale in SmoothQuant/DynamicQuant RMSNorm and LayerNorm",
-      "author": "Zhu-Jingwen",
-      "state": "open",
-      "created_at": "2026-12-07T08:17:53Z",
-      "updated_at": "2026-12-07T09:26:17Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9368",
       "labels": []
     },
     {
@@ -333,16 +373,6 @@
       "created_at": "2026-12-03T23:29:26Z",
       "updated_at": "2026-12-06T17:35:51Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9188",
-      "labels": []
-    },
-    {
-      "number": 9323,
-      "title": "[Aiter Test] Low-confidence culprit candidate ab1d4e6903: [FlyDSL] MegaMoe EP optimizations (#9116)",
-      "author": "aiter-bot",
-      "state": "open",
-      "created_at": "2026-12-06T07:13:48Z",
-      "updated_at": "2026-12-06T07:13:48Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9323",
       "labels": []
     },
     {
@@ -447,16 +477,6 @@
         "bug",
         "ASM"
       ]
-    },
-    {
-      "number": 6643,
-      "title": "[Feature] Non-gated ReLU\u00b2 fused MoE for BF16 and FP8 weights",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-10-17T06:05:40Z",
-      "updated_at": "2026-12-04T00:21:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6643",
-      "labels": []
     },
     {
       "number": 8523,
@@ -883,16 +903,6 @@
       "labels": []
     },
     {
-      "number": 8773,
-      "title": "[Issue]: fused_moe MXFP8 (per_1x32) on gfx950: wrong output for hidden % 256 != 0 and for w2 > 4 GiB; SIGABRT for hidden > 8192 at small batch",
-      "author": "jjuvonen-amd",
-      "state": "open",
-      "created_at": "2026-11-26T14:51:30Z",
-      "updated_at": "2026-12-03T12:48:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8773",
-      "labels": []
-    },
-    {
       "number": 9142,
       "title": "Add SplitK support for BF16 gluon GEMM",
       "author": "Boss2002n",
@@ -1125,16 +1135,6 @@
       "created_at": "2026-11-24T23:12:07Z",
       "updated_at": "2026-12-01T14:36:32Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8618",
-      "labels": []
-    },
-    {
-      "number": 8984,
-      "title": "[Tracking] Zero-size GEMM inputs (M=0/N=0) across AITER: empty = no-op, never hang",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-01T06:17:57Z",
-      "updated_at": "2026-12-01T09:19:39Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8984",
       "labels": []
     },
     {
@@ -1649,16 +1649,6 @@
       "created_at": "2026-09-27T19:09:08Z",
       "updated_at": "2026-11-24T03:01:24Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5892",
-      "labels": []
-    },
-    {
-      "number": 2780,
-      "title": "[Issue]: torch_compile_guard defaults to mutates_args=\"unknown\", causing torch.compile crash for gemm_a4w4",
-      "author": "ColinZ22",
-      "state": "open",
-      "created_at": "2026-04-17T18:41:16Z",
-      "updated_at": "2026-11-24T02:56:05Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2780",
       "labels": []
     },
     {

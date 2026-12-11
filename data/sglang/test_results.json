@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-09T22:52:51Z",
+  "collected_at": "2026-12-11T00:49:33Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "Nightly Test (AMD)",
-    "run_id": 48345381910,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48345381910",
-    "run_date": "2026-12-09T18:08:32Z",
+    "run_id": 48589056007,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48589056007",
+    "run_date": "2026-12-10T18:31:22Z",
     "conclusion": "failure",
     "summary": {
       "total_jobs": 5,
@@ -17,24 +17,6 @@
     "suites": [
       {
         "name": "nightly-test-1-gpu-mi35x (rocm10, linux-mi35x-gpu-1)",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 0",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "nightly-test-1-gpu-kernel (rocm10, linux-mi300-1gpu-sglang)",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -59,14 +41,32 @@
         "failed": null,
         "skipped": null,
         "errors": null
+      },
+      {
+        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 0",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "nightly-test-1-gpu-kernel (rocm10, linux-mi300-1gpu-sglang)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
       }
     ]
   },
   "cuda": {
     "workflow_name": "PR Test",
-    "run_id": 48424621716,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48424621716",
-    "run_date": "2026-12-09T22:51:52Z",
+    "run_id": 48684845837,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48684845837",
+    "run_date": "2026-12-11T00:49:10Z",
     "conclusion": "failure",
     "summary": {
       "total_jobs": 12,
@@ -86,42 +86,6 @@
         "errors": null
       },
       {
-        "name": "cli-test-cpu",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "call-sgl-kernel-tests",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "base-a-test-${{ matrix.runner_config }}",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "base-a-test-cpu",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
         "name": "pr-test-finish",
         "conclusion": "failure",
         "tests": null,
@@ -131,7 +95,7 @@
         "errors": null
       },
       {
-        "name": "call-multimodal-gen-tests",
+        "name": "call-sgl-kernel-tests",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -149,7 +113,43 @@
         "errors": null
       },
       {
+        "name": "cli-test-cpu",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
         "name": "call-jit-kernel-tests",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "base-a-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "base-c-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "base-a-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -167,7 +167,7 @@
         "errors": null
       },
       {
-        "name": "base-c-test-${{ matrix.runner_config }}",
+        "name": "call-multimodal-gen-tests",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,

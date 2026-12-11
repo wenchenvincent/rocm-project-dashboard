@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-09T22:53:05Z",
+  "collected_at": "2026-12-11T00:49:55Z",
   "project": "jax",
   "repo": "jax-ml/jax",
   "pr_velocity": {
     "this_week": {
-      "opened": 6,
-      "merged": 4,
+      "opened": 3,
+      "merged": 3,
       "closed": 0
     },
     "last_week": {
-      "opened": 2,
-      "merged": 1,
+      "opened": 5,
+      "merged": 2,
       "closed": 0
     },
     "median_time_to_merge_hours": 22.7,
@@ -18,7 +18,7 @@
     "stale_prs": 8
   },
   "contributors": {
-    "active_this_week": 4,
+    "active_this_week": 5,
     "total_contributors": 16,
     "top_contributors": [
       {
@@ -52,6 +52,12 @@
         "commits": 0
       },
       {
+        "author": "shurale-nkn",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
         "author": "mminutoli",
         "prs_submitted": 2,
         "prs_merged": 1,
@@ -61,12 +67,6 @@
         "author": "zahiqbal",
         "prs_submitted": 2,
         "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "shurale-nkn",
-        "prs_submitted": 2,
-        "prs_merged": 0,
         "commits": 0
       },
       {
@@ -87,13 +87,13 @@
   "issue_health": {
     "total_open": 23,
     "opened_this_week": 0,
-    "closed_this_week": 20,
+    "closed_this_week": 9,
     "unanswered": 7
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 21.4,
+    "days_since_last": 22.4,
     "avg_interval_days": 23.2,
     "total_releases": 5,
     "latest_tag": "jax-v0.12.1"

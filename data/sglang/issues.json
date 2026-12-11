@@ -1,6 +1,151 @@
 {
-  "collected_at": "2026-12-09T22:51:45Z",
+  "collected_at": "2026-12-11T00:48:11Z",
   "issues": [
+    {
+      "number": 45847,
+      "title": "[Failure Tracker] PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-10-22T16:44:47Z",
+      "updated_at": "2026-12-11T00:36:29Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
+      "labels": [
+        "ci-failure-tracker"
+      ]
+    },
+    {
+      "number": 17050,
+      "title": "[Tracking] CI Test Failures and Fixes",
+      "author": "alisonshao",
+      "state": "open",
+      "created_at": "2026-01-14T01:49:31Z",
+      "updated_at": "2026-12-11T00:02:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 42473,
+      "title": "Development Roadmap (2026 Q4)",
+      "author": "merrymercy",
+      "state": "open",
+      "created_at": "2026-10-04T08:24:43Z",
+      "updated_at": "2026-12-10T20:56:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42473",
+      "labels": []
+    },
+    {
+      "number": 49944,
+      "title": "[Tracking] Unified Memory Roadmap",
+      "author": "ch-wan",
+      "state": "open",
+      "created_at": "2026-11-11T23:03:07Z",
+      "updated_at": "2026-12-10T20:11:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49944",
+      "labels": []
+    },
+    {
+      "number": 55419,
+      "title": "[Tracking] Qwen3.8-Flash-Next (qwen4_exp) performance optimization on Hopper (SM90)",
+      "author": "JackChuang",
+      "state": "open",
+      "created_at": "2026-12-04T19:14:53Z",
+      "updated_at": "2026-12-10T19:46:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55419",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-10T19:01:42Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 53151,
+      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
+      "author": "gettsw",
+      "state": "open",
+      "created_at": "2026-11-25T18:32:30Z",
+      "updated_at": "2026-12-10T18:31:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
+      "labels": []
+    },
+    {
+      "number": 56996,
+      "title": "[Feature] mem_cache: Stable read-only PoolView bridge for KV cache consumers",
+      "author": "xiaguan",
+      "state": "open",
+      "created_at": "2026-12-10T09:54:07Z",
+      "updated_at": "2026-12-10T16:06:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56996",
+      "labels": []
+    },
+    {
+      "number": 56968,
+      "title": "[Bug] Qwen4-35B-A3B on A100 (SM80): QSA sparse attention falls into FlashAttention CuTe and fails with MLIR crd2idx error",
+      "author": "li-huipeng",
+      "state": "open",
+      "created_at": "2026-12-10T07:36:37Z",
+      "updated_at": "2026-12-10T13:56:10Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56968",
+      "labels": []
+    },
+    {
+      "number": 51383,
+      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
+      "author": "weiyan-creatify",
+      "state": "open",
+      "created_at": "2026-11-19T00:12:45Z",
+      "updated_at": "2026-12-10T09:49:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
+      "labels": [
+        "diffusion",
+        "highest-priority"
+      ]
+    },
+    {
+      "number": 21302,
+      "title": "[AITER-Upgrade] PR readiness",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-03-24T09:28:38Z",
+      "updated_at": "2026-12-10T09:03:52Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
+      "labels": []
+    },
+    {
+      "number": 56971,
+      "title": "[Feature] Honour an explicit speculative_use_rejection_sampling=False on HIP",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-12-10T07:58:11Z",
+      "updated_at": "2026-12-10T07:58:11Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56971",
+      "labels": []
+    },
+    {
+      "number": 55340,
+      "title": "[Roadmap] Simulation-Accelerated Framework for Closed-Loop Auto-Optimization of LLM Inference",
+      "author": "hzh0425",
+      "state": "open",
+      "created_at": "2026-12-04T10:44:07Z",
+      "updated_at": "2026-12-10T05:21:24Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55340",
+      "labels": []
+    },
+    {
+      "number": 56873,
+      "title": "[Bug] [AMD] v1.0.0 MI300X image: routed-expert swiglu_limit not applied (bundled aiter 581579ab); fixed on main",
+      "author": "kevinwang-gfx9",
+      "state": "open",
+      "created_at": "2026-12-10T02:17:42Z",
+      "updated_at": "2026-12-10T02:17:42Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56873",
+      "labels": []
+    },
     {
       "number": 48766,
       "title": "[RFC] Support SID-based generative retrieval with constrained decoding and optimized beam search",
@@ -9,38 +154,6 @@
       "created_at": "2026-11-06T01:42:25Z",
       "updated_at": "2026-12-09T22:37:46Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/48766",
-      "labels": []
-    },
-    {
-      "number": 17050,
-      "title": "[Tracking] CI Test Failures and Fixes",
-      "author": "alisonshao",
-      "state": "open",
-      "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-09T22:25:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
-      "labels": []
-    },
-    {
-      "number": 45847,
-      "title": "[Failure Tracker] PR Test (AMD)",
-      "author": "bingxche",
-      "state": "open",
-      "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-09T21:20:56Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
-      "labels": [
-        "ci-failure-tracker"
-      ]
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-09T18:27:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
       "labels": []
     },
     {
@@ -86,16 +199,6 @@
       "labels": []
     },
     {
-      "number": 55419,
-      "title": "[Tracking] Qwen3.8-Flash-Next (qwen4_exp) performance optimization on Hopper (SM90)",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-12-04T19:14:53Z",
-      "updated_at": "2026-12-09T07:25:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55419",
-      "labels": []
-    },
-    {
       "number": 56595,
       "title": "[Bug] QwenSparseAttnBackend fails on pre-Hopper CUDA without flash_attn / ignores --attention-backend triton, and QSA prefill divides by zero on empty rows",
       "author": "Shadowell",
@@ -125,16 +228,6 @@
       "created_at": "2026-11-02T03:43:23Z",
       "updated_at": "2026-12-09T05:52:59Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/47830",
-      "labels": []
-    },
-    {
-      "number": 53151,
-      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
-      "author": "gettsw",
-      "state": "open",
-      "created_at": "2026-11-25T18:32:30Z",
-      "updated_at": "2026-12-08T19:24:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
       "labels": []
     },
     {
@@ -188,16 +281,6 @@
       "labels": []
     },
     {
-      "number": 21302,
-      "title": "[AITER-Upgrade] PR readiness",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-03-24T09:28:38Z",
-      "updated_at": "2026-12-07T22:18:22Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
-      "labels": []
-    },
-    {
       "number": 55973,
       "title": "[RFC] Zero-patch frontier-model onboarding for out-of-tree platforms",
       "author": "devanshi-code18",
@@ -205,26 +288,6 @@
       "created_at": "2026-12-07T11:40:23Z",
       "updated_at": "2026-12-07T11:40:23Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/55973",
-      "labels": []
-    },
-    {
-      "number": 49944,
-      "title": "[Tracking] Unified Memory Roadmap",
-      "author": "ch-wan",
-      "state": "open",
-      "created_at": "2026-11-11T23:03:07Z",
-      "updated_at": "2026-12-07T07:17:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49944",
-      "labels": []
-    },
-    {
-      "number": 55340,
-      "title": "[Roadmap] Simulation-Accelerated Framework for Closed-Loop Auto-Optimization of LLM Inference",
-      "author": "hzh0425",
-      "state": "open",
-      "created_at": "2026-12-04T10:44:07Z",
-      "updated_at": "2026-12-07T06:04:02Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55340",
       "labels": []
     },
     {
@@ -246,19 +309,6 @@
       "updated_at": "2026-12-05T23:53:51Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/52720",
       "labels": []
-    },
-    {
-      "number": 51383,
-      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
-      "author": "weiyan-creatify",
-      "state": "open",
-      "created_at": "2026-11-19T00:12:45Z",
-      "updated_at": "2026-12-05T09:47:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
-      "labels": [
-        "diffusion",
-        "highest-priority"
-      ]
     },
     {
       "number": 54418,
@@ -381,16 +431,6 @@
       "labels": []
     },
     {
-      "number": 52575,
-      "title": "[Bug] sgl-kv-indexer: a prefix query holds the single RwLock read guard for the whole scan, starving apply",
-      "author": "xulunfan",
-      "state": "open",
-      "created_at": "2026-11-23T12:32:16Z",
-      "updated_at": "2026-12-02T12:17:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/52575",
-      "labels": []
-    },
-    {
       "number": 50553,
       "title": "[Bug] HiCache write_back: TP ranks diverge on reclaim victims with MiniMax-M3.1-Flash TP4 on MI355X",
       "author": "michaelzhang-ai",
@@ -458,29 +498,6 @@
       "created_at": "2026-11-25T09:00:25Z",
       "updated_at": "2026-11-25T09:00:25Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/53085",
-      "labels": []
-    },
-    {
-      "number": 43313,
-      "title": "SGLang-Diffusion Roadmap (2026 Q4)",
-      "author": "mickqian",
-      "state": "open",
-      "created_at": "2026-10-09T06:57:46Z",
-      "updated_at": "2026-11-24T23:16:12Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/43313",
-      "labels": [
-        "diffusion",
-        "roadmap"
-      ]
-    },
-    {
-      "number": 51278,
-      "title": "[Bug] [AMD] aiter MLA decode: DeepSeek-V2-Lite outputs degrade with fp8 KV cache when SGLANG_AITER_MLA_PERSIST=0",
-      "author": "yuychang",
-      "state": "open",
-      "created_at": "2026-11-18T15:36:34Z",
-      "updated_at": "2026-11-23T06:06:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51278",
       "labels": []
     },
     {
@@ -581,26 +598,6 @@
       "created_at": "2026-09-09T17:27:38Z",
       "updated_at": "2026-11-03T05:47:20Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/38709",
-      "labels": []
-    },
-    {
-      "number": 39441,
-      "title": "[Bug] [ROCm] DeepSeek-V4.1 FP4 indexer still exhausts HBM under long-context AgentX after #37660",
-      "author": "jhinpan",
-      "state": "open",
-      "created_at": "2026-09-14T17:29:40Z",
-      "updated_at": "2026-11-03T05:46:48Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39441",
-      "labels": []
-    },
-    {
-      "number": 37372,
-      "title": "[Feature] [RFC] [HiCache] Out-of-process HiCache data plane with device-memory IPC",
-      "author": "imReese",
-      "state": "open",
-      "created_at": "2026-09-01T07:22:04Z",
-      "updated_at": "2026-11-01T16:43:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/37372",
       "labels": []
     }
   ]

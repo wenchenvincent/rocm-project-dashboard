@@ -1,6 +1,92 @@
 {
-  "collected_at": "2026-12-09T22:52:43Z",
+  "collected_at": "2026-12-11T00:49:20Z",
   "prs": [
+    {
+      "number": 794,
+      "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T00:53:24Z",
+      "updated_at": "2026-12-10T22:39:47Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
+      "labels": [
+        "ci-level 3",
+        "claude-review",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 834,
+      "title": "[FlyDSL][gfx950] Reduce gfx950 dense GEMM compile time with runtime K loops",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T17:04:24Z",
+      "updated_at": "2026-12-10T19:54:41Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/834",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 835,
+      "title": "[FlyDSL][gfx1250] Add FP8 block-scaling GEMM to FlyDSL backend",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T15:00:11Z",
+      "updated_at": "2026-12-10T19:54:27Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/835",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 831,
+      "title": "[gfx1250] optimize NT hipblaslt GEMM, enable mxfp8 recipe",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T20:02:24Z",
+      "updated_at": "2026-12-10T04:40:12Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/831",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": true
+    },
+    {
+      "number": 825,
+      "title": "[gfx1250] Score NVFP4 4over6 candidates 8 values per conversion",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T00:19:17Z",
+      "updated_at": "2026-12-10T04:40:11Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/825",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 833,
+      "title": "IFU dev 20261117 v2.22",
+      "author": "wangye805",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T05:35:10Z",
+      "updated_at": "2026-12-10T04:09:41Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/833",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
     {
       "number": 823,
       "title": "[TE] gfx1250-strict fixes: Triton GMM configs and CK FP8 grouped GEMM",
@@ -12,21 +98,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/823",
       "labels": [
         "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 789,
-      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T21:48:29Z",
-      "updated_at": "2026-12-09T20:17:08Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
-      "labels": [
-        "ci-level 1",
-        "P1"
       ],
       "draft": false
     },
@@ -46,20 +117,6 @@
       "draft": false
     },
     {
-      "number": 834,
-      "title": "[FlyDSL] Reduce gfx950 dense GEMM compile time with runtime K loops",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T17:04:24Z",
-      "updated_at": "2026-12-09T17:05:45Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/834",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
       "number": 762,
       "title": "Ipanfilo/security scaning",
       "author": "ipanfilo",
@@ -70,20 +127,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
       "labels": [
         "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 833,
-      "title": "IFU dev 20261117 v2.22",
-      "author": "wangye805",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T05:35:10Z",
-      "updated_at": "2026-12-09T15:23:32Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/833",
-      "labels": [
-        "ci-level 3"
       ],
       "draft": false
     },
@@ -100,35 +143,6 @@
         "P2"
       ],
       "draft": true
-    },
-    {
-      "number": 831,
-      "title": "[gfx1250] optimize NT hipblaslt GEMM, enable mxfp8 recipe",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T20:02:24Z",
-      "updated_at": "2026-12-08T20:03:04Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/831",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": true
-    },
-    {
-      "number": 794,
-      "title": "[HK] [gfx1250] BF16 and MXFP8 GEMM kernels for gfx1250 and gfx1250-strict",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T00:53:24Z",
-      "updated_at": "2026-12-08T17:30:27Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/794",
-      "labels": [
-        "ci-level 1",
-        "P1"
-      ],
-      "draft": false
     },
     {
       "number": 829,
@@ -182,20 +196,6 @@
       "created_at": "2026-11-20T00:06:39Z",
       "updated_at": "2026-12-04T23:33:35Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 825,
-      "title": "[gfx1250] Score NVFP4 4over6 candidates 8 values per conversion",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T00:19:17Z",
-      "updated_at": "2026-12-04T22:15:47Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/825",
       "labels": [
         "ci-level 1"
       ],
@@ -914,6 +914,21 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 789,
+      "title": "[gfx1250] TDM normalization/swizzle/transpose, B0 optimizations",
+      "author": "matthiasdiener",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-30T21:48:29Z",
+      "updated_at": "2026-12-10T04:40:13Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/789",
+      "labels": [
+        "ci-level 1",
+        "P1"
       ],
       "draft": false
     },
@@ -2063,20 +2078,6 @@
       "updated_at": "2026-09-03T02:22:06Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/729",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 728,
-      "title": "[Hot Fix] Fix OOB read in Triton MXFP8 GEMM kernel causing SIGABRT on gfx950",
-      "author": "aris134",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-09-02T18:14:57Z",
-      "updated_at": "2026-09-02T23:12:00Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/728",
-      "labels": [
-        "ci-level 3"
-      ],
       "draft": false
     }
   ]

@@ -1,27 +1,29 @@
 {
-  "collected_at": "2026-12-09T22:52:39Z",
+  "collected_at": "2026-12-11T00:49:16Z",
   "prs": [
     {
-      "number": 1607,
-      "title": "[CI] Fix skill evals (amd/skillgauge) and the zizmor HIGH findings",
-      "author": "coderfeli",
+      "number": 1588,
+      "title": "[Docs] Slim CLAUDE.md and move task-specific guidance into skills",
+      "author": "sjfeng1999",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-09T05:26:06Z",
-      "updated_at": "2026-12-09T13:23:50Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1607",
-      "labels": [],
+      "created_at": "2026-12-07T08:24:45Z",
+      "updated_at": "2026-12-10T14:47:11Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1588",
+      "labels": [
+        "ai-review"
+      ],
       "draft": false
     },
     {
-      "number": 1604,
-      "title": "[ROCDL] Move cvt_pk_bf16_f32 from inline_asm.py to universal.py",
-      "author": "jhinpan",
+      "number": 1600,
+      "title": "[DSL][Regions] Introduce a framework for low-level tuning in FlyDSL",
+      "author": "Phil-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-08T21:05:09Z",
-      "updated_at": "2026-12-09T06:58:36Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1604",
+      "created_at": "2026-12-08T02:54:34Z",
+      "updated_at": "2026-12-10T09:00:40Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
       "labels": [],
       "draft": false
     },
@@ -32,20 +34,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-09T05:39:01Z",
-      "updated_at": "2026-12-09T05:43:51Z",
+      "updated_at": "2026-12-10T08:36:28Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1608",
       "labels": [],
       "draft": true
     },
     {
-      "number": 1606,
-      "title": "Bump the github-actions group across 1 directory with 10 updates",
+      "number": 1610,
+      "title": "[ROCDL] Introduce experimental inst module",
+      "author": "sjfeng1999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T06:52:31Z",
+      "updated_at": "2026-12-10T06:56:44Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1610",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1609,
+      "title": "Bump the github-actions group across 1 directory with 11 updates",
       "author": "dependabot[bot]",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-09T03:16:06Z",
-      "updated_at": "2026-12-09T03:18:00Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1606",
+      "created_at": "2026-12-10T03:20:12Z",
+      "updated_at": "2026-12-10T03:22:41Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1609",
       "labels": [
         "dependencies",
         "github_actions"
@@ -59,12 +73,24 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-07T21:20:10Z",
-      "updated_at": "2026-12-09T03:16:55Z",
+      "updated_at": "2026-12-10T03:17:20Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
       "labels": [
         "dependencies",
         "github_actions"
       ],
+      "draft": false
+    },
+    {
+      "number": 1604,
+      "title": "[ROCDL] Move cvt_pk_bf16_f32 from inline_asm.py to universal.py",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T21:05:09Z",
+      "updated_at": "2026-12-10T02:28:06Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1604",
+      "labels": [],
       "draft": false
     },
     {
@@ -88,18 +114,6 @@
       "created_at": "2026-12-09T00:26:50Z",
       "updated_at": "2026-12-09T01:34:12Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1605",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1600,
-      "title": "[DSL][Regions] Introduce a framework for low-level tuning in FlyDSL",
-      "author": "Phil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T02:54:34Z",
-      "updated_at": "2026-12-08T23:57:45Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
       "labels": [],
       "draft": false
     },
@@ -263,20 +277,6 @@
       "draft": false
     },
     {
-      "number": 1588,
-      "title": "[Docs] Slim CLAUDE.md and move task-specific guidance into skills",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T08:24:45Z",
-      "updated_at": "2026-12-07T09:41:02Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1588",
-      "labels": [
-        "ai-review"
-      ],
-      "draft": false
-    },
-    {
       "number": 1589,
       "title": "[Dialect][Ktrace] Rename the fly_ktrace dialect to ktrace",
       "author": "sjfeng1999",
@@ -352,18 +352,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1555,
-      "title": "[CI] Point the skill evals at amd/skillgauge",
-      "author": "rominf",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T11:40:35Z",
-      "updated_at": "2026-12-03T10:41:56Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1555",
-      "labels": [],
       "draft": false
     },
     {
@@ -1532,6 +1520,18 @@
       "draft": false
     },
     {
+      "number": 1607,
+      "title": "[CI] Fix skill evals (amd/skillgauge) and the zizmor HIGH findings",
+      "author": "coderfeli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-09T05:26:06Z",
+      "updated_at": "2026-12-10T03:16:39Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1607",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1573,
       "title": "[Bugfix] Lower fx.rocdl.cvt_pk_bf16_f32 as a truncation so that LLVM inserts the MFMA wait states",
       "author": "jhinpan",
@@ -2278,30 +2278,6 @@
       "created_at": "2026-11-18T08:41:14Z",
       "updated_at": "2026-11-19T12:23:43Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1435",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1451,
-      "title": "[AOT] Add flyc.load_module to load export_to_c objects in-process",
-      "author": "coderfeli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T09:00:54Z",
-      "updated_at": "2026-11-19T12:22:45Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1451",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1434,
-      "title": "[Tests] Honour FLY_BUILD_DIR in tests/conftest.py",
-      "author": "Phil-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-18T08:41:08Z",
-      "updated_at": "2026-11-19T12:20:22Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1434",
       "labels": [],
       "draft": false
     }

@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-09T22:51:53Z",
+  "collected_at": "2026-12-11T00:48:22Z",
   "issues": [
+    {
+      "number": 5640,
+      "title": "PP-OCR det models fail to compile with a dynamic batch",
+      "author": "menglcai-amd",
+      "state": "open",
+      "created_at": "2026-12-03T07:08:17Z",
+      "updated_at": "2026-12-10T05:12:30Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5640",
+      "labels": []
+    },
     {
       "number": 5635,
       "title": "Program serialization always inlines literal data, so N programs compiled from one model store N copies of the weights",
@@ -9,16 +19,6 @@
       "created_at": "2026-12-02T16:53:32Z",
       "updated_at": "2026-12-07T18:55:53Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5635",
-      "labels": []
-    },
-    {
-      "number": 5640,
-      "title": "PP-OCR det models fail to compile with a dynamic batch",
-      "author": "menglcai-amd",
-      "state": "open",
-      "created_at": "2026-12-03T07:08:17Z",
-      "updated_at": "2026-12-03T07:43:32Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5640",
       "labels": []
     },
     {
