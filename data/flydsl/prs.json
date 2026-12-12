@@ -1,31 +1,18 @@
 {
-  "collected_at": "2026-12-12T00:56:13Z",
+  "collected_at": "2026-12-12T23:28:34Z",
   "prs": [
     {
-      "number": 1612,
-      "title": "[ROCDL] Add fx.rocdl.s_setprio_inc_wg",
+      "number": 1611,
+      "title": "[DSL] Add fx.fake_use to keep values live through llvm.fake.use",
       "author": "ruanjm",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-11T07:49:02Z",
-      "updated_at": "2026-12-11T12:29:12Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1612",
+      "created_at": "2026-12-11T02:22:26Z",
+      "updated_at": "2026-12-12T12:06:21Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1611",
       "labels": [
-        "enhancement",
-        "ai-review"
+        "enhancement"
       ],
-      "draft": false
-    },
-    {
-      "number": 1604,
-      "title": "[ROCDL] Move cvt_pk_bf16_f32 from inline_asm.py to universal.py",
-      "author": "jhinpan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T21:05:09Z",
-      "updated_at": "2026-12-11T08:45:25Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1604",
-      "labels": [],
       "draft": false
     },
     {
@@ -67,20 +54,6 @@
       "labels": [
         "dependencies",
         "github_actions"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1611,
-      "title": "[DSL] Add fx.fake_use to keep values live through llvm.fake.use",
-      "author": "ruanjm",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T02:22:26Z",
-      "updated_at": "2026-12-11T02:27:02Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1611",
-      "labels": [
-        "enhancement"
       ],
       "draft": false
     },
@@ -303,20 +276,6 @@
       "updated_at": "2026-12-07T10:28:19Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1554",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1589,
-      "title": "[Dialect][Ktrace] Rename the fly_ktrace dialect to ktrace",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T09:31:46Z",
-      "updated_at": "2026-12-07T09:40:48Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1589",
-      "labels": [
-        "ai-review"
-      ],
       "draft": false
     },
     {
@@ -1537,6 +1496,47 @@
       "draft": false
     },
     {
+      "number": 1589,
+      "title": "[Dialect][Ktrace] Rename the fly_ktrace dialect to ktrace",
+      "author": "sjfeng1999",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T09:31:46Z",
+      "updated_at": "2026-12-12T14:43:11Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1589",
+      "labels": [
+        "ai-review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1612,
+      "title": "[ROCDL] Add fx.rocdl.s_setprio_inc_wg",
+      "author": "ruanjm",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T07:49:02Z",
+      "updated_at": "2026-12-12T12:06:08Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1612",
+      "labels": [
+        "enhancement",
+        "ai-review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1604,
+      "title": "[ROCDL] Move cvt_pk_bf16_f32 from inline_asm.py to universal.py",
+      "author": "jhinpan",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T21:05:09Z",
+      "updated_at": "2026-12-12T12:01:15Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1604",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1613,
       "title": "[Doc] Add community governance, maintainers, and CODEOWNERS",
       "author": "coderfeli",
@@ -2271,18 +2271,6 @@
       "created_at": "2026-11-22T01:41:30Z",
       "updated_at": "2026-11-22T07:06:07Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1474",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1473,
-      "title": "[CI] Give pip-ROCm an unversioned libamdhip64.so before the wheel tests",
-      "author": "coderfeli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-22T01:03:05Z",
-      "updated_at": "2026-11-22T06:46:56Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1473",
       "labels": [],
       "draft": false
     }

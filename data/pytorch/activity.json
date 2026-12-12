@@ -1,15 +1,15 @@
 {
-  "collected_at": "2026-12-12T00:56:37Z",
+  "collected_at": "2026-12-12T23:28:53Z",
   "project": "pytorch",
   "repo": "pytorch/pytorch",
   "pr_velocity": {
     "this_week": {
-      "opened": 33,
+      "opened": 28,
       "merged": 5,
-      "closed": 1
+      "closed": 0
     },
     "last_week": {
-      "opened": 7,
+      "opened": 9,
       "merged": 0,
       "closed": 0
     },
@@ -18,8 +18,8 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 34,
-    "total_contributors": 41,
+    "active_this_week": 37,
+    "total_contributors": 44,
     "top_contributors": [
       {
         "author": "atalman",
@@ -28,14 +28,26 @@
         "commits": 0
       },
       {
-        "author": "dreveman",
-        "prs_submitted": 6,
+        "author": "pablo-garay",
+        "prs_submitted": 5,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "pablo-garay",
-        "prs_submitted": 5,
+        "author": "dreveman",
+        "prs_submitted": 4,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "khushi-411",
+        "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "chunhuanMeng",
+        "prs_submitted": 3,
         "prs_merged": 0,
         "commits": 0
       },
@@ -46,20 +58,14 @@
         "commits": 0
       },
       {
-        "author": "anatoliylitv",
-        "prs_submitted": 3,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
         "author": "jananisriram",
-        "prs_submitted": 3,
+        "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "haowu14",
-        "prs_submitted": 3,
+        "author": "anatoliylitv",
+        "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
@@ -70,13 +76,7 @@
         "commits": 0
       },
       {
-        "author": "eqy",
-        "prs_submitted": 1,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "benjaminglass1",
+        "author": "Roger-ZRZ",
         "prs_submitted": 1,
         "prs_merged": 0,
         "commits": 0
@@ -85,43 +85,43 @@
     "bus_factor": 1
   },
   "issue_health": {
-    "total_open": 48,
-    "opened_this_week": 20,
-    "closed_this_week": 183,
+    "total_open": 51,
+    "opened_this_week": 23,
+    "closed_this_week": 195,
     "unanswered": 0
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 18,
-      "failed": 1,
-      "success_rate": 90.0
+      "succeeded": 19,
+      "failed": 0,
+      "success_rate": 95.0
     },
     "cuda": {
       "total_runs": 20,
-      "succeeded": 9,
-      "failed": 2,
-      "success_rate": 45.0
+      "succeeded": 2,
+      "failed": 16,
+      "success_rate": 10.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 119.0,
+      "median_minutes": 121.8,
       "p90_minutes": 282.2,
-      "min_minutes": 26.4,
+      "min_minutes": 91.8,
       "max_minutes": 285.2
     },
     "cuda": {
       "sample_size": 20,
-      "median_minutes": 179.3,
-      "p90_minutes": 212.3,
-      "min_minutes": 0.1,
-      "max_minutes": 219.8
+      "median_minutes": 2.4,
+      "p90_minutes": 154.0,
+      "min_minutes": 2.2,
+      "max_minutes": 154.2
     }
   },
   "release_cadence": {
-    "days_since_last": 44.3,
+    "days_since_last": 45.3,
     "avg_interval_days": 33.2,
     "total_releases": 5,
     "latest_tag": "v2.15.0"

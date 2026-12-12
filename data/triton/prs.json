@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-12-12T00:55:12Z",
+  "collected_at": "2026-12-12T23:27:40Z",
   "prs": [
+    {
+      "number": 13246,
+      "title": "[AMD] Drop the per-element NaN select after scaled upcasts on CDNA3/CDNA4",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T23:26:47Z",
+      "updated_at": "2026-12-12T23:26:48Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13246",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13236,
+      "title": "[AMD] Fold negated accumulator into the WMMA C modifier",
+      "author": "zhanglx13",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T08:15:51Z",
+      "updated_at": "2026-12-12T08:15:51Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13236",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 13234,
       "title": "[AMD] [gfx1251] gfx1251 target basic enablement",
@@ -662,18 +686,6 @@
       "draft": false
     },
     {
-      "number": 12755,
-      "title": "[Autotuner][AMD] Prune compiled configs before benchmarking and skip unmet waves_per_eu",
-      "author": "CRobeck",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T19:45:35Z",
-      "updated_at": "2026-11-24T14:10:23Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12755",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12356,
       "title": "[QoL] Extend llvm build targets to support building AMD codegen commit",
       "author": "AlexAUT",
@@ -684,18 +696,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12356",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12802,
-      "title": " [AMD] Add k_warp_bases to the WMMA layout for per-warp K order",
-      "author": "Dewei-Wang-sh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:20:56Z",
-      "updated_at": "2026-11-23T09:34:01Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12802",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12884,

@@ -1,63 +1,101 @@
 {
-  "collected_at": "2026-12-12T00:55:06Z",
+  "collected_at": "2026-12-12T23:27:35Z",
   "prs": [
     {
-      "number": 56903,
-      "title": "[Refactor] logits: Introduce unified LogitsLayout contract",
-      "author": "dmtri35",
+      "number": 53217,
+      "title": "[Refactor] pd: Add the Transport control plane and move Mooncake onto it",
+      "author": "livingshade",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-10T03:51:58Z",
-      "updated_at": "2026-12-12T00:54:47Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56903",
+      "created_at": "2026-11-26T02:42:04Z",
+      "updated_at": "2026-12-12T23:24:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/53217",
       "labels": [
-        "run-ci"
+        "npu",
+        "mooncake"
       ],
-      "draft": false
+      "draft": true
     },
     {
-      "number": 57330,
-      "title": "[Perf] [NVIDIA] glm5: Fold W_UK into q_b_proj for SM107 MLA decode (opt-in)",
-      "author": "yz-wqf",
+      "number": 55921,
+      "title": "[Feat] pd: Speak a versioned control-plane wire format on Mori",
+      "author": "jambow0320",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-11T15:51:57Z",
-      "updated_at": "2026-12-12T00:54:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57330",
-      "labels": [
-        "deepseek"
-      ],
-      "draft": false
-    },
-    {
-      "number": 47633,
-      "title": "[Feat] minimax-m3: Serve M3.1 NVFP4 MoE with DeepEP low-latency NVFP4 dispatch and CuteDSL masked GEMM",
-      "author": "garry569",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-31T09:20:49Z",
-      "updated_at": "2026-12-12T00:54:12Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/47633",
+      "created_at": "2026-12-07T08:01:55Z",
+      "updated_at": "2026-12-12T23:17:01Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55921",
       "labels": [
         "documentation",
-        "blackwell",
-        "npu"
+        "mooncake"
       ],
       "draft": false
     },
     {
-      "number": 57397,
-      "title": "[Fix] mooncake: Keep a per-request error from killing the prefill transfer worker",
-      "author": "ShangmingCai",
+      "number": 57139,
+      "title": "[Fix] diffusion: Enforce local media paths and action image budgets",
+      "author": "mickqian",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-11T23:10:28Z",
-      "updated_at": "2026-12-12T00:54:04Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57397",
+      "created_at": "2026-12-11T01:27:40Z",
+      "updated_at": "2026-12-12T23:16:37Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57139",
       "labels": [
         "documentation",
         "run-ci",
-        "mooncake"
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56874,
+      "title": "[Feat] mistral-large-4: Model fast paths, tiled SSMax, KV-sharing PP stages and mixed NVFP4/FP8 experts",
+      "author": "vincentzed",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T02:21:09Z",
+      "updated_at": "2026-12-12T23:15:36Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56874",
+      "labels": [
+        "quant",
+        "amd",
+        "Multi-modal",
+        "deepseek",
+        "speculative-decoding",
+        "blackwell",
+        "run-ci",
+        "jit-kernel",
+        "bypass-fail-fast"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56017,
+      "title": "[Fix] pixtral: fix multi-image attention/processor and fuse vision encoder ops",
+      "author": "vincentzed",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T14:56:32Z",
+      "updated_at": "2026-12-12T23:13:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56017",
+      "labels": [
+        "Multi-modal",
+        "run-ci",
+        "bypass-fail-fast"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56837,
+      "title": "[Feat] grpc: Report the api.v1 proto version in GetServerInfo",
+      "author": "jain-ria",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T23:28:28Z",
+      "updated_at": "2026-12-12T23:11:15Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56837",
+      "labels": [
+        "run-ci"
       ],
       "draft": false
     },
@@ -68,320 +106,11 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-01T18:01:14Z",
-      "updated_at": "2026-12-12T00:53:49Z",
+      "updated_at": "2026-12-12T23:11:13Z",
       "html_url": "https://github.com/sgl-project/sglang/pull/54472",
       "labels": [
         "documentation",
         "dependencies",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57408,
-      "title": "[Fix] cuda_graph: Keep each breakable-graph output leaf on its own rows",
-      "author": "Oasis-Git",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T00:53:13Z",
-      "updated_at": "2026-12-12T00:53:48Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57408",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 51401,
-      "title": "[Fix] disaggregation: Allow destination-side state elision only for DSA in the NIXL and Mori backends",
-      "author": "ShangmingCai",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T01:49:26Z",
-      "updated_at": "2026-12-12T00:52:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/51401",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 54253,
-      "title": "[Perf] speculative: DFlash draft graph tail hook for the megakernel runtime",
-      "author": "Oasis-Git",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T23:18:27Z",
-      "updated_at": "2026-12-12T00:52:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54253",
-      "labels": [
-        "documentation",
-        "speculative-decoding",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55489,
-      "title": "[Perf] [NVIDIA] gdn: CUDA verify conv, ReplaySSM tiled commit, and verify fusion",
-      "author": "vincentzed",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T01:06:52Z",
-      "updated_at": "2026-12-12T00:49:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55489",
-      "labels": [
-        "speculative-decoding",
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56443,
-      "title": "[Perf] [AMD] dsa: Prefill indexer top-k without the logits matrix on gfx950",
-      "author": "kevin-mii",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T22:32:53Z",
-      "updated_at": "2026-12-12T00:49:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56443",
-      "labels": [
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57406,
-      "title": "[Refactor] benchmark: Share option groups across the entries and record streams as token curves",
-      "author": "hnyls2002",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T00:08:49Z",
-      "updated_at": "2026-12-12T00:48:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57406",
-      "labels": [
-        "documentation",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56436,
-      "title": "[Fix] siglip: use the checkpoint's hidden_act in the SigLIP vision tower",
-      "author": "Johnsonms",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T22:01:57Z",
-      "updated_at": "2026-12-12T00:47:18Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56436",
-      "labels": [
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56612,
-      "title": "[Fix] rust: Harden Beam typed chat, grammar planning, and streaming parity",
-      "author": "Jiminator",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T07:39:26Z",
-      "updated_at": "2026-12-12T00:46:55Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56612",
-      "labels": [
-        "rust-processor"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57086,
-      "title": "[Feat] rust: Add Beam constrained decoding grammars, stop settlement, and server grammar config",
-      "author": "Jiminator",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T19:36:31Z",
-      "updated_at": "2026-12-12T00:46:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57086",
-      "labels": [
-        "rust-processor"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55671,
-      "title": "[Perf] vision: Batch equal short segments in per-segment SDPA",
-      "author": "mickqian",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T23:27:40Z",
-      "updated_at": "2026-12-12T00:45:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55671",
-      "labels": [
-        "Multi-modal",
-        "run-ci",
-        "diffusion"
-      ],
-      "draft": false
-    },
-    {
-      "number": 52153,
-      "title": "[Fix] siglip: Use the checkpoint's hidden_act instead of QuickGELU",
-      "author": "subhashpolisetti",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T22:26:16Z",
-      "updated_at": "2026-12-12T00:44:30Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/52153",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 42840,
-      "title": "[Perf] mem_cache: Reclaim a branch's last SWA window last in unified eviction",
-      "author": "vincentzed",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-07T00:20:48Z",
-      "updated_at": "2026-12-12T00:44:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/42840",
-      "labels": [
-        "documentation",
-        "unified-radix-cache"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56958,
-      "title": "[Fix] fp8: Restore UE8M0-repacked block-FP8 scales before weight reloads",
-      "author": "vincentzed",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T07:10:09Z",
-      "updated_at": "2026-12-12T00:43:21Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56958",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 55528,
-      "title": "[Perf] [NVIDIA] qsa: Run Qwen4-35B-A3B sparse prefill through the SM90 tile-union kernel",
-      "author": "huaiyu-jiang",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T05:09:41Z",
-      "updated_at": "2026-12-12T00:43:02Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55528",
-      "labels": [
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 51394,
-      "title": "[Fix] disaggregation: Ignore a late rebootstrap HTTP error for a room that already succeeded under early allocation",
-      "author": "ShangmingCai",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T01:08:47Z",
-      "updated_at": "2026-12-12T00:42:37Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/51394",
-      "labels": [
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57407,
-      "title": "[Feat] router: Discover individual workers through DNS",
-      "author": "AniketKul",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T00:37:39Z",
-      "updated_at": "2026-12-12T00:42:35Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57407",
-      "labels": [
-        "documentation"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55440,
-      "title": "[Perf] [NVIDIA] qwen2_moe: Overlap routed-input FP8/NVFP4 quant with router/shared GEMM",
-      "author": "vincentzed",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T21:36:19Z",
-      "updated_at": "2026-12-12T00:42:28Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55440",
-      "labels": [
-        "quant",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 51604,
-      "title": "[Perf] dspark: Split the eager verify accept over a TP2 group, keep verify logits as vocab shards",
-      "author": "zcnrex",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T18:40:51Z",
-      "updated_at": "2026-12-12T00:42:28Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/51604",
-      "labels": [
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57265,
-      "title": "[Perf] scheduler: Agree on multimodal materialization failures with one flag before gathering messages",
-      "author": "metamergebot",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T09:47:37Z",
-      "updated_at": "2026-12-12T00:41:33Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57265",
-      "labels": [
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55526,
-      "title": "[Perf] [NVIDIA] qsa: Add an SM90 tile-union sparse prefill kernel for Qwen4-35B-A3B",
-      "author": "huaiyu-jiang",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T05:08:34Z",
-      "updated_at": "2026-12-12T00:41:31Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55526",
-      "labels": [
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57260,
-      "title": "[Feat] rust-server: Let a package check or edit a /generate body on the server's own parse",
-      "author": "metamergebot",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T09:31:42Z",
-      "updated_at": "2026-12-12T00:41:22Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57260",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 56837,
-      "title": "[Feat] grpc: Report the api.v1 proto version in GetServerInfo",
-      "author": "jain-ria",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T23:28:28Z",
-      "updated_at": "2026-12-12T00:41:14Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56837",
-      "labels": [
         "run-ci"
       ],
       "draft": false
@@ -393,7 +122,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-10-19T22:52:37Z",
-      "updated_at": "2026-12-12T00:41:12Z",
+      "updated_at": "2026-12-12T23:11:12Z",
       "html_url": "https://github.com/sgl-project/sglang/pull/45249",
       "labels": [
         "documentation",
@@ -403,109 +132,323 @@
       "draft": false
     },
     {
-      "number": 50616,
-      "title": "[Feat] scoring: Support breakable prefill CUDA graph for Multi-Item Scoring",
-      "author": "lrgthu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-15T15:00:02Z",
-      "updated_at": "2026-12-12T00:41:02Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/50616",
-      "labels": [
-        "documentation",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57229,
-      "title": "[Fix] test: Pin Rust-server mode off in the expert-LoRA launch-defaults test",
-      "author": "metamergebot",
+      "number": 56131,
+      "title": "[Refactor] pd: Parse Mori legacy control messages into typed structs",
+      "author": "jambow0320",
       "state": "closed",
       "merged": true,
-      "created_at": "2026-12-11T07:19:05Z",
-      "updated_at": "2026-12-12T00:41:02Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57229",
+      "created_at": "2026-12-08T01:57:53Z",
+      "updated_at": "2026-12-12T23:09:57Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56131",
+      "labels": [
+        "amd",
+        "run-ci",
+        "run-mori-pd",
+        "highest-priority"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57317,
+      "title": "[Fix] multimodal: Warm every DP replica and every data-parallel encoder rank at startup",
+      "author": "mickqian",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T15:08:32Z",
+      "updated_at": "2026-12-12T23:08:29Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57317",
+      "labels": [
+        "Multi-modal",
+        "hicache",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57225,
+      "title": "[Fix] diffusion: Drop causal VAE frame caches when an encode or decode fails",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T07:10:55Z",
+      "updated_at": "2026-12-12T23:08:25Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57225",
+      "labels": [
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55457,
+      "title": "[Feat] diffusion: Add Kandinsky S2V 1.0 (speech-driven avatars)",
+      "author": "nvsm",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T22:36:47Z",
+      "updated_at": "2026-12-12T23:07:19Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55457",
+      "labels": [
+        "documentation",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57468,
+      "title": "[Perf] lmcache: Reduce token packing overhead in Unified Radix Cache",
+      "author": "chunxiaozheng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T08:17:18Z",
+      "updated_at": "2026-12-12T23:01:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57468",
+      "labels": [
+        "hicache",
+        "unified-radix-cache"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57566,
+      "title": "[Perf] dsv41-flash: Overlap mHC stats and fuse the decode post on Hopper verification",
+      "author": "zijiexia",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T22:56:14Z",
+      "updated_at": "2026-12-12T22:56:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57566",
+      "labels": [
+        "deepseek"
+      ],
+      "draft": true
+    },
+    {
+      "number": 57555,
+      "title": "[Perf] diffusion: Overlap Qwen-Image 2.1 projections with two-rank Ulysses exchanges on SM120",
+      "author": "BBuf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T20:12:14Z",
+      "updated_at": "2026-12-12T22:55:59Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57555",
+      "labels": [
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 43533,
+      "title": "[Feat] PD/HiSparse: Support hybrid DSA KV pools in PD serving",
+      "author": "Jzz1943",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-10T09:28:11Z",
+      "updated_at": "2026-12-12T22:50:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/43533",
+      "labels": [
+        "documentation",
+        "hicache",
+        "run-ci",
+        "jit-kernel",
+        "memory-pool"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56903,
+      "title": "[Refactor] logits: Introduce unified LogitsLayout contract",
+      "author": "dmtri35",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T03:51:58Z",
+      "updated_at": "2026-12-12T22:48:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56903",
+      "labels": [
+        "run-ci",
+        "bypass-fail-fast",
+        "run-ci-nv-extra"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56165,
+      "title": "[Fix] VLM: Keep Kimi-K2.5/K3 image preprocessing on the GPU on ROCm",
+      "author": "mickqian",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T03:05:46Z",
+      "updated_at": "2026-12-12T22:28:26Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56165",
       "labels": [
         "run-ci"
       ],
       "draft": false
     },
     {
-      "number": 55079,
-      "title": "[Perf] gdn: Split-plane conv and sparse checkpoints around the FlashInfer prefill",
-      "author": "vincentzed",
+      "number": 49795,
+      "title": "[Feat] [NVIDIA] moe: Add opt-in cuTile NVFP4 support for MiniMax on SM12x",
+      "author": "Super262",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-03T13:59:00Z",
-      "updated_at": "2026-12-12T00:38:55Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55079",
+      "created_at": "2026-11-11T09:35:54Z",
+      "updated_at": "2026-12-12T22:24:38Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/49795",
       "labels": [
         "documentation",
+        "blackwell"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51353,
+      "title": "[Refactor] multimodal_gen: Move Qwen-Image 2.1 onto the shared request-size alignment",
+      "author": "swhsiang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T21:23:02Z",
+      "updated_at": "2026-12-12T22:22:05Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51353",
+      "labels": [
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56962,
+      "title": "[Feat] qwen4: Add opt-in small-batch HC kernels for SM90",
+      "author": "shiyang814-cpu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T07:20:35Z",
+      "updated_at": "2026-12-12T22:18:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56962",
+      "labels": [
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 54381,
+      "title": "[Refactor] dspark: Remove optimizations owned by the NVIDIA megakernel",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T08:34:02Z",
+      "updated_at": "2026-12-12T22:17:08Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/54381",
+      "labels": [
+        "documentation",
+        "deepseek",
+        "npu",
         "run-ci",
         "jit-kernel"
       ],
       "draft": false
     },
     {
-      "number": 54431,
-      "title": "[Perf] hicache: Back up only the early SWA layers of DeepSeek-V4.1 under decoder bounded replay",
-      "author": "vincentzed",
+      "number": 57371,
+      "title": "[Perf] vision: Pick the fastest attention kernel per shape by timing it",
+      "author": "mickqian",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-01T13:29:45Z",
-      "updated_at": "2026-12-12T00:37:47Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54431",
+      "created_at": "2026-12-11T19:06:46Z",
+      "updated_at": "2026-12-12T22:16:44Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57371",
       "labels": [
         "documentation",
-        "deepseek",
-        "hicache",
+        "Multi-modal",
         "run-ci",
-        "jit-kernel",
-        "unified-radix-cache",
-        "memory-pool"
+        "diffusion"
       ],
       "draft": false
     },
     {
-      "number": 54847,
-      "title": "[Doc] blogs: Sync LMSYS SGLang blog cards",
-      "author": "sglang-bot",
+      "number": 51055,
+      "title": "[Perf] graph: stage graph inputs through a copy plan cached per destination",
+      "author": "YAMY1234",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-03T00:42:39Z",
-      "updated_at": "2026-12-12T00:37:43Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54847",
+      "created_at": "2026-11-17T20:12:03Z",
+      "updated_at": "2026-12-12T22:09:00Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51055",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51062,
+      "title": "[Perf] hicache: run the per-layer HiCache KV load on a configurable CTA quota",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T20:12:37Z",
+      "updated_at": "2026-12-12T22:08:58Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51062",
+      "labels": [
+        "hicache",
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51752,
+      "title": "[Fix] spec: DSpark simulated acceptance draws the stop-row bonus from the rejection residual",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T07:02:03Z",
+      "updated_at": "2026-12-12T22:08:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51752",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51053,
+      "title": "[Perf] spec: add a tiled GDN ReplaySSM compact commit",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T20:11:53Z",
+      "updated_at": "2026-12-12T22:08:53Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51053",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51067,
+      "title": "[Perf] spec: presize the EAGLE post-verify graph pool for the largest batch",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T20:13:20Z",
+      "updated_at": "2026-12-12T22:08:49Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51067",
       "labels": [
         "run-ci"
       ],
       "draft": false
     },
     {
-      "number": 57396,
-      "title": "[Feat] kv-cache: Add --kv-cache-dtype-skip-layers for hybrid SWA models",
-      "author": "Oseltamivir",
+      "number": 51058,
+      "title": "[Perf] hicache: fetch a host-only Mamba state beside its anchor's in-flight load",
+      "author": "YAMY1234",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-11T22:58:48Z",
-      "updated_at": "2026-12-12T00:37:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57396",
-      "labels": [
-        "documentation",
-        "blackwell",
-        "memory-pool"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55871,
-      "title": "[Perf] scheduler: Resume each ranking match where the request's last one ended",
-      "author": "cognaiger9",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T03:27:02Z",
-      "updated_at": "2026-12-12T00:37:09Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55871",
+      "created_at": "2026-11-17T20:12:17Z",
+      "updated_at": "2026-12-12T22:08:49Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51058",
       "labels": [
         "run-ci",
         "unified-radix-cache"
@@ -513,72 +456,289 @@
       "draft": false
     },
     {
-      "number": 53971,
-      "title": "[Feat] kernel_plugins: K3.1 DFlash binding entry points for corrector rounds",
-      "author": "Oasis-Git",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T02:32:02Z",
-      "updated_at": "2026-12-12T00:35:22Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/53971",
+      "number": 51056,
+      "title": "[Perf] forward: build a text-only extend batch's mrope rows on the device",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T20:12:08Z",
+      "updated_at": "2026-12-12T22:08:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51056",
       "labels": [
-        "documentation",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51054,
+      "title": "[Perf] spec: compute the compact verify support's top-p bound in two split-row launches",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T20:11:58Z",
+      "updated_at": "2026-12-12T22:08:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51054",
+      "labels": [
         "speculative-decoding",
+        "run-ci",
         "jit-kernel"
       ],
       "draft": false
     },
     {
-      "number": 44565,
-      "title": "[Perf] [AMD] Qwen3-Next: reach the Gluon TP4 AR+norm+quant kernel from the boundary",
-      "author": "rbrugaro-amd",
+      "number": 51051,
+      "title": "[Perf] spec: sample the EAGLE verify tree over multiple CTAs",
+      "author": "YAMY1234",
       "state": "open",
       "merged": false,
-      "created_at": "2026-10-15T19:27:13Z",
-      "updated_at": "2026-12-12T00:33:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/44565",
+      "created_at": "2026-11-17T20:11:43Z",
+      "updated_at": "2026-12-12T22:08:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51051",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 52197,
+      "title": "[Fix] pp: Send async host messages with RecordFunctions off so a profiler stop has nothing to wait (AsyncPP 2/9)",
+      "author": "YAMY1234",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-22T02:45:08Z",
+      "updated_at": "2026-12-12T22:08:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/52197",
+      "labels": [
+        "hicache",
+        "run-ci",
+        "unified-radix-cache"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55671,
+      "title": "[Perf] vision: Batch equal short segments in per-segment SDPA",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T23:27:40Z",
+      "updated_at": "2026-12-12T21:59:59Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55671",
+      "labels": [
+        "Multi-modal",
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51486,
+      "title": "[Feat] WeightCache: snapshot/loader interface",
+      "author": "Shunkangz",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T08:09:41Z",
+      "updated_at": "2026-12-12T21:47:13Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51486",
       "labels": [
         "quant",
-        "npu",
-        "run-ci"
+        "deepseek",
+        "run-ci",
+        "highest-priority"
       ],
       "draft": false
     },
     {
-      "number": 40528,
-      "title": "[Perf] [AMD] Qwen3-Next: fused paged-decode attention with output gate on gfx950",
-      "author": "rbrugaro-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-21T05:35:53Z",
-      "updated_at": "2026-12-12T00:32:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/40528",
+      "number": 57551,
+      "title": "[cherry-pick #54787] [sglang-miles] Add all-reduce EP and breakable prefill graphs for Ergo",
+      "author": "guapisolo",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T19:26:54Z",
+      "updated_at": "2026-12-12T21:45:17Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57551",
       "labels": [
-        "run-ci"
+        "jit-kernel",
+        "Beam"
       ],
       "draft": false
     },
     {
-      "number": 54353,
-      "title": "[Fix] custom-all-reduce: support UUIDs in CUDA_VISIBLE_DEVICES",
-      "author": "at0rp1d0i-cell",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T07:12:23Z",
-      "updated_at": "2026-12-12T00:31:16Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54353",
+      "number": 57552,
+      "title": "[Feat] model/ergo: [sglang-miles] Support Hopper (SM90) MXFP4 Marlin W4A16 and DP attention all-reduce EP",
+      "author": "guapisolo",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T19:27:34Z",
+      "updated_at": "2026-12-12T21:45:17Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57552",
       "labels": [],
       "draft": false
     },
     {
-      "number": 39873,
-      "title": "[Perf] [AMD] qwen3-next: Consume the AITER fused GDN prefill kernel",
-      "author": "karverma-amd",
+      "number": 57550,
+      "title": "[cherry-pick #54692] [sglang-miles] Add core Day-0 support for Amazon Ergo",
+      "author": "guapisolo",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T19:26:10Z",
+      "updated_at": "2026-12-12T21:45:16Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57550",
+      "labels": [
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 54178,
+      "title": "[Feat] [AMD] dsa: Add MXFP4 latent KV encoder and Triton sparse MLA readers",
+      "author": "matthewygf",
       "state": "open",
       "merged": false,
-      "created_at": "2026-09-17T00:41:28Z",
-      "updated_at": "2026-12-12T00:30:41Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/39873",
+      "created_at": "2026-11-30T15:50:56Z",
+      "updated_at": "2026-12-12T21:43:36Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/54178",
+      "labels": [
+        "documentation",
+        "quant",
+        "amd",
+        "deepseek",
+        "run-ci",
+        "jit-kernel",
+        "memory-pool",
+        "run-ci-amd-extra",
+        "run-ci-nv-extra"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57451,
+      "title": "[Feat] [AMD] profiler: Support rocprofv3 --selected-regions via roctxProfilerResume/Pause",
+      "author": "zx3xyy",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T06:51:03Z",
+      "updated_at": "2026-12-12T21:20:12Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57451",
+      "labels": [
+        "documentation",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55859,
+      "title": "[Fix] gemm/marlin: Fix race on the shared group scale slot",
+      "author": "xieyiheng00-gif",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T02:17:45Z",
+      "updated_at": "2026-12-12T21:18:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55859",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56973,
+      "title": "[Fix] sgl-router: honor Mistral thinking on /v1/messages",
+      "author": "YangChen-pro",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T08:08:02Z",
+      "updated_at": "2026-12-12T20:53:31Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56973",
+      "labels": [
+        "documentation",
+        "run-ci",
+        "bypass-fail-fast",
+        "rust-processor"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55945,
+      "title": "[Fix] [AMD] mem_cache: Order KV row frees after the in-flight forward on ROCm",
+      "author": "aarnetalman",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T09:19:10Z",
+      "updated_at": "2026-12-12T20:52:32Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55945",
+      "labels": [
+        "hicache",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56899,
+      "title": "[Feat] deepseek-v4: Add compressor_ops plugin binding to low-ratio compression",
+      "author": "weireweire",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T03:29:51Z",
+      "updated_at": "2026-12-12T20:45:38Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56899",
+      "labels": [
+        "deepseek",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57557,
+      "title": "[Perf] [NVIDIA] inkling2: Use BF16 MoE combine in the non-multicast Marlin fallback",
+      "author": "geraint0923",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T20:27:19Z",
+      "updated_at": "2026-12-12T20:27:56Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57557",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 57556,
+      "title": "[Perf] kda: Enable fused-accept SSM state reuse for Triton verify and PD decode",
+      "author": "wjinxu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T20:26:17Z",
+      "updated_at": "2026-12-12T20:26:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57556",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 56315,
+      "title": "[Perf] diffusion: Fuse Cosmos3-LiDAR QK L2-norm, AxialRoPE, and circular pad",
+      "author": "jiayaozhang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T09:18:22Z",
+      "updated_at": "2026-12-12T19:49:29Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56315",
+      "labels": [
+        "documentation",
+        "run-ci",
+        "diffusion",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 41615,
+      "title": "[Perf] [AMD] GLM5: Use Triton sparse attention for GLM-5.3 on gfx950",
+      "author": "Raiden-Makoto",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-29T01:59:57Z",
+      "updated_at": "2026-12-12T19:17:15Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/41615",
       "labels": [
         "amd",
         "run-ci",
@@ -587,16 +747,259 @@
       "draft": false
     },
     {
-      "number": 39554,
-      "title": "[Perf] [AMD] Qwen3-Next: route GDN decode at AITER's fused gfx950 kernel",
-      "author": "rbrugaro-amd",
+      "number": 57180,
+      "title": "[Fix] kvcache: Keep page copy and zero launches under the grid-Y limit",
+      "author": "ch-wan",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T03:47:27Z",
+      "updated_at": "2026-12-12T18:03:31Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57180",
+      "labels": [
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55724,
+      "title": "[Perf] [NVIDIA] quant: Run AWQ int4 linears through QuACK on SM90 with one weight copy",
+      "author": "Johnsonms",
       "state": "open",
       "merged": false,
-      "created_at": "2026-09-15T06:28:57Z",
-      "updated_at": "2026-12-12T00:26:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/39554",
+      "created_at": "2026-12-06T04:12:38Z",
+      "updated_at": "2026-12-12T17:36:18Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55724",
+      "labels": [
+        "jit-kernel"
+      ],
+      "draft": true
+    },
+    {
+      "number": 55584,
+      "title": "[Perf] diffusion: Run whole-image Qwen-VL vision attention on FA3 on Hopper",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T09:51:28Z",
+      "updated_at": "2026-12-12T17:07:43Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55584",
+      "labels": [
+        "Multi-modal",
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55650,
+      "title": "[Fix] kimi: Retry Kimi-K2.5/K3 image preprocessing on CPU after a GPU OOM",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T18:25:25Z",
+      "updated_at": "2026-12-12T17:05:57Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55650",
+      "labels": [
+        "Multi-modal",
+        "run-ci",
+        "diffusion",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57246,
+      "title": "[Perf] multimodal: Send token-space Qwen-VL pixel values in the model dtype",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T08:26:06Z",
+      "updated_at": "2026-12-12T17:03:51Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57246",
+      "labels": [
+        "Multi-modal",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 51161,
+      "title": "[Fix] lora: Place MoE LoRA router weight on gate_up when apply_router_weight_on_input=True",
+      "author": "LiPu-jpg",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T04:38:02Z",
+      "updated_at": "2026-12-12T17:02:05Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/51161",
+      "labels": [
+        "lora",
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57363,
+      "title": "[Fix] mm: Copy the ViT CUDA graph output before the next replay can overwrite it",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T18:20:51Z",
+      "updated_at": "2026-12-12T17:00:17Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57363",
+      "labels": [
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57454,
+      "title": "[Fix] diffusion: Let speed place like auto where its weights cannot fit the card",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T07:01:10Z",
+      "updated_at": "2026-12-12T16:59:12Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57454",
+      "labels": [
+        "documentation",
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57025,
+      "title": "[CI] [AMD] agentx: Sync nightly recipes with InferenceX main",
+      "author": "michaelzhang-ai",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T12:42:24Z",
+      "updated_at": "2026-12-12T16:38:59Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57025",
       "labels": [
         "amd",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57447,
+      "title": "[Feat] platforms: Let out-of-tree platforms declare sgl_kernel compatibility",
+      "author": "jiayue-zhang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T05:48:27Z",
+      "updated_at": "2026-12-12T16:34:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57447",
+      "labels": [
+        "documentation",
+        "amd",
+        "mthreads"
+      ],
+      "draft": false
+    },
+    {
+      "number": 54788,
+      "title": "[Feat] model/ergo: Add host-backed routed experts for single-node serving",
+      "author": "JustinTong0323",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T19:18:04Z",
+      "updated_at": "2026-12-12T16:29:13Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/54788",
+      "labels": [
+        "documentation",
+        "quant",
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57133,
+      "title": "[CI] diffusion: Distinguish missing nightly baselines from stable performance",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T00:39:10Z",
+      "updated_at": "2026-12-12T16:25:24Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57133",
+      "labels": [
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55966,
+      "title": "[Feat] diffusion/loader: Add an opt-in parallel_safetensors reader for direct-GPU loads",
+      "author": "kevin-mii",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T11:28:32Z",
+      "updated_at": "2026-12-12T16:24:28Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55966",
+      "labels": [
+        "documentation",
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 48090,
+      "title": "[Perf] [AMD] spec: Skip the vocabulary-wide sort in MTP rejection-sampling verify",
+      "author": "chuyeh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-03T06:05:07Z",
+      "updated_at": "2026-12-12T16:24:26Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/48090",
+      "labels": [
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 38806,
+      "title": "[Perf] [AMD] gdn: Speed up Qwen3.8-Flash-Next GDN prefill kernels on MI355X",
+      "author": "chuyeh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-10T06:28:39Z",
+      "updated_at": "2026-12-12T16:00:03Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/38806",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55683,
+      "title": "[Feat] openai: Serve Qwen4 thinking kwargs, control-token text and tool-call errors",
+      "author": "Qiaolin-Yu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T23:58:04Z",
+      "updated_at": "2026-12-12T15:27:53Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55683",
+      "labels": [
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56414,
+      "title": "[Perf] [NVIDIA] inkling2: Fuse SM90 block attn_res and RMSNorm",
+      "author": "ischencheng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T19:45:56Z",
+      "updated_at": "2026-12-12T15:18:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56414",
+      "labels": [
         "run-ci",
         "jit-kernel"
       ],
@@ -609,633 +1012,355 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-06T16:31:03Z",
-      "updated_at": "2026-12-12T00:24:06Z",
+      "updated_at": "2026-12-12T14:59:03Z",
       "html_url": "https://github.com/sgl-project/sglang/pull/55815",
       "labels": [
+        "run-ci",
         "jit-kernel"
       ],
       "draft": false
     },
     {
-      "number": 57124,
-      "title": "[CI] diffusion: Summarize video status polls in nightly console logs",
-      "author": "mickqian",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-10T23:55:55Z",
-      "updated_at": "2026-12-12T00:23:59Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57124",
+      "number": 55533,
+      "title": "[Perf] qsa/mtp: Skip unused draft-extend rows and avoid PLE/FP4-dim syncs",
+      "author": "vincentzed",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T05:16:30Z",
+      "updated_at": "2026-12-12T14:56:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55533",
       "labels": [
-        "run-ci",
-        "diffusion"
+        "deepseek",
+        "npu",
+        "memory-pool"
       ],
       "draft": false
     },
     {
-      "number": 56017,
-      "title": "[Fix] pixtral: fix multi-image attention/processor and fuse vision encoder ops",
+      "number": 55523,
+      "title": "[Perf] kimi-k3: Use FA4 for multi-image vision batches on SM100 and SM107",
       "author": "vincentzed",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-07T14:56:32Z",
-      "updated_at": "2026-12-12T00:18:38Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56017",
+      "created_at": "2026-12-05T04:36:18Z",
+      "updated_at": "2026-12-12T14:56:00Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55523",
       "labels": [
         "Multi-modal"
       ],
       "draft": false
     },
     {
-      "number": 56097,
-      "title": "[Perf] [AMD] muse-spark: Fuse the attention all-reduce with the attention boundary on gfx950",
-      "author": "RolaoDenthu",
+      "number": 56749,
+      "title": "[Feat] [MLU] runtime: Support speculative decoding",
+      "author": "chenxb002",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-07T22:57:46Z",
-      "updated_at": "2026-12-12T00:18:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56097",
+      "created_at": "2026-12-09T15:39:34Z",
+      "updated_at": "2026-12-12T14:48:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56749",
       "labels": [
-        "amd",
+        "deepseek",
+        "speculative-decoding",
         "run-ci",
         "jit-kernel"
       ],
       "draft": false
     },
     {
-      "number": 57125,
-      "title": "[Perf] [AMD] carv2: Partition-pair all-gather: pair-forwarding and role-split gather inbox, hier ring all-gather",
-      "author": "wenkaidu",
+      "number": 55902,
+      "title": "[Perf] [AMD] inkling2: prefill attention on a Gluon unified-attention kernel on gfx950",
+      "author": "sahirema",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-10T23:59:15Z",
-      "updated_at": "2026-12-12T00:16:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57125",
+      "created_at": "2026-12-07T07:10:39Z",
+      "updated_at": "2026-12-12T14:38:58Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55902",
       "labels": [
-        "documentation",
+        "amd",
         "jit-kernel"
       ],
       "draft": true
     },
     {
-      "number": 51906,
-      "title": "[Fix] sgl-router: Learn the KV block-hash mode from published events",
-      "author": "JiriesKaileh",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-20T18:37:27Z",
-      "updated_at": "2026-12-12T00:10:34Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/51906",
-      "labels": [
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 45820,
-      "title": "[CI] [AMD] dsa: Run the DSA dense-MHA fallback cases on gfx950",
-      "author": "amd-pedghazi",
+      "number": 55993,
+      "title": "[Fix] dsa: Slice index-K store to live CP rows under interleave BCG",
+      "author": "wjinxu",
       "state": "open",
       "merged": false,
-      "created_at": "2026-10-22T12:38:45Z",
-      "updated_at": "2026-12-12T00:05:30Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/45820",
-      "labels": [
-        "run-ci"
-      ],
+      "created_at": "2026-12-07T12:47:20Z",
+      "updated_at": "2026-12-12T14:34:14Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55993",
+      "labels": [],
       "draft": false
     },
     {
-      "number": 57391,
-      "title": "[Refactor] benchmark: Rename the three entries and remove `offline_throughput`",
-      "author": "hnyls2002",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T22:37:40Z",
-      "updated_at": "2026-12-12T00:05:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57391",
+      "number": 55927,
+      "title": "[Perf] [AMD] inkling2: sequence-parallel prefill on ROCm, with fewer small kernels and an FP8 attention-input gather",
+      "author": "sahirema",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T08:16:35Z",
+      "updated_at": "2026-12-12T14:19:43Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55927",
       "labels": [
         "documentation",
         "amd",
-        "dependencies",
-        "lora",
-        "Multi-modal",
+        "jit-kernel"
+      ],
+      "draft": true
+    },
+    {
+      "number": 53531,
+      "title": "[Perf] inkling2: data-parallel image encoding under --mm-enable-dp-encoder",
+      "author": "sahirema",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T08:41:24Z",
+      "updated_at": "2026-12-12T13:42:31Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/53531",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 53875,
+      "title": "[Fix] [AMD] inkling2: keep router top-k ids in range on NaN logit rows",
+      "author": "sahirema",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T09:04:54Z",
+      "updated_at": "2026-12-12T13:42:03Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/53875",
+      "labels": [
+        "amd",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57474,
+      "title": "[Perf] dsv41-flash: Reuse Indexer key tiles for masked verification scoring on Hopper",
+      "author": "zijiexia",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T08:40:33Z",
+      "updated_at": "2026-12-12T13:25:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57474",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 48691,
+      "title": "[Fix] routed-experts: Read DP-local rows for every A2A backend",
+      "author": "algebra-MCX",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-05T17:49:41Z",
+      "updated_at": "2026-12-12T11:52:03Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/48691",
+      "labels": [
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 57464,
+      "title": "[Test] [NPU] deepseek_v4_flash: Keep the W8A8 16P GPQA KV pool above max_tokens",
+      "author": "shun8686",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T08:02:23Z",
+      "updated_at": "2026-12-12T11:20:15Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/57464",
+      "labels": [
         "deepseek",
-        "speculative-decoding",
-        "hicache",
         "npu",
         "run-ci",
-        "mthreads",
-        "apple-silicon"
+        "run-ci-npu-extra"
       ],
       "draft": false
     },
     {
-      "number": 56838,
-      "title": "[Perf] [AMD] carv2: Tune for gfx1250 partition pairs and make it the default there",
-      "author": "wenkaidu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T23:29:00Z",
-      "updated_at": "2026-12-12T00:00:19Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56838",
-      "labels": [
-        "documentation",
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57403,
-      "title": "[Perf] environ: Disable THP at import so every process inherits SGLANG_DISABLE_THP",
-      "author": "Fridge003",
+      "number": 54709,
+      "title": "[Perf] lora: Direct read-modify-write in fused_moe_lora_expand to drop b_intermediate_cache1",
+      "author": "Ronnie-Rui",
       "state": "closed",
       "merged": true,
-      "created_at": "2026-12-11T23:43:16Z",
-      "updated_at": "2026-12-11T23:53:52Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57403",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 54252,
-      "title": "[Perf] speculative: Domino corrector host work beside the draft graph",
-      "author": "Oasis-Git",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T23:14:04Z",
-      "updated_at": "2026-12-11T23:49:41Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54252",
-      "labels": [
-        "documentation",
-        "speculative-decoding",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 43437,
-      "title": "[Feat] pd: Add UniFlow as a native KV transfer backend",
-      "author": "yexiangd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-09T22:24:01Z",
-      "updated_at": "2026-12-11T23:41:39Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/43437",
-      "labels": [
-        "documentation"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55724,
-      "title": "[Perf] [NVIDIA] quant: Run AWQ int4 linears through QuACK on SM90 with one weight copy",
-      "author": "Johnsonms",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T04:12:38Z",
-      "updated_at": "2026-12-11T23:35:56Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55724",
-      "labels": [
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55763,
-      "title": "[Feat] rust: Add Beam chat template renderer and reasoning parser",
-      "author": "Jiminator",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-06T09:24:11Z",
-      "updated_at": "2026-12-11T23:30:30Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55763",
-      "labels": [
-        "documentation",
-        "blackwell",
-        "run-ci",
-        "bypass-fail-fast",
-        "rust-processor"
-      ],
-      "draft": false
-    },
-    {
-      "number": 54251,
-      "title": "[Perf] speculative: Domino corrector rollout in one launch",
-      "author": "Oasis-Git",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T23:13:56Z",
-      "updated_at": "2026-12-11T23:09:10Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54251",
-      "labels": [
-        "documentation",
-        "speculative-decoding",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55420,
-      "title": "[Perf] jit: Add a background kernel warmup primitive",
-      "author": "deepankerk",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T19:18:07Z",
-      "updated_at": "2026-12-11T23:05:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55420",
-      "labels": [
-        "documentation",
-        "hicache",
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55940,
-      "title": "[Doc] cli: Add a CLI Guide page",
-      "author": "Ccyest",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-07T08:59:29Z",
-      "updated_at": "2026-12-11T22:59:00Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55940",
-      "labels": [
-        "documentation"
-      ],
-      "draft": false
-    },
-    {
-      "number": 51663,
-      "title": "[Feat] qwen4_exp: Support --language-model-only",
-      "author": "eppaneamd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T00:40:55Z",
-      "updated_at": "2026-12-11T22:58:00Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/51663",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 55381,
-      "title": "[Fix] pd: Transfer FP4 KV cache scales",
-      "author": "jlee5814",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-04T14:43:28Z",
-      "updated_at": "2026-12-11T22:44:14Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55381",
-      "labels": [
-        "hicache",
-        "run-ci",
-        "memory-pool"
-      ],
-      "draft": false
-    },
-    {
-      "number": 54881,
-      "title": "[Fix] openai: Accept data_parallel_rank as routed_dp_rank in OpenAI-compatible requests (Hyperloom)",
-      "author": "radwivedula",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T02:13:18Z",
-      "updated_at": "2026-12-11T22:10:47Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54881",
-      "labels": [
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57105,
-      "title": "[Fix] spec/dflash: Keep captured fused KV materialize off the reallocatable workspace",
-      "author": "Qiaolin-Yu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-10T22:18:59Z",
-      "updated_at": "2026-12-11T22:09:44Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57105",
-      "labels": [
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 53158,
-      "title": "[Feat] observability: Set one request's trace level from its tracestate",
-      "author": "arvinwu168",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-25T20:23:38Z",
-      "updated_at": "2026-12-11T22:07:20Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/53158",
-      "labels": [
-        "documentation"
-      ],
-      "draft": false
-    },
-    {
-      "number": 52902,
-      "title": "[Feat] [AMD] inkling2: Serve Quark-quantized Inkling-2-Mini Quark on AMD GPUs",
-      "author": "amd-satre",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T19:19:06Z",
-      "updated_at": "2026-12-11T22:06:21Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/52902",
-      "labels": [
-        "documentation",
-        "quant",
-        "amd",
-        "Multi-modal",
-        "blackwell",
-        "jit-kernel",
-        "memory-pool"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55498,
-      "title": "[Perf] [AMD] muse-spark: Fuse the split-K QKV and router/pooler GEMMs, add a TLX all-reduce, and TLX attention for full layers",
-      "author": "plotfi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T02:18:08Z",
-      "updated_at": "2026-12-11T22:03:04Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55498",
-      "labels": [
-        "documentation",
-        "amd",
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57368,
-      "title": "[Feat] load-report: Report the GPU KV eviction age in /v1/loads",
-      "author": "metamergebot",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T18:38:13Z",
-      "updated_at": "2026-12-11T21:53:32Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57368",
-      "labels": [
-        "run-ci",
-        "unified-radix-cache"
-      ],
-      "draft": false
-    },
-    {
-      "number": 54491,
-      "title": "[Fix] [AMD] jit: Define the launch config shim for ROCm < 7",
-      "author": "vpremseth23",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T20:18:53Z",
-      "updated_at": "2026-12-11T21:53:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/54491",
-      "labels": [
-        "quant",
-        "hicache",
-        "blackwell",
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56400,
-      "title": "[Perf] [AMD] minimax: Keep custom all-reduce on for the M3.1 Quark export on gfx942",
-      "author": "tnguyeng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T16:50:40Z",
-      "updated_at": "2026-12-11T21:51:11Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56400",
-      "labels": [
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57389,
-      "title": "[CI] disagg: Move test_disaggregation_pp back to the 8-gpu-h20 runner",
-      "author": "ShangmingCai",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T21:28:24Z",
-      "updated_at": "2026-12-11T21:44:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57389",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 56218,
-      "title": "[Perf] [AMD] dflash: Fuse the Domino corrector rollout launches",
-      "author": "kevin-mii",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T05:18:15Z",
-      "updated_at": "2026-12-11T21:39:13Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56218",
-      "labels": [
-        "documentation",
-        "speculative-decoding",
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56178,
-      "title": "[Perf] [AMD] dflash: Kimi-K3.1 MI35x runtime master with draft KV and conv fusions",
-      "author": "kevin-mii",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T03:38:49Z",
-      "updated_at": "2026-12-11T21:35:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56178",
-      "labels": [
-        "documentation",
-        "run-ci",
-        "jit-kernel",
-        "memory-pool"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56755,
-      "title": "[Perf] [AMD] inkling2: prefill optimization for gfx950",
-      "author": "waqahmed-amd-fi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T16:04:51Z",
-      "updated_at": "2026-12-11T21:28:37Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56755",
-      "labels": [
-        "amd",
-        "jit-kernel"
-      ],
-      "draft": true
-    },
-    {
-      "number": 57377,
-      "title": "[CI] pr-test-extra: Re-enable the 8-gpu-h20 job now that H20 runners are back",
-      "author": "em-dreyer",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T20:02:08Z",
-      "updated_at": "2026-12-11T21:24:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57377",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 57172,
-      "title": "[Fix] one_batch_server: Serialize the /generate payload before the timer starts",
-      "author": "metamergebot",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T03:08:28Z",
-      "updated_at": "2026-12-11T21:24:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57172",
-      "labels": [
-        "run-ci",
-        "bypass-fail-fast"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56315,
-      "title": "[Perf] diffusion: Fuse Cosmos3-LiDAR QK L2-norm, AxialRoPE, and circular pad",
-      "author": "jiayaozhang",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T09:18:22Z",
-      "updated_at": "2026-12-11T21:16:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56315",
-      "labels": [
-        "documentation",
-        "diffusion",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56169,
-      "title": "[Perf] lora: Build MoE LoRA routes beside the base gate/up stage for SM90 and SM100 decode",
-      "author": "jybsuper",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-08T03:09:51Z",
-      "updated_at": "2026-12-11T21:07:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56169",
+      "created_at": "2026-12-02T13:06:24Z",
+      "updated_at": "2026-12-12T10:53:10Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/54709",
       "labels": [
         "lora",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 49283,
-      "title": "[Perf] [AMD] deepseek-v4.1: Run the closed mHC seams through Mega-mHC in prefill",
-      "author": "amd-pedghazi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-09T10:07:39Z",
-      "updated_at": "2026-12-11T20:52:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/49283",
-      "labels": [
-        "documentation",
-        "deepseek",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57195,
-      "title": "[Feat] kimi_k3: Support EPLB redundant experts",
-      "author": "kpham-sgl",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T05:08:14Z",
-      "updated_at": "2026-12-11T20:30:41Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57195",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 43360,
-      "title": "[Feat] [AMD] fp4: Select the Quark MXFP4 dense GEMM with --fp4-gemm-backend aiter|triton",
-      "author": "vorapolsiloai",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-09T10:58:37Z",
-      "updated_at": "2026-12-11T20:22:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/43360",
-      "labels": [
-        "documentation",
-        "quant",
-        "deepseek",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57329,
-      "title": "[Fix] fused-all-reduce: Match the unfused mHC post rounding order in the push epilogue",
-      "author": "DarkSharpness",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T15:47:49Z",
-      "updated_at": "2026-12-11T20:22:16Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57329",
-      "labels": [
+        "run-ci",
         "jit-kernel"
       ],
       "draft": false
     },
     {
-      "number": 57191,
-      "title": "[Feat] rust-server: Let a package read the listener's intake counters and its accepted-but-unpushed request count",
-      "author": "metamergebot",
+      "number": 53637,
+      "title": "[Fix] kda: Launch KDA Triton kernels on contiguous storage under torch.compile",
+      "author": "rumitdesai",
       "state": "closed",
       "merged": true,
-      "created_at": "2026-12-11T04:54:44Z",
-      "updated_at": "2026-12-11T20:04:10Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57191",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 57087,
-      "title": "[Perf] prefill-cuda-graph: skip the self-copy when input_embeds already fills the static slot",
-      "author": "metamergebot",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-10T19:40:37Z",
-      "updated_at": "2026-12-11T20:03:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57087",
+      "created_at": "2026-11-27T22:34:13Z",
+      "updated_at": "2026-12-12T10:48:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/53637",
       "labels": [
         "run-ci",
-        "bypass-fail-fast"
+        "jit-kernel"
       ],
       "draft": false
     },
     {
-      "number": 57137,
-      "title": "[Fix] mem_cache: Price a PD decode server's SWA request cap from the rows its window retirement keeps",
-      "author": "metamergebot",
+      "number": 52291,
+      "title": "[Fix] [NVIDIA] vision: Keep padded image batches aligned with cu_seqlens in Triton and FA3",
+      "author": "BanszNeo",
       "state": "closed",
       "merged": true,
-      "created_at": "2026-12-11T01:24:10Z",
-      "updated_at": "2026-12-11T20:03:20Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57137",
+      "created_at": "2026-11-22T10:47:23Z",
+      "updated_at": "2026-12-12T10:48:33Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/52291",
+      "labels": [
+        "Multi-modal",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 50797,
+      "title": "[Fix] [AMD] quark: enable MiniMax-M3.1-Flash-Quark-MXFP4 on gfx942",
+      "author": "tnguyeng",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-16T14:26:55Z",
+      "updated_at": "2026-12-12T10:48:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/50797",
       "labels": [
         "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55706,
+      "title": "[Refactor] vision: Share the Qwen-VL patch layout helpers between SRT and diffusion",
+      "author": "mickqian",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-06T02:37:46Z",
+      "updated_at": "2026-12-12T10:23:34Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55706",
+      "labels": [
+        "Multi-modal",
+        "run-ci",
+        "diffusion"
+      ],
+      "draft": false
+    },
+    {
+      "number": 44103,
+      "title": "[Perf] [AMD] linear-attn: Add a fused FlyDSL GDN prefill backend",
+      "author": "amd-nprotaso",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-13T17:53:14Z",
+      "updated_at": "2026-12-12T10:23:22Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/44103",
+      "labels": [
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 55472,
+      "title": "[Perf] engine: Start scheduler processes in parallel",
+      "author": "zx3xyy",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T23:45:49Z",
+      "updated_at": "2026-12-12T10:23:09Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/55472",
+      "labels": [
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 52589,
+      "title": "[Perf] [NVIDIA] fla: Skip padded chunks in chunk_o and recompute_w_u",
+      "author": "xavier-qyxia",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-23T14:07:58Z",
+      "updated_at": "2026-12-12T10:22:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/52589",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 53317,
+      "title": "[Fix] attention: Wait for HiCache loads before DSA KV prefetch and avoid MegaMoE deadlocks",
+      "author": "SovietPower",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-26T09:16:32Z",
+      "updated_at": "2026-12-12T10:22:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/53317",
+      "labels": [
+        "deepseek",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 49552,
+      "title": "[Feat] diffusion/model: Support MiniMaxAI/MiniMax-H3-Image",
+      "author": "yz-wqf",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-10T12:34:38Z",
+      "updated_at": "2026-12-12T10:05:41Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/49552",
+      "labels": [
+        "documentation",
+        "run-ci",
+        "diffusion",
+        "highest-priority"
+      ],
+      "draft": false
+    },
+    {
+      "number": 54696,
+      "title": "[Perf] attention: Load V in K's orientation for single-request Triton decode",
+      "author": "yz-wqf",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-02T11:42:59Z",
+      "updated_at": "2026-12-12T10:03:53Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/54696",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
+      ],
+      "draft": false
+    },
+    {
+      "number": 56443,
+      "title": "[Perf] [AMD] dsa: Prefill indexer top-k without the logits matrix on gfx950",
+      "author": "kevin-mii",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T22:32:53Z",
+      "updated_at": "2026-12-12T01:13:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/pull/56443",
+      "labels": [
+        "run-ci",
+        "jit-kernel"
       ],
       "draft": false
     },
@@ -1252,68 +1377,6 @@
         "documentation",
         "run-ci",
         "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56128,
-      "title": "[Perf] mm: Keep Qwen-VL image features on GPU for requests with many images",
-      "author": "bowenwan6",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-08T01:50:55Z",
-      "updated_at": "2026-12-11T18:53:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56128",
-      "labels": [
-        "Multi-modal",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55646,
-      "title": "[Perf] multimodal: Resume the tokenizer once per request's media loads",
-      "author": "mickqian",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-05T18:14:03Z",
-      "updated_at": "2026-12-11T18:39:51Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55646",
-      "labels": [
-        "Multi-modal",
-        "npu",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56079,
-      "title": "[Fix] mm: Stop reserving the CUDA IPC feature pool twice when sizing the KV cache",
-      "author": "bowenwan6",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-07T21:34:33Z",
-      "updated_at": "2026-12-11T18:14:39Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56079",
-      "labels": [
-        "Multi-modal",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 51365,
-      "title": "[Feat] nemotron-decision: Support LoRA adapters",
-      "author": "rystewart-nvidia",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-18T22:15:07Z",
-      "updated_at": "2026-12-11T17:51:58Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/51365",
-      "labels": [
-        "documentation",
-        "lora",
-        "run-ci"
       ],
       "draft": false
     },
@@ -1391,21 +1454,6 @@
       "labels": [
         "run-ci",
         "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 57025,
-      "title": "[CI] [AMD] agentx: Sync nightly recipes with InferenceX main",
-      "author": "michaelzhang-ai",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-10T12:42:24Z",
-      "updated_at": "2026-12-11T07:43:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/57025",
-      "labels": [
-        "amd",
-        "run-ci"
       ],
       "draft": false
     },
@@ -1714,51 +1762,6 @@
       "html_url": "https://github.com/sgl-project/sglang/pull/56287",
       "labels": [
         "dependencies"
-      ],
-      "draft": false
-    },
-    {
-      "number": 49500,
-      "title": "[Fix] [AMD] dsv4: Use the gfx942 FP4 indexer kernels",
-      "author": "mustafa-khalid",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T08:02:44Z",
-      "updated_at": "2026-12-08T14:15:56Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/49500",
-      "labels": [
-        "run-ci",
-        "jit-kernel"
-      ],
-      "draft": false
-    },
-    {
-      "number": 56064,
-      "title": "[Refactor] diffusion: Resize MiniMax-H3 image outputs with mm.resize_rgb",
-      "author": "mickqian",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-07T20:38:11Z",
-      "updated_at": "2026-12-08T13:03:43Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/56064",
-      "labels": [
-        "run-ci",
-        "diffusion"
-      ],
-      "draft": false
-    },
-    {
-      "number": 55520,
-      "title": "[Fix] [AMD] dsa: Use two pipeline stages for DCP sparse MLA decode on Triton 3.9",
-      "author": "yctseng0211",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-05T04:23:30Z",
-      "updated_at": "2026-12-08T07:42:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/pull/55520",
-      "labels": [
-        "run-ci",
-        "jit-kernel"
       ],
       "draft": false
     }

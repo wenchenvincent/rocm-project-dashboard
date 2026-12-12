@@ -1,23 +1,13 @@
 {
-  "collected_at": "2026-12-12T00:55:10Z",
+  "collected_at": "2026-12-12T23:27:38Z",
   "issues": [
-    {
-      "number": 53066,
-      "title": "[Feature] Discover individual workers from headless Service DNS in sgl-router",
-      "author": "solitude-alive",
-      "state": "open",
-      "created_at": "2026-11-25T08:10:30Z",
-      "updated_at": "2026-12-12T00:39:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53066",
-      "labels": []
-    },
     {
       "number": 45847,
       "title": "[Failure Tracker] PR Test (AMD)",
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-12T00:27:32Z",
+      "updated_at": "2026-12-12T23:03:54Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -29,8 +19,18 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-12T00:14:48Z",
+      "updated_at": "2026-12-12T22:55:07Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 53066,
+      "title": "[Feature] Discover individual workers from headless Service DNS in sgl-router",
+      "author": "solitude-alive",
+      "state": "open",
+      "created_at": "2026-11-25T08:10:30Z",
+      "updated_at": "2026-12-12T22:09:49Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53066",
       "labels": []
     },
     {
@@ -39,18 +39,18 @@
       "author": "nvpohanh",
       "state": "open",
       "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-11T21:02:49Z",
+      "updated_at": "2026-12-12T21:28:31Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/42752",
       "labels": []
     },
     {
-      "number": 57333,
-      "title": "[Perf] cookbook: SM120 MTP recipes omit --linear-attn-verify-backend triton, disabling lossless GDN ring (~12% KV pool)",
-      "author": "kwohting",
+      "number": 57534,
+      "title": "[Feature] HiCache TMA transfer: spread the 4 CTAs over both dies on B200 (host loads stop at ~37 GB/s instead of ~52 GB/s on 1024 B KV rows)",
+      "author": "taekyounghan",
       "state": "open",
-      "created_at": "2026-12-11T15:55:40Z",
-      "updated_at": "2026-12-11T17:37:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57333",
+      "created_at": "2026-12-12T16:54:30Z",
+      "updated_at": "2026-12-12T17:18:19Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57534",
       "labels": []
     },
     {
@@ -59,8 +59,51 @@
       "author": "vincentzed",
       "state": "open",
       "created_at": "2026-12-11T14:38:05Z",
-      "updated_at": "2026-12-11T14:44:48Z",
+      "updated_at": "2026-12-12T14:03:56Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/57311",
+      "labels": []
+    },
+    {
+      "number": 57486,
+      "title": "[Bug] Mori PD transfer backend accepts unauthenticated REGISTER/TRANSFER control messages and unbounded memory-descriptor lists on the prefill rank socket",
+      "author": "yyymk",
+      "state": "open",
+      "created_at": "2026-12-12T10:03:41Z",
+      "updated_at": "2026-12-12T11:21:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57486",
+      "labels": []
+    },
+    {
+      "number": 51383,
+      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
+      "author": "weiyan-creatify",
+      "state": "open",
+      "created_at": "2026-11-19T00:12:45Z",
+      "updated_at": "2026-12-12T09:46:03Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
+      "labels": [
+        "diffusion",
+        "highest-priority"
+      ]
+    },
+    {
+      "number": 53151,
+      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
+      "author": "gettsw",
+      "state": "open",
+      "created_at": "2026-11-25T18:32:30Z",
+      "updated_at": "2026-12-12T02:58:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
+      "labels": []
+    },
+    {
+      "number": 57333,
+      "title": "[Perf] cookbook: SM120 MTP recipes omit --linear-attn-verify-backend triton, disabling lossless GDN ring (~12% KV pool)",
+      "author": "kwohting",
+      "state": "open",
+      "created_at": "2026-12-11T15:55:40Z",
+      "updated_at": "2026-12-12T01:42:03Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57333",
       "labels": []
     },
     {
@@ -154,16 +197,6 @@
       "labels": []
     },
     {
-      "number": 53151,
-      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
-      "author": "gettsw",
-      "state": "open",
-      "created_at": "2026-11-25T18:32:30Z",
-      "updated_at": "2026-12-10T18:31:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
-      "labels": []
-    },
-    {
       "number": 56996,
       "title": "[Feature] mem_cache: Stable read-only PoolView bridge for KV cache consumers",
       "author": "xiaguan",
@@ -172,19 +205,6 @@
       "updated_at": "2026-12-10T16:06:48Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/56996",
       "labels": []
-    },
-    {
-      "number": 51383,
-      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
-      "author": "weiyan-creatify",
-      "state": "open",
-      "created_at": "2026-11-19T00:12:45Z",
-      "updated_at": "2026-12-10T09:49:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
-      "labels": [
-        "diffusion",
-        "highest-priority"
-      ]
     },
     {
       "number": 56971,
@@ -418,16 +438,6 @@
       "created_at": "2026-12-04T05:13:28Z",
       "updated_at": "2026-12-04T10:33:51Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/55240",
-      "labels": []
-    },
-    {
-      "number": 54075,
-      "title": "[Feature] [RFC] diffusion: IC-LoRA (reference-video conditioning) for LTX-2.x",
-      "author": "raghavgoyal14",
-      "state": "open",
-      "created_at": "2026-11-30T09:40:49Z",
-      "updated_at": "2026-12-04T09:02:45Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54075",
       "labels": []
     },
     {

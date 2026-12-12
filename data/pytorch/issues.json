@@ -1,6 +1,229 @@
 {
-  "collected_at": "2026-12-12T00:54:38Z",
+  "collected_at": "2026-12-12T23:27:13Z",
   "issues": [
+    {
+      "number": 204632,
+      "title": "[DCP] A crash while saving over a checkpoint (default `overwrite=True`) can load a mix of two saves",
+      "author": "asonnino",
+      "state": "open",
+      "created_at": "2026-11-12T18:49:49Z",
+      "updated_at": "2026-12-12T21:56:14Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/204632",
+      "labels": [
+        "triage review",
+        "oncall: distributed",
+        "module: serialization",
+        "module: correctness (silent)",
+        "oncall: distributed checkpointing",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 209364,
+      "title": "[AOTInductor][Dynamic Shapes] ShapeEnv._refine_ranges crashes with AssertionError (4 not in VR[2, 2]) / ValueRangeError during aten.reshape.default lowering",
+      "author": "ourui0",
+      "state": "open",
+      "created_at": "2026-12-12T20:25:43Z",
+      "updated_at": "2026-12-12T20:31:00Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209364",
+      "labels": [
+        "triage review",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "oncall: export",
+        "module: aotinductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 209362,
+      "title": "[Windows] torch.load(mmap=True) / from_file crashes process when memory mapping fails instead of raising an error",
+      "author": "aksbhaskar",
+      "state": "open",
+      "created_at": "2026-12-12T20:14:04Z",
+      "updated_at": "2026-12-12T20:22:17Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209362",
+      "labels": [
+        "triage review",
+        "module: crash",
+        "module: windows",
+        "module: serialization",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 209354,
+      "title": "[aot_autograd] With dynamic shapes, a slice of a uint8 input viewed as int64 silently returns 1/8 of the elements",
+      "author": "peterdsharpe",
+      "state": "open",
+      "created_at": "2026-12-12T17:34:40Z",
+      "updated_at": "2026-12-12T17:45:50Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209354",
+      "labels": [
+        "triage review",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: aotdispatch",
+        "module: pt2-dispatcher",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 209347,
+      "title": "DISABLED test_peak_memory_foreach_Muon_xpu_float32 (__main__.TestOptimRenewedXPU)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-12-12T15:51:44Z",
+      "updated_at": "2026-12-12T16:05:40Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209347",
+      "labels": [
+        "module: optimizer",
+        "module: tests",
+        "triaged",
+        "skipped",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 204239,
+      "title": "DISABLED test_dynamic_shapes_persistent_reduction_no_x_dim_2 (__main__.ComboKernelDynamicShapesTests)",
+      "author": "chuanqi129",
+      "state": "open",
+      "created_at": "2026-11-10T15:49:46Z",
+      "updated_at": "2026-12-12T15:51:47Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/204239",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "skipped",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: inductor",
+        "module: xpu",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 209343,
+      "title": "RISC-V: linear_cross_entopy probability-target tests exceed the CPU FP32 ULP tolerance",
+      "author": "yuzibo",
+      "state": "open",
+      "created_at": "2026-12-12T13:54:43Z",
+      "updated_at": "2026-12-12T13:59:46Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209343",
+      "labels": [
+        "module: loss",
+        "module: tests",
+        "triaged",
+        "module: risc-v",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 209328,
+      "title": "`auto_functionalized` (v1) crashes on a mutable `list[Optional[Tensor]]` containing `None`",
+      "author": "Eureka0w0v0",
+      "state": "open",
+      "created_at": "2026-12-12T11:11:52Z",
+      "updated_at": "2026-12-12T11:15:24Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209328",
+      "labels": [
+        "triaged",
+        "module: custom-operators",
+        "module: functionalization",
+        "oncall: pt2",
+        "module: inductor",
+        "module: pt2-dispatcher",
+        "module: reinplacing",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 209326,
+      "title": "[ROCm][gfx1201] torch.compile `softmax` on bf16/fp16 runs at about 0.63x of eager for rows >= 4096; fp32 is unaffected",
+      "author": "fr3on",
+      "state": "open",
+      "created_at": "2026-12-12T09:42:07Z",
+      "updated_at": "2026-12-12T09:45:24Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209326",
+      "labels": [
+        "module: performance",
+        "module: rocm",
+        "triaged",
+        "enhancement",
+        "module: reductions",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 209319,
+      "title": "[inductor] Freezing binary folding gives wrong results for ConvTranspose followed by BatchNorm or a per-channel op",
+      "author": "FireflySentinel",
+      "state": "open",
+      "created_at": "2026-12-12T07:58:43Z",
+      "updated_at": "2026-12-12T08:13:42Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/209319",
+      "labels": [
+        "triage review",
+        "module: convolution",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 207279,
+      "title": "[Inductor][CPU] Fused argmax over a broadcast pointwise expression returns a wrong index",
+      "author": "ourui0",
+      "state": "open",
+      "created_at": "2026-12-01T12:57:35Z",
+      "updated_at": "2026-12-12T02:09:09Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207279",
+      "labels": [
+        "oncall: pt2"
+      ]
+    },
+    {
+      "number": 195163,
+      "title": "[MPS] bmm/baddbmm/addbmm silently wrong on M1/M2 when K >= 32767 (2-D paths already routed by #183535)",
+      "author": "scott-kirila",
+      "state": "open",
+      "created_at": "2026-08-28T16:02:33Z",
+      "updated_at": "2026-12-12T01:30:35Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/195163",
+      "labels": [
+        "triaged",
+        "module: third_party",
+        "module: linear algebra",
+        "module: correctness (silent)",
+        "module: mps",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 207260,
+      "title": "[Inductor] Undefined dynamic-shape symbol in backward wrapper with cat + view",
+      "author": "cdzhan",
+      "state": "open",
+      "created_at": "2026-12-01T09:20:56Z",
+      "updated_at": "2026-12-12T01:00:04Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207260",
+      "labels": [
+        "triaged",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
     {
       "number": 201158,
       "title": "torch.compile: storage reuse corrupts tensors cached by selective checkpointing",
@@ -325,62 +548,6 @@
       ]
     },
     {
-      "number": 204917,
-      "title": "[inductor] `dynamic=True` returns a wrong result: memory planning reuses a buffer whose view is a live graph output",
-      "author": "passerbyooo",
-      "state": "open",
-      "created_at": "2026-11-14T11:17:33Z",
-      "updated_at": "2026-12-11T08:17:10Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/204917",
-      "labels": [
-        "triaged",
-        "has workaround",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: dynamic shapes",
-        "module: inductor",
-        "topic: fuzzer"
-      ]
-    },
-    {
-      "number": 209158,
-      "title": "DISABLED test_out_warning_searchsorted_mps (__main__.TestCommonMPS)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-11T06:54:20Z",
-      "updated_at": "2026-12-11T06:56:45Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/209158",
-      "labels": [
-        "module: tests",
-        "triaged",
-        "module: flaky-tests",
-        "module: macos",
-        "skipped",
-        "module: unknown",
-        "module: mps",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 209157,
-      "title": "DISABLED test_save_load_nn_LinearCrossEntropyLoss_mps_float32 (__main__.TestModuleMPS)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-11T06:54:17Z",
-      "updated_at": "2026-12-11T06:56:40Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/209157",
-      "labels": [
-        "module: nn",
-        "module: tests",
-        "triaged",
-        "module: flaky-tests",
-        "module: macos",
-        "skipped",
-        "module: mps",
-        "bot-triaged"
-      ]
-    },
-    {
       "number": 122029,
       "title": "AOTAutograd has high fixed overheads",
       "author": "jansel",
@@ -395,24 +562,6 @@
         "oncall: pt2",
         "module: aotdispatch",
         "module: pt2-dispatcher"
-      ]
-    },
-    {
-      "number": 208962,
-      "title": "[XPU] PyTorch 2.16 `masked_select` intermittently returns incorrect output on Windows",
-      "author": "jshn9515",
-      "state": "open",
-      "created_at": "2026-12-10T03:29:36Z",
-      "updated_at": "2026-12-11T04:04:12Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208962",
-      "labels": [
-        "module: windows",
-        "triaged",
-        "module: regression",
-        "module: correctness (silent)",
-        "module: masked operators",
-        "module: xpu",
-        "bot-triaged"
       ]
     },
     {
@@ -451,66 +600,6 @@
       ]
     },
     {
-      "number": 209120,
-      "title": "DISABLED test_non_contiguous_tensors_nn_LinearCrossEntropyLoss_mps_float16 (__main__.TestModuleMPS)",
-      "author": "pytorch-bot[bot]",
-      "state": "open",
-      "created_at": "2026-12-11T00:58:32Z",
-      "updated_at": "2026-12-11T01:00:46Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/209120",
-      "labels": [
-        "module: nn",
-        "module: loss",
-        "module: tests",
-        "triaged",
-        "module: flaky-tests",
-        "module: macos",
-        "skipped",
-        "module: mps",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 206817,
-      "title": "[SDPA] cuDNN backward still returns NaN dQ on B200 (sm_100) with 2.15.0 / cuDNN 9.26 and nightly / cuDNN 9.28: head_dim=256, bool attn_mask, short sequences",
-      "author": "ElenaViewSynthesis",
-      "state": "open",
-      "created_at": "2026-11-26T16:39:42Z",
-      "updated_at": "2026-12-10T23:55:40Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/206817",
-      "labels": [
-        "triage review",
-        "module: cudnn",
-        "module: autograd",
-        "module: nn",
-        "module: cuda",
-        "module: NaNs and Infs",
-        "has workaround",
-        "module: correctness (silent)",
-        "module: sdpa",
-        "bot-triaged",
-        "release triage"
-      ]
-    },
-    {
-      "number": 208680,
-      "title": "[inductor] `emulate_precision_casts` rounds the Python scalar in `bf16_tensor * scalar` to bf16 on CUDA",
-      "author": "tirthasheshpatel",
-      "state": "open",
-      "created_at": "2026-12-09T00:47:55Z",
-      "updated_at": "2026-12-10T23:15:49Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208680",
-      "labels": [
-        "triage review",
-        "module: bfloat16",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: inductor",
-        "module: pt2 accuracy",
-        "bot-triaged"
-      ]
-    },
-    {
       "number": 208337,
       "title": "[ROCm] float64 softmax over the last dim is only float32-accurate for rows longer than 1024",
       "author": "Arist12",
@@ -525,24 +614,6 @@
         "module: rocm",
         "actionable",
         "module: correctness (silent)",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 200728,
-      "title": "[CUDA] torch.special.gammainc / igamma about 3.8x slower than in 2.9",
-      "author": "shakilahmedemon",
-      "state": "open",
-      "created_at": "2026-10-13T04:14:28Z",
-      "updated_at": "2026-12-10T17:23:50Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/200728",
-      "labels": [
-        "module: performance",
-        "module: cuda",
-        "triaged",
-        "module: regression",
-        "module: special",
-        "topic: fuzzer",
         "bot-triaged"
       ]
     },
@@ -802,35 +873,6 @@
         "needs reproduction",
         "module: convolution",
         "triaged"
-      ]
-    },
-    {
-      "number": 199711,
-      "title": "Windows Smart App Control blocks \"caffe2_nvrtc.dll\" from official PyTorch 2.13.0+cu132 wheel",
-      "author": "Joetests",
-      "state": "open",
-      "created_at": "2026-10-04T23:04:14Z",
-      "updated_at": "2026-12-09T05:54:51Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/199711",
-      "labels": [
-        "module: binaries",
-        "module: windows",
-        "triaged",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 131774,
-      "title": "Different Cholesky results between Windows & Linux",
-      "author": "grimulkan",
-      "state": "open",
-      "created_at": "2024-07-25T16:38:08Z",
-      "updated_at": "2026-12-09T03:39:48Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/131774",
-      "labels": [
-        "module: windows",
-        "triaged",
-        "module: linear algebra"
       ]
     }
   ]
