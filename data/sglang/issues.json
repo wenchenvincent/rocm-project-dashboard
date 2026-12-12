@@ -1,13 +1,23 @@
 {
-  "collected_at": "2026-12-11T00:48:11Z",
+  "collected_at": "2026-12-12T00:55:10Z",
   "issues": [
+    {
+      "number": 53066,
+      "title": "[Feature] Discover individual workers from headless Service DNS in sgl-router",
+      "author": "solitude-alive",
+      "state": "open",
+      "created_at": "2026-11-25T08:10:30Z",
+      "updated_at": "2026-12-12T00:39:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53066",
+      "labels": []
+    },
     {
       "number": 45847,
       "title": "[Failure Tracker] PR Test (AMD)",
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-11T00:36:29Z",
+      "updated_at": "2026-12-12T00:27:32Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -19,8 +29,98 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-11T00:02:39Z",
+      "updated_at": "2026-12-12T00:14:48Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-11T21:02:49Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 57333,
+      "title": "[Perf] cookbook: SM120 MTP recipes omit --linear-attn-verify-backend triton, disabling lossless GDN ring (~12% KV pool)",
+      "author": "kwohting",
+      "state": "open",
+      "created_at": "2026-12-11T15:55:40Z",
+      "updated_at": "2026-12-11T17:37:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57333",
+      "labels": []
+    },
+    {
+      "number": 57311,
+      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
+      "author": "vincentzed",
+      "state": "open",
+      "created_at": "2026-12-11T14:38:05Z",
+      "updated_at": "2026-12-11T14:44:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
+      "labels": []
+    },
+    {
+      "number": 57300,
+      "title": "[Bug] DSV4 fused Triton sparse MLA decode kernels crash on topk_length=None, total_tokens >= 65536, empty batches, >2GB KV cache on CUDA, and perform OOB global reads on invalid indices",
+      "author": "Chosen-David",
+      "state": "open",
+      "created_at": "2026-12-11T13:06:42Z",
+      "updated_at": "2026-12-11T13:06:42Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57300",
+      "labels": []
+    },
+    {
+      "number": 52615,
+      "title": "[Tracking] [AMD] MiMo-V2.6 serving performance on AMD Instinct MI355X (gfx950)",
+      "author": "tkarttunen",
+      "state": "open",
+      "created_at": "2026-11-23T15:49:38Z",
+      "updated_at": "2026-12-11T08:26:27Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/52615",
+      "labels": []
+    },
+    {
+      "number": 57153,
+      "title": "[Feature] sampling: Support Trace Replay for Normal Decoding",
+      "author": "YuhanBai",
+      "state": "open",
+      "created_at": "2026-12-11T02:21:01Z",
+      "updated_at": "2026-12-11T02:26:41Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57153",
+      "labels": []
+    },
+    {
+      "number": 56968,
+      "title": "[Bug] Qwen4-35B-A3B on A100 (SM80): QSA sparse attention falls into FlashAttention CuTe and fails with MLIR crd2idx error",
+      "author": "li-huipeng",
+      "state": "open",
+      "created_at": "2026-12-10T07:36:37Z",
+      "updated_at": "2026-12-11T01:42:22Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56968",
+      "labels": []
+    },
+    {
+      "number": 47562,
+      "title": "[AITER-Upgrade] PR readiness gfx1250 (MI45x)",
+      "author": "kangwangamd",
+      "state": "open",
+      "created_at": "2026-10-31T01:10:06Z",
+      "updated_at": "2026-12-11T01:08:12Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/47562",
+      "labels": []
+    },
+    {
+      "number": 21302,
+      "title": "[AITER-Upgrade] PR readiness",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-03-24T09:28:38Z",
+      "updated_at": "2026-12-11T01:07:09Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
       "labels": []
     },
     {
@@ -54,16 +154,6 @@
       "labels": []
     },
     {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-10T19:01:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
-      "labels": []
-    },
-    {
       "number": 53151,
       "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
       "author": "gettsw",
@@ -84,16 +174,6 @@
       "labels": []
     },
     {
-      "number": 56968,
-      "title": "[Bug] Qwen4-35B-A3B on A100 (SM80): QSA sparse attention falls into FlashAttention CuTe and fails with MLIR crd2idx error",
-      "author": "li-huipeng",
-      "state": "open",
-      "created_at": "2026-12-10T07:36:37Z",
-      "updated_at": "2026-12-10T13:56:10Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/56968",
-      "labels": []
-    },
-    {
       "number": 51383,
       "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
       "author": "weiyan-creatify",
@@ -105,16 +185,6 @@
         "diffusion",
         "highest-priority"
       ]
-    },
-    {
-      "number": 21302,
-      "title": "[AITER-Upgrade] PR readiness",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-03-24T09:28:38Z",
-      "updated_at": "2026-12-10T09:03:52Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
-      "labels": []
     },
     {
       "number": 56971,
@@ -238,16 +308,6 @@
       "created_at": "2026-11-12T10:50:10Z",
       "updated_at": "2026-12-08T10:46:05Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50083",
-      "labels": []
-    },
-    {
-      "number": 52615,
-      "title": "[Tracking] [AMD] MiMo-V2.6 serving performance on AMD Instinct MI355X (gfx950)",
-      "author": "tkarttunen",
-      "state": "open",
-      "created_at": "2026-11-23T15:49:38Z",
-      "updated_at": "2026-12-08T08:22:41Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/52615",
       "labels": []
     },
     {
@@ -391,26 +451,6 @@
       "labels": []
     },
     {
-      "number": 54928,
-      "title": "[Bug][NPU] logprob_processor selects CUDA-only paths on Ascend because Tensor.is_cuda is aliased to NPU",
-      "author": "ychy7001",
-      "state": "open",
-      "created_at": "2026-12-03T05:40:58Z",
-      "updated_at": "2026-12-03T05:49:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54928",
-      "labels": []
-    },
-    {
-      "number": 47562,
-      "title": "[AITER-Upgrade] PR readiness gfx1250 (MI45x)",
-      "author": "kangwangamd",
-      "state": "open",
-      "created_at": "2026-10-31T01:10:06Z",
-      "updated_at": "2026-12-03T01:35:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47562",
-      "labels": []
-    },
-    {
       "number": 46520,
       "title": "[RFC] [XPU] paged-experts: Intel XPU support with Lookahead Expert Scheduling (LES) and an SSD tier for iGPU, single-GPU MoE offload",
       "author": "wyc55069407",
@@ -491,16 +531,6 @@
       "labels": []
     },
     {
-      "number": 53085,
-      "title": "[Bug] Glm5Next compressed-tensors NVFP4 (RedHatAI/GLM-5.3-Flash-NVFP4): f_a_proj startup ValueError and silent output corruption from shared experts fusion",
-      "author": "Ma1oneZhang",
-      "state": "open",
-      "created_at": "2026-11-25T09:00:25Z",
-      "updated_at": "2026-11-25T09:00:25Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53085",
-      "labels": []
-    },
-    {
       "number": 47801,
       "title": "[Bug] [AMD] diffusion: Qwen-Image 2.1 VAE decode is not deterministic at 1024x1024 on ROCm (math SDPA in the ROCm 7.2.1 PyTorch build, see ROCm/pytorch#3931)",
       "author": "vivienfanghuagood",
@@ -578,26 +608,6 @@
       "created_at": "2026-11-06T15:09:36Z",
       "updated_at": "2026-11-06T16:11:35Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/48922",
-      "labels": []
-    },
-    {
-      "number": 45849,
-      "title": "[CI] [AMD] disaggregation: test_disaggregation_pp.py fails with Mooncake v0.3.14 (aux data sends over same-node RDMA)",
-      "author": "michaelzhang-ai",
-      "state": "open",
-      "created_at": "2026-10-22T16:47:23Z",
-      "updated_at": "2026-11-05T18:38:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45849",
-      "labels": []
-    },
-    {
-      "number": 38709,
-      "title": "[Bug][ROCm] --dcp-size > 1 crashes every rank on the first forward: forward_absorb_rocm_core unpacks 2 values from a 1-value return",
-      "author": "skimanwhite",
-      "state": "open",
-      "created_at": "2026-09-09T17:27:38Z",
-      "updated_at": "2026-11-03T05:47:20Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/38709",
       "labels": []
     }
   ]

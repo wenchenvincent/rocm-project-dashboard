@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-11T00:49:33Z",
+  "collected_at": "2026-12-12T00:56:27Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "Nightly Test (AMD)",
-    "run_id": 48589056007,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48589056007",
-    "run_date": "2026-12-10T18:31:22Z",
+    "run_id": 48821678838,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48821678838",
+    "run_date": "2026-12-12T00:21:00Z",
     "conclusion": "failure",
     "summary": {
       "total_jobs": 5,
@@ -34,7 +34,7 @@
         "errors": null
       },
       {
-        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 2",
+        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 0",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -43,7 +43,7 @@
         "errors": null
       },
       {
-        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 0",
+        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 2",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -64,9 +64,9 @@
   },
   "cuda": {
     "workflow_name": "PR Test",
-    "run_id": 48684845837,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48684845837",
-    "run_date": "2026-12-11T00:49:10Z",
+    "run_id": 48909230119,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/48909230119",
+    "run_date": "2026-12-12T00:55:31Z",
     "conclusion": "failure",
     "summary": {
       "total_jobs": 12,
@@ -95,7 +95,16 @@
         "errors": null
       },
       {
-        "name": "call-sgl-kernel-tests",
+        "name": "vlm-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "call-multimodal-gen-tests",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -113,16 +122,7 @@
         "errors": null
       },
       {
-        "name": "cli-test-cpu",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "call-jit-kernel-tests",
+        "name": "base-c-test-${{ matrix.runner_config }}",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -132,6 +132,15 @@
       },
       {
         "name": "base-a-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "call-sgl-kernel-tests",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -158,7 +167,7 @@
         "errors": null
       },
       {
-        "name": "vlm-test-${{ matrix.runner_config }}",
+        "name": "cli-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -167,16 +176,7 @@
         "errors": null
       },
       {
-        "name": "call-multimodal-gen-tests",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "base-c-test-${{ matrix.runner_config }}",
+        "name": "call-jit-kernel-tests",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,

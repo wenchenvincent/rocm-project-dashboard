@@ -1,20 +1,6 @@
 {
-  "collected_at": "2026-12-11T00:49:10Z",
+  "collected_at": "2026-12-12T00:56:07Z",
   "prs": [
-    {
-      "number": 818,
-      "title": "Refactor GPU vector load/store primitives and WarpAccum functions",
-      "author": "pemeliya",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-20T16:13:56Z",
-      "updated_at": "2026-12-10T15:33:15Z",
-      "html_url": "https://github.com/ROCm/mori/pull/818",
-      "labels": [
-        "ci:full"
-      ],
-      "draft": false
-    },
     {
       "number": 1154,
       "title": "feat(cco): add ccoMemAllocEx, ccoMemIsUncached, and per-allocation cached option",
@@ -22,8 +8,154 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-02T18:59:18Z",
-      "updated_at": "2026-12-10T15:17:16Z",
+      "updated_at": "2026-12-11T21:32:08Z",
       "html_url": "https://github.com/ROCm/mori/pull/1154",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1157,
+      "title": "Fix/io deregister resets peer",
+      "author": "amirakb89",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T20:36:00Z",
+      "updated_at": "2026-12-11T17:52:26Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1157",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1201,
+      "title": "ci(nightly): skip workspace chown under rootless podman",
+      "author": "QizhouZhang97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T02:39:13Z",
+      "updated_at": "2026-12-11T13:51:54Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1201",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1131,
+      "title": "perf(cco): back-to-back SDMA packets, with a two-packet doorbell rule and gfx12.5 copy ordering",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T13:38:40Z",
+      "updated_at": "2026-12-11T13:22:44Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1131",
+      "labels": [
+        "ci:mi300x"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1189,
+      "title": "build(flydsl): upgrade FlyDSL to 0.5.5",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T12:03:01Z",
+      "updated_at": "2026-12-11T13:08:48Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1189",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1092,
+      "title": "perf(umbp): fuse page-fragment expansion into the GPU gather kernel [1/N]",
+      "author": "BadrBasowid",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T11:13:02Z",
+      "updated_at": "2026-12-11T12:48:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1092",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1205,
+      "title": "ci: run the single-node CCO and FlyDSL-compat jobs on either MI355X host",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T12:17:33Z",
+      "updated_at": "2026-12-11T12:38:03Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1205",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1170,
+      "title": "cco: fail fast when a UALink vPOD that spans hosts is missing ranks",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T11:52:04Z",
+      "updated_at": "2026-12-11T09:45:58Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1170",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1175,
+      "title": "fix(umbp): measure transfer time from Submit, not Wait",
+      "author": "Flink-ddd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T07:41:16Z",
+      "updated_at": "2026-12-11T09:30:27Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1175",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1188,
+      "title": "fix(application): link hsakmt against ROCm's rocm_sysdeps libdrm",
+      "author": "mjkvaak-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T09:46:03Z",
+      "updated_at": "2026-12-11T09:25:06Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1188",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1204,
+      "title": "feat(governance): add governance model, maintainers list and CODEOWNERS",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T07:48:15Z",
+      "updated_at": "2026-12-11T08:46:46Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1204",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1184,
+      "title": "fix(ep/v2): trace each FlyDSL intranode kernel once on FlyDSL >= 0.5",
+      "author": "Rohan138",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T17:32:17Z",
+      "updated_at": "2026-12-11T07:07:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1184",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1109,
+      "title": " feat(metrics): IO / EP traffic metrics with Prometheus export",
+      "author": "QizhouZhang97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T03:09:17Z",
+      "updated_at": "2026-12-11T06:58:17Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1109",
       "labels": [],
       "draft": false
     },
@@ -40,54 +172,6 @@
       "draft": true
     },
     {
-      "number": 1199,
-      "title": "feat(cco/flydsl): bind the GDA window signal, counters, narrow put_value and team queries",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T08:22:13Z",
-      "updated_at": "2026-12-10T13:55:30Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1199",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1189,
-      "title": "fix(cco/flydsl): fused ops trace their kernels once on FlyDSL >= 0.5.1",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T12:03:01Z",
-      "updated_at": "2026-12-10T13:55:28Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1189",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1198,
-      "title": "fix(topology): stop the NIC sysfs BDF walk at the root",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T03:40:01Z",
-      "updated_at": "2026-12-10T13:55:26Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1198",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1170,
-      "title": "cco: fail fast when a UALink vPOD that spans hosts is missing ranks",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T11:52:04Z",
-      "updated_at": "2026-12-10T13:55:23Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1170",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 997,
       "title": "feat(sdma): plan gfx942/gfx950 SDMA engines per link and skip full engines",
       "author": "jhchouuu",
@@ -96,18 +180,6 @@
       "created_at": "2026-11-13T03:38:35Z",
       "updated_at": "2026-12-10T10:07:36Z",
       "html_url": "https://github.com/ROCm/mori/pull/997",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1178,
-      "title": "fix(cco): the drain re-rings an SDMA queue whose last doorbell was lost",
-      "author": "yangyuhuiling",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T20:57:15Z",
-      "updated_at": "2026-12-10T10:03:12Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1178",
       "labels": [],
       "draft": false
     },
@@ -222,18 +294,6 @@
       "draft": true
     },
     {
-      "number": 1157,
-      "title": "Fix/io deregister resets peer",
-      "author": "amirakb89",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T20:36:00Z",
-      "updated_at": "2026-12-09T15:23:31Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1157",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1190,
       "title": "feat(ep/v2): KIWI as an EPv2 internode kernel family (#935 step 3, stages 1-3)",
       "author": "charlifu",
@@ -258,18 +318,6 @@
       "draft": false
     },
     {
-      "number": 1188,
-      "title": "fix(application): link hsakmt against ROCm's rocm_sysdeps libdrm",
-      "author": "mjkvaak-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T09:46:03Z",
-      "updated_at": "2026-12-09T11:22:22Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1188",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1164,
       "title": "feat(umbp): add single-owner branch soft retention",
       "author": "ChongHu1123",
@@ -278,18 +326,6 @@
       "created_at": "2026-12-04T02:25:40Z",
       "updated_at": "2026-12-09T10:30:32Z",
       "html_url": "https://github.com/ROCm/mori/pull/1164",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1184,
-      "title": "fix(ep/v2): trace each FlyDSL intranode kernel once on FlyDSL >= 0.5",
-      "author": "Rohan138",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T17:32:17Z",
-      "updated_at": "2026-12-09T08:08:44Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1184",
       "labels": [],
       "draft": false
     },
@@ -350,18 +386,6 @@
       "created_at": "2026-12-01T20:07:51Z",
       "updated_at": "2026-12-08T07:37:42Z",
       "html_url": "https://github.com/ROCm/mori/pull/1134",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1092,
-      "title": "perf(umbp): fuse page-fragment expansion into the GPU gather kernel [1/N]",
-      "author": "BadrBasowid",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T11:13:02Z",
-      "updated_at": "2026-12-08T07:22:53Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1092",
       "labels": [],
       "draft": false
     },
@@ -522,18 +546,6 @@
       "draft": false
     },
     {
-      "number": 1175,
-      "title": "fix(umbp): measure transfer time from Submit, not Wait",
-      "author": "Flink-ddd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T07:41:16Z",
-      "updated_at": "2026-12-07T07:41:16Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1175",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1174,
       "title": "feat(umbp): pool rules take a key's class from the put that stores it",
       "author": "TianDi101",
@@ -566,18 +578,6 @@
       "created_at": "2026-11-19T04:52:15Z",
       "updated_at": "2026-12-07T03:21:06Z",
       "html_url": "https://github.com/ROCm/mori/pull/1044",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1109,
-      "title": " feat(metrics): IO / EP traffic metrics with Prometheus export",
-      "author": "QizhouZhang97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T03:09:17Z",
-      "updated_at": "2026-12-07T03:07:07Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1109",
       "labels": [],
       "draft": false
     },
@@ -759,20 +759,6 @@
       "updated_at": "2026-12-03T11:04:59Z",
       "html_url": "https://github.com/ROCm/mori/pull/1162",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1131,
-      "title": "perf(cco): back-to-back SDMA packets, with a two-packet doorbell rule and gfx12.5 copy ordering",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T13:38:40Z",
-      "updated_at": "2026-12-03T09:31:57Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1131",
-      "labels": [
-        "ci:mi300x"
-      ],
       "draft": false
     },
     {
@@ -1916,6 +1902,80 @@
       "draft": false
     },
     {
+      "number": 1202,
+      "title": "feat(cco): put2dPtr / get2dPtr, 2D SDMA on resolved addresses",
+      "author": "TennyWang1223",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T03:04:17Z",
+      "updated_at": "2026-12-11T14:18:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1202",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1178,
+      "title": "fix(cco): the drain re-rings an SDMA queue whose last doorbell was lost",
+      "author": "yangyuhuiling",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T20:57:15Z",
+      "updated_at": "2026-12-11T09:33:15Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1178",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 818,
+      "title": "refactor(core): one vector load/store and WarpAccum implementation",
+      "author": "pemeliya",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-10-20T16:13:56Z",
+      "updated_at": "2026-12-11T08:35:22Z",
+      "html_url": "https://github.com/ROCm/mori/pull/818",
+      "labels": [
+        "ci:full"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1203,
+      "title": "ccl: FSDP2 SDMA all-gather on the parameter-major AllGather contract",
+      "author": "inkcherry",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T06:14:53Z",
+      "updated_at": "2026-12-11T08:12:09Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1203",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1199,
+      "title": "feat(cco/flydsl): bind the GDA window signal, counters, narrow put_value and team queries",
+      "author": "jhchouuu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T08:22:13Z",
+      "updated_at": "2026-12-11T08:05:30Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1199",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1198,
+      "title": "fix(topology): stop the NIC sysfs BDF walk at the root",
+      "author": "jhchouuu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T03:40:01Z",
+      "updated_at": "2026-12-11T07:05:41Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1198",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1197,
       "title": "ci: restore MI355X-AINIC internode jobs on mi355-gpu-49/50",
       "author": "QizhouZhang97",
@@ -2828,78 +2888,6 @@
       "created_at": "2026-10-16T11:12:35Z",
       "updated_at": "2026-11-18T13:08:11Z",
       "html_url": "https://github.com/ROCm/mori/pull/787",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1032,
-      "title": "perf(umbp): gather same-GPU fragment copies in one kernel launch",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-17T16:13:10Z",
-      "updated_at": "2026-11-18T13:01:43Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1032",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 990,
-      "title": "feat(cco): add cco-fusion agent definition",
-      "author": "kawhil-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T07:33:28Z",
-      "updated_at": "2026-11-18T06:34:47Z",
-      "html_url": "https://github.com/ROCm/mori/pull/990",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 982,
-      "title": "feat(umbp): pull each remote whole object once per node (remote single-flight)",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-11T02:59:53Z",
-      "updated_at": "2026-11-18T06:11:13Z",
-      "html_url": "https://github.com/ROCm/mori/pull/982",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 929,
-      "title": "fix(umbp): stop rescanning a full buffer for every key of a batch",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-06T08:17:09Z",
-      "updated_at": "2026-11-18T06:08:13Z",
-      "html_url": "https://github.com/ROCm/mori/pull/929",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 909,
-      "title": "feat(ras): heartbeat links between MORI-IO peers, with exit detection (RAS 2/5)",
-      "author": "i-chaochen",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-04T00:19:50Z",
-      "updated_at": "2026-11-17T14:29:02Z",
-      "html_url": "https://github.com/ROCm/mori/pull/909",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 967,
-      "title": "fix(umbp): backend-policy SSD instances keep the UMBP_SSD_* settings",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T05:01:35Z",
-      "updated_at": "2026-11-17T09:25:34Z",
-      "html_url": "https://github.com/ROCm/mori/pull/967",
       "labels": [],
       "draft": false
     }

@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-11T00:52:43Z",
+  "collected_at": "2026-12-12T00:59:34Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
     "this_week": {
-      "opened": 10,
+      "opened": 12,
       "merged": 11,
       "closed": 2
     },
     "last_week": {
-      "opened": 6,
-      "merged": 2,
+      "opened": 5,
+      "merged": 4,
       "closed": 1
     },
-    "median_time_to_merge_hours": 286.3,
-    "merge_count": 13,
-    "stale_prs": 34
+    "median_time_to_merge_hours": 301.5,
+    "merge_count": 15,
+    "stale_prs": 33
   },
   "contributors": {
     "active_this_week": 8,
@@ -30,8 +30,8 @@
       {
         "author": "AllenFarcas",
         "prs_submitted": 19,
-        "prs_merged": 15,
-        "commits": 6
+        "prs_merged": 16,
+        "commits": 7
       },
       {
         "author": "VeeraRajasekhar",
@@ -40,10 +40,10 @@
         "commits": 3
       },
       {
-        "author": "ipanfilo",
-        "prs_submitted": 13,
-        "prs_merged": 11,
-        "commits": 0
+        "author": "aris134",
+        "prs_submitted": 11,
+        "prs_merged": 6,
+        "commits": 2
       },
       {
         "author": "alextmagro",
@@ -52,10 +52,10 @@
         "commits": 1
       },
       {
-        "author": "aris134",
+        "author": "ipanfilo",
         "prs_submitted": 11,
-        "prs_merged": 6,
-        "commits": 3
+        "prs_merged": 9,
+        "commits": 0
       },
       {
         "author": "Micky774",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 30.0,
+    "days_since_last": 31.0,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

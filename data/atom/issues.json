@@ -1,15 +1,41 @@
 {
-  "collected_at": "2026-12-11T00:49:06Z",
+  "collected_at": "2026-12-12T00:56:04Z",
   "issues": [
     {
-      "number": 4355,
-      "title": "[RFC] DeepSeek-V4.1-Flash on MI308X TP4: single-request decode from 7.0 to 4.0 ms per step, kernel plan and PR series",
-      "author": "LiuYinfeng01",
+      "number": 4440,
+      "title": "[DeepSeek-V4.1-Flash][gfx1250] TP4 c8 DSpark hangs at first agentic prefill: regression between a2375afa6 and 51ba0aa",
+      "author": "srinivamd",
       "state": "open",
-      "created_at": "2026-12-09T13:13:53Z",
-      "updated_at": "2026-12-10T05:25:46Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4355",
+      "created_at": "2026-12-11T22:36:40Z",
+      "updated_at": "2026-12-12T00:08:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4440",
       "labels": []
+    },
+    {
+      "number": 4441,
+      "title": "[Perf Regression] 11 config(s) regressed @ bed02ebf",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-11T23:54:12Z",
+      "updated_at": "2026-12-11T23:54:12Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4441",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 4425,
+      "title": "[Perf Regression] 5 config(s) regressed @ f74a2976",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-11T01:35:31Z",
+      "updated_at": "2026-12-11T01:35:31Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4425",
+      "labels": [
+        "performance",
+        "regression"
+      ]
     },
     {
       "number": 4268,

@@ -1,6 +1,89 @@
 {
-  "collected_at": "2026-12-11T00:49:16Z",
+  "collected_at": "2026-12-12T00:56:13Z",
   "prs": [
+    {
+      "number": 1612,
+      "title": "[ROCDL] Add fx.rocdl.s_setprio_inc_wg",
+      "author": "ruanjm",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T07:49:02Z",
+      "updated_at": "2026-12-11T12:29:12Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1612",
+      "labels": [
+        "enhancement",
+        "ai-review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1604,
+      "title": "[ROCDL] Move cvt_pk_bf16_f32 from inline_asm.py to universal.py",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T21:05:09Z",
+      "updated_at": "2026-12-11T08:45:25Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1604",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1572,
+      "title": "[Bugfix] Reject fx.rocdl.wave_id() before gfx12 instead of aborting in instruction selection",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T20:14:18Z",
+      "updated_at": "2026-12-11T08:44:04Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1572",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1596,
+      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T21:20:10Z",
+      "updated_at": "2026-12-11T03:17:28Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1609,
+      "title": "Bump the github-actions group across 1 directory with 11 updates",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T03:20:12Z",
+      "updated_at": "2026-12-11T03:16:05Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1609",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1611,
+      "title": "[DSL] Add fx.fake_use to keep values live through llvm.fake.use",
+      "author": "ruanjm",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T02:22:26Z",
+      "updated_at": "2026-12-11T02:27:02Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1611",
+      "labels": [
+        "enhancement"
+      ],
+      "draft": false
+    },
     {
       "number": 1588,
       "title": "[Docs] Slim CLAUDE.md and move task-specific guidance into skills",
@@ -50,60 +133,6 @@
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1610",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1609,
-      "title": "Bump the github-actions group across 1 directory with 11 updates",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T03:20:12Z",
-      "updated_at": "2026-12-10T03:22:41Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1609",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1596,
-      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T21:20:10Z",
-      "updated_at": "2026-12-10T03:17:20Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1604,
-      "title": "[ROCDL] Move cvt_pk_bf16_f32 from inline_asm.py to universal.py",
-      "author": "jhinpan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T21:05:09Z",
-      "updated_at": "2026-12-10T02:28:06Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1604",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1572,
-      "title": "[Bugfix] Reject fx.rocdl.wave_id() before gfx12 instead of aborting in instruction selection",
-      "author": "jhinpan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T20:14:18Z",
-      "updated_at": "2026-12-09T02:55:44Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1572",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1605,
@@ -1508,14 +1537,14 @@
       "draft": false
     },
     {
-      "number": 924,
-      "title": "Unify benchmark timing contracts and add calibrated CI gates",
-      "author": "jhinpan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-07-30T00:34:52Z",
-      "updated_at": "2026-08-18T19:27:57Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/924",
+      "number": 1613,
+      "title": "[Doc] Add community governance, maintainers, and CODEOWNERS",
+      "author": "coderfeli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T12:36:19Z",
+      "updated_at": "2026-12-11T13:50:49Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1613",
       "labels": [],
       "draft": false
     },
@@ -2254,30 +2283,6 @@
       "created_at": "2026-11-22T01:03:05Z",
       "updated_at": "2026-11-22T06:46:56Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1473",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1454,
-      "title": "[Bugfix] Fold fly.get_iter of fly.make_view",
-      "author": "coderfeli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-20T03:11:31Z",
-      "updated_at": "2026-11-20T04:03:04Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1454",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1435,
-      "title": "[Tests] Keep tests that read source_ir off the JIT disk cache",
-      "author": "Phil-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-18T08:41:14Z",
-      "updated_at": "2026-11-19T12:23:43Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1435",
       "labels": [],
       "draft": false
     }

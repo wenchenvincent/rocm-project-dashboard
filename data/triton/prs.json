@@ -1,6 +1,78 @@
 {
-  "collected_at": "2026-12-11T00:48:14Z",
+  "collected_at": "2026-12-12T00:55:12Z",
   "prs": [
+    {
+      "number": 13234,
+      "title": "[AMD] [gfx1251] gfx1251 target basic enablement",
+      "author": "erizheng-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T20:39:31Z",
+      "updated_at": "2026-12-11T20:39:32Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13234",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13233,
+      "title": "[AMD] Propagate AxisInfo through amdg.buffer_load results",
+      "author": "haowu14",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T20:08:50Z",
+      "updated_at": "2026-12-11T20:08:51Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13233",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13232,
+      "title": "[AMD][GSan] Initial GSan support for gfx1250",
+      "author": "willghatch",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T16:13:03Z",
+      "updated_at": "2026-12-11T19:42:49Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13232",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13173,
+      "title": "[AMD] Account for native MXFP4 accuracy in gfx1250 matmul tests",
+      "author": "erizheng-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T23:26:31Z",
+      "updated_at": "2026-12-11T16:47:19Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13173",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13193,
+      "title": "[AMD] Enable intra-wave atomic reduction on gfx1250",
+      "author": "umangyadav",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T00:48:56Z",
+      "updated_at": "2026-12-11T15:03:34Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13193",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13132,
+      "title": "[AMD][GLUON] Count ds_read_tr* bank conflicts on the addresses the lanes issue",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T09:48:43Z",
+      "updated_at": "2026-12-11T10:40:06Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13132",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12133,
       "title": "[AMD] Allow chain-dot detection across one level of scf.if",
@@ -34,30 +106,6 @@
       "created_at": "2026-11-25T01:48:45Z",
       "updated_at": "2026-12-10T18:28:05Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12948",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13173,
-      "title": "[AMD] Account for native MXFP4 accuracy in gfx1250 matmul tests",
-      "author": "erizheng-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T23:26:31Z",
-      "updated_at": "2026-12-10T15:38:05Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13173",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13193,
-      "title": "[AMD] Enable intra-wave atomic reduction on gfx1250",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T00:48:56Z",
-      "updated_at": "2026-12-10T14:20:47Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13193",
       "labels": [],
       "draft": false
     },
@@ -144,18 +192,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12734",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 13132,
-      "title": "[AMD][GLUON] Count ds_read_tr* bank conflicts on the addresses the lanes issue",
-      "author": "njriasan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T09:48:43Z",
-      "updated_at": "2026-12-10T00:56:05Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13132",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 12233,
@@ -276,18 +312,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13021",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13125,
-      "title": "[AMD][GSan] implement GSan for AMDGPU (single-gpu)",
-      "author": "willghatch",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T22:54:45Z",
-      "updated_at": "2026-12-08T00:41:38Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13125",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12943,
@@ -674,18 +698,6 @@
       "draft": true
     },
     {
-      "number": 12286,
-      "title": "[AMD][membar] Prove slots of loop-carried views of multi-buffered all\u2026",
-      "author": "yanxuer-999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-14T06:43:05Z",
-      "updated_at": "2026-11-23T08:31:24Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12286",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12884,
       "title": "[AMD] Build LLVM @1cc8189160e9 for CodeGen",
       "author": "antiagainst",
@@ -706,18 +718,6 @@
       "created_at": "2026-11-20T01:51:23Z",
       "updated_at": "2026-11-20T02:19:34Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12852",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12841,
-      "title": "[AMD] Fix MN packed scaled argument transformation in DecomposeAMDScaledBlocked",
-      "author": "alefimov-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T16:47:21Z",
-      "updated_at": "2026-11-19T23:39:17Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12841",
       "labels": [],
       "draft": false
     }

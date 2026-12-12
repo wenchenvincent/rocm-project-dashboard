@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-11T00:50:00Z",
+  "collected_at": "2026-12-12T00:56:46Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 11,
+      "opened": 13,
       "merged": 13,
       "closed": 0
     },
     "last_week": {
-      "opened": 10,
-      "merged": 9,
+      "opened": 9,
+      "merged": 7,
       "closed": 0
     },
     "median_time_to_merge_hours": 179.3,
@@ -46,8 +46,8 @@
         "commits": 0
       },
       {
-        "author": "alefimov-amd",
-        "prs_submitted": 3,
+        "author": "erizheng-amd",
+        "prs_submitted": 2,
         "prs_merged": 1,
         "commits": 0
       },
@@ -86,9 +86,9 @@
   },
   "issue_health": {
     "total_open": 29,
-    "opened_this_week": 4,
-    "closed_this_week": 5,
-    "unanswered": 9
+    "opened_this_week": 3,
+    "closed_this_week": 7,
+    "unanswered": 10
   },
   "ci_health": {
     "rocm": null,
@@ -104,7 +104,7 @@
     "cuda": null
   },
   "release_cadence": {
-    "days_since_last": 44.2,
+    "days_since_last": 45.3,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"

@@ -1,61 +1,61 @@
 {
-  "collected_at": "2026-12-11T00:52:23Z",
+  "collected_at": "2026-12-12T00:59:14Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 34,
-      "merged": 6,
-      "closed": 4
+      "opened": 31,
+      "merged": 12,
+      "closed": 3
     },
     "last_week": {
-      "opened": 53,
-      "merged": 27,
-      "closed": 6
+      "opened": 57,
+      "merged": 25,
+      "closed": 7
     },
-    "median_time_to_merge_hours": 63.7,
-    "merge_count": 34,
-    "stale_prs": 54
+    "median_time_to_merge_hours": 67.0,
+    "merge_count": 37,
+    "stale_prs": 56
   },
   "contributors": {
     "active_this_week": 25,
-    "total_contributors": 58,
+    "total_contributors": 59,
     "top_contributors": [
       {
-        "author": "TianDi101",
-        "prs_submitted": 41,
-        "prs_merged": 22,
-        "commits": 22
+        "author": "jhchouuu",
+        "prs_submitted": 37,
+        "prs_merged": 18,
+        "commits": 26
       },
       {
-        "author": "jhchouuu",
-        "prs_submitted": 36,
-        "prs_merged": 16,
-        "commits": 25
+        "author": "TianDi101",
+        "prs_submitted": 37,
+        "prs_merged": 18,
+        "commits": 22
       },
       {
         "author": "isytwu",
         "prs_submitted": 21,
         "prs_merged": 9,
-        "commits": 10
+        "commits": 9
       },
       {
         "author": "kawhil-amd",
         "prs_submitted": 17,
-        "prs_merged": 11,
-        "commits": 12
-      },
-      {
-        "author": "i-chaochen",
-        "prs_submitted": 10,
-        "prs_merged": 2,
-        "commits": 2
+        "prs_merged": 10,
+        "commits": 11
       },
       {
         "author": "amirakb89",
         "prs_submitted": 9,
         "prs_merged": 1,
         "commits": 3
+      },
+      {
+        "author": "i-chaochen",
+        "prs_submitted": 9,
+        "prs_merged": 1,
+        "commits": 2
       },
       {
         "author": "wuyl1",
@@ -76,24 +76,24 @@
         "commits": 0
       },
       {
-        "author": "pemeliya",
+        "author": "matthewygf",
         "prs_submitted": 5,
-        "prs_merged": 1,
-        "commits": 1
+        "prs_merged": 0,
+        "commits": 0
       }
     ],
     "bus_factor": 3
   },
   "issue_health": {
     "total_open": 46,
-    "opened_this_week": 2,
+    "opened_this_week": 1,
     "closed_this_week": 0,
     "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 34.7,
+    "days_since_last": 35.7,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"
