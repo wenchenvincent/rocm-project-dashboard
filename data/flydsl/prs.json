@@ -1,6 +1,78 @@
 {
-  "collected_at": "2026-12-12T23:28:34Z",
+  "collected_at": "2026-12-13T23:18:22Z",
   "prs": [
+    {
+      "number": 1614,
+      "title": "[Bugfix] Check the value type in tensor[i] = value and convert Python numbers to the element type",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T17:07:37Z",
+      "updated_at": "2026-12-13T17:17:30Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1614",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1615,
+      "title": "[Bugfix] Preserve full benchmark keys in the table parsed by CI",
+      "author": "Zhuoxi2000",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T17:13:24Z",
+      "updated_at": "2026-12-13T17:13:26Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1615",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1384,
+      "title": "[Feature][DSL] Add warp vote collectives and warp argmax/argmin (fx.coop)",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-07T11:59:07Z",
+      "updated_at": "2026-12-13T09:46:22Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1384",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1385,
+      "title": "[Feature][DSL] Add Fast Walsh-Hadamard Transform (fx.hadamard)",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-07T12:19:32Z",
+      "updated_at": "2026-12-13T08:50:42Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1385",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1377,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T18:34:53Z",
+      "updated_at": "2026-12-13T08:09:58Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1375,
+      "title": "[DSL] Add ROCDL wrappers for FP8/BF8/F16 conversion, dot, math, and DPP ops",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T18:34:47Z",
+      "updated_at": "2026-12-13T05:52:54Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1375",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1611,
       "title": "[DSL] Add fx.fake_use to keep values live through llvm.fake.use",
@@ -303,18 +375,6 @@
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1583",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1375,
-      "title": "[DSL] Add ROCDL wrappers for FP8/BF8/F16 conversion, dot, math, and DPP ops",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T18:34:47Z",
-      "updated_at": "2026-12-04T03:10:25Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1375",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1528,
@@ -941,18 +1001,6 @@
       "draft": true
     },
     {
-      "number": 1377,
-      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T18:34:53Z",
-      "updated_at": "2026-11-14T04:15:13Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1216,
       "title": "[Kernel] Add dense Flash Attention for gfx1100",
       "author": "vlluvia",
@@ -989,30 +1037,6 @@
       "created_at": "2026-11-07T11:32:12Z",
       "updated_at": "2026-11-10T11:03:09Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1383",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1385,
-      "title": "[Feature][DSL] Add Fast Walsh-Hadamard Transform (fx.hadamard)",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-07T12:19:32Z",
-      "updated_at": "2026-11-07T17:47:07Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1385",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1384,
-      "title": "[Feature][DSL] Add warp vote collectives, RDNA DPP, and warp argmax/argmin",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-07T11:59:07Z",
-      "updated_at": "2026-11-07T17:43:59Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1384",
       "labels": [],
       "draft": true
     },

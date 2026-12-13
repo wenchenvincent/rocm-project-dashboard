@@ -1,26 +1,78 @@
 {
-  "collected_at": "2026-12-12T23:27:38Z",
+  "collected_at": "2026-12-13T23:17:22Z",
   "issues": [
-    {
-      "number": 45847,
-      "title": "[Failure Tracker] PR Test (AMD)",
-      "author": "bingxche",
-      "state": "open",
-      "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-12T23:03:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
-      "labels": [
-        "ci-failure-tracker"
-      ]
-    },
     {
       "number": 17050,
       "title": "[Tracking] CI Test Failures and Fixes",
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-12T22:55:07Z",
+      "updated_at": "2026-12-13T22:48:35Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 45847,
+      "title": "[Failure Tracker] PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-10-22T16:44:47Z",
+      "updated_at": "2026-12-13T22:23:27Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
+      "labels": [
+        "ci-failure-tracker"
+      ]
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-13T21:49:08Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 55973,
+      "title": "[RFC] Zero-patch frontier-model onboarding for out-of-tree platforms",
+      "author": "devanshi-code18",
+      "state": "open",
+      "created_at": "2026-12-07T11:40:23Z",
+      "updated_at": "2026-12-13T18:45:43Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55973",
+      "labels": []
+    },
+    {
+      "number": 30599,
+      "title": "[Feature][AMD] Officially support consumer Radeon RDNA3/RDNA4 (gfx1100/gfx1201) \u2014 tracking + enablement plan",
+      "author": "AIwork4me",
+      "state": "open",
+      "created_at": "2026-07-09T04:36:21Z",
+      "updated_at": "2026-12-13T15:35:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/30599",
+      "labels": [
+        "amd"
+      ]
+    },
+    {
+      "number": 57711,
+      "title": "EOL/unsupported dependency pins (found with eolaudit)",
+      "author": "amirparsadd",
+      "state": "open",
+      "created_at": "2026-12-13T14:17:55Z",
+      "updated_at": "2026-12-13T15:25:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57711",
+      "labels": []
+    },
+    {
+      "number": 57311,
+      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
+      "author": "vincentzed",
+      "state": "open",
+      "created_at": "2026-12-11T14:38:05Z",
+      "updated_at": "2026-12-13T14:03:29Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
       "labels": []
     },
     {
@@ -34,16 +86,6 @@
       "labels": []
     },
     {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-12T21:28:31Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
-      "labels": []
-    },
-    {
       "number": 57534,
       "title": "[Feature] HiCache TMA transfer: spread the 4 CTAs over both dies on B200 (host loads stop at ~37 GB/s instead of ~52 GB/s on 1024 B KV rows)",
       "author": "taekyounghan",
@@ -51,16 +93,6 @@
       "created_at": "2026-12-12T16:54:30Z",
       "updated_at": "2026-12-12T17:18:19Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/57534",
-      "labels": []
-    },
-    {
-      "number": 57311,
-      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
-      "author": "vincentzed",
-      "state": "open",
-      "created_at": "2026-12-11T14:38:05Z",
-      "updated_at": "2026-12-12T14:03:56Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
       "labels": []
     },
     {
@@ -361,16 +393,6 @@
       "labels": []
     },
     {
-      "number": 55973,
-      "title": "[RFC] Zero-patch frontier-model onboarding for out-of-tree platforms",
-      "author": "devanshi-code18",
-      "state": "open",
-      "created_at": "2026-12-07T11:40:23Z",
-      "updated_at": "2026-12-07T11:40:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55973",
-      "labels": []
-    },
-    {
       "number": 46900,
       "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
       "author": "vivienfanghuagood",
@@ -511,16 +533,6 @@
       "labels": []
     },
     {
-      "number": 54057,
-      "title": "[Bug] gelu_and_mul / gelu_tanh_and_mul / silu_and_mul in sgl_kernel crash the process with SIGFPE on zero-size last dim",
-      "author": "qingmengmeng",
-      "state": "open",
-      "created_at": "2026-11-30T08:36:33Z",
-      "updated_at": "2026-11-30T17:00:38Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54057",
-      "labels": []
-    },
-    {
       "number": 53652,
       "title": "[Bug] ROCm Qwen3.5 MoE FP8: decode CUDA graph capture fails at batch size > 1",
       "author": "florianleibert",
@@ -608,16 +620,6 @@
       "created_at": "2026-11-09T03:59:25Z",
       "updated_at": "2026-11-09T04:56:23Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/49230",
-      "labels": []
-    },
-    {
-      "number": 48922,
-      "title": "[Bug] SM120 DeepSeek-V4.1: low-ratio indexer decode dies with schedule_meta=None (fp8_fp4_paged_mqa_logits arg #6) in dev-dsv41",
-      "author": "Lei-010",
-      "state": "open",
-      "created_at": "2026-11-06T15:09:36Z",
-      "updated_at": "2026-11-06T16:11:35Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/48922",
       "labels": []
     }
   ]

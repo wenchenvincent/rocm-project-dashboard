@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T23:31:37Z",
+  "collected_at": "2026-12-13T23:22:07Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 31.9,
+    "days_since_last": 32.9,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

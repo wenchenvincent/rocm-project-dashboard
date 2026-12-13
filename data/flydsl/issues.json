@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-12T23:28:35Z",
+  "collected_at": "2026-12-13T23:18:24Z",
   "issues": [
+    {
+      "number": 1376,
+      "title": "[DSL] v_cvt_pk_f32_{fp8,bf8} missing True16 (_t16) ISel patterns in pinned LLVM (blocks cvt_pk_f32_{fp8,bf8} on gfx117x/gfx12xx)",
+      "author": "dimitri91209",
+      "state": "open",
+      "created_at": "2026-11-05T18:34:48Z",
+      "updated_at": "2026-12-13T09:27:32Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1376",
+      "labels": []
+    },
     {
       "number": 1602,
       "title": "[Issue]: [gfx1250] RA reuses an SMEM `soffset` register one instruction after the load, forcing `s_wait_xcnt 0x0` with 40 SGPRs free",
@@ -273,16 +283,6 @@
       "created_at": "2026-07-31T09:59:03Z",
       "updated_at": "2026-11-10T23:11:47Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/946",
-      "labels": []
-    },
-    {
-      "number": 1376,
-      "title": "[DSL] v_cvt_pk_f32_{fp8,bf8} missing True16 (_t16) ISel patterns in pinned LLVM (blocks cvt_pk_f32_{fp8,bf8} on gfx117x/gfx12xx)",
-      "author": "dimitri91209",
-      "state": "open",
-      "created_at": "2026-11-05T18:34:48Z",
-      "updated_at": "2026-11-07T19:18:20Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1376",
       "labels": []
     },
     {

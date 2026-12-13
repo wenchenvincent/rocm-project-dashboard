@@ -1,15 +1,15 @@
 {
-  "collected_at": "2026-12-12T23:28:53Z",
+  "collected_at": "2026-12-13T23:19:11Z",
   "project": "pytorch",
   "repo": "pytorch/pytorch",
   "pr_velocity": {
     "this_week": {
-      "opened": 28,
+      "opened": 27,
       "merged": 5,
       "closed": 0
     },
     "last_week": {
-      "opened": 9,
+      "opened": 8,
       "merged": 0,
       "closed": 0
     },
@@ -18,13 +18,19 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 37,
-    "total_contributors": 44,
+    "active_this_week": 33,
+    "total_contributors": 40,
     "top_contributors": [
       {
         "author": "atalman",
         "prs_submitted": 7,
         "prs_merged": 7,
+        "commits": 0
+      },
+      {
+        "author": "haowu14",
+        "prs_submitted": 5,
+        "prs_merged": 0,
         "commits": 0
       },
       {
@@ -35,18 +41,6 @@
       },
       {
         "author": "dreveman",
-        "prs_submitted": 4,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "khushi-411",
-        "prs_submitted": 3,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "chunhuanMeng",
         "prs_submitted": 3,
         "prs_merged": 0,
         "commits": 0
@@ -58,7 +52,7 @@
         "commits": 0
       },
       {
-        "author": "jananisriram",
+        "author": "libohao1201",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
@@ -70,13 +64,19 @@
         "commits": 0
       },
       {
-        "author": "lw",
-        "prs_submitted": 2,
+        "author": "laithsakka",
+        "prs_submitted": 1,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "Roger-ZRZ",
+        "author": "gavinwang269",
+        "prs_submitted": 1,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "iamgahr",
         "prs_submitted": 1,
         "prs_merged": 0,
         "commits": 0
@@ -85,9 +85,9 @@
     "bus_factor": 1
   },
   "issue_health": {
-    "total_open": 51,
-    "opened_this_week": 23,
-    "closed_this_week": 195,
+    "total_open": 54,
+    "opened_this_week": 33,
+    "closed_this_week": 151,
     "unanswered": 0
   },
   "ci_health": {
@@ -99,9 +99,9 @@
     },
     "cuda": {
       "total_runs": 20,
-      "succeeded": 2,
-      "failed": 16,
-      "success_rate": 10.0
+      "succeeded": 13,
+      "failed": 0,
+      "success_rate": 65.0
     }
   },
   "ci_signal_time": {
@@ -114,14 +114,14 @@
     },
     "cuda": {
       "sample_size": 20,
-      "median_minutes": 2.4,
-      "p90_minutes": 154.0,
-      "min_minutes": 2.2,
-      "max_minutes": 154.2
+      "median_minutes": 169.6,
+      "p90_minutes": 243.5,
+      "min_minutes": 3.1,
+      "max_minutes": 254.1
     }
   },
   "release_cadence": {
-    "days_since_last": 45.3,
+    "days_since_last": 46.3,
     "avg_interval_days": 33.2,
     "total_releases": 5,
     "latest_tag": "v2.15.0"

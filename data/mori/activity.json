@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T23:31:20Z",
+  "collected_at": "2026-12-13T23:21:47Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
@@ -9,7 +9,7 @@
       "closed": 3
     },
     "last_week": {
-      "opened": 57,
+      "opened": 55,
       "merged": 25,
       "closed": 7
     },
@@ -47,9 +47,9 @@
       },
       {
         "author": "amirakb89",
-        "prs_submitted": 9,
+        "prs_submitted": 10,
         "prs_merged": 1,
-        "commits": 2
+        "commits": 1
       },
       {
         "author": "i-chaochen",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 36.6,
+    "days_since_last": 37.6,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

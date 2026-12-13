@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-12-12T23:28:29Z",
+  "collected_at": "2026-12-13T23:18:18Z",
   "prs": [
+    {
+      "number": 1206,
+      "title": "Umbp/integrity checksum",
+      "author": "amirakb89",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T06:27:33Z",
+      "updated_at": "2026-12-13T15:02:42Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1206",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1204,
+      "title": "feat(governance): add governance model, maintainers list and CODEOWNERS",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T07:48:15Z",
+      "updated_at": "2026-12-13T14:38:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1204",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 1189,
       "title": "build(flydsl): upgrade FlyDSL to 0.5.5",
@@ -122,18 +146,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1188",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 1204,
-      "title": "feat(governance): add governance model, maintainers list and CODEOWNERS",
-      "author": "kawhil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T07:48:15Z",
-      "updated_at": "2026-12-11T08:46:46Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1204",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 1184,

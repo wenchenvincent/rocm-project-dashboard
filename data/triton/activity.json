@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-12T23:29:00Z",
+  "collected_at": "2026-12-13T23:19:17Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 13,
-      "merged": 13,
+      "opened": 12,
+      "merged": 10,
       "closed": 0
     },
     "last_week": {
-      "opened": 10,
-      "merged": 7,
+      "opened": 11,
+      "merged": 9,
       "closed": 0
     },
     "median_time_to_merge_hours": 179.3,
@@ -18,7 +18,7 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 25,
+    "active_this_week": 23,
     "total_contributors": 38,
     "top_contributors": [
       {
@@ -101,10 +101,16 @@
   },
   "ci_signal_time": {
     "rocm": null,
-    "cuda": null
+    "cuda": {
+      "sample_size": 1,
+      "median_minutes": 195821.0,
+      "p90_minutes": 195821.0,
+      "min_minutes": 195821.0,
+      "max_minutes": 195821.0
+    }
   },
   "release_cadence": {
-    "days_since_last": 46.2,
+    "days_since_last": 47.2,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"

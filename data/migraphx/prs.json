@@ -1,27 +1,27 @@
 {
-  "collected_at": "2026-12-12T23:27:43Z",
+  "collected_at": "2026-12-13T23:17:27Z",
   "prs": [
     {
-      "number": 5664,
-      "title": "Keep constant Resize scales and sizes when the input is dynamic",
-      "author": "menglcai-amd",
+      "number": 5709,
+      "title": "Keep quantize/dequantize pairs on returned values in simplify_qdq (AI\u2026",
+      "author": "SanjayAMD",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-06T18:02:37Z",
-      "updated_at": "2026-12-12T22:06:30Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5664",
+      "created_at": "2026-12-11T05:50:13Z",
+      "updated_at": "2026-12-13T20:44:51Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5709",
       "labels": [],
       "draft": false
     },
     {
-      "number": 5574,
-      "title": "Parse ONNX Tile of a symbolic input",
-      "author": "klin-amd",
+      "number": 5708,
+      "title": "Remove unit ops after dequantizelinear in simplify_qdq ",
+      "author": "SanjayAMD",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-18T12:38:06Z",
-      "updated_at": "2026-12-12T21:49:04Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5574",
+      "created_at": "2026-12-11T05:49:36Z",
+      "updated_at": "2026-12-13T20:42:28Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5708",
       "labels": [],
       "draft": false
     },
@@ -32,10 +32,142 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-12T18:55:30Z",
-      "updated_at": "2026-12-12T20:05:50Z",
+      "updated_at": "2026-12-13T20:31:27Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5713",
       "labels": [],
       "draft": true
+    },
+    {
+      "number": 5664,
+      "title": "Keep constant Resize scales and sizes when the input is dynamic",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T18:02:37Z",
+      "updated_at": "2026-12-13T18:18:14Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5664",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5520,
+      "title": "Resolve Slice bounds computed from a comparison of the axis length",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T05:54:07Z",
+      "updated_at": "2026-12-13T17:28:58Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5520",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5702,
+      "title": "Skip rewrite_reshapes when the chain drops a non-unit axis",
+      "author": "tanzeel-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T05:26:36Z",
+      "updated_at": "2026-12-13T16:45:27Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5702",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5712,
+      "title": "fix(gpu): emit each fused concat pointwise helper once",
+      "author": "mvanhorn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T05:03:43Z",
+      "updated_at": "2026-12-13T16:32:44Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5712",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5714,
+      "title": "Compute the mean/variance rewrite in float for low precision types",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T09:29:22Z",
+      "updated_at": "2026-12-13T16:11:11Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5714",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 5523,
+      "title": "Run a topk on the host when it exceeds the GPU kernel",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T07:09:48Z",
+      "updated_at": "2026-12-13T15:10:24Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5523",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5573,
+      "title": "Parse ONNX Expand of a dynamic input with constant dims",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T12:24:32Z",
+      "updated_at": "2026-12-13T15:10:17Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5573",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5554,
+      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T12:29:28Z",
+      "updated_at": "2026-12-13T15:09:48Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5555,
+      "title": "Keep the rank of a one-element tensor in rewrites that meet a scalar",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T13:41:33Z",
+      "updated_at": "2026-12-13T15:06:16Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5555",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5533,
+      "title": "Skip tuple parameters when the driver warns about unset inputs",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T17:23:58Z",
+      "updated_at": "2026-12-13T15:01:11Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5533",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5521,
+      "title": "Accept Loop body outputs with fixed symbolic shapes",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T05:54:11Z",
+      "updated_at": "2026-12-13T14:58:55Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5521",
+      "labels": [],
+      "draft": false
     },
     {
       "number": 5538,
@@ -44,10 +176,75 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-14T09:11:51Z",
-      "updated_at": "2026-12-12T19:00:55Z",
+      "updated_at": "2026-12-13T14:06:46Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5538",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 5574,
+      "title": "Parse ONNX Tile of a symbolic input",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T12:38:06Z",
+      "updated_at": "2026-12-13T14:06:31Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5574",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5561,
+      "title": "Read the values of an enclosing module as the canonical shape in simplify_symbolic_dimensions",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T16:39:42Z",
+      "updated_at": "2026-12-13T13:02:26Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5561",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5583,
+      "title": "Write fp32 scores for unfused fp16 attention blocks to prevent q.k^T overflow",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-20T09:29:03Z",
+      "updated_at": "2026-12-13T13:01:46Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5583",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5522,
+      "title": "Lower a bounded dynamic_range to the host on the GPU",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T06:24:01Z",
+      "updated_at": "2026-12-13T13:01:36Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5522",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 3222,
+      "title": "Add weight streaming",
+      "author": "eddieliao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2024-06-26T20:35:08Z",
+      "updated_at": "2026-12-13T11:49:52Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/3222",
+      "labels": [
+        "enhancement",
+        "Windows",
+        "Ubuntu",
+        "UAI"
+      ],
+      "draft": true
     },
     {
       "number": 4381,
@@ -60,126 +257,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/4381",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 5583,
-      "title": "Write fp32 scores for unfused fp16 attention blocks to prevent q.k^T overflow",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T09:29:03Z",
-      "updated_at": "2026-12-12T17:22:22Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5583",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5572,
-      "title": "Parse LayerNormalization with a dynamic input and a 1-D scale",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T12:06:38Z",
-      "updated_at": "2026-12-12T10:40:28Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5572",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5554,
-      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T12:29:28Z",
-      "updated_at": "2026-12-12T09:33:10Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5533,
-      "title": "Skip tuple parameters when the driver warns about unset inputs",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T17:23:58Z",
-      "updated_at": "2026-12-12T09:32:47Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5533",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5523,
-      "title": "Run a topk on the host when it exceeds the GPU kernel",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T07:09:48Z",
-      "updated_at": "2026-12-12T09:29:48Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5523",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5521,
-      "title": "Accept Loop body outputs with fixed symbolic shapes",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T05:54:11Z",
-      "updated_at": "2026-12-12T09:27:28Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5521",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5555,
-      "title": "Keep the rank of a one-element tensor in rewrites that meet a scalar",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:41:33Z",
-      "updated_at": "2026-12-12T09:27:24Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5555",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5573,
-      "title": "Parse ONNX Expand of a dynamic input with constant dims",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T12:24:32Z",
-      "updated_at": "2026-12-12T09:22:51Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5573",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5561,
-      "title": "Read the values of an enclosing module as the canonical shape in simplify_symbolic_dimensions",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T16:39:42Z",
-      "updated_at": "2026-12-12T09:19:50Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5561",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5522,
-      "title": "Lower a bounded dynamic_range to the host on the GPU",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T06:24:01Z",
-      "updated_at": "2026-12-12T09:19:37Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5522",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 5539,
@@ -202,18 +279,6 @@
       "created_at": "2026-11-17T16:49:27Z",
       "updated_at": "2026-12-12T07:04:22Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5562",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5712,
-      "title": "fix(gpu): emit each fused concat pointwise helper once",
-      "author": "mvanhorn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T05:03:43Z",
-      "updated_at": "2026-12-12T05:13:13Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5712",
       "labels": [],
       "draft": false
     },
@@ -244,23 +309,6 @@
       "draft": false
     },
     {
-      "number": 5710,
-      "title": "Onnxruntime Weekly Sync 2026-12-11",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T17:16:03Z",
-      "updated_at": "2026-12-11T19:04:48Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5710",
-      "labels": [
-        "onnxruntime",
-        "dependencies",
-        "skip bot checks",
-        "automated"
-      ],
-      "draft": false
-    },
-    {
       "number": 5631,
       "title": "Added tests for testing migraphx-driver as a tool",
       "author": "gkrivor",
@@ -285,18 +333,6 @@
       "draft": false
     },
     {
-      "number": 5702,
-      "title": "Skip rewrite_reshapes when the chain drops a non-unit axis",
-      "author": "tanzeel-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T05:26:36Z",
-      "updated_at": "2026-12-11T17:22:55Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5702",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5707,
       "title": "Run Jenkins CI for fork PRs only after a maintainer approves them on GitHub",
       "author": "apinapak-amd",
@@ -305,42 +341,6 @@
       "created_at": "2026-12-10T14:27:35Z",
       "updated_at": "2026-12-11T17:11:39Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5707",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5708,
-      "title": "Remove unit ops after dequantizelinear in simplify_qdq ",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T05:49:36Z",
-      "updated_at": "2026-12-11T16:51:48Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5708",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5709,
-      "title": "Keep quantize/dequantize pairs on returned values in simplify_qdq (AI\u2026",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T05:50:13Z",
-      "updated_at": "2026-12-11T16:51:40Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5709",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5520,
-      "title": "Slice a symbolic shape by run-time bounds with dyn_slice",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T05:54:07Z",
-      "updated_at": "2026-12-11T14:08:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5520",
       "labels": [],
       "draft": false
     },
@@ -1117,23 +1117,6 @@
       "updated_at": "2026-11-18T09:21:29Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5570",
       "labels": [],
-      "draft": true
-    },
-    {
-      "number": 3222,
-      "title": "Add weight streaming",
-      "author": "eddieliao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2024-06-26T20:35:08Z",
-      "updated_at": "2026-11-15T13:47:42Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/3222",
-      "labels": [
-        "enhancement",
-        "Windows",
-        "Ubuntu",
-        "UAI"
-      ],
       "draft": true
     },
     {
@@ -2022,6 +2005,35 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/4303",
       "labels": [],
       "draft": true
+    },
+    {
+      "number": 5572,
+      "title": "Parse LayerNormalization with a dynamic input and a 1-D scale",
+      "author": "klin-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-18T12:06:38Z",
+      "updated_at": "2026-12-13T06:51:35Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5572",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5710,
+      "title": "Onnxruntime Weekly Sync 2026-12-11",
+      "author": "github-actions[bot]",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T17:16:03Z",
+      "updated_at": "2026-12-13T06:50:31Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5710",
+      "labels": [
+        "onnxruntime",
+        "dependencies",
+        "skip bot checks",
+        "automated"
+      ],
+      "draft": false
     },
     {
       "number": 5477,
@@ -3004,18 +3016,6 @@
       "created_at": "2026-11-30T07:36:59Z",
       "updated_at": "2026-12-01T05:00:13Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5617",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5517,
-      "title": "Do not fuse split groups whose members read each other (regression from #4163)",
-      "author": "klin-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-13T03:43:57Z",
-      "updated_at": "2026-11-29T15:21:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5517",
       "labels": [],
       "draft": false
     }
