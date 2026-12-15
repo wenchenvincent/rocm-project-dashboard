@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-13T23:17:22Z",
+  "collected_at": "2026-12-15T04:10:30Z",
   "issues": [
     {
       "number": 17050,
@@ -7,8 +7,28 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-13T22:48:35Z",
+      "updated_at": "2026-12-15T03:44:06Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-15T03:37:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 53151,
+      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
+      "author": "gettsw",
+      "state": "open",
+      "created_at": "2026-11-25T18:32:30Z",
+      "updated_at": "2026-12-15T03:37:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
       "labels": []
     },
     {
@@ -17,20 +37,132 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-13T22:23:27Z",
+      "updated_at": "2026-12-15T03:34:10Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
       ]
     },
     {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
+      "number": 57311,
+      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
+      "author": "vincentzed",
       "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-13T21:49:08Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "created_at": "2026-12-11T14:38:05Z",
+      "updated_at": "2026-12-15T02:04:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
+      "labels": []
+    },
+    {
+      "number": 58193,
+      "title": "[Bug] Signed int32 pointer-offset overflow in _silu_and_mul_clamp_kernel (silu_and_mul_clamp_hip.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-15T00:26:41Z",
+      "updated_at": "2026-12-15T00:26:41Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58193",
+      "labels": []
+    },
+    {
+      "number": 58192,
+      "title": "[Bug] Signed int32 pointer-offset overflow in _gemma_rmsnorm_kernel and _gemma_fused_add_rmsnorm_kernel (minimax_m3_rmsnorm.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-15T00:26:20Z",
+      "updated_at": "2026-12-15T00:26:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58192",
+      "labels": []
+    },
+    {
+      "number": 58190,
+      "title": "[Bug] Signed int32 pointer-offset overflow in _qk_norm_kernel (rocm_muse_spark/muse_qk_norm.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-15T00:18:20Z",
+      "updated_at": "2026-12-15T00:18:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58190",
+      "labels": []
+    },
+    {
+      "number": 58178,
+      "title": "[Bug] Signed int32 pointer-offset overflow in concat_and_cast_mha_k_kernel and concat_and_cast_mha_k_pad_kernel (mla_qk_prep.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T23:47:54Z",
+      "updated_at": "2026-12-14T23:47:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58178",
+      "labels": []
+    },
+    {
+      "number": 58140,
+      "title": "[Bug] Signed int32 pointer-offset overflow in fused QK Gemma RMSNorm Triton kernels (qk_norm.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T20:48:42Z",
+      "updated_at": "2026-12-14T21:10:23Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58140",
+      "labels": []
+    },
+    {
+      "number": 50083,
+      "title": "[Tracking] Deterministic inference for GLM-5.3 on AMD MI350X / MI355X",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-11-12T10:50:10Z",
+      "updated_at": "2026-12-14T15:30:16Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50083",
+      "labels": []
+    },
+    {
+      "number": 50241,
+      "title": "[Tracking] Deterministic inference on AMD Instinct MI350X / MI355X (gfx950)",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-11-13T06:02:06Z",
+      "updated_at": "2026-12-14T15:29:47Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/50241",
+      "labels": []
+    },
+    {
+      "number": 58049,
+      "title": "[NPU] Follow-up: align FP8 SwiGLU clamp-before-SiLU and move npu_clipped_swiglu into sgl-kernel-npu",
+      "author": "IceShip423",
+      "state": "open",
+      "created_at": "2026-12-14T13:15:26Z",
+      "updated_at": "2026-12-14T13:36:56Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58049",
+      "labels": []
+    },
+    {
+      "number": 37519,
+      "title": "[Roadmap][Feature] Support T-Head PPU",
+      "author": "Vinsmoke86",
+      "state": "open",
+      "created_at": "2026-09-02T02:58:18Z",
+      "updated_at": "2026-12-14T07:27:22Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/37519",
+      "labels": [
+        "highest-priority"
+      ]
+    },
+    {
+      "number": 57333,
+      "title": "[Perf] cookbook: SM120 MTP recipes omit --linear-attn-verify-backend triton, disabling lossless GDN ring (~12% KV pool)",
+      "author": "kwohting",
+      "state": "open",
+      "created_at": "2026-12-11T15:55:40Z",
+      "updated_at": "2026-12-14T04:04:56Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57333",
+      "labels": []
+    },
+    {
+      "number": 57890,
+      "title": "[Perf] Avoid per-token Python objects while computing GLM multimodal positions",
+      "author": "michaelfeil",
+      "state": "open",
+      "created_at": "2026-12-14T04:02:05Z",
+      "updated_at": "2026-12-14T04:02:05Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57890",
       "labels": []
     },
     {
@@ -63,16 +195,6 @@
       "created_at": "2026-12-13T14:17:55Z",
       "updated_at": "2026-12-13T15:25:23Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/57711",
-      "labels": []
-    },
-    {
-      "number": 57311,
-      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
-      "author": "vincentzed",
-      "state": "open",
-      "created_at": "2026-12-11T14:38:05Z",
-      "updated_at": "2026-12-13T14:03:29Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
       "labels": []
     },
     {
@@ -119,26 +241,6 @@
       ]
     },
     {
-      "number": 53151,
-      "title": "[Feature] Ahead-of-Time (AOT) Pinned Prefix Caching via KV-Cartridges in RadixAttention",
-      "author": "gettsw",
-      "state": "open",
-      "created_at": "2026-11-25T18:32:30Z",
-      "updated_at": "2026-12-12T02:58:20Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53151",
-      "labels": []
-    },
-    {
-      "number": 57333,
-      "title": "[Perf] cookbook: SM120 MTP recipes omit --linear-attn-verify-backend triton, disabling lossless GDN ring (~12% KV pool)",
-      "author": "kwohting",
-      "state": "open",
-      "created_at": "2026-12-11T15:55:40Z",
-      "updated_at": "2026-12-12T01:42:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57333",
-      "labels": []
-    },
-    {
       "number": 57300,
       "title": "[Bug] DSV4 fused Triton sparse MLA decode kernels crash on topk_length=None, total_tokens >= 65536, empty batches, >2GB KV cache on CUDA, and perform OOB global reads on invalid indices",
       "author": "Chosen-David",
@@ -166,16 +268,6 @@
       "created_at": "2026-12-11T02:21:01Z",
       "updated_at": "2026-12-11T02:26:41Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/57153",
-      "labels": []
-    },
-    {
-      "number": 56968,
-      "title": "[Bug] Qwen4-35B-A3B on A100 (SM80): QSA sparse attention falls into FlashAttention CuTe and fails with MLIR crd2idx error",
-      "author": "li-huipeng",
-      "state": "open",
-      "created_at": "2026-12-10T07:36:37Z",
-      "updated_at": "2026-12-11T01:42:22Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/56968",
       "labels": []
     },
     {
@@ -331,18 +423,6 @@
       "labels": []
     },
     {
-      "number": 37519,
-      "title": "[Roadmap][Feature] Support T-Head PPU",
-      "author": "Vinsmoke86",
-      "state": "open",
-      "created_at": "2026-09-02T02:58:18Z",
-      "updated_at": "2026-12-09T06:35:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/37519",
-      "labels": [
-        "highest-priority"
-      ]
-    },
-    {
       "number": 47830,
       "title": "[Bug] Hybrid Mamba model + EAGLE: KV-cache sizing error says to raise --mem-fraction-static when the Mamba state cache is what fills memory",
       "author": "victrgao",
@@ -350,36 +430,6 @@
       "created_at": "2026-11-02T03:43:23Z",
       "updated_at": "2026-12-09T05:52:59Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/47830",
-      "labels": []
-    },
-    {
-      "number": 50083,
-      "title": "[Tracking] Deterministic inference for GLM-5.3 on AMD MI350X / MI355X",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-11-12T10:50:10Z",
-      "updated_at": "2026-12-08T10:46:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50083",
-      "labels": []
-    },
-    {
-      "number": 50241,
-      "title": "[Tracking] Deterministic inference on AMD Instinct MI350X / MI355X (gfx950)",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-11-13T06:02:06Z",
-      "updated_at": "2026-12-08T06:43:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50241",
-      "labels": []
-    },
-    {
-      "number": 56209,
-      "title": "[Cookbook / Benchmark] Qwen4-35B-A3B NVFP4 (Baseline / MTP / DFlash2) on RTX 5090 (SM120): cc=1 benchmarks and recipe feedback",
-      "author": "instax-dutta",
-      "state": "open",
-      "created_at": "2026-12-08T05:05:57Z",
-      "updated_at": "2026-12-08T05:11:30Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/56209",
       "labels": []
     },
     {
@@ -503,16 +553,6 @@
       "labels": []
     },
     {
-      "number": 50553,
-      "title": "[Bug] HiCache write_back: TP ranks diverge on reclaim victims with MiniMax-M3.1-Flash TP4 on MI355X",
-      "author": "michaelzhang-ai",
-      "state": "open",
-      "created_at": "2026-11-14T21:58:20Z",
-      "updated_at": "2026-12-02T06:54:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50553",
-      "labels": []
-    },
-    {
       "number": 54290,
       "title": "[Bug] Baichuan2-13B-Base silently drops ALiBi on CUDA under default attention selection",
       "author": "sha7doww",
@@ -520,16 +560,6 @@
       "created_at": "2026-12-01T02:53:30Z",
       "updated_at": "2026-12-01T04:54:38Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/54290",
-      "labels": []
-    },
-    {
-      "number": 46462,
-      "title": "AMD Development Roadmap (2026 Q4)",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-10-25T20:21:48Z",
-      "updated_at": "2026-12-01T00:50:00Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46462",
       "labels": []
     },
     {
@@ -600,26 +630,6 @@
       "created_at": "2026-11-13T21:36:36Z",
       "updated_at": "2026-11-17T14:38:02Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50386",
-      "labels": []
-    },
-    {
-      "number": 49324,
-      "title": "[ROCm][AMD] Qwen3.8-27B gfx950 / MI355X Performance Optimization (SGLang)",
-      "author": "vorapolsiloai",
-      "state": "open",
-      "created_at": "2026-11-09T13:50:32Z",
-      "updated_at": "2026-11-17T07:26:28Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49324",
-      "labels": []
-    },
-    {
-      "number": 49230,
-      "title": "[Bug] Quark utility import writes optional AITER cache before quantization",
-      "author": "Jeff010101",
-      "state": "open",
-      "created_at": "2026-11-09T03:59:25Z",
-      "updated_at": "2026-11-09T04:56:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49230",
       "labels": []
     }
   ]

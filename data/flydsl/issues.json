@@ -1,6 +1,41 @@
 {
-  "collected_at": "2026-12-13T23:18:24Z",
+  "collected_at": "2026-12-15T04:11:40Z",
   "issues": [
+    {
+      "number": 1429,
+      "title": "[gfx1250] Register allocation: give 16-bit WMMA `srcB` and `srcC` different VGPR banks (4-register offset)",
+      "author": "ruanjm",
+      "state": "open",
+      "created_at": "2026-11-18T02:45:18Z",
+      "updated_at": "2026-12-15T01:15:05Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1429",
+      "labels": [
+        "performance",
+        "compiler"
+      ]
+    },
+    {
+      "number": 1619,
+      "title": "[Bug] MLIR library file name clash for `libMLIRPythonSupport-mlir.so` breaks importing FlyDSL with other MLIR packages",
+      "author": "ehsantn",
+      "state": "open",
+      "created_at": "2026-12-14T15:40:16Z",
+      "updated_at": "2026-12-14T15:41:05Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1619",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 1617,
+      "title": "[Issue]: gfx950: an 8-wave FP8 GEMM spills 11 VGPRs (LDS addresses) and runs 1.5% slower after FlyDSL 0.4.2 -> 0.5.5 (bundled LLVM 941a04e6 -> e2ce52c8); the IR entering codegen is nearly the same",
+      "author": "yangyuhuiling",
+      "state": "open",
+      "created_at": "2026-12-14T06:36:09Z",
+      "updated_at": "2026-12-14T06:36:09Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1617",
+      "labels": []
+    },
     {
       "number": 1376,
       "title": "[DSL] v_cvt_pk_f32_{fp8,bf8} missing True16 (_t16) ISel patterns in pinned LLVM (blocks cvt_pk_f32_{fp8,bf8} on gfx117x/gfx12xx)",
@@ -116,19 +151,6 @@
       "updated_at": "2026-12-04T20:14:20Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1568",
       "labels": []
-    },
-    {
-      "number": 1429,
-      "title": "[gfx1250] Register allocation: give 16-bit WMMA `srcB` and `srcC` different VGPR banks (4-register offset)",
-      "author": "ruanjm",
-      "state": "open",
-      "created_at": "2026-11-18T02:45:18Z",
-      "updated_at": "2026-12-02T09:37:55Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1429",
-      "labels": [
-        "performance",
-        "compiler"
-      ]
     },
     {
       "number": 1561,

@@ -1,6 +1,91 @@
 {
-  "collected_at": "2026-12-13T23:18:26Z",
+  "collected_at": "2026-12-15T04:11:41Z",
   "prs": [
+    {
+      "number": 840,
+      "title": "[TE] Remove hipFuncSetAttribute from ROCm norm kernels",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T20:12:31Z",
+      "updated_at": "2026-12-15T01:58:04Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/840",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 820,
+      "title": "AITER/CK per-arch build",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T18:54:07Z",
+      "updated_at": "2026-12-14T23:13:36Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/820",
+      "labels": [
+        "ci-level 2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 841,
+      "title": "[gfx1250] FlyDSL mxfp8 GEMMs",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T20:24:07Z",
+      "updated_at": "2026-12-14T20:32:48Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/841",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": true
+    },
+    {
+      "number": 762,
+      "title": "Ipanfilo/security scaning",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-16T00:00:37Z",
+      "updated_at": "2026-12-14T19:58:46Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
+      "labels": [
+        "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 831,
+      "title": "[gfx1250] optimize NT hipblaslt GEMM",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T20:02:24Z",
+      "updated_at": "2026-12-14T19:51:39Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/831",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 814,
+      "title": "Install the CI test environment at runtime instead of a CI image",
+      "author": "VeeraRajasekhar",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T04:29:26Z",
+      "updated_at": "2026-12-14T19:19:33Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/814",
+      "labels": [
+        "ci-level 3",
+        "P2"
+      ],
+      "draft": false
+    },
     {
       "number": 829,
       "title": "[TE] Mark Unfused attention BMM views for CPU offload",
@@ -8,11 +93,37 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-07T20:05:27Z",
-      "updated_at": "2026-12-12T18:25:29Z",
+      "updated_at": "2026-12-14T18:30:50Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/829",
       "labels": [
         "ci-level 3"
       ],
+      "draft": false
+    },
+    {
+      "number": 835,
+      "title": "[FlyDSL][gfx1250] Add FP8 block-scaling GEMM to FlyDSL backend",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T15:00:11Z",
+      "updated_at": "2026-12-14T18:28:48Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/835",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 839,
+      "title": "microbenchmarks: also capture hipblaslt's Custom_Cijk kernel names",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:58:45Z",
+      "updated_at": "2026-12-14T18:08:27Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/839",
+      "labels": [],
       "draft": false
     },
     {
@@ -22,10 +133,54 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-09T17:04:24Z",
-      "updated_at": "2026-12-12T15:19:18Z",
+      "updated_at": "2026-12-14T17:27:58Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/834",
       "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 838,
+      "title": "Integrate KOSMOS fused MoE BF16 into TE",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:49:39Z",
+      "updated_at": "2026-12-14T16:55:06Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
+      "labels": [
         "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 837,
+      "title": "Bump the github-actions group across 1 directory with 10 updates",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T15:10:12Z",
+      "updated_at": "2026-12-14T06:11:16Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 836,
+      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T15:09:21Z",
+      "updated_at": "2026-12-14T06:10:53Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
+      "labels": [
+        "dependencies",
+        "github_actions"
       ],
       "draft": false
     },
@@ -43,64 +198,6 @@
         "P2"
       ],
       "draft": false
-    },
-    {
-      "number": 836,
-      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-11T15:11:57Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
-      "draft": false
-    },
-    {
-      "number": 837,
-      "title": "Bump the github-actions group with 10 updates",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-11T15:12:26Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
-      "draft": false
-    },
-    {
-      "number": 835,
-      "title": "[FlyDSL][gfx1250] Add FP8 block-scaling GEMM to FlyDSL backend",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T15:00:11Z",
-      "updated_at": "2026-12-10T19:54:27Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/835",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 831,
-      "title": "[gfx1250] optimize NT hipblaslt GEMM, enable mxfp8 recipe",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T20:02:24Z",
-      "updated_at": "2026-12-10T04:40:12Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/831",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": true
     },
     {
       "number": 825,
@@ -127,20 +224,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/833",
       "labels": [
         "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 762,
-      "title": "Ipanfilo/security scaning",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-16T00:00:37Z",
-      "updated_at": "2026-12-09T17:03:14Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
-      "labels": [
-        "P2"
       ],
       "draft": false
     },
@@ -188,20 +271,6 @@
       "draft": true
     },
     {
-      "number": 811,
-      "title": "fix hipBLASLt autotuning issues",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T00:06:39Z",
-      "updated_at": "2026-12-04T23:33:35Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
       "number": 819,
       "title": "[ROCm] Pass short vectors to the bf16 MFMAs of the small-seq attention kernels",
       "author": "mhalk",
@@ -230,35 +299,6 @@
       "draft": false
     },
     {
-      "number": 814,
-      "title": "Install the CI test environment at runtime instead of a CI image",
-      "author": "VeeraRajasekhar",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T04:29:26Z",
-      "updated_at": "2026-12-03T18:10:49Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/814",
-      "labels": [
-        "ci-level 3",
-        "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 817,
-      "title": "Integrate KOSMOS fused MoE into TE for bf16",
-      "author": "wangye805",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T16:23:17Z",
-      "updated_at": "2026-12-02T15:16:52Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/817",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
       "number": 815,
       "title": "16-bit grouped GEMMs with HK",
       "author": "alextmagro",
@@ -282,20 +322,6 @@
       "labels": [
         "ci-level 3",
         "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 820,
-      "title": "AITER/CK per-arch build",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T18:54:07Z",
-      "updated_at": "2026-12-01T09:45:07Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/820",
-      "labels": [
-        "ci-level 2"
       ],
       "draft": false
     },
@@ -885,6 +911,20 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 811,
+      "title": "fix hipBLASLt autotuning issues",
+      "author": "matthiasdiener",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-20T00:06:39Z",
+      "updated_at": "2026-12-14T19:57:58Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/811",
+      "labels": [
+        "ci-level 1"
       ],
       "draft": false
     },
@@ -2056,20 +2096,6 @@
       "updated_at": "2026-09-10T15:02:05Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/735",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 697,
-      "title": "Integrate MXFP4 hipblaslt GEMM support",
-      "author": "VeeraRajasekhar",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-07T15:04:06Z",
-      "updated_at": "2026-09-09T22:42:34Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/697",
-      "labels": [
-        "ci-level 3"
-      ],
       "draft": false
     }
   ]

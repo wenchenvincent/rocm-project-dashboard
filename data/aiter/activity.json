@@ -1,43 +1,43 @@
 {
-  "collected_at": "2026-12-13T23:19:48Z",
+  "collected_at": "2026-12-15T04:12:44Z",
   "project": "aiter",
   "repo": "ROCm/aiter",
   "pr_velocity": {
     "this_week": {
-      "opened": 290,
+      "opened": 253,
       "merged": 125,
-      "closed": 77
+      "closed": 71
     },
     "last_week": {
-      "opened": 382,
-      "merged": 234,
-      "closed": 111
+      "opened": 401,
+      "merged": 198,
+      "closed": 115
     },
-    "median_time_to_merge_hours": 98.3,
-    "merge_count": 363,
-    "stale_prs": 216
+    "median_time_to_merge_hours": 85.1,
+    "merge_count": 327,
+    "stale_prs": 222
   },
   "contributors": {
-    "active_this_week": 248,
-    "total_contributors": 365,
+    "active_this_week": 240,
+    "total_contributors": 359,
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 99,
+        "prs_submitted": 100,
         "prs_merged": 0,
         "commits": 11
       },
       {
         "author": "AndreasKaratzas",
         "prs_submitted": 31,
-        "prs_merged": 0,
-        "commits": 1
+        "prs_merged": 3,
+        "commits": 4
       },
       {
-        "author": "mpashkovskii",
+        "author": "Boss2002n",
         "prs_submitted": 26,
-        "prs_merged": 1,
-        "commits": 5
+        "prs_merged": 0,
+        "commits": 6
       },
       {
         "author": "eppaneamd",
@@ -52,48 +52,48 @@
         "commits": 2
       },
       {
-        "author": "Boss2002n",
-        "prs_submitted": 23,
+        "author": "mpashkovskii",
+        "prs_submitted": 25,
         "prs_merged": 0,
-        "commits": 6
-      },
-      {
-        "author": "ZLkanyo009",
-        "prs_submitted": 22,
-        "prs_merged": 0,
-        "commits": 8
+        "commits": 5
       },
       {
         "author": "jgong5",
         "prs_submitted": 22,
-        "prs_merged": 2,
+        "prs_merged": 1,
         "commits": 2
-      },
-      {
-        "author": "zufayu",
-        "prs_submitted": 19,
-        "prs_merged": 8,
-        "commits": 37
       },
       {
         "author": "xiaohuguo2023",
         "prs_submitted": 18,
         "prs_merged": 1,
         "commits": 4
+      },
+      {
+        "author": "huizzhan",
+        "prs_submitted": 18,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "zufayu",
+        "prs_submitted": 16,
+        "prs_merged": 4,
+        "commits": 38
       }
     ],
-    "bus_factor": 14
+    "bus_factor": 11
   },
   "issue_health": {
-    "total_open": 444,
-    "opened_this_week": 34,
+    "total_open": 454,
+    "opened_this_week": 47,
     "closed_this_week": 10,
     "unanswered": 31
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 0.5,
+    "days_since_last": 1.7,
     "avg_interval_days": 2.9,
     "total_releases": 5,
     "latest_tag": "v0.1.32"

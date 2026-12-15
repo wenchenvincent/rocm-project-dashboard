@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-13T23:17:25Z",
+  "collected_at": "2026-12-15T04:10:33Z",
   "issues": [
+    {
+      "number": 12926,
+      "title": "[AMD] gfx950 coexec scheduler aborts in LLVM: \"Virtual register defs don't dominate all uses\" (split-K tl.dot + atomic_add)",
+      "author": "lifang535",
+      "state": "open",
+      "created_at": "2026-11-23T12:13:56Z",
+      "updated_at": "2026-12-14T13:38:29Z",
+      "html_url": "https://github.com/triton-lang/triton/issues/12926",
+      "labels": [
+        "bug"
+      ]
+    },
     {
       "number": 13219,
       "title": "[AMD][gfx950] `tl.dot(tl.trans(tl.load(a)), b)` is up to 1.9x slower than loading the same tile with swapped strides: the transposed A operand goes through v_perm_b32 instead of ds_read_b64_tr_b16",
@@ -48,18 +60,6 @@
       ]
     },
     {
-      "number": 12946,
-      "title": "[AMD][gfx1250] Triton: intra-wave atomic reduction is disabled on gfx1250 (CDNA3/CDNA4-only gate), so contended atomics issue one memory atomic per lane",
-      "author": "umechand-amd",
-      "state": "open",
-      "created_at": "2026-11-24T23:12:29Z",
-      "updated_at": "2026-12-03T01:52:35Z",
-      "html_url": "https://github.com/triton-lang/triton/issues/12946",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
       "number": 12966,
       "title": "[AMD] `eviction_policy` in `tt.cache_policy` is silently ignored during LLVM lowering on all AMD targets",
       "author": "znwang-gpu",
@@ -69,18 +69,6 @@
       "html_url": "https://github.com/triton-lang/triton/issues/12966",
       "labels": [
         "performance"
-      ]
-    },
-    {
-      "number": 12926,
-      "title": "[AMD] gfx950 coexec scheduler aborts in LLVM: \"Virtual register defs don't dominate all uses\" (split-K tl.dot + atomic_add)",
-      "author": "lifang535",
-      "state": "open",
-      "created_at": "2026-11-23T12:13:56Z",
-      "updated_at": "2026-11-25T16:32:19Z",
-      "html_url": "https://github.com/triton-lang/triton/issues/12926",
-      "labels": [
-        "bug"
       ]
     },
     {

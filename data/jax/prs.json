@@ -1,6 +1,20 @@
 {
-  "collected_at": "2026-12-13T23:16:57Z",
+  "collected_at": "2026-12-15T04:10:03Z",
   "prs": [
+    {
+      "number": 42612,
+      "title": "[ROCm] Build debug-symbol and ASAN ROCm wheels in nightly and continuous CI",
+      "author": "gulsumgudukbay",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-14T05:36:33Z",
+      "updated_at": "2026-12-14T23:44:04Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42612",
+      "labels": [
+        "pull ready"
+      ],
+      "draft": false
+    },
     {
       "number": 43159,
       "title": "[ROCm] Add amd internal rbe config that can be used within amd network without certs",
@@ -8,12 +22,24 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-03T14:36:15Z",
-      "updated_at": "2026-12-13T18:36:50Z",
+      "updated_at": "2026-12-14T15:29:49Z",
       "html_url": "https://github.com/jax-ml/jax/pull/43159",
       "labels": [
         "pull ready",
         "AMD GPU"
       ],
+      "draft": false
+    },
+    {
+      "number": 43453,
+      "title": "[jax-buildcop] Raise XLA GPU rendezvous timeout in ROCm pytest CI.",
+      "author": "copybara-service[bot]",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T15:11:07Z",
+      "updated_at": "2026-12-14T15:29:07Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/43453",
+      "labels": [],
       "draft": false
     },
     {
@@ -124,18 +150,6 @@
       "labels": [
         "pull ready"
       ],
-      "draft": false
-    },
-    {
-      "number": 42612,
-      "title": "[ROCm] Build debug-symbol and ASAN ROCm wheels in nightly and continuous CI",
-      "author": "gulsumgudukbay",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-14T05:36:33Z",
-      "updated_at": "2026-12-01T15:56:25Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/42612",
-      "labels": [],
       "draft": false
     },
     {
@@ -570,20 +584,6 @@
       "html_url": "https://github.com/jax-ml/jax/pull/41231",
       "labels": [
         "AMD GPU"
-      ],
-      "draft": false
-    },
-    {
-      "number": 41187,
-      "title": "[ROCm] Drop gfx1250-strict from the default ROCm targets",
-      "author": "gulsumgudukbay",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-01T16:02:46Z",
-      "updated_at": "2026-10-01T19:09:45Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/41187",
-      "labels": [
-        "pull ready"
       ],
       "draft": false
     },

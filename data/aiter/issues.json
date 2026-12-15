@@ -1,34 +1,316 @@
 {
-  "collected_at": "2026-12-13T23:18:01Z",
+  "collected_at": "2026-12-15T04:11:13Z",
   "issues": [
     {
-      "number": 9660,
-      "title": "[ASM] MLA a8w8 qh16 qseqlen4 ps / ps_page: after the KV loop, MFMAs read 9 LDS loads that no lgkmcnt waits for",
-      "author": "rumisle",
+      "number": 9738,
+      "title": "[gfx1250] dense fmha_fwd_mxfp8_d128{,_causal}.co advance the 64-bit scale address with s_addk_i32 + s_addc_u32 (lost carry)",
+      "author": "fangche123",
       "state": "open",
-      "created_at": "2026-12-13T12:48:49Z",
-      "updated_at": "2026-12-13T13:21:02Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9660",
+      "created_at": "2026-12-15T04:02:50Z",
+      "updated_at": "2026-12-15T04:02:50Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9738",
       "labels": []
     },
     {
-      "number": 9661,
-      "title": "[ASM] PA MTP quantized kernels: MFMAs read ds_read_b64 results with no lgkmcnt wait",
-      "author": "rumisle",
+      "number": 9681,
+      "title": "[CI] tests/test_moev2_differential.py takes ~27 min per PR (CPU dispatch-plan check over ~634k golden keys)",
+      "author": "zufayu",
       "state": "open",
-      "created_at": "2026-12-13T12:57:01Z",
-      "updated_at": "2026-12-13T13:21:00Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9661",
+      "created_at": "2026-12-14T08:05:23Z",
+      "updated_at": "2026-12-15T01:19:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9681",
       "labels": []
     },
     {
-      "number": 9662,
-      "title": "[ASM] gfx950 MLA decode kernels: MFMAs read LDS loads that no lgkmcnt wait covers",
+      "number": 9705,
+      "title": "wave32 + ROCm 7.1: audit hand-rolled DPP/permlane reductions whose result is read inside a branch",
+      "author": "RichardChamberlain1",
+      "state": "open",
+      "created_at": "2026-12-14T13:43:16Z",
+      "updated_at": "2026-12-15T01:19:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9705",
+      "labels": []
+    },
+    {
+      "number": 9713,
+      "title": "[Bug] Signed int32 row-offset overflow in fused_silu_mul_kernel (fusions/activation.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T17:17:07Z",
+      "updated_at": "2026-12-15T01:19:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9713",
+      "labels": []
+    },
+    {
+      "number": 9715,
+      "title": "[Bug] _fused_recurrent_gated_delta_rule_fwd_kernel omits masks on gk/gv loads, causing OOB reads and silent NaN corruption for non-power-of-2 K",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T18:14:05Z",
+      "updated_at": "2026-12-15T01:19:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9715",
+      "labels": []
+    },
+    {
+      "number": 9716,
+      "title": "[Bug] Triton online softmax: signed int32 row-stride overflow (and -inf block NaN, cf. #8142) in _softmax_kernel_online",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T19:00:02Z",
+      "updated_at": "2026-12-15T01:19:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9716",
+      "labels": []
+    },
+    {
+      "number": 9718,
+      "title": "[Bug] Signed int32 batch-offset overflow, missing other=0.0, and swapped output strides in batched FP4 split-K reduce kernels",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:01:01Z",
+      "updated_at": "2026-12-15T01:19:26Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9718",
+      "labels": []
+    },
+    {
+      "number": 9719,
+      "title": "[Bug] Signed int32 pointer-offset overflow in _qk_cat_kernel and _qk_rope_cat_kernel (fused_qk_concat.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:05:22Z",
+      "updated_at": "2026-12-15T01:19:24Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9719",
+      "labels": []
+    },
+    {
+      "number": 9720,
+      "title": "[Bug] Signed int32 row-offset overflow in _fused_rmsnorm_add_rmsnorm_kernel (fused_rmsnorm_add_rmsnorm.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:10:47Z",
+      "updated_at": "2026-12-15T01:19:22Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9720",
+      "labels": []
+    },
+    {
+      "number": 9721,
+      "title": "[Bug] Signed int32 offset overflow in _fused_mul_add_kernel (fused_mul_add.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:16:11Z",
+      "updated_at": "2026-12-15T01:19:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9721",
+      "labels": []
+    },
+    {
+      "number": 9722,
+      "title": "[Bug] Signed int32 row-offset overflow in _layernorm_kernel and _layernorm_bwd_dwdb_triton_v2 (normalization/norm.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:52:16Z",
+      "updated_at": "2026-12-15T01:19:18Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9722",
+      "labels": []
+    },
+    {
+      "number": 9723,
+      "title": "[Bug] _rope_fwd_2d_kernel_neox uses wrong height stride (stride_cos_h_h instead of stride_cos_h_ht) and omits other=0.0 on masked loads",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:53:00Z",
+      "updated_at": "2026-12-15T01:19:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9723",
+      "labels": []
+    },
+    {
+      "number": 9724,
+      "title": "[Bug] Signed int32 pointer-offset overflow in _ncx_to_cblocked_kernel (conv) and _moe_situ_epilogue_kernel (moe)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T21:56:16Z",
+      "updated_at": "2026-12-15T01:19:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9724",
+      "labels": []
+    },
+    {
+      "number": 9725,
+      "title": "[Bug] Signed int32 pointer-offset overflow in dao_ai _rotary_kernel (attention/dao_ai/common.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T22:03:41Z",
+      "updated_at": "2026-12-15T01:19:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9725",
+      "labels": []
+    },
+    {
+      "number": 9733,
+      "title": "[Bug] gfx942 ASM 1x128 stage1 MoE kernels are non-deterministic, causing test_moev2_differential.py flakes",
+      "author": "akii96",
+      "state": "open",
+      "created_at": "2026-12-15T00:56:04Z",
+      "updated_at": "2026-12-15T00:56:04Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9733",
+      "labels": []
+    },
+    {
+      "number": 9732,
+      "title": "[Bug] Signed int32 pointer-offset overflow in _fused_clamp_silu_mul_kernel (fusions/fused_clamp_act_mul.py)",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-15T00:32:28Z",
+      "updated_at": "2026-12-15T00:32:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9732",
+      "labels": []
+    },
+    {
+      "number": 9633,
+      "title": "[Issue]: CK 2-stage MoE: per-token fp8 stage-2 KPerBlock 64 tiles (AK1/BK1 = 8) compute wrong results; untuned fused_moe hits them at inter_dim 128",
+      "author": "Nickeymaths",
+      "state": "open",
+      "created_at": "2026-12-12T10:21:40Z",
+      "updated_at": "2026-12-14T10:25:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9633",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-14T07:43:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9641,
+      "title": "[gfx1250] fused_qk_rope_cat_and_cache_mla(q_nope_prestored=True): nondeterministic wrong q_pe in q_out for decode batches > 128 tokens",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-13T02:09:48Z",
+      "updated_at": "2026-12-14T01:05:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9641",
+      "labels": []
+    },
+    {
+      "number": 9645,
+      "title": "[ASM] gfx942 MHA v3 backward returns wrong gradients for batches more than 4 GiB into a tensor",
       "author": "rumisle",
       "state": "open",
-      "created_at": "2026-12-13T13:18:35Z",
-      "updated_at": "2026-12-13T13:20:59Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9662",
+      "created_at": "2026-12-13T10:53:59Z",
+      "updated_at": "2026-12-14T01:05:07Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9645",
+      "labels": []
+    },
+    {
+      "number": 9646,
+      "title": "[ASM] 1-stage fused MoE uses another expert's weights when an expert starts more than 4 GiB into w1 or w2",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:57:22Z",
+      "updated_at": "2026-12-14T01:05:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9646",
+      "labels": []
+    },
+    {
+      "number": 9647,
+      "title": "[ASM] gfx942 sliding-window MHA backward reads past softmax_lse and can return non-finite gradients",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:57:32Z",
+      "updated_at": "2026-12-14T01:05:03Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9647",
+      "labels": []
+    },
+    {
+      "number": 9648,
+      "title": "[ASM] int8 fused MoE (1-stage) quantizes by truncation, so outputs are about 3 % too small",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:57:41Z",
+      "updated_at": "2026-12-14T01:05:01Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9648",
+      "labels": []
+    },
+    {
+      "number": 9649,
+      "title": "[ASM] int8 GEMM (`gemm_a8w8_ASM`) rounds its bf16 output toward zero instead of to nearest",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:57:51Z",
+      "updated_at": "2026-12-14T01:04:59Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9649",
+      "labels": []
+    },
+    {
+      "number": 9650,
+      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:58:01Z",
+      "updated_at": "2026-12-14T01:04:57Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9650",
+      "labels": []
+    },
+    {
+      "number": 9651,
+      "title": "[ASM] topk_softmax_asm returns wrong expert ids and weights when router logits exceed about 85",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:58:10Z",
+      "updated_at": "2026-12-14T01:04:55Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9651",
+      "labels": []
+    },
+    {
+      "number": 9652,
+      "title": "[ASM] gfx942 persistent MLA decode with return_lse reads the wrong KV rows past 4 GiB of the KV cache",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T11:04:25Z",
+      "updated_at": "2026-12-14T01:04:53Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9652",
+      "labels": []
+    },
+    {
+      "number": 9653,
+      "title": "[ASM] gfx950 fwd_hd128_bf16_causal: the next query tile's Q load into LDS can overwrite V that another wavefront is still reading",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T11:23:20Z",
+      "updated_at": "2026-12-14T01:04:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9653",
+      "labels": []
+    },
+    {
+      "number": 9655,
+      "title": "[ASM] gfx950 fp8 MHA v3 forward: MFMA reads LDS results one `lgkmcnt` step too early",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T11:37:42Z",
+      "updated_at": "2026-12-14T01:04:49Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9655",
+      "labels": []
+    },
+    {
+      "number": 9656,
+      "title": "[ASM] gfx950 MHA v4 MXFP8 hd128: the K-scale load for a later tile can overwrite the scales another wavefront is still reading",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T11:44:10Z",
+      "updated_at": "2026-12-14T01:04:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9656",
+      "labels": []
+    },
+    {
+      "number": 9657,
+      "title": "[ASM] gfx950 int8 g1u0 smooth-quant MoE (32x512) reads past the end of its input at hidden size 512",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T11:50:40Z",
+      "updated_at": "2026-12-14T01:04:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9657",
       "labels": []
     },
     {
@@ -37,7 +319,7 @@
       "author": "rumisle",
       "state": "open",
       "created_at": "2026-12-13T11:59:57Z",
-      "updated_at": "2026-12-13T12:40:08Z",
+      "updated_at": "2026-12-14T01:04:42Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9658",
       "labels": []
     },
@@ -47,141 +329,39 @@
       "author": "rumisle",
       "state": "open",
       "created_at": "2026-12-13T12:04:32Z",
-      "updated_at": "2026-12-13T12:04:32Z",
+      "updated_at": "2026-12-14T01:04:40Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9659",
       "labels": []
     },
     {
-      "number": 9657,
-      "title": "[ASM] gfx950 int8 g1u0 smooth-quant MoE (32x512) reads past the end of its input at hidden size 512",
+      "number": 9660,
+      "title": "[ASM] MLA a8w8 qh16 qseqlen4 ps / ps_page: after the KV loop, MFMAs read 9 LDS loads that no lgkmcnt waits for",
       "author": "rumisle",
       "state": "open",
-      "created_at": "2026-12-13T11:50:40Z",
-      "updated_at": "2026-12-13T12:03:23Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9657",
+      "created_at": "2026-12-13T12:48:49Z",
+      "updated_at": "2026-12-14T01:04:38Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9660",
       "labels": []
     },
     {
-      "number": 9656,
-      "title": "[ASM] gfx950 MHA v4 MXFP8 hd128: the K-scale load for a later tile can overwrite the scales another wavefront is still reading",
+      "number": 9661,
+      "title": "[ASM] PA MTP quantized kernels: MFMAs read ds_read_b64 results with no lgkmcnt wait",
       "author": "rumisle",
       "state": "open",
-      "created_at": "2026-12-13T11:44:10Z",
-      "updated_at": "2026-12-13T12:03:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9656",
+      "created_at": "2026-12-13T12:57:01Z",
+      "updated_at": "2026-12-14T01:04:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9661",
       "labels": []
     },
     {
-      "number": 9655,
-      "title": "[ASM] gfx950 fp8 MHA v3 forward: MFMA reads LDS results one `lgkmcnt` step too early",
+      "number": 9662,
+      "title": "[ASM] gfx950 MLA decode kernels: MFMAs read LDS loads that no lgkmcnt wait covers",
       "author": "rumisle",
       "state": "open",
-      "created_at": "2026-12-13T11:37:42Z",
-      "updated_at": "2026-12-13T12:03:18Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9655",
+      "created_at": "2026-12-13T13:18:35Z",
+      "updated_at": "2026-12-14T01:04:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9662",
       "labels": []
-    },
-    {
-      "number": 9653,
-      "title": "[ASM] gfx950 fwd_hd128_bf16_causal: the next query tile's Q load into LDS can overwrite V that another wavefront is still reading",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T11:23:20Z",
-      "updated_at": "2026-12-13T12:03:16Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9653",
-      "labels": []
-    },
-    {
-      "number": 9646,
-      "title": "[ASM] 1-stage fused MoE uses another expert's weights when an expert starts more than 4 GiB into w1 or w2",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:57:22Z",
-      "updated_at": "2026-12-13T11:08:57Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9646",
-      "labels": []
-    },
-    {
-      "number": 9652,
-      "title": "[ASM] gfx942 persistent MLA decode with return_lse reads the wrong KV rows past 4 GiB of the KV cache",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T11:04:25Z",
-      "updated_at": "2026-12-13T11:04:25Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9652",
-      "labels": []
-    },
-    {
-      "number": 9651,
-      "title": "[ASM] topk_softmax_asm returns wrong expert ids and weights when router logits exceed about 85",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:58:10Z",
-      "updated_at": "2026-12-13T10:58:10Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9651",
-      "labels": []
-    },
-    {
-      "number": 9650,
-      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:58:01Z",
-      "updated_at": "2026-12-13T10:58:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9650",
-      "labels": []
-    },
-    {
-      "number": 9649,
-      "title": "[ASM] int8 GEMM (`gemm_a8w8_ASM`) rounds its bf16 output toward zero instead of to nearest",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:57:51Z",
-      "updated_at": "2026-12-13T10:57:51Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9649",
-      "labels": []
-    },
-    {
-      "number": 9648,
-      "title": "[ASM] int8 fused MoE (1-stage) quantizes by truncation, so outputs are about 3 % too small",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:57:41Z",
-      "updated_at": "2026-12-13T10:57:41Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9648",
-      "labels": []
-    },
-    {
-      "number": 9647,
-      "title": "[ASM] gfx942 sliding-window MHA backward reads past softmax_lse and can return non-finite gradients",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:57:32Z",
-      "updated_at": "2026-12-13T10:57:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9647",
-      "labels": []
-    },
-    {
-      "number": 9645,
-      "title": "[ASM] gfx942 MHA v3 backward returns wrong gradients for batches more than 4 GiB into a tensor",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:53:59Z",
-      "updated_at": "2026-12-13T10:53:59Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9645",
-      "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-13T07:39:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 8734,
@@ -191,26 +371,6 @@
       "created_at": "2026-11-26T06:03:37Z",
       "updated_at": "2026-12-13T02:10:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8734",
-      "labels": []
-    },
-    {
-      "number": 9641,
-      "title": "[gfx1250] fused_qk_rope_cat_and_cache_mla(q_nope_prestored=True): nondeterministic wrong q_pe in q_out for decode batches > 128 tokens",
-      "author": "srinivamd",
-      "state": "open",
-      "created_at": "2026-12-13T02:09:48Z",
-      "updated_at": "2026-12-13T02:09:48Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9641",
-      "labels": []
-    },
-    {
-      "number": 9633,
-      "title": "[Issue]: CK 2-stage MoE: per-token fp8 stage-2 KPerBlock 64 tiles (AK1/BK1 = 8) compute wrong results; untuned fused_moe hits them at inter_dim 128",
-      "author": "Nickeymaths",
-      "state": "open",
-      "created_at": "2026-12-12T10:21:40Z",
-      "updated_at": "2026-12-12T11:40:43Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9633",
       "labels": []
     },
     {
@@ -443,16 +603,6 @@
       "created_at": "2026-12-06T07:13:48Z",
       "updated_at": "2026-12-10T02:23:15Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9323",
-      "labels": []
-    },
-    {
-      "number": 6732,
-      "title": "[Bug] gfx942: fp8 MLA decode mla_a8w8_qh64_qseqlen4_gqaratio16_ps does not apply kv_scale to V",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-10-20T18:44:00Z",
-      "updated_at": "2026-12-09T16:27:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6732",
       "labels": []
     },
     {
@@ -2251,18 +2401,6 @@
       "labels": []
     },
     {
-      "number": 6282,
-      "title": "[TRITON] Merging 2d/3d Unified Attention kernels for easy maintenance",
-      "author": "cagrikymk",
-      "state": "open",
-      "created_at": "2026-10-08T18:27:40Z",
-      "updated_at": "2026-11-23T13:18:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6282",
-      "labels": [
-        "Triton/Gluon"
-      ]
-    },
-    {
       "number": 6591,
       "title": "[Feature]:  [kimik3][vllm] enable router gemm aiter kernels for fp32 output in vllm",
       "author": "nsusanto",
@@ -2390,16 +2528,6 @@
       "created_at": "2026-02-24T15:33:23Z",
       "updated_at": "2026-11-23T13:05:11Z",
       "html_url": "https://github.com/ROCm/aiter/issues/2093",
-      "labels": []
-    },
-    {
-      "number": 2229,
-      "title": "[Issue]: `flash_attn_varlen_func` incorrect results for FP16 + q_len=1 (decode) on gfx942",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-03-10T01:56:56Z",
-      "updated_at": "2026-11-23T13:05:10Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/2229",
       "labels": []
     },
     {
@@ -3159,28 +3287,6 @@
       "labels": []
     },
     {
-      "number": 6281,
-      "title": "[TRITON] Handling speculative tokens natively in Unified Attention",
-      "author": "cagrikymk",
-      "state": "open",
-      "created_at": "2026-10-08T18:26:55Z",
-      "updated_at": "2026-11-23T13:04:08Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6281",
-      "labels": []
-    },
-    {
-      "number": 6280,
-      "title": "[TRITON] Unified Attention changes: main ticket",
-      "author": "cagrikymk",
-      "state": "open",
-      "created_at": "2026-10-08T18:25:48Z",
-      "updated_at": "2026-11-23T13:04:08Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6280",
-      "labels": [
-        "Triton/Gluon"
-      ]
-    },
-    {
       "number": 6402,
       "title": "[gfx1250] BF16 GEMM: Triton gemm_a16w16 leaves the rows of C past byte 2^31 unwritten",
       "author": "jhinpan",
@@ -3361,16 +3467,6 @@
       "created_at": "2026-11-07T06:49:34Z",
       "updated_at": "2026-11-23T13:03:49Z",
       "html_url": "https://github.com/ROCm/aiter/issues/7604",
-      "labels": []
-    },
-    {
-      "number": 7393,
-      "title": "[MLA] gfx942 persistent a8w8 decode returns output / kv_scale at q_len 3 and 4",
-      "author": "krakhit",
-      "state": "open",
-      "created_at": "2026-11-03T10:13:37Z",
-      "updated_at": "2026-11-23T13:03:49Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7393",
       "labels": []
     },
     {

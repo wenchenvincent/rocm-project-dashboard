@@ -1,20 +1,20 @@
 {
-  "collected_at": "2026-12-13T23:21:47Z",
+  "collected_at": "2026-12-15T04:14:48Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 31,
-      "merged": 12,
-      "closed": 3
+      "opened": 41,
+      "merged": 22,
+      "closed": 4
     },
     "last_week": {
-      "opened": 55,
-      "merged": 25,
-      "closed": 7
+      "opened": 53,
+      "merged": 21,
+      "closed": 5
     },
-    "median_time_to_merge_hours": 67.0,
-    "merge_count": 37,
+    "median_time_to_merge_hours": 51.4,
+    "merge_count": 43,
     "stale_prs": 57
   },
   "contributors": {
@@ -22,27 +22,27 @@
     "total_contributors": 59,
     "top_contributors": [
       {
-        "author": "jhchouuu",
-        "prs_submitted": 37,
+        "author": "TianDi101",
+        "prs_submitted": 38,
         "prs_merged": 18,
-        "commits": 23
+        "commits": 26
       },
       {
-        "author": "TianDi101",
-        "prs_submitted": 37,
-        "prs_merged": 18,
-        "commits": 22
+        "author": "jhchouuu",
+        "prs_submitted": 36,
+        "prs_merged": 20,
+        "commits": 24
       },
       {
         "author": "isytwu",
         "prs_submitted": 21,
-        "prs_merged": 9,
+        "prs_merged": 7,
         "commits": 9
       },
       {
         "author": "kawhil-amd",
         "prs_submitted": 17,
-        "prs_merged": 10,
+        "prs_merged": 9,
         "commits": 11
       },
       {
@@ -54,8 +54,8 @@
       {
         "author": "i-chaochen",
         "prs_submitted": 9,
-        "prs_merged": 1,
-        "commits": 2
+        "prs_merged": 2,
+        "commits": 3
       },
       {
         "author": "wuyl1",
@@ -64,20 +64,20 @@
         "commits": 1
       },
       {
-        "author": "BadrBasowid",
+        "author": "yangyuhuiling",
         "prs_submitted": 6,
         "prs_merged": 1,
-        "commits": 1
+        "commits": 3
+      },
+      {
+        "author": "BadrBasowid",
+        "prs_submitted": 6,
+        "prs_merged": 2,
+        "commits": 2
       },
       {
         "author": "BKP",
         "prs_submitted": 6,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "matthewygf",
-        "prs_submitted": 5,
         "prs_merged": 0,
         "commits": 0
       }
@@ -86,14 +86,14 @@
   },
   "issue_health": {
     "total_open": 46,
-    "opened_this_week": 1,
+    "opened_this_week": 0,
     "closed_this_week": 0,
     "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 37.6,
+    "days_since_last": 38.8,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"
