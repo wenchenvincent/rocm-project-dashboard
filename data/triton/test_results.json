@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-15T04:11:57Z",
+  "collected_at": "2026-12-16T03:18:38Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "Integration Tests",
-    "run_id": 49397918384,
-    "run_url": "https://github.com/triton-lang/triton/actions/runs/49397918384",
-    "run_date": "2026-12-14T22:42:35Z",
+    "run_id": 49678956250,
+    "run_url": "https://github.com/triton-lang/triton/actions/runs/49678956250",
+    "run_date": "2026-12-16T00:28:55Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 5,
@@ -17,24 +17,6 @@
     "suites": [
       {
         "name": "integration-tests-amd / integration-tests-amd (gfx1250-rocjitsu)",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "integration-tests-amd / integration-tests-amd (amd-gfx90a)",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "integration-tests-amd / integration-tests-amd (amd-gfx942)",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -59,14 +41,32 @@
         "failed": null,
         "skipped": null,
         "errors": null
+      },
+      {
+        "name": "integration-tests-amd / integration-tests-amd (amd-gfx90a)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-amd / integration-tests-amd (amd-gfx942)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
       }
     ]
   },
   "cuda": {
     "workflow_name": "Integration Tests",
-    "run_id": 49397918384,
-    "run_url": "https://github.com/triton-lang/triton/actions/runs/49397918384",
-    "run_date": "2026-12-14T22:42:35Z",
+    "run_id": 49678956250,
+    "run_url": "https://github.com/triton-lang/triton/actions/runs/49678956250",
+    "run_date": "2026-12-16T00:28:55Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 3,
@@ -76,15 +76,6 @@
       "pass_rate": 100.0
     },
     "suites": [
-      {
-        "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-h100)",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
       {
         "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-gb200)",
         "conclusion": "success",
@@ -96,6 +87,15 @@
       },
       {
         "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-a100)",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "integration-tests-nvidia / integration-tests-nvidia (nvidia-h100)",
         "conclusion": "success",
         "tests": null,
         "passed": null,

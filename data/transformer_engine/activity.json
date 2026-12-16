@@ -1,20 +1,20 @@
 {
-  "collected_at": "2026-12-15T04:15:09Z",
+  "collected_at": "2026-12-16T03:21:07Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
     "this_week": {
       "opened": 11,
-      "merged": 12,
-      "closed": 3
+      "merged": 11,
+      "closed": 2
     },
     "last_week": {
-      "opened": 7,
-      "merged": 6,
+      "opened": 9,
+      "merged": 8,
       "closed": 1
     },
-    "median_time_to_merge_hours": 413.6,
-    "merge_count": 18,
+    "median_time_to_merge_hours": 301.5,
+    "merge_count": 19,
     "stale_prs": 34
   },
   "contributors": {
@@ -23,15 +23,15 @@
     "top_contributors": [
       {
         "author": "matthiasdiener",
-        "prs_submitted": 33,
+        "prs_submitted": 34,
         "prs_merged": 21,
         "commits": 9
       },
       {
         "author": "AllenFarcas",
         "prs_submitted": 20,
-        "prs_merged": 17,
-        "commits": 8
+        "prs_merged": 18,
+        "commits": 9
       },
       {
         "author": "VeeraRajasekhar",
@@ -42,20 +42,20 @@
       {
         "author": "aris134",
         "prs_submitted": 12,
-        "prs_merged": 6,
-        "commits": 2
-      },
-      {
-        "author": "alextmagro",
-        "prs_submitted": 11,
-        "prs_merged": 9,
-        "commits": 1
+        "prs_merged": 7,
+        "commits": 3
       },
       {
         "author": "ipanfilo",
-        "prs_submitted": 10,
+        "prs_submitted": 11,
         "prs_merged": 8,
         "commits": 0
+      },
+      {
+        "author": "alextmagro",
+        "prs_submitted": 10,
+        "prs_merged": 8,
+        "commits": 1
       },
       {
         "author": "Micky774",
@@ -70,16 +70,16 @@
         "commits": 1
       },
       {
-        "author": "sudhu2k",
-        "prs_submitted": 4,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
         "author": "leo-automation",
         "prs_submitted": 4,
         "prs_merged": 1,
         "commits": 1
+      },
+      {
+        "author": "sudhu2k",
+        "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
       }
     ],
     "bus_factor": 3
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 34.1,
+    "days_since_last": 35.1,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

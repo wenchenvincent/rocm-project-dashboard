@@ -1,14 +1,27 @@
 {
-  "collected_at": "2026-12-15T04:11:29Z",
+  "collected_at": "2026-12-16T03:18:17Z",
   "issues": [
     {
-      "number": 4499,
-      "title": "DeepSeek-V4 builder: FP4 prefill indexer bands against the decode-sized logits plane",
-      "author": "ZhiweiYan-96",
+      "number": 4532,
+      "title": "[Perf Regression] 5 config(s) regressed @ 039e86a4",
+      "author": "github-actions[bot]",
       "state": "open",
-      "created_at": "2026-12-15T04:06:42Z",
-      "updated_at": "2026-12-15T04:06:42Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4499",
+      "created_at": "2026-12-16T02:13:23Z",
+      "updated_at": "2026-12-16T02:13:23Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4532",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 4502,
+      "title": "[Tracking] Kimi-K3 on gfx1250: upstream PRs from k3-455-dev to main (ZLkanyo009)",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-12-15T06:15:56Z",
+      "updated_at": "2026-12-15T06:15:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4502",
       "labels": []
     },
     {
@@ -17,8 +30,18 @@
       "author": "ZLkanyo009",
       "state": "open",
       "created_at": "2026-11-18T08:51:11Z",
-      "updated_at": "2026-12-15T03:27:28Z",
+      "updated_at": "2026-12-15T05:57:53Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3515",
+      "labels": []
+    },
+    {
+      "number": 4499,
+      "title": "DeepSeek-V4 builder: FP4 prefill indexer bands against the decode-sized logits plane",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "created_at": "2026-12-15T04:06:42Z",
+      "updated_at": "2026-12-15T04:06:42Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4499",
       "labels": []
     },
     {

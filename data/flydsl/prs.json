@@ -1,17 +1,20 @@
 {
-  "collected_at": "2026-12-15T04:11:38Z",
+  "collected_at": "2026-12-16T03:18:24Z",
   "prs": [
     {
-      "number": 1621,
-      "title": "[LLVM] Add WMMA RAM bank hint for gfx1250 register allocation",
-      "author": "jli-melchior",
+      "number": 1596,
+      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
+      "author": "dependabot[bot]",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-15T01:15:04Z",
-      "updated_at": "2026-12-15T04:00:35Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1621",
-      "labels": [],
-      "draft": true
+      "created_at": "2026-12-07T21:20:10Z",
+      "updated_at": "2026-12-16T03:17:15Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
     },
     {
       "number": 1609,
@@ -20,7 +23,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-10T03:20:12Z",
-      "updated_at": "2026-12-15T03:18:01Z",
+      "updated_at": "2026-12-16T03:16:23Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1609",
       "labels": [
         "dependencies",
@@ -29,18 +32,15 @@
       "draft": false
     },
     {
-      "number": 1596,
-      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
-      "author": "dependabot[bot]",
+      "number": 1621,
+      "title": "[LLVM] Add WMMA RAM bank hint for gfx1250 register allocation",
+      "author": "jli-melchior",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-07T21:20:10Z",
-      "updated_at": "2026-12-15T03:16:43Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
+      "created_at": "2026-12-15T01:15:04Z",
+      "updated_at": "2026-12-16T00:43:35Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1621",
+      "labels": [],
       "draft": false
     },
     {
@@ -50,9 +50,63 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-14T16:59:22Z",
-      "updated_at": "2026-12-14T22:24:42Z",
+      "updated_at": "2026-12-16T00:34:43Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1620",
       "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1603,
+      "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T17:19:41Z",
+      "updated_at": "2026-12-15T20:58:36Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1603",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1601,
+      "title": "[Kernel][Bugfix] Fix the RDNA4 GEMM swizzle for a partial last M group",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T09:03:42Z",
+      "updated_at": "2026-12-15T20:48:34Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1601",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1377,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T18:34:53Z",
+      "updated_at": "2026-12-15T13:35:08Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1593,
+      "title": "[Kernel][Perf] Launch the RDNA3 GEMMs through a cached compiled handle",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T18:40:41Z",
+      "updated_at": "2026-12-15T12:31:39Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1593",
+      "labels": [
+        "kernels"
+      ],
       "draft": false
     },
     {
@@ -62,7 +116,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-14T12:37:32Z",
-      "updated_at": "2026-12-14T13:00:26Z",
+      "updated_at": "2026-12-15T10:16:55Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1618",
       "labels": [],
       "draft": true
@@ -74,8 +128,20 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-13T17:07:37Z",
-      "updated_at": "2026-12-14T11:06:41Z",
+      "updated_at": "2026-12-15T09:53:43Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1614",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1610,
+      "title": "[ROCDL] Introduce experimental inst module",
+      "author": "sjfeng1999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T06:52:31Z",
+      "updated_at": "2026-12-15T09:23:38Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1610",
       "labels": [],
       "draft": false
     },
@@ -89,20 +155,6 @@
       "updated_at": "2026-12-14T08:32:29Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1557",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1616,
-      "title": "[ROCDL] Let fx.rocdl.s_barrier_join take a named-barrier handle",
-      "author": "ruanjm",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T06:20:31Z",
-      "updated_at": "2026-12-14T06:28:18Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1616",
-      "labels": [
-        "enhancement"
-      ],
       "draft": false
     },
     {
@@ -150,18 +202,6 @@
       "created_at": "2026-11-07T12:19:32Z",
       "updated_at": "2026-12-13T08:50:42Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1385",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1377,
-      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T18:34:53Z",
-      "updated_at": "2026-12-13T08:09:58Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
       "labels": [],
       "draft": false
     },
@@ -216,18 +256,6 @@
       "draft": true
     },
     {
-      "number": 1610,
-      "title": "[ROCDL] Introduce experimental inst module",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T06:52:31Z",
-      "updated_at": "2026-12-10T06:56:44Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1610",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1605,
       "title": "[DSL][Regions] Support region modes on gfx1250",
       "author": "Phil-amd",
@@ -236,18 +264,6 @@
       "created_at": "2026-12-09T00:26:50Z",
       "updated_at": "2026-12-09T01:34:12Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1605",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1603,
-      "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T17:19:41Z",
-      "updated_at": "2026-12-08T22:53:42Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1603",
       "labels": [],
       "draft": false
     },
@@ -263,18 +279,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1601,
-      "title": "[Kernel][Bugfix] Fix the RDNA4 GEMM swizzle for a partial last M group",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T09:03:42Z",
-      "updated_at": "2026-12-08T16:02:42Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1601",
-      "labels": [],
       "draft": false
     },
     {
@@ -357,18 +361,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1593,
-      "title": "[Kernel][Perf] Launch the RDNA3 GEMMs through a cached compiled handle",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T18:40:41Z",
-      "updated_at": "2026-12-07T20:01:21Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1593",
-      "labels": [],
       "draft": false
     },
     {
@@ -1556,6 +1548,20 @@
       "draft": false
     },
     {
+      "number": 1616,
+      "title": "[ROCDL] Let fx.rocdl.s_barrier_join take a named-barrier handle",
+      "author": "ruanjm",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T06:20:31Z",
+      "updated_at": "2026-12-15T06:32:45Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1616",
+      "labels": [
+        "enhancement"
+      ],
+      "draft": false
+    },
+    {
       "number": 1611,
       "title": "[DSL] Add fx.fake_use to keep values live through llvm.fake.use",
       "author": "ruanjm",
@@ -2321,18 +2327,6 @@
       "created_at": "2026-11-21T14:29:18Z",
       "updated_at": "2026-11-23T01:06:35Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1465",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1477,
-      "title": "Revert \"[compiler][kernel] strict pin agpr feature and kernel example\u2026",
-      "author": "coderfeli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-22T12:22:18Z",
-      "updated_at": "2026-11-22T12:25:31Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1477",
       "labels": [],
       "draft": false
     }

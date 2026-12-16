@@ -1,40 +1,22 @@
 {
-  "collected_at": "2026-12-15T04:11:54Z",
+  "collected_at": "2026-12-16T03:18:36Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "Nightly Test (AMD)",
-    "run_id": 49331013296,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/49331013296",
-    "run_date": "2026-12-14T20:53:54Z",
+    "run_id": 49585464525,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/49585464525",
+    "run_date": "2026-12-15T21:30:14Z",
     "conclusion": "failure",
     "summary": {
       "total_jobs": 5,
-      "passed": 4,
-      "failed": 1,
+      "passed": 5,
+      "failed": 0,
       "skipped": 0,
-      "pass_rate": 80.0
+      "pass_rate": 100.0
     },
     "suites": [
       {
         "name": "nightly-test-1-gpu-kernel (rocm10, linux-mi300-1gpu-sglang)",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 2",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 0",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -52,8 +34,26 @@
         "errors": null
       },
       {
+        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 2",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
         "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 1",
-        "conclusion": "failure",
+        "conclusion": "success",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "nightly-test-1-gpu-unit (rocm10, linux-mi300-1gpu-sglang) part 0",
+        "conclusion": "success",
         "tests": null,
         "passed": null,
         "failed": null,
@@ -64,15 +64,15 @@
   },
   "cuda": {
     "workflow_name": "PR Test",
-    "run_id": 49460421756,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/49460421756",
-    "run_date": "2026-12-15T04:07:17Z",
+    "run_id": 49708762456,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/49708762456",
+    "run_date": "2026-12-16T03:18:00Z",
     "conclusion": "failure",
     "summary": {
-      "total_jobs": 12,
+      "total_jobs": 13,
       "passed": 0,
       "failed": 1,
-      "skipped": 11,
+      "skipped": 12,
       "pass_rate": 0.0
     },
     "suites": [
@@ -95,6 +95,15 @@
         "errors": null
       },
       {
+        "name": "base-a-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
         "name": "vlm-test-${{ matrix.runner_config }}",
         "conclusion": "skipped",
         "tests": null,
@@ -104,25 +113,7 @@
         "errors": null
       },
       {
-        "name": "base-a-test-cpu",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "call-multimodal-gen-tests",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "call-jit-kernel-tests",
+        "name": "cli-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -140,6 +131,24 @@
         "errors": null
       },
       {
+        "name": "call-jit-kernel-tests",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "call-multimodal-gen-tests",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
         "name": "call-sgl-kernel-tests",
         "conclusion": "skipped",
         "tests": null,
@@ -149,7 +158,7 @@
         "errors": null
       },
       {
-        "name": "base-c-test-${{ matrix.runner_config }}",
+        "name": "base-a-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -167,7 +176,7 @@
         "errors": null
       },
       {
-        "name": "base-a-test-${{ matrix.runner_config }}",
+        "name": "base-c-test-${{ matrix.runner_config }}",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -176,7 +185,7 @@
         "errors": null
       },
       {
-        "name": "cli-test-cpu",
+        "name": "NVIDIA base-c-test-4-gpu-gb300",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,

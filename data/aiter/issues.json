@@ -1,6 +1,98 @@
 {
-  "collected_at": "2026-12-15T04:11:13Z",
+  "collected_at": "2026-12-16T03:18:06Z",
   "issues": [
+    {
+      "number": 8894,
+      "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:56Z",
+      "updated_at": "2026-12-16T01:41:29Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8894",
+      "labels": []
+    },
+    {
+      "number": 8893,
+      "title": "[Bug][gfx942] Missing software s_nop wait states for VALU->SGPR->VMEM (allreduce_*_N8192), VGPR->DPP & MFMA->VALU (pa/mla/flatmm), M0->LDS DMA, and gfx942 VALU->SGPR->VALU hazards",
+      "author": "Vvauted",
+      "state": "open",
+      "created_at": "2026-11-29T07:35:51Z",
+      "updated_at": "2026-12-16T01:41:23Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8893",
+      "labels": []
+    },
+    {
+      "number": 9780,
+      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
+      "author": "Bye-legumes",
+      "state": "open",
+      "created_at": "2026-12-15T18:03:35Z",
+      "updated_at": "2026-12-15T18:17:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9780",
+      "labels": []
+    },
+    {
+      "number": 9768,
+      "title": "[gfx1250] Gluon batched_gemm_bf16: TDM-store epilogue intermittently writes stale LDS data",
+      "author": "gbyu-amd",
+      "state": "open",
+      "created_at": "2026-12-15T13:13:04Z",
+      "updated_at": "2026-12-15T13:13:04Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9768",
+      "labels": []
+    },
+    {
+      "number": 9611,
+      "title": "[Issue]: [FlyDSL][Conv] flydsl_conv_implicit raises under torch.inference_mode(): _prep_weight reads w._version",
+      "author": "jcaraban",
+      "state": "open",
+      "created_at": "2026-12-11T14:06:50Z",
+      "updated_at": "2026-12-15T11:10:26Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9611",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-15T07:35:29Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9713,
+      "title": "[Bug] Tracker: Signed int32 pointer-offset overflow across Triton kernels",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T17:17:07Z",
+      "updated_at": "2026-12-15T07:27:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9713",
+      "labels": []
+    },
+    {
+      "number": 9745,
+      "title": "[gfx1250] fp32/bf16 hipBLASLt GEMM faults near address 0 when launched right after hipFree (torch-only repro)",
+      "author": "fangche123",
+      "state": "open",
+      "created_at": "2026-12-15T06:47:53Z",
+      "updated_at": "2026-12-15T06:47:53Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9745",
+      "labels": []
+    },
+    {
+      "number": 9741,
+      "title": "[CI] test_flydsl_hgemm.py: intermittent host crash in test_hgemm_memory on MI35X (segfault / bad_alloc)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-15T05:43:58Z",
+      "updated_at": "2026-12-15T05:43:58Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9741",
+      "labels": []
+    },
     {
       "number": 9738,
       "title": "[gfx1250] dense fmha_fwd_mxfp8_d128{,_causal}.co advance the 64-bit scale address with s_addk_i32 + s_addc_u32 (lost carry)",
@@ -12,16 +104,6 @@
       "labels": []
     },
     {
-      "number": 9681,
-      "title": "[CI] tests/test_moev2_differential.py takes ~27 min per PR (CPU dispatch-plan check over ~634k golden keys)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-14T08:05:23Z",
-      "updated_at": "2026-12-15T01:19:36Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9681",
-      "labels": []
-    },
-    {
       "number": 9705,
       "title": "wave32 + ROCm 7.1: audit hand-rolled DPP/permlane reductions whose result is read inside a branch",
       "author": "RichardChamberlain1",
@@ -29,16 +111,6 @@
       "created_at": "2026-12-14T13:43:16Z",
       "updated_at": "2026-12-15T01:19:34Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9705",
-      "labels": []
-    },
-    {
-      "number": 9713,
-      "title": "[Bug] Signed int32 row-offset overflow in fused_silu_mul_kernel (fusions/activation.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T17:17:07Z",
-      "updated_at": "2026-12-15T01:19:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9713",
       "labels": []
     },
     {
@@ -72,46 +144,6 @@
       "labels": []
     },
     {
-      "number": 9719,
-      "title": "[Bug] Signed int32 pointer-offset overflow in _qk_cat_kernel and _qk_rope_cat_kernel (fused_qk_concat.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T21:05:22Z",
-      "updated_at": "2026-12-15T01:19:24Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9719",
-      "labels": []
-    },
-    {
-      "number": 9720,
-      "title": "[Bug] Signed int32 row-offset overflow in _fused_rmsnorm_add_rmsnorm_kernel (fused_rmsnorm_add_rmsnorm.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T21:10:47Z",
-      "updated_at": "2026-12-15T01:19:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9720",
-      "labels": []
-    },
-    {
-      "number": 9721,
-      "title": "[Bug] Signed int32 offset overflow in _fused_mul_add_kernel (fused_mul_add.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T21:16:11Z",
-      "updated_at": "2026-12-15T01:19:20Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9721",
-      "labels": []
-    },
-    {
-      "number": 9722,
-      "title": "[Bug] Signed int32 row-offset overflow in _layernorm_kernel and _layernorm_bwd_dwdb_triton_v2 (normalization/norm.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T21:52:16Z",
-      "updated_at": "2026-12-15T01:19:18Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9722",
-      "labels": []
-    },
-    {
       "number": 9723,
       "title": "[Bug] _rope_fwd_2d_kernel_neox uses wrong height stride (stride_cos_h_h instead of stride_cos_h_ht) and omits other=0.0 on masked loads",
       "author": "cervoliu",
@@ -119,26 +151,6 @@
       "created_at": "2026-12-14T21:53:00Z",
       "updated_at": "2026-12-15T01:19:16Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9723",
-      "labels": []
-    },
-    {
-      "number": 9724,
-      "title": "[Bug] Signed int32 pointer-offset overflow in _ncx_to_cblocked_kernel (conv) and _moe_situ_epilogue_kernel (moe)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T21:56:16Z",
-      "updated_at": "2026-12-15T01:19:14Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9724",
-      "labels": []
-    },
-    {
-      "number": 9725,
-      "title": "[Bug] Signed int32 pointer-offset overflow in dao_ai _rotary_kernel (attention/dao_ai/common.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T22:03:41Z",
-      "updated_at": "2026-12-15T01:19:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9725",
       "labels": []
     },
     {
@@ -150,38 +162,6 @@
       "updated_at": "2026-12-15T00:56:04Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9733",
       "labels": []
-    },
-    {
-      "number": 9732,
-      "title": "[Bug] Signed int32 pointer-offset overflow in _fused_clamp_silu_mul_kernel (fusions/fused_clamp_act_mul.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-15T00:32:28Z",
-      "updated_at": "2026-12-15T00:32:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9732",
-      "labels": []
-    },
-    {
-      "number": 9633,
-      "title": "[Issue]: CK 2-stage MoE: per-token fp8 stage-2 KPerBlock 64 tiles (AK1/BK1 = 8) compute wrong results; untuned fused_moe hits them at inter_dim 128",
-      "author": "Nickeymaths",
-      "state": "open",
-      "created_at": "2026-12-12T10:21:40Z",
-      "updated_at": "2026-12-14T10:25:54Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9633",
-      "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-14T07:43:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 9641,
@@ -374,16 +354,6 @@
       "labels": []
     },
     {
-      "number": 9611,
-      "title": "[Issue]: [FlyDSL][Conv] flydsl_conv_implicit raises under torch.inference_mode(): _prep_weight reads w._version",
-      "author": "jcaraban",
-      "state": "open",
-      "created_at": "2026-12-11T14:06:50Z",
-      "updated_at": "2026-12-12T00:08:06Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9611",
-      "labels": []
-    },
-    {
       "number": 8797,
       "title": "[Issue]: fused_moe stage 2 adds the top-k expert outputs with atomics: output is not repeatable for topk >= 3 (bf16 CK, MXFP4 CK-Tile and FlyDSL atomic kernels, gfx950)",
       "author": "AndreasKaratzas",
@@ -392,38 +362,6 @@
       "updated_at": "2026-12-11T23:02:24Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8797",
       "labels": []
-    },
-    {
-      "number": 9070,
-      "title": "[Bug] MI355X (gfx950): fused MoE 2-stage drops the addend \u2014 accumulating stage2 returns wrong result (bf16)",
-      "author": "kangwangamd",
-      "state": "open",
-      "created_at": "2026-12-02T10:21:19Z",
-      "updated_at": "2026-12-11T08:48:01Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9070",
-      "labels": [
-        "bug",
-        "High Priority",
-        "HIP",
-        "Config",
-        "ASM"
-      ]
-    },
-    {
-      "number": 9071,
-      "title": "[Bug] MI355X (gfx950): asm_gemm_a16w16 get_heuristic_kernel cannot find bf16gemm kernel \u2192 CUDA graph capture fails",
-      "author": "kangwangamd",
-      "state": "open",
-      "created_at": "2026-12-02T10:21:43Z",
-      "updated_at": "2026-12-11T06:27:51Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9071",
-      "labels": [
-        "bug",
-        "High Priority",
-        "HIP",
-        "Config",
-        "ASM"
-      ]
     },
     {
       "number": 9567,
@@ -683,16 +621,6 @@
       "created_at": "2026-09-10T13:23:07Z",
       "updated_at": "2026-12-07T20:21:05Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5407",
-      "labels": []
-    },
-    {
-      "number": 9270,
-      "title": "[Issue]: gfx1250 Gluon unified attention with one warp: the TDM output store reads LDS before the ds_stores are complete",
-      "author": "azaidy",
-      "state": "open",
-      "created_at": "2026-12-04T23:00:54Z",
-      "updated_at": "2026-12-07T15:53:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9270",
       "labels": []
     },
     {
@@ -1358,16 +1286,6 @@
       ]
     },
     {
-      "number": 8893,
-      "title": "[Bug][gfx942] Missing software s_nop wait states for VALU->SGPR->VMEM (allreduce_*_N8192), VGPR->DPP & MFMA->VALU (pa/mla/flatmm), M0->LDS DMA, and gfx942 VALU->SGPR->VALU hazards",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:51Z",
-      "updated_at": "2026-12-02T04:24:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8893",
-      "labels": []
-    },
-    {
       "number": 8988,
       "title": "[Aiter Test] Low-confidence culprit candidate fa69a39e53: [OPUS] [Bugfix] Fix LDS race in gfx942 A8W8 blockscale B-preshuffle GEMM (#7509)",
       "author": "aiter-bot",
@@ -1405,16 +1323,6 @@
       "created_at": "2026-11-29T07:35:46Z",
       "updated_at": "2026-12-02T01:29:37Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8892",
-      "labels": []
-    },
-    {
-      "number": 8894,
-      "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:56Z",
-      "updated_at": "2026-12-02T01:29:34Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8894",
       "labels": []
     },
     {
@@ -1465,16 +1373,6 @@
       "created_at": "2026-11-17T23:35:32Z",
       "updated_at": "2026-12-01T14:37:08Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8135",
-      "labels": []
-    },
-    {
-      "number": 8618,
-      "title": "[Triton/Gluon] softmax, rms_norm and layer_norm give wrong results for inputs with a column stride other than 1",
-      "author": "merrittttt",
-      "state": "open",
-      "created_at": "2026-11-24T23:12:07Z",
-      "updated_at": "2026-12-01T14:36:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8618",
       "labels": []
     },
     {

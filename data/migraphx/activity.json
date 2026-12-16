@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-12-15T04:12:12Z",
+  "collected_at": "2026-12-16T03:18:52Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 44,
-      "merged": 30,
-      "closed": 10
+      "opened": 42,
+      "merged": 27,
+      "closed": 9
     },
     "last_week": {
-      "opened": 47,
-      "merged": 52,
-      "closed": 8
+      "opened": 52,
+      "merged": 49,
+      "closed": 9
     },
-    "median_time_to_merge_hours": 116.3,
-    "merge_count": 82,
+    "median_time_to_merge_hours": 113.1,
+    "merge_count": 77,
     "stale_prs": 72
   },
   "contributors": {
-    "active_this_week": 29,
-    "total_contributors": 66,
+    "active_this_week": 27,
+    "total_contributors": 67,
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 43,
-        "prs_merged": 20,
-        "commits": 26
+        "prs_submitted": 42,
+        "prs_merged": 19,
+        "commits": 28
       },
       {
         "author": "pfultz2",
@@ -35,15 +35,21 @@
       },
       {
         "author": "VishalX",
-        "prs_submitted": 15,
-        "prs_merged": 13,
-        "commits": 15
+        "prs_submitted": 16,
+        "prs_merged": 14,
+        "commits": 16
+      },
+      {
+        "author": "SanjayAMD",
+        "prs_submitted": 9,
+        "prs_merged": 4,
+        "commits": 4
       },
       {
         "author": "menglcai-amd",
         "prs_submitted": 9,
-        "prs_merged": 3,
-        "commits": 4
+        "prs_merged": 4,
+        "commits": 5
       },
       {
         "author": "ppetrovi-amd",
@@ -53,15 +59,9 @@
       },
       {
         "author": "kazhang2",
-        "prs_submitted": 9,
-        "prs_merged": 6,
-        "commits": 7
-      },
-      {
-        "author": "SanjayAMD",
         "prs_submitted": 8,
-        "prs_merged": 4,
-        "commits": 4
+        "prs_merged": 5,
+        "commits": 7
       },
       {
         "author": "rlegithub",
@@ -82,18 +82,18 @@
         "commits": 4
       }
     ],
-    "bus_factor": 3
+    "bus_factor": 4
   },
   "issue_health": {
-    "total_open": 254,
+    "total_open": 253,
     "opened_this_week": 0,
-    "closed_this_week": 0,
+    "closed_this_week": 1,
     "unanswered": 131
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 17.7,
+    "days_since_last": 18.6,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

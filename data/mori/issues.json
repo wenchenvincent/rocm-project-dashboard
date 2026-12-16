@@ -1,6 +1,28 @@
 {
-  "collected_at": "2026-12-15T04:11:34Z",
+  "collected_at": "2026-12-16T03:18:22Z",
   "issues": [
+    {
+      "number": 1169,
+      "title": "shmem_finalize leaves hipErrorInvalidValue pending when symmetric allocations are still live",
+      "author": "ksikiric",
+      "state": "open",
+      "created_at": "2026-12-04T11:41:50Z",
+      "updated_at": "2026-12-15T09:44:54Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1169",
+      "labels": []
+    },
+    {
+      "number": 1225,
+      "title": "[UMBP][feature]: Auto-fit (pool rules) through the master, for cluster deployments",
+      "author": "TianDi101",
+      "state": "open",
+      "created_at": "2026-12-15T05:51:03Z",
+      "updated_at": "2026-12-15T05:51:03Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1225",
+      "labels": [
+        "enhancement"
+      ]
+    },
     {
       "number": 1095,
       "title": "[Roadmap]: UMBP Next-Stage Feature Roadmap",
@@ -84,16 +106,6 @@
       "labels": [
         "enhancement"
       ]
-    },
-    {
-      "number": 1169,
-      "title": "shmem_finalize leaves hipErrorInvalidValue pending when symmetric allocations are still live",
-      "author": "ksikiric",
-      "state": "open",
-      "created_at": "2026-12-04T11:41:50Z",
-      "updated_at": "2026-12-04T11:41:50Z",
-      "html_url": "https://github.com/ROCm/mori/issues/1169",
-      "labels": []
     },
     {
       "number": 935,

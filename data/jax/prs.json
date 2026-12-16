@@ -1,6 +1,51 @@
 {
-  "collected_at": "2026-12-15T04:10:03Z",
+  "collected_at": "2026-12-16T03:17:10Z",
   "prs": [
+    {
+      "number": 43161,
+      "title": "[ROCm] Cap pytest workers by host memory",
+      "author": "mminutoli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-03T17:22:29Z",
+      "updated_at": "2026-12-15T21:12:40Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/43161",
+      "labels": [
+        "pull ready",
+        "AMD GPU"
+      ],
+      "draft": false
+    },
+    {
+      "number": 42666,
+      "title": "Partial eval rule for xla_metadata_call",
+      "author": "mminutoli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-16T18:05:34Z",
+      "updated_at": "2026-12-15T20:46:51Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42666",
+      "labels": [
+        "bug",
+        "AMD GPU"
+      ],
+      "draft": false
+    },
+    {
+      "number": 42746,
+      "title": "[ROCm] Edit testScaledMatmul against an fp32 accumulation bound on GPUs gfx11",
+      "author": "shurale-nkn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T22:46:23Z",
+      "updated_at": "2026-12-15T20:13:41Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42746",
+      "labels": [
+        "pull ready",
+        "AMD GPU"
+      ],
+      "draft": false
+    },
     {
       "number": 42612,
       "title": "[ROCm] Build debug-symbol and ASAN ROCm wheels in nightly and continuous CI",
@@ -8,7 +53,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-14T05:36:33Z",
-      "updated_at": "2026-12-14T23:44:04Z",
+      "updated_at": "2026-12-15T17:01:21Z",
       "html_url": "https://github.com/jax-ml/jax/pull/42612",
       "labels": [
         "pull ready"
@@ -43,21 +88,6 @@
       "draft": false
     },
     {
-      "number": 42746,
-      "title": "[ROCm] Edit testScaledMatmul against an fp32 accumulation bound on GPUs gfx11",
-      "author": "shurale-nkn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T22:46:23Z",
-      "updated_at": "2026-12-10T15:58:11Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/42746",
-      "labels": [
-        "pull ready",
-        "AMD GPU"
-      ],
-      "draft": false
-    },
-    {
       "number": 43305,
       "title": "[jax-buildcop] Accept OCI manifests and retry GHCR lookup in ROCm CI.",
       "author": "copybara-service[bot]",
@@ -80,21 +110,6 @@
       "html_url": "https://github.com/jax-ml/jax/pull/43252",
       "labels": [
         "pull ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 43161,
-      "title": "[ROCm] Cap pytest workers by host memory",
-      "author": "mminutoli",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T17:22:29Z",
-      "updated_at": "2026-12-07T17:04:45Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/43161",
-      "labels": [
-        "pull ready",
-        "AMD GPU"
       ],
       "draft": false
     },
@@ -555,21 +570,6 @@
       "html_url": "https://github.com/jax-ml/jax/pull/41305",
       "labels": [
         "pull ready"
-      ],
-      "draft": false
-    },
-    {
-      "number": 41310,
-      "title": "[ROCm] Switch to rocm_library from rules_ml_toolchain",
-      "author": "alekstheod",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-06T07:32:14Z",
-      "updated_at": "2026-10-06T11:19:17Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/41310",
-      "labels": [
-        "pull ready",
-        "AMD GPU"
       ],
       "draft": false
     },
