@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-12-16T03:18:44Z",
+  "collected_at": "2026-12-16T18:31:12Z",
   "project": "pytorch",
   "repo": "pytorch/pytorch",
   "pr_velocity": {
     "this_week": {
-      "opened": 20,
+      "opened": 25,
       "merged": 5,
-      "closed": 0
+      "closed": 8
     },
     "last_week": {
       "opened": 10,
@@ -18,15 +18,9 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 35,
-    "total_contributors": 41,
+    "active_this_week": 41,
+    "total_contributors": 48,
     "top_contributors": [
-      {
-        "author": "eellison",
-        "prs_submitted": 8,
-        "prs_merged": 0,
-        "commits": 0
-      },
       {
         "author": "atalman",
         "prs_submitted": 7,
@@ -34,20 +28,38 @@
         "commits": 0
       },
       {
-        "author": "jananisriram",
-        "prs_submitted": 4,
+        "author": "Z-Ghostshell",
+        "prs_submitted": 5,
         "prs_merged": 0,
         "commits": 0
       },
       {
         "author": "iupaikov-amd",
+        "prs_submitted": 5,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "haowu14",
         "prs_submitted": 3,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "pablo-garay",
-        "prs_submitted": 3,
+        "author": "jananisriram",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "albmalamd",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "anatoliylitv",
+        "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
@@ -58,25 +70,13 @@
         "commits": 0
       },
       {
-        "author": "Shan2L",
+        "author": "pablo-garay",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "chuanqi129",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "djsaunde",
-        "prs_submitted": 2,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "anatoliylitv",
+        "author": "libohao1201",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
@@ -85,9 +85,9 @@
     "bus_factor": 1
   },
   "issue_health": {
-    "total_open": 55,
-    "opened_this_week": 25,
-    "closed_this_week": 167,
+    "total_open": 56,
+    "opened_this_week": 36,
+    "closed_this_week": 183,
     "unanswered": 0
   },
   "ci_health": {
@@ -99,29 +99,29 @@
     },
     "cuda": {
       "total_runs": 20,
-      "succeeded": 4,
-      "failed": 11,
-      "success_rate": 20.0
+      "succeeded": 12,
+      "failed": 0,
+      "success_rate": 60.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 136.3,
-      "p90_minutes": 293.1,
+      "median_minutes": 130.4,
+      "p90_minutes": 332.3,
       "min_minutes": 0.0,
       "max_minutes": 365.1
     },
     "cuda": {
       "sample_size": 20,
-      "median_minutes": 25.0,
-      "p90_minutes": 192.4,
-      "min_minutes": 1.1,
-      "max_minutes": 211.6
+      "median_minutes": 138.2,
+      "p90_minutes": 226.7,
+      "min_minutes": 0.6,
+      "max_minutes": 236.8
     }
   },
   "release_cadence": {
-    "days_since_last": 48.4,
+    "days_since_last": 49.1,
     "avg_interval_days": 33.2,
     "total_releases": 5,
     "latest_tag": "v2.15.0"

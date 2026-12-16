@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16T03:17:32Z",
+  "collected_at": "2026-12-16T18:29:49Z",
   "issues": [
     {
       "number": 45847,
@@ -7,7 +7,7 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-16T02:33:25Z",
+      "updated_at": "2026-12-16T17:58:03Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -19,38 +19,8 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-16T02:22:18Z",
+      "updated_at": "2026-12-16T17:35:36Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
-      "labels": []
-    },
-    {
-      "number": 57311,
-      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
-      "author": "vincentzed",
-      "state": "open",
-      "created_at": "2026-12-11T14:38:05Z",
-      "updated_at": "2026-12-16T02:07:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
-      "labels": []
-    },
-    {
-      "number": 55167,
-      "title": "[Tracking] Upstream sglang-miles v1.0.0 to main",
-      "author": "guapisolo",
-      "state": "open",
-      "created_at": "2026-12-03T23:52:58Z",
-      "updated_at": "2026-12-16T01:48:37Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55167",
-      "labels": []
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-15T22:04:17Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
       "labels": []
     },
     {
@@ -59,8 +29,98 @@
       "author": "Bye-legumes",
       "state": "open",
       "created_at": "2026-12-15T17:15:26Z",
-      "updated_at": "2026-12-15T20:44:45Z",
+      "updated_at": "2026-12-16T16:06:37Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/58514",
+      "labels": []
+    },
+    {
+      "number": 58802,
+      "title": "[Bug] [AMD] test_glm_fp32_weights_bit_exact_on_rocm: bit-exactness does not hold beyond small batches on gfx1200",
+      "author": "Bye-legumes",
+      "state": "open",
+      "created_at": "2026-12-16T15:59:39Z",
+      "updated_at": "2026-12-16T15:59:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58802",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-16T14:24:53Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 57311,
+      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
+      "author": "vincentzed",
+      "state": "open",
+      "created_at": "2026-12-11T14:38:05Z",
+      "updated_at": "2026-12-16T14:17:54Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
+      "labels": []
+    },
+    {
+      "number": 49324,
+      "title": "[ROCm][AMD] Qwen3.8-27B gfx950 / MI355X Performance Optimization (SGLang)",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "created_at": "2026-11-09T13:50:32Z",
+      "updated_at": "2026-12-16T11:26:30Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49324",
+      "labels": []
+    },
+    {
+      "number": 49327,
+      "title": "[ROCm][AMD] DeepSeek-V4.1-Flash gfx950 / MI355X Performance Optimization (SGLang)",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "created_at": "2026-11-09T14:17:47Z",
+      "updated_at": "2026-12-16T11:24:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49327",
+      "labels": []
+    },
+    {
+      "number": 21302,
+      "title": "[AITER-Upgrade] PR readiness",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-03-24T09:28:38Z",
+      "updated_at": "2026-12-16T07:04:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
+      "labels": []
+    },
+    {
+      "number": 58653,
+      "title": "[Bug] `RotaryEmbedding.forward_cuda` and `forward_native` crash with `RuntimeError` on empty (`0`-token) batches due to ambiguous `view(0, -1, head_size)`",
+      "author": "jyfct356",
+      "state": "open",
+      "created_at": "2026-12-16T05:35:21Z",
+      "updated_at": "2026-12-16T05:35:21Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58653",
+      "labels": []
+    },
+    {
+      "number": 55167,
+      "title": "[Tracking] Upstream sglang-miles v1.0.0 to main",
+      "author": "guapisolo",
+      "state": "open",
+      "created_at": "2026-12-03T23:52:58Z",
+      "updated_at": "2026-12-16T04:27:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55167",
+      "labels": []
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2026-12-16T03:51:17Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
       "labels": []
     },
     {
@@ -81,16 +141,6 @@
       "created_at": "2026-12-15T13:26:19Z",
       "updated_at": "2026-12-15T13:26:19Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/58450",
-      "labels": []
-    },
-    {
-      "number": 21302,
-      "title": "[AITER-Upgrade] PR readiness",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-03-24T09:28:38Z",
-      "updated_at": "2026-12-15T09:25:02Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
       "labels": []
     },
     {
@@ -393,16 +443,6 @@
       ]
     },
     {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-12-09T11:41:44Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
-      "labels": []
-    },
-    {
       "number": 56686,
       "title": "[Feature] Share the offloaded Qwen4-Exp PLE n-gram table across instances on one node",
       "author": "YunChen1227",
@@ -493,26 +533,6 @@
       "labels": []
     },
     {
-      "number": 45373,
-      "title": "[Tracking] GLM-5.3-Flash performance optimization on Hopper (SM90)",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-10-20T10:04:23Z",
-      "updated_at": "2026-12-04T12:21:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45373",
-      "labels": []
-    },
-    {
-      "number": 55240,
-      "title": "AMD Qwen4 Day-0",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-12-04T05:13:28Z",
-      "updated_at": "2026-12-04T10:33:51Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55240",
-      "labels": []
-    },
-    {
       "number": 48968,
       "title": "[Bug] [AMD] --enable-deterministic-inference fails at startup on RDNA: batch-invariant matmul needs 99 KB LDS (64 KB available)",
       "author": "twoask",
@@ -560,46 +580,6 @@
       "created_at": "2026-11-18T15:08:46Z",
       "updated_at": "2026-11-27T15:13:10Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/51275",
-      "labels": []
-    },
-    {
-      "number": 47801,
-      "title": "[Bug] [AMD] diffusion: Qwen-Image 2.1 VAE decode is not deterministic at 1024x1024 on ROCm (math SDPA in the ROCm 7.2.1 PyTorch build, see ROCm/pytorch#3931)",
-      "author": "vivienfanghuagood",
-      "state": "open",
-      "created_at": "2026-11-01T22:15:50Z",
-      "updated_at": "2026-11-23T05:20:05Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47801",
-      "labels": []
-    },
-    {
-      "number": 51550,
-      "title": "[Tracking] GLM-5.3 (glm_moe_dsa) and GLM-5.3-Flash (glm5_next) performance optimization on SM120",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-11-19T14:21:46Z",
-      "updated_at": "2026-11-21T13:36:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51550",
-      "labels": []
-    },
-    {
-      "number": 51102,
-      "title": "[Bug] `sigmoid_gate_topk_renorm`: routing weights are NaN when all selected sigmoid scores underflow",
-      "author": "jeffchen006",
-      "state": "open",
-      "created_at": "2026-11-18T00:09:02Z",
-      "updated_at": "2026-11-18T07:20:37Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51102",
-      "labels": []
-    },
-    {
-      "number": 49327,
-      "title": "[ROCm][AMD] DeepSeek-V4.1-Flash gfx950 / MI355X Performance Optimization (SGLang)",
-      "author": "vorapolsiloai",
-      "state": "open",
-      "created_at": "2026-11-09T14:17:47Z",
-      "updated_at": "2026-11-18T05:23:53Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49327",
       "labels": []
     }
   ]

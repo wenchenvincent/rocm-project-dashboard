@@ -1,6 +1,66 @@
 {
-  "collected_at": "2026-12-16T03:17:34Z",
+  "collected_at": "2026-12-16T18:29:51Z",
   "prs": [
+    {
+      "number": 13232,
+      "title": "[AMD][GSan] Initial GSan support for gfx1250",
+      "author": "willghatch",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T16:13:03Z",
+      "updated_at": "2026-12-16T18:26:34Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13232",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13265,
+      "title": "[AMD] Bump AMD codegen llvm to @1cc8189",
+      "author": "AlexAUT",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T16:34:49Z",
+      "updated_at": "2026-12-16T17:34:38Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13265",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13069,
+      "title": "[AMD] Convert bool loads and stores to buffer ops",
+      "author": "reger-men",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T16:46:55Z",
+      "updated_at": "2026-12-16T15:46:28Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13069",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12747,
+      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
+      "author": "PelaGB17",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T12:15:43Z",
+      "updated_at": "2026-12-16T14:34:32Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12747",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13286,
+      "title": "[AMD][GFX1250] Enable 8bit wide `AsyncCopyGlobalToLocal`",
+      "author": "AlexAUT",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T12:23:53Z",
+      "updated_at": "2026-12-16T12:23:54Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13286",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 13272,
       "title": "[AMD] Fold tl.trans of a loaded dot operand into the LDS layout on CDNA4",
@@ -8,20 +68,44 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-15T21:32:01Z",
-      "updated_at": "2026-12-16T03:13:24Z",
+      "updated_at": "2026-12-16T11:09:11Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13272",
       "labels": [],
-      "draft": true
+      "draft": false
     },
     {
-      "number": 13246,
-      "title": "[AMD] Drop the per-element NaN select after scaled upcasts on CDNA3/CDNA4/CDNA5",
-      "author": "njriasan",
+      "number": 13284,
+      "title": "[AMD] Add AMDGCN_ANALYZE_SMALL_TENSOR_RANGE to cache-invalidating env vars",
+      "author": "Starchaser1024",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-12T23:26:47Z",
-      "updated_at": "2026-12-16T00:11:11Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13246",
+      "created_at": "2026-12-16T10:22:31Z",
+      "updated_at": "2026-12-16T10:22:32Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13284",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12967,
+      "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
+      "author": "znwang-gpu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T08:59:44Z",
+      "updated_at": "2026-12-16T10:19:14Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12967",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13128,
+      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
+      "author": "djsaunde",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T04:28:59Z",
+      "updated_at": "2026-12-16T08:25:17Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13128",
       "labels": [],
       "draft": false
     },
@@ -32,7 +116,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-10-05T22:44:04Z",
-      "updated_at": "2026-12-15T23:46:43Z",
+      "updated_at": "2026-12-16T03:59:23Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12133",
       "labels": [],
       "draft": false
@@ -44,8 +128,20 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-17T13:20:56Z",
-      "updated_at": "2026-12-15T20:54:40Z",
+      "updated_at": "2026-12-16T03:56:50Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12802",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13246,
+      "title": "[AMD] Drop the per-element NaN select after scaled upcasts on CDNA3/CDNA4/CDNA5",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T23:26:47Z",
+      "updated_at": "2026-12-16T00:11:11Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13246",
       "labels": [],
       "draft": false
     },
@@ -74,18 +170,6 @@
       "draft": false
     },
     {
-      "number": 12747,
-      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
-      "author": "PelaGB17",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T12:15:43Z",
-      "updated_at": "2026-12-15T10:04:55Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12747",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12759,
       "title": "[AMD][Gluon] Add CDNA5 cooperative atomic ops",
       "author": "efric",
@@ -110,18 +194,6 @@
       "draft": true
     },
     {
-      "number": 13265,
-      "title": "[AMD] Bump AMD codegen llvm to @1cc8189",
-      "author": "AlexAUT",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T16:34:49Z",
-      "updated_at": "2026-12-14T17:04:23Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13265",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 13057,
       "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
       "author": "krzysz00",
@@ -142,18 +214,6 @@
       "created_at": "2026-12-10T00:48:56Z",
       "updated_at": "2026-12-14T14:14:03Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13193",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12967,
-      "title": "[AMD] Lower eviction_policy in tt.cache_policy to LLVM IR",
-      "author": "znwang-gpu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T08:59:44Z",
-      "updated_at": "2026-12-14T10:11:33Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12967",
       "labels": [],
       "draft": false
     },
@@ -190,18 +250,6 @@
       "created_at": "2026-12-11T20:08:50Z",
       "updated_at": "2026-12-11T20:08:51Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13233",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13232,
-      "title": "[AMD][GSan] Initial GSan support for gfx1250",
-      "author": "willghatch",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T16:13:03Z",
-      "updated_at": "2026-12-11T19:42:49Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13232",
       "labels": [],
       "draft": false
     },
@@ -286,30 +334,6 @@
       "created_at": "2026-12-03T05:16:48Z",
       "updated_at": "2026-12-10T04:16:27Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13062",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13128,
-      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
-      "author": "djsaunde",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T04:28:59Z",
-      "updated_at": "2026-12-10T04:06:05Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13128",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13069,
-      "title": "[AMD] Convert bool loads and stores to buffer ops",
-      "author": "reger-men",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T16:46:55Z",
-      "updated_at": "2026-12-10T02:47:33Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13069",
       "labels": [],
       "draft": false
     },
@@ -490,18 +514,6 @@
       "created_at": "2026-11-28T23:15:40Z",
       "updated_at": "2026-12-06T18:09:15Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12992",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13142,
-      "title": "[AMD] Order replicated global loads before owner-only stores to the same memory",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T09:16:14Z",
-      "updated_at": "2026-12-06T10:45:28Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13142",
       "labels": [],
       "draft": false
     },
@@ -706,18 +718,6 @@
       "created_at": "2026-11-23T14:10:41Z",
       "updated_at": "2026-11-24T20:49:48Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12928",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12356,
-      "title": "[QoL] Extend llvm build targets to support building AMD codegen commit",
-      "author": "AlexAUT",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-19T12:39:47Z",
-      "updated_at": "2026-11-24T11:32:18Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12356",
       "labels": [],
       "draft": false
     }

@@ -1,6 +1,48 @@
 {
-  "collected_at": "2026-12-16T03:18:06Z",
+  "collected_at": "2026-12-16T18:30:28Z",
   "issues": [
+    {
+      "number": 9801,
+      "title": "[Bug] unified_attention (gfx950 Gluon): two blocks store the same rows when num_queries_per_kv does not divide BLOCK_M",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-12-16T08:14:22Z",
+      "updated_at": "2026-12-16T08:14:22Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9801",
+      "labels": []
+    },
+    {
+      "number": 9800,
+      "title": "fp8_mqa_logits on gfx950: unfolded KV-split calls are not repeatable; Gluon logits wrong at 4 heads",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-12-16T07:51:32Z",
+      "updated_at": "2026-12-16T07:51:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9800",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-16T07:17:29Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9788,
+      "title": "[Triton] Add generalized explicit weight-only A16W8 GEMM operator (gemm_a16w8)",
+      "author": "kxyk99",
+      "state": "open",
+      "created_at": "2026-12-16T03:31:54Z",
+      "updated_at": "2026-12-16T03:32:13Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9788",
+      "labels": []
+    },
     {
       "number": 8894,
       "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
@@ -50,18 +92,6 @@
       "updated_at": "2026-12-15T11:10:26Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9611",
       "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-15T07:35:29Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 9713,

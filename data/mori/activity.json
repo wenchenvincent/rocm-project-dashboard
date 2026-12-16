@@ -1,37 +1,37 @@
 {
-  "collected_at": "2026-12-16T03:20:51Z",
+  "collected_at": "2026-12-16T18:33:39Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 51,
-      "merged": 31,
-      "closed": 4
+      "opened": 54,
+      "merged": 38,
+      "closed": 6
     },
     "last_week": {
-      "opened": 43,
-      "merged": 14,
-      "closed": 3
+      "opened": 35,
+      "merged": 6,
+      "closed": 2
     },
-    "median_time_to_merge_hours": 67.0,
-    "merge_count": 45,
+    "median_time_to_merge_hours": 63.7,
+    "merge_count": 44,
     "stale_prs": 57
   },
   "contributors": {
-    "active_this_week": 27,
-    "total_contributors": 60,
+    "active_this_week": 31,
+    "total_contributors": 61,
     "top_contributors": [
       {
         "author": "TianDi101",
-        "prs_submitted": 42,
-        "prs_merged": 21,
+        "prs_submitted": 44,
+        "prs_merged": 24,
         "commits": 29
       },
       {
         "author": "jhchouuu",
-        "prs_submitted": 35,
-        "prs_merged": 20,
-        "commits": 25
+        "prs_submitted": 33,
+        "prs_merged": 17,
+        "commits": 23
       },
       {
         "author": "isytwu",
@@ -41,15 +41,15 @@
       },
       {
         "author": "kawhil-amd",
-        "prs_submitted": 16,
+        "prs_submitted": 15,
         "prs_merged": 9,
-        "commits": 12
+        "commits": 13
       },
       {
-        "author": "i-chaochen",
-        "prs_submitted": 9,
-        "prs_merged": 2,
-        "commits": 3
+        "author": "yangyuhuiling",
+        "prs_submitted": 10,
+        "prs_merged": 3,
+        "commits": 5
       },
       {
         "author": "amirakb89",
@@ -58,9 +58,9 @@
         "commits": 2
       },
       {
-        "author": "yangyuhuiling",
-        "prs_submitted": 8,
-        "prs_merged": 1,
+        "author": "i-chaochen",
+        "prs_submitted": 9,
+        "prs_merged": 2,
         "commits": 3
       },
       {
@@ -82,7 +82,7 @@
         "commits": 2
       }
     ],
-    "bus_factor": 3
+    "bus_factor": 2
   },
   "issue_health": {
     "total_open": 47,
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 39.8,
+    "days_since_last": 40.4,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

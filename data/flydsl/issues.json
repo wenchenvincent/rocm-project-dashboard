@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-16T03:18:25Z",
+  "collected_at": "2026-12-16T18:30:51Z",
   "issues": [
+    {
+      "number": 1623,
+      "title": "[Issue]: concurrent tracing is not thread-safe: KernelFunction._current is process-global (SharedAllocator errors, crashes)",
+      "author": "MeiFei-May",
+      "state": "open",
+      "created_at": "2026-12-16T09:52:14Z",
+      "updated_at": "2026-12-16T09:52:14Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1623",
+      "labels": [
+        "bug"
+      ]
+    },
     {
       "number": 1429,
       "title": "[gfx1250] Register allocation: give 16-bit WMMA `srcB` and `srcC` different VGPR banks (4-register offset)",
@@ -12,18 +24,6 @@
       "labels": [
         "performance",
         "compiler"
-      ]
-    },
-    {
-      "number": 1619,
-      "title": "[Bug] MLIR library file name clash for `libMLIRPythonSupport-mlir.so` breaks importing FlyDSL with other MLIR packages",
-      "author": "ehsantn",
-      "state": "open",
-      "created_at": "2026-12-14T15:40:16Z",
-      "updated_at": "2026-12-14T15:41:05Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1619",
-      "labels": [
-        "bug"
       ]
     },
     {
@@ -465,16 +465,6 @@
       "labels": [
         "FlyDSL/Customization"
       ]
-    },
-    {
-      "number": 767,
-      "title": "[Issue]: MXFP6 support for A operand removed due to recent changes in #754",
-      "author": "amd-satre",
-      "state": "open",
-      "created_at": "2026-06-29T18:55:43Z",
-      "updated_at": "2026-07-30T09:24:13Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/767",
-      "labels": []
     },
     {
       "number": 749,

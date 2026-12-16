@@ -1,6 +1,48 @@
 {
-  "collected_at": "2026-12-16T03:18:17Z",
+  "collected_at": "2026-12-16T18:30:41Z",
   "issues": [
+    {
+      "number": 4567,
+      "title": "[gfx1250] NVFP4 MLA KV (kv_cache_dtype=nvfp4) crashes in DP decode warmup before KV sizing: Nvfp4MlaFormat.cache is None",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-16T17:55:57Z",
+      "updated_at": "2026-12-16T17:55:57Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4567",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 4564,
+      "title": "DeepSeek-V4-Flash: --enable-dp-attention with --enable-mixed-prefill-decode hits a memory access fault on all GPUs under GSM8K load",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-16T15:58:04Z",
+      "updated_at": "2026-12-16T15:58:04Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4564",
+      "labels": []
+    },
+    {
+      "number": 4562,
+      "title": "Qwen VL misreads images when image requests are batched (correct one at a time)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-16T15:11:39Z",
+      "updated_at": "2026-12-16T15:11:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4562",
+      "labels": []
+    },
+    {
+      "number": 3515,
+      "title": "[Tracking] Qwen3.8-Flash-Next prefix-hit prefill and MTP decode: SGLang ATOM / Native ATOM optimization PRs",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-11-18T08:51:11Z",
+      "updated_at": "2026-12-16T11:47:13Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3515",
+      "labels": []
+    },
     {
       "number": 4532,
       "title": "[Perf Regression] 5 config(s) regressed @ 039e86a4",
@@ -22,16 +64,6 @@
       "created_at": "2026-12-15T06:15:56Z",
       "updated_at": "2026-12-15T06:15:56Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4502",
-      "labels": []
-    },
-    {
-      "number": 3515,
-      "title": "[Tracking] Qwen3.8-Flash-Next prefix-hit prefill and MTP decode: SGLang ATOM / Native ATOM optimization PRs",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "created_at": "2026-11-18T08:51:11Z",
-      "updated_at": "2026-12-15T05:57:53Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3515",
       "labels": []
     },
     {

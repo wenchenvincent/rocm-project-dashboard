@@ -1,20 +1,20 @@
 {
-  "collected_at": "2026-12-16T03:18:52Z",
+  "collected_at": "2026-12-16T18:31:21Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 42,
+      "opened": 33,
       "merged": 27,
-      "closed": 9
+      "closed": 10
     },
     "last_week": {
-      "opened": 52,
-      "merged": 49,
-      "closed": 9
+      "opened": 57,
+      "merged": 42,
+      "closed": 6
     },
-    "median_time_to_merge_hours": 113.1,
-    "merge_count": 77,
+    "median_time_to_merge_hours": 90.0,
+    "merge_count": 71,
     "stale_prs": 72
   },
   "contributors": {
@@ -23,9 +23,9 @@
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 42,
-        "prs_merged": 19,
-        "commits": 28
+        "prs_submitted": 40,
+        "prs_merged": 18,
+        "commits": 27
       },
       {
         "author": "pfultz2",
@@ -40,16 +40,16 @@
         "commits": 16
       },
       {
-        "author": "SanjayAMD",
-        "prs_submitted": 9,
-        "prs_merged": 4,
-        "commits": 4
-      },
-      {
         "author": "menglcai-amd",
         "prs_submitted": 9,
         "prs_merged": 4,
         "commits": 5
+      },
+      {
+        "author": "SanjayAMD",
+        "prs_submitted": 9,
+        "prs_merged": 4,
+        "commits": 4
       },
       {
         "author": "ppetrovi-amd",
@@ -61,7 +61,7 @@
         "author": "kazhang2",
         "prs_submitted": 8,
         "prs_merged": 5,
-        "commits": 7
+        "commits": 6
       },
       {
         "author": "rlegithub",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 18.6,
+    "days_since_last": 19.3,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"
