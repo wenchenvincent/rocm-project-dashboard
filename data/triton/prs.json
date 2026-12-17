@@ -1,6 +1,114 @@
 {
-  "collected_at": "2026-12-16T18:29:51Z",
+  "collected_at": "2026-12-17T14:43:11Z",
   "prs": [
+    {
+      "number": 13268,
+      "title": "[AMD] Use 32x16x128 scaled WMMA for FP4 x FP4 dots on gfx1250",
+      "author": "umangyadav",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T19:25:21Z",
+      "updated_at": "2026-12-17T14:42:32Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13268",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12747,
+      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
+      "author": "PelaGB17",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T12:15:43Z",
+      "updated_at": "2026-12-17T09:50:07Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12747",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13295,
+      "title": "[AMD] Allow TDM copies with block dimensions above 65535",
+      "author": "Liang-jianhao97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T05:01:26Z",
+      "updated_at": "2026-12-17T09:12:58Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13295",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12159,
+      "title": "[AMD] Keep shared order in CoalesceAsyncCopy when the src order cannot lower to direct-to-LDS",
+      "author": "he-yufeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-07T15:17:18Z",
+      "updated_at": "2026-12-17T05:05:42Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12159",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12203,
+      "title": "[AMD] CanonicalizePointers: normalize mixed pointer representations at scf.if yields",
+      "author": "he-yufeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-09T11:56:50Z",
+      "updated_at": "2026-12-17T05:05:40Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12203",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13272,
+      "title": "[AMD] Fold tl.trans of a loaded dot operand into the LDS layout on CDNA4",
+      "author": "yiqian1",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T21:32:01Z",
+      "updated_at": "2026-12-17T01:40:42Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13272",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13292,
+      "title": "[AMD][CDNA4] Use 32 effective LDS banks for <=32-bit ops",
+      "author": "djsaunde",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T23:58:25Z",
+      "updated_at": "2026-12-17T01:22:27Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13292",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12133,
+      "title": "[AMD] Allow chain-dot detection across one level of scf.if",
+      "author": "amd-sonsingh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-05T22:44:04Z",
+      "updated_at": "2026-12-16T23:17:40Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12133",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12802,
+      "title": " [AMD] Add k_warp_bases to the WMMA layout for per-warp K order",
+      "author": "Dewei-Wang-sh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T13:20:56Z",
+      "updated_at": "2026-12-16T22:46:33Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12802",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 13232,
       "title": "[AMD][GSan] Initial GSan support for gfx1250",
@@ -8,7 +116,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T16:13:03Z",
-      "updated_at": "2026-12-16T18:26:34Z",
+      "updated_at": "2026-12-16T21:38:59Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13232",
       "labels": [],
       "draft": false
@@ -38,18 +146,6 @@
       "draft": false
     },
     {
-      "number": 12747,
-      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
-      "author": "PelaGB17",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T12:15:43Z",
-      "updated_at": "2026-12-16T14:34:32Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12747",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13286,
       "title": "[AMD][GFX1250] Enable 8bit wide `AsyncCopyGlobalToLocal`",
       "author": "AlexAUT",
@@ -58,18 +154,6 @@
       "created_at": "2026-12-16T12:23:53Z",
       "updated_at": "2026-12-16T12:23:54Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13286",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13272,
-      "title": "[AMD] Fold tl.trans of a loaded dot operand into the LDS layout on CDNA4",
-      "author": "yiqian1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T21:32:01Z",
-      "updated_at": "2026-12-16T11:09:11Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13272",
       "labels": [],
       "draft": false
     },
@@ -106,30 +190,6 @@
       "created_at": "2026-12-05T04:28:59Z",
       "updated_at": "2026-12-16T08:25:17Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13128",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12133,
-      "title": "[AMD] Allow chain-dot detection across one level of scf.if",
-      "author": "amd-sonsingh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-05T22:44:04Z",
-      "updated_at": "2026-12-16T03:59:23Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12133",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12802,
-      "title": " [AMD] Add k_warp_bases to the WMMA layout for per-warp K order",
-      "author": "Dewei-Wang-sh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:20:56Z",
-      "updated_at": "2026-12-16T03:56:50Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12802",
       "labels": [],
       "draft": false
     },
@@ -180,18 +240,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12759",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13268,
-      "title": "[AMD] Use 32x16x128 scaled WMMA for FP4 x FP4 dots on gfx1250",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T19:25:21Z",
-      "updated_at": "2026-12-14T23:26:42Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13268",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 13057,
@@ -434,18 +482,6 @@
       "draft": false
     },
     {
-      "number": 10154,
-      "title": "[AMD][Tests] Move part of ISA checks to aggregate functions",
-      "author": "alefimov-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-04-28T15:27:08Z",
-      "updated_at": "2026-12-08T16:27:05Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/10154",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 13021,
       "title": "[AMD][Backend] Improve GL2 Prefetch Lowering",
       "author": "sriakrish",
@@ -518,18 +554,6 @@
       "draft": false
     },
     {
-      "number": 12961,
-      "title": "[CONSAN][AMD][CDNA5] Instrument split cluster barriers",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T18:10:35Z",
-      "updated_at": "2026-12-04T17:54:22Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12961",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13008,
       "title": "[AMD][Gluon] Add descriptor-based buffer atomic RMW/CAS Gluon APIs",
       "author": "justinrosner",
@@ -542,18 +566,6 @@
       "draft": false
     },
     {
-      "number": 12809,
-      "title": "[AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950",
-      "author": "leonling-ll",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T18:38:00Z",
-      "updated_at": "2026-12-03T05:51:20Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12809",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12634,
       "title": "[AMD] Revert the change to masked offset for pointer-based buffer ops",
       "author": "Liang-jianhao97",
@@ -562,18 +574,6 @@
       "created_at": "2026-11-05T11:05:03Z",
       "updated_at": "2026-12-03T05:36:09Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12634",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12553,
-      "title": "[AMD][IR] Implement InferIntRangeInterface for MakeRangeOp",
-      "author": "Betelgeu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-30T06:09:15Z",
-      "updated_at": "2026-12-03T02:42:51Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12553",
       "labels": [],
       "draft": false
     },

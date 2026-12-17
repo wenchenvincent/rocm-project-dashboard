@@ -1,6 +1,93 @@
 {
-  "collected_at": "2026-12-16T18:29:55Z",
+  "collected_at": "2026-12-17T14:43:16Z",
   "prs": [
+    {
+      "number": 5718,
+      "title": "Add the E8M0 (MX block scale) data type (AIMIGRAPHX-1392)",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:03:15Z",
+      "updated_at": "2026-12-17T14:39:53Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5718",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5658,
+      "title": "Bump the github-actions group across 1 directory with 15 updates",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T16:44:58Z",
+      "updated_at": "2026-12-17T12:48:34Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5658",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5717,
+      "title": "Enable MXFP4 scaled GEMMs on gfx1250 (AIMIGRAPHX-1392)",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T15:59:43Z",
+      "updated_at": "2026-12-17T12:06:16Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5717",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5724,
+      "title": "Mixed FP8/FP4, E4M3 block scales and block 16 for scaled GEMMs on gfx1250",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T14:32:21Z",
+      "updated_at": "2026-12-17T12:06:10Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5724",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 5669,
+      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
+      "author": "urpetkov-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T10:32:58Z",
+      "updated_at": "2026-12-17T11:29:50Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5732,
+      "title": "Speed up loading and saving compiled programs",
+      "author": "anilmartha",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T16:40:05Z",
+      "updated_at": "2026-12-17T04:46:58Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5732",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5554,
+      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T12:29:28Z",
+      "updated_at": "2026-12-17T03:26:43Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 5664,
       "title": "Keep constant Resize scales and sizes when the input is dynamic",
@@ -8,10 +95,58 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-06T18:02:37Z",
-      "updated_at": "2026-12-16T18:15:58Z",
+      "updated_at": "2026-12-17T01:40:33Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5664",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 5720,
+      "title": "Rebase an axis that is split into only unit dimensions in shape_transform_descriptor",
+      "author": "pfultz2",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T18:52:03Z",
+      "updated_at": "2026-12-16T20:38:49Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5720",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5639,
+      "title": "Fix GPU pooling: GlobalLpPool, dilated pooling with padding, dilated LpPool",
+      "author": "GraceWangA",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T19:53:00Z",
+      "updated_at": "2026-12-16T20:16:49Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5639",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 5692,
+      "title": "simplify_qdq: keep quantizelinear saturation when removing Q/DQ pairs",
+      "author": "GraceWangA",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T15:52:55Z",
+      "updated_at": "2026-12-16T20:12:02Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5692",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 5721,
+      "title": "simplify_qdq: option to keep quantizelinear/dequantizelinear pairs (for reference, see #5692)",
+      "author": "GraceWangA",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T21:51:04Z",
+      "updated_at": "2026-12-16T20:10:25Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5721",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 5714,
@@ -26,30 +161,6 @@
       "draft": false
     },
     {
-      "number": 5732,
-      "title": "Speed up loading and saving compiled programs",
-      "author": "anilmartha",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T16:40:05Z",
-      "updated_at": "2026-12-16T17:51:01Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5732",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5554,
-      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T12:29:28Z",
-      "updated_at": "2026-12-16T17:28:33Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5539,
       "title": "Fix split_sym_dim blocks in loop bodies: outer-module inputs and input layouts",
       "author": "klin-amd",
@@ -59,93 +170,6 @@
       "updated_at": "2026-12-16T17:27:28Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5539",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5715,
-      "title": "Update rocmlirTriton version",
-      "author": "VishalX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T09:05:52Z",
-      "updated_at": "2026-12-16T17:20:29Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5715",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5720,
-      "title": "Rebase an axis that is split into only unit dimensions in shape_transform_descriptor",
-      "author": "pfultz2",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T18:52:03Z",
-      "updated_at": "2026-12-16T17:19:30Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5720",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5723,
-      "title": "Keep quantize/dequantize pairs that change values in simplify_qdq (AIMIGRAPHX-1395)",
-      "author": "VishalX",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T13:23:11Z",
-      "updated_at": "2026-12-16T16:47:20Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5723",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5708,
-      "title": "Remove unit ops after dequantizelinear in simplify_qdq ",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T05:49:36Z",
-      "updated_at": "2026-12-16T15:07:08Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5708",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5724,
-      "title": "Mixed FP8/FP4, E4M3 block scales and block 16 for scaled GEMMs on gfx1250",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T14:32:21Z",
-      "updated_at": "2026-12-16T14:30:39Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5724",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 5717,
-      "title": "Enable MXFP4 scaled GEMMs on gfx1250 (AIMIGRAPHX-1392)",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T15:59:43Z",
-      "updated_at": "2026-12-16T13:29:50Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5717",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5658,
-      "title": "Bump the github-actions group across 1 directory with 15 updates",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T16:44:58Z",
-      "updated_at": "2026-12-16T12:46:09Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5658",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
       "draft": false
     },
     {
@@ -191,18 +215,6 @@
       "draft": false
     },
     {
-      "number": 5718,
-      "title": "Add the E8M0 (MX block scale) data type (AIMIGRAPHX-1392)",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T16:03:15Z",
-      "updated_at": "2026-12-16T07:16:59Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5718",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 5728,
       "title": "Remove conv3x3s2 and tune direct convolution on gfx1100, gfx1151, gfx1200 and gfx1201",
       "author": "klin-amd",
@@ -237,18 +249,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5702",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 5709,
-      "title": "Keep quantize/dequantize pairs on returned values in simplify_qdq (AI\u2026",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T05:50:13Z",
-      "updated_at": "2026-12-15T19:15:22Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5709",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 5727,
@@ -407,18 +407,6 @@
       "draft": false
     },
     {
-      "number": 5692,
-      "title": "simplify_qdq: keep quantizelinear saturation when removing Q/DQ pairs",
-      "author": "GraceWangA",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T15:52:55Z",
-      "updated_at": "2026-12-14T22:42:10Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5692",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 5716,
       "title": "simplify_algebra: merge constant clip chains (replaces #5691)",
       "author": "GraceWangA",
@@ -427,18 +415,6 @@
       "created_at": "2026-12-14T15:25:30Z",
       "updated_at": "2026-12-14T22:42:05Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5716",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 5721,
-      "title": "simplify_qdq: option to keep quantizelinear/dequantizelinear pairs (for reference, see #5692)",
-      "author": "GraceWangA",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T21:51:04Z",
-      "updated_at": "2026-12-14T21:51:04Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5721",
       "labels": [],
       "draft": true
     },
@@ -544,18 +520,6 @@
         "Perf Improve"
       ],
       "draft": true
-    },
-    {
-      "number": 5669,
-      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
-      "author": "urpetkov-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T10:32:58Z",
-      "updated_at": "2026-12-11T20:23:05Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 5631,
@@ -1016,18 +980,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5629",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 5639,
-      "title": "Fix/ref convert bool",
-      "author": "GraceWangA",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T19:53:00Z",
-      "updated_at": "2026-12-02T19:53:00Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5639",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 3725,
@@ -2121,6 +2073,42 @@
       "draft": true
     },
     {
+      "number": 5715,
+      "title": "Update rocmlirTriton version",
+      "author": "VishalX",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T09:05:52Z",
+      "updated_at": "2026-12-17T11:24:02Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5715",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5723,
+      "title": "Keep quantize/dequantize pairs that change values in simplify_qdq (AIMIGRAPHX-1395)",
+      "author": "VishalX",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-15T13:23:11Z",
+      "updated_at": "2026-12-17T06:17:14Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5723",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5708,
+      "title": "Remove unit ops after dequantizelinear in simplify_qdq ",
+      "author": "SanjayAMD",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T05:49:36Z",
+      "updated_at": "2026-12-17T06:15:20Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5708",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 5726,
       "title": "Fix the cppcheck cache so it is actually restored",
       "author": "apinapak-amd",
@@ -3070,54 +3058,6 @@
       "created_at": "2026-11-27T12:43:10Z",
       "updated_at": "2026-12-02T05:36:20Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5611",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5626,
-      "title": "Install triton_amd_codegen privately with MIGraphX",
-      "author": "ilango100",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-01T08:11:14Z",
-      "updated_at": "2026-12-02T04:45:57Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5626",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5625,
-      "title": "[ROCM-34829] Fix GPU gathernd reading non-standard indices through a raw pointer",
-      "author": "SanjayAMD",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-01T07:40:47Z",
-      "updated_at": "2026-12-02T03:38:04Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5625",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5524,
-      "title": "Accept every type in GPU fixed_pad of a non-standard input",
-      "author": "klin-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-13T08:23:26Z",
-      "updated_at": "2026-12-01T18:06:46Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5524",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5598,
-      "title": "Add a compile option to save the weights to an external file",
-      "author": "pfultz2",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-25T00:41:48Z",
-      "updated_at": "2026-12-01T17:28:45Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5598",
       "labels": [],
       "draft": false
     }

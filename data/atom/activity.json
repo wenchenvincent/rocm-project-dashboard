@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-16T18:33:10Z",
+  "collected_at": "2026-12-17T14:46:58Z",
   "project": "atom",
   "repo": "ROCm/ATOM",
   "pr_velocity": {
     "this_week": {
-      "opened": 174,
-      "merged": 92,
-      "closed": 66
+      "opened": 167,
+      "merged": 87,
+      "closed": 81
     },
     "last_week": {
-      "opened": 226,
-      "merged": 116,
-      "closed": 71
+      "opened": 244,
+      "merged": 113,
+      "closed": 74
     },
-    "median_time_to_merge_hours": 97.8,
-    "merge_count": 208,
-    "stale_prs": 168
+    "median_time_to_merge_hours": 81.1,
+    "merge_count": 203,
+    "stale_prs": 171
   },
   "contributors": {
-    "active_this_week": 55,
-    "total_contributors": 123,
+    "active_this_week": 54,
+    "total_contributors": 122,
     "top_contributors": [
       {
         "author": "PerryZhang01",
@@ -28,27 +28,27 @@
         "commits": 4
       },
       {
-        "author": "yhl-amd",
-        "prs_submitted": 36,
-        "prs_merged": 6,
-        "commits": 34
-      },
-      {
         "author": "ZhiweiYan-96",
-        "prs_submitted": 36,
-        "prs_merged": 1,
-        "commits": 7
+        "prs_submitted": 37,
+        "prs_merged": 2,
+        "commits": 9
       },
       {
         "author": "whx-sjtu",
-        "prs_submitted": 29,
+        "prs_submitted": 30,
         "prs_merged": 2,
         "commits": 25
       },
       {
+        "author": "yhl-amd",
+        "prs_submitted": 29,
+        "prs_merged": 0,
+        "commits": 32
+      },
+      {
         "author": "wanzhenchn",
         "prs_submitted": 28,
-        "prs_merged": 2,
+        "prs_merged": 5,
         "commits": 23
       },
       {
@@ -59,43 +59,43 @@
       },
       {
         "author": "JiaoliangYu",
-        "prs_submitted": 26,
+        "prs_submitted": 27,
         "prs_merged": 0,
         "commits": 15
       },
       {
-        "author": "XiaobingSuper",
-        "prs_submitted": 25,
-        "prs_merged": 0,
-        "commits": 12
-      },
-      {
         "author": "MengqingCao",
-        "prs_submitted": 24,
-        "prs_merged": 4,
-        "commits": 21
+        "prs_submitted": 23,
+        "prs_merged": 3,
+        "commits": 20
       },
       {
         "author": "Boss2002n",
         "prs_submitted": 19,
         "prs_merged": 0,
         "commits": 0
+      },
+      {
+        "author": "amd-ruitang3",
+        "prs_submitted": 18,
+        "prs_merged": 0,
+        "commits": 1
       }
     ],
-    "bus_factor": 5
+    "bus_factor": 6
   },
   "issue_health": {
-    "total_open": 174,
+    "total_open": 175,
     "opened_this_week": 14,
     "closed_this_week": 2,
-    "unanswered": 39
+    "unanswered": 40
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 2.5,
-    "avg_interval_days": 10.5,
+    "days_since_last": 0.4,
+    "avg_interval_days": 7.7,
     "total_releases": 5,
-    "latest_tag": "v0.1.12"
+    "latest_tag": "atomesh-v0.2.0"
   }
 }

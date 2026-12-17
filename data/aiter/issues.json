@@ -1,6 +1,68 @@
 {
-  "collected_at": "2026-12-16T18:30:28Z",
+  "collected_at": "2026-12-17T14:43:52Z",
   "issues": [
+    {
+      "number": 9865,
+      "title": "[CI] moev2: test_each_machine_converts_its_own_power_rows is flaky (gfx942/304 qwen3_235b key collision)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-17T13:31:13Z",
+      "updated_at": "2026-12-17T13:42:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9865",
+      "labels": []
+    },
+    {
+      "number": 9650,
+      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:58:01Z",
+      "updated_at": "2026-12-17T12:56:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9650",
+      "labels": []
+    },
+    {
+      "number": 9399,
+      "title": "[Feature]: Faster small-M (decode) path for gemm_a16w4 on gfx942",
+      "author": "manit2004",
+      "state": "open",
+      "created_at": "2026-12-07T20:03:49Z",
+      "updated_at": "2026-12-17T08:32:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9399",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-17T07:18:57Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9252,
+      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-12-04T19:22:46Z",
+      "updated_at": "2026-12-17T05:38:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9252",
+      "labels": []
+    },
+    {
+      "number": 9651,
+      "title": "[ASM] topk_softmax_asm returns wrong expert ids and weights when router logits exceed about 85",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:58:10Z",
+      "updated_at": "2026-12-17T05:38:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9651",
+      "labels": []
+    },
     {
       "number": 9801,
       "title": "[Bug] unified_attention (gfx950 Gluon): two blocks store the same rows when num_queries_per_kv does not divide BLOCK_M",
@@ -20,18 +82,6 @@
       "updated_at": "2026-12-16T07:51:32Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9800",
       "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-16T07:17:29Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 9788,
@@ -254,26 +304,6 @@
       "labels": []
     },
     {
-      "number": 9650,
-      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:58:01Z",
-      "updated_at": "2026-12-14T01:04:57Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9650",
-      "labels": []
-    },
-    {
-      "number": 9651,
-      "title": "[ASM] topk_softmax_asm returns wrong expert ids and weights when router logits exceed about 85",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:58:10Z",
-      "updated_at": "2026-12-14T01:04:55Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9651",
-      "labels": []
-    },
-    {
       "number": 9652,
       "title": "[ASM] gfx942 persistent MLA decode with return_lse reads the wrong KV rows past 4 GiB of the KV cache",
       "author": "rumisle",
@@ -414,16 +444,6 @@
       "labels": []
     },
     {
-      "number": 9252,
-      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-04T19:22:46Z",
-      "updated_at": "2026-12-10T08:55:09Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9252",
-      "labels": []
-    },
-    {
       "number": 8984,
       "title": "[Tracking] Zero-size GEMM inputs (M=0/N=0) across AITER: empty = no-op, never hang",
       "author": "zufayu",
@@ -441,16 +461,6 @@
       "created_at": "2026-12-07T08:17:53Z",
       "updated_at": "2026-12-10T02:23:46Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9368",
-      "labels": []
-    },
-    {
-      "number": 9399,
-      "title": "[Feature]: Faster small-M (decode) path for gemm_a16w4 on gfx942",
-      "author": "manit2004",
-      "state": "open",
-      "created_at": "2026-12-07T20:03:49Z",
-      "updated_at": "2026-12-10T02:23:44Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9399",
       "labels": []
     },
     {

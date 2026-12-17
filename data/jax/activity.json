@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16T18:31:15Z",
+  "collected_at": "2026-12-17T14:44:51Z",
   "project": "jax",
   "repo": "jax-ml/jax",
   "pr_velocity": {
@@ -9,8 +9,8 @@
       "closed": 0
     },
     "last_week": {
-      "opened": 6,
-      "merged": 4,
+      "opened": 5,
+      "merged": 3,
       "closed": 0
     },
     "median_time_to_merge_hours": 23.3,
@@ -53,7 +53,7 @@
       },
       {
         "author": "mminutoli",
-        "prs_submitted": 3,
+        "prs_submitted": 2,
         "prs_merged": 2,
         "commits": 0
       },
@@ -87,13 +87,13 @@
   "issue_health": {
     "total_open": 23,
     "opened_this_week": 0,
-    "closed_this_week": 26,
+    "closed_this_week": 28,
     "unanswered": 7
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 28.2,
+    "days_since_last": 29.0,
     "avg_interval_days": 23.2,
     "total_releases": 5,
     "latest_tag": "jax-v0.12.1"

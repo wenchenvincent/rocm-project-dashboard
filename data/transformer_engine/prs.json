@@ -1,18 +1,6 @@
 {
-  "collected_at": "2026-12-16T18:30:53Z",
+  "collected_at": "2026-12-17T14:44:24Z",
   "prs": [
-    {
-      "number": 844,
-      "title": "[Docs] Update TE wheel install instructions for new package index",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T18:00:44Z",
-      "updated_at": "2026-12-16T18:05:13Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/844",
-      "labels": [],
-      "draft": false
-    },
     {
       "number": 837,
       "title": "Bump the github-actions group across 1 directory with 10 updates",
@@ -20,7 +8,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-16T05:48:14Z",
+      "updated_at": "2026-12-17T05:45:49Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
       "labels": [
         "dependencies",
@@ -35,11 +23,53 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-16T05:47:49Z",
+      "updated_at": "2026-12-17T05:44:56Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
       "labels": [
         "dependencies",
         "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 705,
+      "title": "TE-wide kernel autotuning",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-18T15:42:54Z",
+      "updated_at": "2026-12-16T23:11:19Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/705",
+      "labels": [
+        "P2"
+      ],
+      "draft": true
+    },
+    {
+      "number": 838,
+      "title": "Integrate KOSMOS fused MoE BF16 into TE",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:49:39Z",
+      "updated_at": "2026-12-16T22:14:40Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 796,
+      "title": "add warmup to hipblaslt tuning",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T23:51:43Z",
+      "updated_at": "2026-12-16T19:52:59Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/796",
+      "labels": [
+        "ci-level 1"
       ],
       "draft": false
     },
@@ -50,11 +80,23 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-14T20:24:07Z",
-      "updated_at": "2026-12-16T00:16:13Z",
+      "updated_at": "2026-12-16T19:05:04Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/841",
       "labels": [
         "ci-level 1"
       ],
+      "draft": false
+    },
+    {
+      "number": 844,
+      "title": "[Docs] Update TE wheel install instructions for new package index",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T18:00:44Z",
+      "updated_at": "2026-12-16T18:05:13Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/844",
+      "labels": [],
       "draft": false
     },
     {
@@ -123,20 +165,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/833",
       "labels": [
         "ci-level 3"
-      ],
-      "draft": false
-    },
-    {
-      "number": 838,
-      "title": "Integrate KOSMOS fused MoE BF16 into TE",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T16:49:39Z",
-      "updated_at": "2026-12-15T16:26:47Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
-      "labels": [
-        "ci-level 1"
       ],
       "draft": false
     },
@@ -405,20 +433,6 @@
       "labels": [
         "ci-level 3",
         "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 796,
-      "title": "add warmup to hipblaslt tuning",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T23:51:43Z",
-      "updated_at": "2026-11-16T19:05:23Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/796",
-      "labels": [
-        "ci-level 1"
       ],
       "draft": false
     },
@@ -822,20 +836,6 @@
         "P2"
       ],
       "draft": false
-    },
-    {
-      "number": 705,
-      "title": "[proof-of-concept] Kernel autotuning in TE",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-18T15:42:54Z",
-      "updated_at": "2026-10-20T21:03:23Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/705",
-      "labels": [
-        "P3"
-      ],
-      "draft": true
     },
     {
       "number": 718,

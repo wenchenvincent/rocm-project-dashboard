@@ -1,6 +1,70 @@
 {
-  "collected_at": "2026-12-16T18:30:49Z",
+  "collected_at": "2026-12-17T14:44:19Z",
   "prs": [
+    {
+      "number": 1630,
+      "title": "[ROCDL] Fix buffer addressing, operand validation and scheduling in experimental inst",
+      "author": "coderfeli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T14:26:55Z",
+      "updated_at": "2026-12-17T14:31:06Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1630",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1600,
+      "title": "[DSL][LLT] Introduce a framework for low-level tuning in FlyDSL",
+      "author": "Phil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T02:54:34Z",
+      "updated_at": "2026-12-17T12:41:21Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1603,
+      "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T17:19:41Z",
+      "updated_at": "2026-12-17T12:40:03Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1603",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1625,
+      "title": "[gfx1250] Add opt-in IOD-local BF16 MAB GEMM weights",
+      "author": "Zzz9990",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T08:02:38Z",
+      "updated_at": "2026-12-17T12:39:31Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1625",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1615,
+      "title": "[Bugfix] Preserve full benchmark keys in the table parsed by CI",
+      "author": "Zhuoxi2000",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T17:13:24Z",
+      "updated_at": "2026-12-17T12:36:58Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1615",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1596,
       "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
@@ -8,7 +72,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-07T21:20:10Z",
-      "updated_at": "2026-12-16T07:18:04Z",
+      "updated_at": "2026-12-17T12:33:25Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
       "labels": [
         "dependencies",
@@ -17,15 +81,239 @@
       "draft": false
     },
     {
-      "number": 1610,
-      "title": "[ROCDL] Introduce experimental inst module",
+      "number": 1629,
+      "title": "[Kernel] Add QSA sparse decode attention for gfx950",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T10:46:31Z",
+      "updated_at": "2026-12-17T10:46:33Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1629",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1628,
+      "title": "[Bugfix] Isolate kernel state during concurrent JIT tracing",
       "author": "sjfeng1999",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-10T06:52:31Z",
-      "updated_at": "2026-12-16T07:10:24Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1610",
+      "created_at": "2026-12-17T09:27:52Z",
+      "updated_at": "2026-12-17T10:35:31Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1628",
       "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1377,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T18:34:53Z",
+      "updated_at": "2026-12-17T10:26:12Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1581,
+      "title": "[Kernel][Perf] Launch the bf16/f16 flash-attention kernels through compiled handles",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T07:02:20Z",
+      "updated_at": "2026-12-17T09:28:40Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1581",
+      "labels": [
+        "ai-review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1430,
+      "title": "[Bugfix] Wait for the last B0 and A0 tiles in the FP8 8-wave tail",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T04:42:07Z",
+      "updated_at": "2026-12-17T09:28:38Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1430",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1572,
+      "title": "[Bugfix] Reject fx.rocdl.wave_id() before gfx12 instead of aborting in instruction selection",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T20:14:18Z",
+      "updated_at": "2026-12-17T09:24:20Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1572",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1537,
+      "title": "[Coop] Add warp_sort: the call picks the bitonic network or the merge",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T00:20:38Z",
+      "updated_at": "2026-12-17T09:24:12Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1537",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1624,
+      "title": "[LLVM] Update pin to CoExecScheduler base 1cc8189160",
+      "author": "jli-melchior",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T02:11:45Z",
+      "updated_at": "2026-12-17T09:20:53Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1624",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1626,
+      "title": "[Bugfix] Convert vectors to the tensor element type in Tensor.store",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T08:26:34Z",
+      "updated_at": "2026-12-17T09:03:32Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1626",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1627,
+      "title": "[Bugfix] Skip invalid expert ids in MoE sorting",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T08:45:48Z",
+      "updated_at": "2026-12-17T08:46:08Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1627",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1498,
+      "title": "[Bugfix] Fix cross-wave-group LDS races in the gemm_a16w16 gfx950 HTI epilogue",
+      "author": "merrittttt",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-24T03:34:51Z",
+      "updated_at": "2026-12-17T08:05:20Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1498",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1621,
+      "title": "[LLVM] Add WMMA RAM bank hint for gfx1250 register allocation",
+      "author": "jli-melchior",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T01:15:04Z",
+      "updated_at": "2026-12-17T07:54:58Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1621",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1478,
+      "title": "[Bugfix] Add the missing barrier before p23_kernel overwrites cumsum in moe_sorting",
+      "author": "merrittttt",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-22T19:51:20Z",
+      "updated_at": "2026-12-17T06:40:52Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1478",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1550,
+      "title": "[Test] Add a regression test for the fp8 flash-attn stagger K/V copy race",
+      "author": "thechenli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T00:55:23Z",
+      "updated_at": "2026-12-17T01:10:13Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1550",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1514,
+      "title": "[Bugfix] Fix the A-buffer refill LDS race in fp8_gemm_4wave",
+      "author": "thechenli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T02:17:21Z",
+      "updated_at": "2026-12-17T01:10:07Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1514",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1507,
+      "title": "[Bugfix] Fix the query-scale LDS race in pa_decode_sw_kernel",
+      "author": "thechenli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T02:08:10Z",
+      "updated_at": "2026-12-17T01:10:02Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1507",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1505,
+      "title": "[Bugfix] Fix the P/query LDS race in pa_decode_metadata_kernel",
+      "author": "thechenli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T02:05:35Z",
+      "updated_at": "2026-12-17T01:09:57Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1505",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1504,
+      "title": "[Bugfix] Fix the KV buffer reuse race in mla_fwd_decode_m16x8_fp8_fp8",
+      "author": "thechenli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T02:04:22Z",
+      "updated_at": "2026-12-17T01:09:51Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1504",
+      "labels": [
+        "kernels"
+      ],
       "draft": false
     },
     {
@@ -41,32 +329,6 @@
       "draft": false
     },
     {
-      "number": 1621,
-      "title": "[LLVM] Add WMMA RAM bank hint for gfx1250 register allocation",
-      "author": "jli-melchior",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T01:15:04Z",
-      "updated_at": "2026-12-16T04:10:20Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1621",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1603,
-      "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T17:19:41Z",
-      "updated_at": "2026-12-15T20:58:36Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1603",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
       "number": 1601,
       "title": "[Kernel][Bugfix] Fix the RDNA4 GEMM swizzle for a partial last M group",
       "author": "menglcai-amd",
@@ -78,18 +340,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1377,
-      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T18:34:53Z",
-      "updated_at": "2026-12-15T13:35:08Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
-      "labels": [],
       "draft": false
     },
     {
@@ -131,30 +381,6 @@
       "draft": false
     },
     {
-      "number": 1600,
-      "title": "[DSL][LLT] Introduce a framework for low-level tuning in FlyDSL",
-      "author": "Phil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T02:54:34Z",
-      "updated_at": "2026-12-14T00:26:22Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1615,
-      "title": "[Bugfix] Preserve full benchmark keys in the table parsed by CI",
-      "author": "Zhuoxi2000",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-13T17:13:24Z",
-      "updated_at": "2026-12-13T17:13:26Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1615",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1384,
       "title": "[Feature][DSL] Add warp vote collectives and warp argmax/argmin (fx.coop)",
       "author": "dimitri91209",
@@ -187,18 +413,6 @@
       "created_at": "2026-11-05T18:34:47Z",
       "updated_at": "2026-12-13T05:52:54Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1375",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1572,
-      "title": "[Bugfix] Reject fx.rocdl.wave_id() before gfx12 instead of aborting in instruction selection",
-      "author": "jhinpan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T20:14:18Z",
-      "updated_at": "2026-12-11T08:44:04Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1572",
       "labels": [],
       "draft": false
     },
@@ -265,48 +479,6 @@
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1540",
       "labels": [
         "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1396,
-      "title": "[Kernel][Perf] Add a small-M kernel to the FP8 8-wave GEMM",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-11T22:40:41Z",
-      "updated_at": "2026-12-08T00:08:41Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1396",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1430,
-      "title": "[Bugfix] Wait for the last B0 and A0 tiles in the FP8 8-wave tail",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T04:42:07Z",
-      "updated_at": "2026-12-07T23:39:28Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1430",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1581,
-      "title": "[Kernel][Perf] Launch the bf16/f16 flash-attention kernels through compiled handles",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T07:02:20Z",
-      "updated_at": "2026-12-07T22:55:00Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1581",
-      "labels": [
-        "ai-review"
       ],
       "draft": false
     },
@@ -472,20 +644,6 @@
       "draft": false
     },
     {
-      "number": 1550,
-      "title": "[Test] Add a regression test for the fp8 flash-attn stagger K/V copy race",
-      "author": "thechenli",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T00:55:23Z",
-      "updated_at": "2026-12-01T03:18:39Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1550",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
       "number": 1495,
       "title": "[Bugfix] Fix the NeoX pair lane in fused_rope_cache for head_dim=96",
       "author": "merrittttt",
@@ -562,74 +720,6 @@
       "draft": false
     },
     {
-      "number": 1537,
-      "title": "[Coop] Add warp_sort: the call picks the bitonic network or the merge",
-      "author": "jhinpan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T00:20:38Z",
-      "updated_at": "2026-11-27T21:58:35Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1537",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1514,
-      "title": "[Bugfix] Fix the A-buffer refill LDS race in fp8_gemm_4wave",
-      "author": "thechenli",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T02:17:21Z",
-      "updated_at": "2026-11-25T19:18:18Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1514",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1507,
-      "title": "[Bugfix] Fix the query-scale LDS race in pa_decode_sw_kernel",
-      "author": "thechenli",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T02:08:10Z",
-      "updated_at": "2026-11-25T19:18:10Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1507",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1505,
-      "title": "[Bugfix] Fix the P/query LDS race in pa_decode_metadata_kernel",
-      "author": "thechenli",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T02:05:35Z",
-      "updated_at": "2026-11-25T19:18:07Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1505",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1504,
-      "title": "[Bugfix] Fix the KV buffer reuse race in mla_fwd_decode_m16x8_fp8_fp8",
-      "author": "thechenli",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T02:04:22Z",
-      "updated_at": "2026-11-25T19:18:06Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1504",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
       "number": 1510,
       "title": "[Bugfix] Fix early flag stores in the write-mode custom all-reduce",
       "author": "thechenli",
@@ -669,32 +759,6 @@
       "labels": [
         "ai-review",
         "ktrace"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1499,
-      "title": "llvm update to coexec scheduler  branch",
-      "author": "jli-melchior",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T05:40:01Z",
-      "updated_at": "2026-11-24T05:40:01Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1499",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1498,
-      "title": "[Bugfix] Fix cross-wave-group LDS races in the gemm_a16w16 gfx950 HTI epilogue",
-      "author": "merrittttt",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-24T03:34:51Z",
-      "updated_at": "2026-11-24T03:35:12Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1498",
-      "labels": [
-        "kernels"
       ],
       "draft": false
     },
@@ -755,20 +819,6 @@
       "created_at": "2026-11-22T20:00:11Z",
       "updated_at": "2026-11-22T20:00:29Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1479",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1478,
-      "title": "[Bugfix] Add the missing barrier before p23_kernel overwrites cumsum in moe_sorting",
-      "author": "merrittttt",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-22T19:51:20Z",
-      "updated_at": "2026-11-22T19:51:37Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1478",
       "labels": [
         "kernels"
       ],
@@ -1505,6 +1555,18 @@
       "created_at": "2026-08-14T11:06:19Z",
       "updated_at": "2026-08-20T09:11:05Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1012",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1610,
+      "title": "[ROCDL] Introduce experimental inst module",
+      "author": "sjfeng1999",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T06:52:31Z",
+      "updated_at": "2026-12-17T13:02:11Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1610",
       "labels": [],
       "draft": false
     },
@@ -2291,18 +2353,6 @@
       "created_at": "2026-11-20T09:53:38Z",
       "updated_at": "2026-11-23T06:49:32Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1455",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1481,
-      "title": "[Misc] Bump version to 0.5.3",
-      "author": "coderfeli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-23T01:10:14Z",
-      "updated_at": "2026-11-23T01:12:22Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1481",
       "labels": [],
       "draft": false
     }
