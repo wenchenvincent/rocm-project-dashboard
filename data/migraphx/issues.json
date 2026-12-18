@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-17T14:43:20Z",
+  "collected_at": "2026-12-18T14:29:27Z",
   "issues": [
+    {
+      "number": 5734,
+      "title": "[Issue]: MLIR dot kernels return different bits on every run of the same program (2.19, ROCm 10.2, gfx1151)",
+      "author": "matthargett",
+      "state": "open",
+      "created_at": "2026-12-18T05:38:38Z",
+      "updated_at": "2026-12-18T07:34:59Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5734",
+      "labels": []
+    },
     {
       "number": 5640,
       "title": "PP-OCR det models fail to compile with a dynamic batch",

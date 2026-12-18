@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-17T14:44:24Z",
+  "collected_at": "2026-12-18T14:30:20Z",
   "prs": [
     {
       "number": 837,
@@ -8,7 +8,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-17T05:45:49Z",
+      "updated_at": "2026-12-18T05:46:10Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
       "labels": [
         "dependencies",
@@ -23,12 +23,79 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-17T05:44:56Z",
+      "updated_at": "2026-12-18T05:45:15Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
       "labels": [
         "dependencies",
         "github_actions"
       ],
+      "draft": false
+    },
+    {
+      "number": 845,
+      "title": "Update microbenchmark shapes",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T23:48:21Z",
+      "updated_at": "2026-12-17T23:52:06Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/845",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 829,
+      "title": "[TE] Mark Unfused attention BMM views for CPU offload",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T20:05:27Z",
+      "updated_at": "2026-12-17T23:22:14Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/829",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 810,
+      "title": "[HK] Relaxes alignment requirements for gfx950 mxfp8 GEMMs",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T22:12:23Z",
+      "updated_at": "2026-12-17T21:37:21Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/810",
+      "labels": [
+        "ci-level 3",
+        "P1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 838,
+      "title": "Integrate KOSMOS fused MoE BF16 into TE",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:49:39Z",
+      "updated_at": "2026-12-17T21:10:13Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 815,
+      "title": "16-bit grouped GEMMs with HK",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T21:49:28Z",
+      "updated_at": "2026-12-17T17:48:56Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/815",
+      "labels": [],
       "draft": false
     },
     {
@@ -44,20 +111,6 @@
         "P2"
       ],
       "draft": true
-    },
-    {
-      "number": 838,
-      "title": "Integrate KOSMOS fused MoE BF16 into TE",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T16:49:39Z",
-      "updated_at": "2026-12-16T22:14:40Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
-      "labels": [
-        "ci-level 1"
-      ],
-      "draft": false
     },
     {
       "number": 796,
@@ -169,18 +222,6 @@
       "draft": false
     },
     {
-      "number": 815,
-      "title": "16-bit grouped GEMMs with HK",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T21:49:28Z",
-      "updated_at": "2026-12-15T15:47:02Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/815",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 820,
       "title": "AITER/CK per-arch build",
       "author": "ipanfilo",
@@ -205,20 +246,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/762",
       "labels": [
         "P2"
-      ],
-      "draft": false
-    },
-    {
-      "number": 829,
-      "title": "[TE] Mark Unfused attention BMM views for CPU offload",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T20:05:27Z",
-      "updated_at": "2026-12-14T18:30:50Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/829",
-      "labels": [
-        "ci-level 3"
       ],
       "draft": false
     },
@@ -333,21 +360,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/792",
       "labels": [
         "ci-level 1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 810,
-      "title": "[HK] Relaxes alignment requirements for gfx950 mxfp8 GEMMs",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T22:12:23Z",
-      "updated_at": "2026-12-02T04:08:49Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/810",
-      "labels": [
-        "ci-level 3",
-        "P1"
       ],
       "draft": false
     },

@@ -1,14 +1,49 @@
 {
-  "collected_at": "2026-12-17T14:44:08Z",
+  "collected_at": "2026-12-18T14:30:09Z",
   "issues": [
     {
-      "number": 4564,
-      "title": "DeepSeek-V4-Flash: --enable-dp-attention with --enable-mixed-prefill-decode hits a memory access fault on all GPUs under GSM8K load",
+      "number": 4567,
+      "title": "[gfx1250] NVFP4 MLA KV (kv_cache_dtype=nvfp4) crashes in DP decode warmup before KV sizing: Nvfp4MlaFormat.cache is None",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-16T17:55:57Z",
+      "updated_at": "2026-12-18T14:28:07Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4567",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 4613,
+      "title": "Stop strings end the reasoning on /v1/messages, /v1/responses and atomesh chat",
       "author": "whx-sjtu",
       "state": "open",
-      "created_at": "2026-12-16T15:58:04Z",
-      "updated_at": "2026-12-17T05:38:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4564",
+      "created_at": "2026-12-18T03:39:26Z",
+      "updated_at": "2026-12-18T03:39:26Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4613",
+      "labels": []
+    },
+    {
+      "number": 4612,
+      "title": "[Perf Regression] 8 config(s) regressed @ b6912e15",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-18T02:55:37Z",
+      "updated_at": "2026-12-18T02:55:37Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4612",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 4610,
+      "title": "[atomesh] Router rejects top_k: 0 (HTTP 400), which the MLPerf Endpoints agentic client requires",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-18T01:39:09Z",
+      "updated_at": "2026-12-18T01:41:37Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4610",
       "labels": []
     },
     {
@@ -17,8 +52,18 @@
       "author": "ZLkanyo009",
       "state": "open",
       "created_at": "2026-11-18T08:51:11Z",
-      "updated_at": "2026-12-17T02:37:28Z",
+      "updated_at": "2026-12-17T18:21:31Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3515",
+      "labels": []
+    },
+    {
+      "number": 4564,
+      "title": "DeepSeek-V4-Flash: --enable-dp-attention with --enable-mixed-prefill-decode hits a memory access fault on all GPUs under GSM8K load",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-16T15:58:04Z",
+      "updated_at": "2026-12-17T05:38:30Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4564",
       "labels": []
     },
     {
@@ -43,18 +88,6 @@
       "updated_at": "2026-12-16T21:05:42Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4440",
       "labels": []
-    },
-    {
-      "number": 4567,
-      "title": "[gfx1250] NVFP4 MLA KV (kv_cache_dtype=nvfp4) crashes in DP decode warmup before KV sizing: Nvfp4MlaFormat.cache is None",
-      "author": "srinivamd",
-      "state": "open",
-      "created_at": "2026-12-16T17:55:57Z",
-      "updated_at": "2026-12-16T19:38:32Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4567",
-      "labels": [
-        "bug"
-      ]
     },
     {
       "number": 4562,

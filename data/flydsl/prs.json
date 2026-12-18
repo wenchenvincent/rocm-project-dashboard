@@ -1,6 +1,107 @@
 {
-  "collected_at": "2026-12-17T14:44:19Z",
+  "collected_at": "2026-12-18T14:30:17Z",
   "prs": [
+    {
+      "number": 1631,
+      "title": "[Runtime] Cover gfx1100-gfx1153 and gfx1200 in the LDS capacity map",
+      "author": "mgehre-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T12:20:24Z",
+      "updated_at": "2026-12-18T12:40:14Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1631",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1628,
+      "title": "[Bugfix] Isolate kernel state during concurrent JIT tracing",
+      "author": "sjfeng1999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T09:27:52Z",
+      "updated_at": "2026-12-18T10:11:55Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1628",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1596,
+      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T21:20:10Z",
+      "updated_at": "2026-12-18T06:11:50Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1624,
+      "title": "[LLVM] Update pin to CoExecScheduler base 1cc8189160",
+      "author": "jli-melchior",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T02:11:45Z",
+      "updated_at": "2026-12-18T02:51:55Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1624",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1603,
+      "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T17:19:41Z",
+      "updated_at": "2026-12-17T22:57:21Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1603",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1626,
+      "title": "[Bugfix] Convert vectors to the tensor element type in Tensor.store",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T08:26:34Z",
+      "updated_at": "2026-12-17T22:56:56Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1626",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1377,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T18:34:53Z",
+      "updated_at": "2026-12-17T20:33:22Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1615,
+      "title": "[Bugfix] Preserve full benchmark keys in the table parsed by CI",
+      "author": "Zhuoxi2000",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T17:13:24Z",
+      "updated_at": "2026-12-17T15:19:58Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1615",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1630,
       "title": "[ROCDL] Fix buffer addressing, operand validation and scheduling in experimental inst",
@@ -26,20 +127,6 @@
       "draft": false
     },
     {
-      "number": 1603,
-      "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T17:19:41Z",
-      "updated_at": "2026-12-17T12:40:03Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1603",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
       "number": 1625,
       "title": "[gfx1250] Add opt-in IOD-local BF16 MAB GEMM weights",
       "author": "Zzz9990",
@@ -54,33 +141,6 @@
       "draft": false
     },
     {
-      "number": 1615,
-      "title": "[Bugfix] Preserve full benchmark keys in the table parsed by CI",
-      "author": "Zhuoxi2000",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-13T17:13:24Z",
-      "updated_at": "2026-12-17T12:36:58Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1615",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1596,
-      "title": "Bump ROCm/rocm-security-gh/.github/workflows/security-baseline.yml from 1.0.8 to 1.0.9 in the rocm-security-gh group across 1 directory",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T21:20:10Z",
-      "updated_at": "2026-12-17T12:33:25Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1596",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
-      "draft": false
-    },
-    {
       "number": 1629,
       "title": "[Kernel] Add QSA sparse decode attention for gfx950",
       "author": "Arist12",
@@ -89,30 +149,6 @@
       "created_at": "2026-12-17T10:46:31Z",
       "updated_at": "2026-12-17T10:46:33Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1629",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1628,
-      "title": "[Bugfix] Isolate kernel state during concurrent JIT tracing",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T09:27:52Z",
-      "updated_at": "2026-12-17T10:35:31Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1628",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1377,
-      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T18:34:53Z",
-      "updated_at": "2026-12-17T10:26:12Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
       "labels": [],
       "draft": false
     },
@@ -167,30 +203,6 @@
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1537",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 1624,
-      "title": "[LLVM] Update pin to CoExecScheduler base 1cc8189160",
-      "author": "jli-melchior",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T02:11:45Z",
-      "updated_at": "2026-12-17T09:20:53Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1624",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1626,
-      "title": "[Bugfix] Convert vectors to the tensor element type in Tensor.store",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T08:26:34Z",
-      "updated_at": "2026-12-17T09:03:32Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1626",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 1627,

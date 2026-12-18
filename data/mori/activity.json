@@ -1,54 +1,54 @@
 {
-  "collected_at": "2026-12-17T14:47:33Z",
+  "collected_at": "2026-12-18T14:33:14Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 50,
-      "merged": 36,
-      "closed": 7
+      "opened": 53,
+      "merged": 34,
+      "closed": 12
     },
     "last_week": {
-      "opened": 35,
-      "merged": 6,
-      "closed": 4
+      "opened": 33,
+      "merged": 12,
+      "closed": 3
     },
-    "median_time_to_merge_hours": 77.6,
-    "merge_count": 56,
-    "stale_prs": 58
+    "median_time_to_merge_hours": 69.6,
+    "merge_count": 60,
+    "stale_prs": 60
   },
   "contributors": {
-    "active_this_week": 32,
-    "total_contributors": 60,
+    "active_this_week": 30,
+    "total_contributors": 61,
     "top_contributors": [
       {
         "author": "TianDi101",
-        "prs_submitted": 40,
-        "prs_merged": 20,
-        "commits": 28
+        "prs_submitted": 41,
+        "prs_merged": 19,
+        "commits": 24
       },
       {
         "author": "jhchouuu",
         "prs_submitted": 29,
         "prs_merged": 13,
-        "commits": 23
+        "commits": 24
       },
       {
         "author": "yangyuhuiling",
-        "prs_submitted": 25,
-        "prs_merged": 18,
-        "commits": 4
+        "prs_submitted": 27,
+        "prs_merged": 19,
+        "commits": 5
       },
       {
         "author": "isytwu",
-        "prs_submitted": 21,
-        "prs_merged": 7,
-        "commits": 9
+        "prs_submitted": 19,
+        "prs_merged": 5,
+        "commits": 8
       },
       {
         "author": "kawhil-amd",
         "prs_submitted": 12,
-        "prs_merged": 6,
+        "prs_merged": 7,
         "commits": 13
       },
       {
@@ -85,15 +85,15 @@
     "bus_factor": 3
   },
   "issue_health": {
-    "total_open": 49,
+    "total_open": 48,
     "opened_this_week": 3,
-    "closed_this_week": 0,
+    "closed_this_week": 1,
     "unanswered": 15
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 41.2,
+    "days_since_last": 42.2,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

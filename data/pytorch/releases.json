@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-12-17T14:42:28Z",
+  "collected_at": "2026-12-18T14:28:50Z",
   "releases": [
+    {
+      "tag_name": "v2.16.0",
+      "name": "PyTorch 2.16.0 Release",
+      "published_at": "2026-12-17T17:10:21Z",
+      "html_url": "https://github.com/pytorch/pytorch/releases/tag/v2.16.0",
+      "prerelease": false
+    },
     {
       "tag_name": "v2.15.0",
       "name": "PyTorch 2.15.0 Release",
@@ -27,13 +34,6 @@
       "name": "PyTorch 2.13.0 Release",
       "published_at": "2026-07-08T17:39:58Z",
       "html_url": "https://github.com/pytorch/pytorch/releases/tag/v2.13.0",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v2.12.1",
-      "name": "PyTorch 2.12.1 Release, bug fix release",
-      "published_at": "2026-06-18T00:41:17Z",
-      "html_url": "https://github.com/pytorch/pytorch/releases/tag/v2.12.1",
       "prerelease": false
     }
   ]

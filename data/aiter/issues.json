@@ -1,14 +1,226 @@
 {
-  "collected_at": "2026-12-17T14:43:52Z",
+  "collected_at": "2026-12-18T14:29:56Z",
   "issues": [
     {
-      "number": 9865,
-      "title": "[CI] moev2: test_each_machine_converts_its_own_power_rows is flaky (gfx942/304 qwen3_235b key collision)",
+      "number": 9933,
+      "title": "Tracking: follow-ups from PR #9818 (w1/w2 dtype guard for fused_moe_2stages)",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T12:54:06Z",
+      "updated_at": "2026-12-18T12:56:02Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9933",
+      "labels": []
+    },
+    {
+      "number": 9925,
+      "title": "fused_moe_dp_shared_expert.py: w1/w2 dtype guard at L616 is dead code, duplicates L176",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T09:14:31Z",
+      "updated_at": "2026-12-18T09:14:31Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9925",
+      "labels": []
+    },
+    {
+      "number": 9924,
+      "title": "cktile_moe_gemm1/2: fp8-XQ dispatch branch has no else/TORCH_CHECK, silently returns Y untouched on unsupported matched-dtype combos",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T09:14:30Z",
+      "updated_at": "2026-12-18T09:14:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9924",
+      "labels": []
+    },
+    {
+      "number": 9923,
+      "title": "fused_moe: w1/w2 dtype guard (PR #9818) only covers the 2-stage path, not all _fused_moe_impl exits",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T09:14:29Z",
+      "updated_at": "2026-12-18T09:14:29Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9923",
+      "labels": []
+    },
+    {
+      "number": 9906,
+      "title": "[op_tests] Reduce redundant CI tests 1/13: CI framework (stop timing in correctness runs, silent tests, shared refs)",
       "author": "zufayu",
       "state": "open",
-      "created_at": "2026-12-17T13:31:13Z",
-      "updated_at": "2026-12-17T13:42:34Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9865",
+      "created_at": "2026-12-18T08:29:04Z",
+      "updated_at": "2026-12-18T08:29:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9906",
+      "labels": []
+    },
+    {
+      "number": 9918,
+      "title": "[op_tests] Reduce redundant CI tests 13/13: JIT / build / misc small tests",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:32Z",
+      "updated_at": "2026-12-18T08:29:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9918",
+      "labels": []
+    },
+    {
+      "number": 9917,
+      "title": "[op_tests] Reduce redundant CI tests 12/13: FlyDSL attention / indexer / other kernels",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:30Z",
+      "updated_at": "2026-12-18T08:29:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9917",
+      "labels": []
+    },
+    {
+      "number": 9916,
+      "title": "[op_tests] Reduce redundant CI tests 11/13: FlyDSL MoE",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:28Z",
+      "updated_at": "2026-12-18T08:29:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9916",
+      "labels": []
+    },
+    {
+      "number": 9915,
+      "title": "[op_tests] Reduce redundant CI tests 10/13: Triton (op_tests/triton_tests)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:25Z",
+      "updated_at": "2026-12-18T08:29:26Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9915",
+      "labels": []
+    },
+    {
+      "number": 9914,
+      "title": "[op_tests] Reduce redundant CI tests 9/13: Norm / quant / activation / mHC",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:23Z",
+      "updated_at": "2026-12-18T08:29:23Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9914",
+      "labels": []
+    },
+    {
+      "number": 9913,
+      "title": "[op_tests] Reduce redundant CI tests 8/13: TopK",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:20Z",
+      "updated_at": "2026-12-18T08:29:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9913",
+      "labels": []
+    },
+    {
+      "number": 9912,
+      "title": "[op_tests] Reduce redundant CI tests 7/13: RoPE",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:18Z",
+      "updated_at": "2026-12-18T08:29:19Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9912",
+      "labels": []
+    },
+    {
+      "number": 9911,
+      "title": "[op_tests] Reduce redundant CI tests 6/13: GEMM",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:15Z",
+      "updated_at": "2026-12-18T08:29:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9911",
+      "labels": []
+    },
+    {
+      "number": 9910,
+      "title": "[op_tests] Reduce redundant CI tests 5/13: MoE",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:13Z",
+      "updated_at": "2026-12-18T08:29:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9910",
+      "labels": []
+    },
+    {
+      "number": 9909,
+      "title": "[op_tests] Reduce redundant CI tests 4/13: PA + indexer",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:11Z",
+      "updated_at": "2026-12-18T08:29:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9909",
+      "labels": []
+    },
+    {
+      "number": 9908,
+      "title": "[op_tests] Reduce redundant CI tests 3/13: MHA / FMHA / batch prefill",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:09Z",
+      "updated_at": "2026-12-18T08:29:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9908",
+      "labels": []
+    },
+    {
+      "number": 9907,
+      "title": "[op_tests] Reduce redundant CI tests 2/13: MLA / DSA",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:06Z",
+      "updated_at": "2026-12-18T08:29:07Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9907",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-18T07:17:27Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9897,
+      "title": "[Bug] `csrc/kernels/groupnorm.cu`: unclamped single-pass variance `E[x^2] - E[x]^2` becomes negative and returns `rsqrt = NaN` on constant finite inputs",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-18T04:11:35Z",
+      "updated_at": "2026-12-18T04:11:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9897",
+      "labels": []
+    },
+    {
+      "number": 9886,
+      "title": "[Bug] Zero/subnormal scale and denominator reciprocal overflow (`+inf` / `NaN`) in `fused_qk_norm_rope_cache_quant.cu` and `attention_64rows_reduce.cu`",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-17T21:57:17Z",
+      "updated_at": "2026-12-17T21:57:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9886",
+      "labels": []
+    },
+    {
+      "number": 9885,
+      "title": "test_moe_2stage.py: _track_ck_moe_stage1_dispatch lock only serializes cooperating callers",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-17T21:55:31Z",
+      "updated_at": "2026-12-17T21:55:31Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9885",
+      "labels": []
+    },
+    {
+      "number": 9780,
+      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
+      "author": "Bye-legumes",
+      "state": "open",
+      "created_at": "2026-12-15T18:03:35Z",
+      "updated_at": "2026-12-17T20:52:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9780",
       "labels": []
     },
     {
@@ -30,18 +242,6 @@
       "updated_at": "2026-12-17T08:32:41Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9399",
       "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-17T07:18:57Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 9252,
@@ -111,16 +311,6 @@
       "created_at": "2026-11-29T07:35:51Z",
       "updated_at": "2026-12-16T01:41:23Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8893",
-      "labels": []
-    },
-    {
-      "number": 9780,
-      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
-      "author": "Bye-legumes",
-      "state": "open",
-      "created_at": "2026-12-15T18:03:35Z",
-      "updated_at": "2026-12-15T18:17:54Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9780",
       "labels": []
     },
     {
@@ -3092,16 +3282,6 @@
       "created_at": "2026-09-10T18:10:09Z",
       "updated_at": "2026-11-23T13:04:19Z",
       "html_url": "https://github.com/ROCm/aiter/issues/5413",
-      "labels": []
-    },
-    {
-      "number": 5292,
-      "title": "mhc_post silently computes wrong results when post_layer_mix / comb_res_mix are non-contiguous",
-      "author": "Duyi-Wang",
-      "state": "open",
-      "created_at": "2026-09-05T14:10:01Z",
-      "updated_at": "2026-11-23T13:04:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/5292",
       "labels": []
     },
     {

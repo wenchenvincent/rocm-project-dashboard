@@ -1,15 +1,27 @@
 {
-  "collected_at": "2026-12-17T14:43:16Z",
+  "collected_at": "2026-12-18T14:29:23Z",
   "prs": [
     {
-      "number": 5718,
-      "title": "Add the E8M0 (MX block scale) data type (AIMIGRAPHX-1392)",
-      "author": "SanjayAMD",
+      "number": 5737,
+      "title": "Share tuple elements between copies of an argument",
+      "author": "anilmartha",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-14T16:03:15Z",
-      "updated_at": "2026-12-17T14:39:53Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5718",
+      "created_at": "2026-12-18T14:01:55Z",
+      "updated_at": "2026-12-18T14:03:20Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5737",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5736,
+      "title": "Fix split_sym_dim symbolic compile for values absorbed by multiple blocks",
+      "author": "anilmartha",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T12:52:08Z",
+      "updated_at": "2026-12-18T12:55:44Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5736",
       "labels": [],
       "draft": false
     },
@@ -20,7 +32,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-05T16:44:58Z",
-      "updated_at": "2026-12-17T12:48:34Z",
+      "updated_at": "2026-12-18T12:48:10Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5658",
       "labels": [
         "dependencies",
@@ -29,14 +41,50 @@
       "draft": false
     },
     {
-      "number": 5717,
-      "title": "Enable MXFP4 scaled GEMMs on gfx1250 (AIMIGRAPHX-1392)",
+      "number": 5733,
+      "title": "Prevent FP16 scale overflow in quantized add and concat",
+      "author": "drakestapleton",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T22:02:49Z",
+      "updated_at": "2026-12-18T11:00:01Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5733",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5735,
+      "title": "Require exact 1/-1 matching in unit op simplification",
+      "author": "drakestapleton",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T10:55:03Z",
+      "updated_at": "2026-12-18T10:55:04Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5735",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5682,
+      "title": "Fix test_verify aborting on Windows when the ref target is loaded late",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T13:02:23Z",
+      "updated_at": "2026-12-18T10:26:12Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5682",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5718,
+      "title": "Add the E8M0 (MX block scale) data type (AIMIGRAPHX-1392)",
       "author": "SanjayAMD",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-14T15:59:43Z",
-      "updated_at": "2026-12-17T12:06:16Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5717",
+      "created_at": "2026-12-14T16:03:15Z",
+      "updated_at": "2026-12-18T10:08:04Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5718",
       "labels": [],
       "draft": false
     },
@@ -47,10 +95,82 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-15T14:32:21Z",
-      "updated_at": "2026-12-17T12:06:10Z",
+      "updated_at": "2026-12-18T09:32:57Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5724",
       "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5520,
+      "title": "Resolve Slice bounds computed from a comparison of the axis length",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T05:54:07Z",
+      "updated_at": "2026-12-17T22:54:41Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5520",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5638,
+      "title": "Fix ConvTranspose output_padding when pads are not zero",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T18:45:52Z",
+      "updated_at": "2026-12-17T21:08:54Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5638",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5523,
+      "title": "Run a topk on the host when it exceeds the GPU kernel",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T07:09:48Z",
+      "updated_at": "2026-12-17T16:03:57Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5523",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5656,
+      "title": "Gate conv3x3s2 on gfx11 and gfx12 and run its GPU test there",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T01:16:02Z",
+      "updated_at": "2026-12-17T15:38:13Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5656",
+      "labels": [],
       "draft": true
+    },
+    {
+      "number": 5554,
+      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T12:29:28Z",
+      "updated_at": "2026-12-17T15:14:45Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5728,
+      "title": "Remove conv3x3s2 and tune direct convolution on gfx1100, gfx1151, gfx1200 and gfx1201",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T01:57:43Z",
+      "updated_at": "2026-12-17T15:11:37Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5728",
+      "labels": [],
+      "draft": false
     },
     {
       "number": 5669,
@@ -61,30 +181,6 @@
       "created_at": "2026-12-07T10:32:58Z",
       "updated_at": "2026-12-17T11:29:50Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5732,
-      "title": "Speed up loading and saving compiled programs",
-      "author": "anilmartha",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T16:40:05Z",
-      "updated_at": "2026-12-17T04:46:58Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5732",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5554,
-      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T12:29:28Z",
-      "updated_at": "2026-12-17T03:26:43Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
       "labels": [],
       "draft": false
     },
@@ -212,30 +308,6 @@
         "dependencies",
         "python"
       ],
-      "draft": false
-    },
-    {
-      "number": 5728,
-      "title": "Remove conv3x3s2 and tune direct convolution on gfx1100, gfx1151, gfx1200 and gfx1201",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T01:57:43Z",
-      "updated_at": "2026-12-16T07:10:36Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5728",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5656,
-      "title": "Gate conv3x3s2 on gfx11 and gfx12 and run its GPU test there",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T01:16:02Z",
-      "updated_at": "2026-12-16T07:02:24Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5656",
-      "labels": [],
       "draft": false
     },
     {
@@ -371,18 +443,6 @@
       "draft": false
     },
     {
-      "number": 5523,
-      "title": "Run a topk on the host when it exceeds the GPU kernel",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T07:09:48Z",
-      "updated_at": "2026-12-15T13:14:47Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5523",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5514,
       "title": "Support symbolic pads in pad and parse Pad with pads that resolve to symbolic expressions",
       "author": "klin-amd",
@@ -439,30 +499,6 @@
       "created_at": "2026-12-12T18:55:30Z",
       "updated_at": "2026-12-14T11:06:22Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5713",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5638,
-      "title": "Fix ConvTranspose output_padding when pads are not zero",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T18:45:52Z",
-      "updated_at": "2026-12-14T05:17:10Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5638",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5520,
-      "title": "Resolve Slice bounds computed from a comparison of the axis length",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T05:54:07Z",
-      "updated_at": "2026-12-13T17:28:58Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5520",
       "labels": [],
       "draft": false
     },
@@ -784,18 +820,6 @@
       "created_at": "2026-12-08T13:09:26Z",
       "updated_at": "2026-12-08T13:09:26Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5683",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 5682,
-      "title": "Fix test_verify aborting on Windows when the ref target is loaded late",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T13:02:23Z",
-      "updated_at": "2026-12-08T13:02:23Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5682",
       "labels": [],
       "draft": true
     },
@@ -2073,6 +2097,30 @@
       "draft": true
     },
     {
+      "number": 5732,
+      "title": "Speed up loading and saving compiled programs",
+      "author": "anilmartha",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-16T16:40:05Z",
+      "updated_at": "2026-12-18T05:58:08Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5732",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5717,
+      "title": "Enable MXFP4 scaled GEMMs on gfx1250 (AIMIGRAPHX-1392)",
+      "author": "SanjayAMD",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T15:59:43Z",
+      "updated_at": "2026-12-17T15:37:03Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5717",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 5715,
       "title": "Update rocmlirTriton version",
       "author": "VishalX",
@@ -3034,30 +3082,6 @@
       "created_at": "2026-11-17T08:22:09Z",
       "updated_at": "2026-12-02T07:06:29Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5548",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5534,
-      "title": "Keep nested converts that change the values",
-      "author": "klin-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-14T02:03:28Z",
-      "updated_at": "2026-12-02T07:06:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5534",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5611,
-      "title": "[AIMIGRAPHX-1318] Add ATG zoo golden-value check to model zoo tests",
-      "author": "anupsing-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-27T12:43:10Z",
-      "updated_at": "2026-12-02T05:36:20Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5611",
       "labels": [],
       "draft": false
     }
