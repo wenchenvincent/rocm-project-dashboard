@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-12-18T14:29:20Z",
+  "collected_at": "2026-12-19T13:41:06Z",
   "prs": [
+    {
+      "number": 13340,
+      "title": "[AMD] [gfx1251] Enable FP64 WMMA for tl.dot and Gluon",
+      "author": "bdevorem",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-19T07:23:05Z",
+      "updated_at": "2026-12-19T07:23:05Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13340",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13336,
+      "title": "[AMD] Keep E4M3 NaN and round bf16 in the software scaled upcast",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-19T03:17:59Z",
+      "updated_at": "2026-12-19T03:18:00Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13336",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 13272,
       "title": "[AMD][CDNA4] Deduce the shared encoding for transposed dot operands in the pipeliner",
@@ -8,8 +32,68 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-15T21:32:01Z",
-      "updated_at": "2026-12-18T10:07:50Z",
+      "updated_at": "2026-12-18T23:13:04Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13272",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13332,
+      "title": "[AMD] Use workgroup memory fence instead of wavefront fence for 1 warp region",
+      "author": "erizheng-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T21:27:40Z",
+      "updated_at": "2026-12-18T21:27:40Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13332",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13330,
+      "title": "[AMD][GSan] Support TDM copies, barriers, and clusters",
+      "author": "willghatch",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T20:28:05Z",
+      "updated_at": "2026-12-18T20:29:08Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13330",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13234,
+      "title": "[AMD] [gfx1251] gfx1251 target basic enablement",
+      "author": "erizheng-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T20:39:31Z",
+      "updated_at": "2026-12-18T20:12:38Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13234",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13307,
+      "title": "[AMD][GSan] expand support to buffer ops and direct async copies",
+      "author": "willghatch",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-17T18:33:49Z",
+      "updated_at": "2026-12-18T19:54:41Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13307",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12747,
+      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
+      "author": "PelaGB17",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T12:15:43Z",
+      "updated_at": "2026-12-18T14:41:06Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12747",
       "labels": [],
       "draft": false
     },
@@ -26,18 +110,6 @@
       "draft": false
     },
     {
-      "number": 13307,
-      "title": "[AMD][GSan] expand support to buffer ops and direct async copies",
-      "author": "willghatch",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T18:33:49Z",
-      "updated_at": "2026-12-17T23:40:56Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13307",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13310,
       "title": "[AMD] Fix scratch allocation and program counts for multi-CTA launches",
       "author": "PMylon",
@@ -46,18 +118,6 @@
       "created_at": "2026-12-17T21:00:49Z",
       "updated_at": "2026-12-17T21:41:20Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13310",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12747,
-      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
-      "author": "PelaGB17",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T12:15:43Z",
-      "updated_at": "2026-12-17T20:45:59Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12747",
       "labels": [],
       "draft": false
     },
@@ -96,18 +156,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13268",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13234,
-      "title": "[AMD] [gfx1251] gfx1251 target basic enablement",
-      "author": "erizheng-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T20:39:31Z",
-      "updated_at": "2026-12-17T15:19:24Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13234",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 13304,
@@ -422,18 +470,6 @@
       "draft": false
     },
     {
-      "number": 12734,
-      "title": "[AMD]Support FP6 in Gluon on CDNA4",
-      "author": "knwng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T00:57:09Z",
-      "updated_at": "2026-12-10T01:25:00Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12734",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 12233,
       "title": "[AMD] Support scheduling and LDS prefetch for sliced GEMM kernels ",
       "author": "plognjen",
@@ -480,30 +516,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13072",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13183,
-      "title": "[AMD] Scale CDNA3 software MXFP4 upcast in f32 before the single bf16 truncation",
-      "author": "tnguyeng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T13:44:29Z",
-      "updated_at": "2026-12-09T14:40:16Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13183",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12887,
-      "title": "[LLVM] Update LLVM to 7c265aff and AMD CodeGen to 1cc81891",
-      "author": "antiagainst",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-21T05:16:54Z",
-      "updated_at": "2026-12-09T00:52:37Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12887",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 13021,
@@ -706,18 +718,6 @@
       "created_at": "2026-11-24T11:29:39Z",
       "updated_at": "2026-11-26T22:43:07Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12937",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12835,
-      "title": "[Build] Fix TRITON_AMD_CODEGEN_PATH to copy codegen library into wheel",
-      "author": "benrichard-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T02:59:54Z",
-      "updated_at": "2026-11-26T19:05:32Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12835",
       "labels": [],
       "draft": false
     }

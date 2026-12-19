@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T14:30:09Z",
+  "collected_at": "2026-12-19T13:41:58Z",
   "issues": [
     {
       "number": 4567,
@@ -7,10 +7,33 @@
       "author": "srinivamd",
       "state": "open",
       "created_at": "2026-12-16T17:55:57Z",
-      "updated_at": "2026-12-18T14:28:07Z",
+      "updated_at": "2026-12-19T03:11:33Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4567",
       "labels": [
         "bug"
+      ]
+    },
+    {
+      "number": 4648,
+      "title": "gfx950: graph side streams make MiniMax-M3.1 dual-stream MoE decode 8-22% slower than single-stream",
+      "author": "PerryZhang01",
+      "state": "open",
+      "created_at": "2026-12-19T01:58:21Z",
+      "updated_at": "2026-12-19T01:58:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4648",
+      "labels": []
+    },
+    {
+      "number": 4647,
+      "title": "[Perf Regression] 8 config(s) regressed @ 09f0f52c",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-19T01:36:22Z",
+      "updated_at": "2026-12-19T01:36:22Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4647",
+      "labels": [
+        "performance",
+        "regression"
       ]
     },
     {

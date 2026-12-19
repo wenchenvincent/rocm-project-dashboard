@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-18T14:32:46Z",
+  "collected_at": "2026-12-19T13:44:54Z",
   "project": "atom",
   "repo": "ROCm/ATOM",
   "pr_velocity": {
     "this_week": {
-      "opened": 186,
-      "merged": 87,
-      "closed": 84
+      "opened": 188,
+      "merged": 85,
+      "closed": 85
     },
     "last_week": {
-      "opened": 197,
-      "merged": 101,
-      "closed": 52
+      "opened": 190,
+      "merged": 91,
+      "closed": 45
     },
-    "median_time_to_merge_hours": 94.4,
-    "merge_count": 192,
-    "stale_prs": 179
+    "median_time_to_merge_hours": 96.6,
+    "merge_count": 180,
+    "stale_prs": 182
   },
   "contributors": {
     "active_this_week": 55,
-    "total_contributors": 125,
+    "total_contributors": 126,
     "top_contributors": [
       {
         "author": "PerryZhang01",
@@ -43,13 +43,13 @@
         "author": "wanzhenchn",
         "prs_submitted": 30,
         "prs_merged": 8,
-        "commits": 25
+        "commits": 23
       },
       {
         "author": "yhl-amd",
         "prs_submitted": 29,
         "prs_merged": 0,
-        "commits": 30
+        "commits": 28
       },
       {
         "author": "whx-sjtu",
@@ -61,7 +61,13 @@
         "author": "Jasen2201",
         "prs_submitted": 28,
         "prs_merged": 0,
-        "commits": 21
+        "commits": 20
+      },
+      {
+        "author": "ZhangLirong-amd",
+        "prs_submitted": 24,
+        "prs_merged": 4,
+        "commits": 39
       },
       {
         "author": "MengqingCao",
@@ -74,26 +80,20 @@
         "prs_submitted": 19,
         "prs_merged": 0,
         "commits": 0
-      },
-      {
-        "author": "XiaobingSuper",
-        "prs_submitted": 18,
-        "prs_merged": 0,
-        "commits": 9
       }
     ],
     "bus_factor": 5
   },
   "issue_health": {
-    "total_open": 178,
+    "total_open": 180,
     "opened_this_week": 16,
     "closed_this_week": 1,
-    "unanswered": 41
+    "unanswered": 42
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 1.4,
+    "days_since_last": 2.3,
     "avg_interval_days": 7.7,
     "total_releases": 5,
     "latest_tag": "atomesh-v0.2.0"

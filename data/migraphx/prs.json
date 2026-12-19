@@ -1,15 +1,15 @@
 {
-  "collected_at": "2026-12-18T14:29:23Z",
+  "collected_at": "2026-12-19T13:41:10Z",
   "prs": [
     {
-      "number": 5737,
-      "title": "Share tuple elements between copies of an argument",
-      "author": "anilmartha",
+      "number": 5554,
+      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
+      "author": "klin-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-18T14:01:55Z",
-      "updated_at": "2026-12-18T14:03:20Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5737",
+      "created_at": "2026-11-17T12:29:28Z",
+      "updated_at": "2026-12-19T13:27:24Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
       "labels": [],
       "draft": false
     },
@@ -20,8 +20,61 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-18T12:52:08Z",
-      "updated_at": "2026-12-18T12:55:44Z",
+      "updated_at": "2026-12-18T20:25:21Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5736",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5737,
+      "title": "Share tuple elements between copies of an argument",
+      "author": "anilmartha",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T14:01:55Z",
+      "updated_at": "2026-12-18T20:06:37Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5737",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5739,
+      "title": "Onnxruntime Weekly Sync 2026-12-18",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T17:12:32Z",
+      "updated_at": "2026-12-18T17:12:37Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5739",
+      "labels": [
+        "onnxruntime",
+        "dependencies",
+        "skip bot checks",
+        "automated"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5738,
+      "title": "Remove additions of zero on symbolic shapes before split_sym_dim",
+      "author": "anilmartha",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T16:41:20Z",
+      "updated_at": "2026-12-18T16:45:43Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5738",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5718,
+      "title": "Add the E8M0 (MX block scale) data type (AIMIGRAPHX-1392)",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:03:15Z",
+      "updated_at": "2026-12-18T14:43:10Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5718",
       "labels": [],
       "draft": false
     },
@@ -73,18 +126,6 @@
       "created_at": "2026-12-08T13:02:23Z",
       "updated_at": "2026-12-18T10:26:12Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5682",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5718,
-      "title": "Add the E8M0 (MX block scale) data type (AIMIGRAPHX-1392)",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T16:03:15Z",
-      "updated_at": "2026-12-18T10:08:04Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5718",
       "labels": [],
       "draft": false
     },
@@ -147,18 +188,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5656",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 5554,
-      "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T12:29:28Z",
-      "updated_at": "2026-12-17T15:14:45Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 5728,

@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T14:31:01Z",
+  "collected_at": "2026-12-19T13:43:08Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
@@ -9,22 +9,40 @@
       "closed": 0
     },
     "last_week": {
-      "opened": 8,
-      "merged": 12,
+      "opened": 9,
+      "merged": 13,
       "closed": 0
     },
-    "median_time_to_merge_hours": 179.3,
+    "median_time_to_merge_hours": 173.0,
     "merge_count": 30,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 22,
-    "total_contributors": 36,
+    "active_this_week": 21,
+    "total_contributors": 35,
     "top_contributors": [
       {
         "author": "umangyadav",
         "prs_submitted": 6,
         "prs_merged": 5,
+        "commits": 0
+      },
+      {
+        "author": "njriasan",
+        "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "erizheng-amd",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "willghatch",
+        "prs_submitted": 3,
+        "prs_merged": 2,
         "commits": 0
       },
       {
@@ -40,21 +58,9 @@
         "commits": 0
       },
       {
-        "author": "tnguyeng",
-        "prs_submitted": 3,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
         "author": "Dewei-Wang-sh",
         "prs_submitted": 2,
         "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "willghatch",
-        "prs_submitted": 2,
-        "prs_merged": 1,
         "commits": 0
       },
       {
@@ -70,24 +76,18 @@
         "commits": 0
       },
       {
-        "author": "erizheng-amd",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
         "author": "he-yufeng",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       }
     ],
-    "bus_factor": 7
+    "bus_factor": 6
   },
   "issue_health": {
     "total_open": 29,
     "opened_this_week": 1,
-    "closed_this_week": 7,
+    "closed_this_week": 8,
     "unanswered": 11
   },
   "ci_health": {
@@ -110,7 +110,7 @@
     }
   },
   "release_cadence": {
-    "days_since_last": 51.8,
+    "days_since_last": 52.8,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"

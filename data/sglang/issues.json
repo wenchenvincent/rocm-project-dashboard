@@ -1,14 +1,136 @@
 {
-  "collected_at": "2026-12-18T14:29:18Z",
+  "collected_at": "2026-12-19T13:41:03Z",
   "issues": [
+    {
+      "number": 45847,
+      "title": "[Failure Tracker] PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-10-22T16:44:47Z",
+      "updated_at": "2026-12-19T13:32:51Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
+      "labels": [
+        "ci-failure-tracker"
+      ]
+    },
+    {
+      "number": 17050,
+      "title": "[Tracking] CI Test Failures and Fixes",
+      "author": "alisonshao",
+      "state": "open",
+      "created_at": "2026-01-14T01:49:31Z",
+      "updated_at": "2026-12-19T12:55:02Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 46462,
+      "title": "AMD Development Roadmap (2026 Q4)",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-10-25T20:21:48Z",
+      "updated_at": "2026-12-19T12:09:26Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46462",
+      "labels": []
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2026-12-19T11:45:57Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
+      "labels": []
+    },
     {
       "number": 42752,
       "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
       "author": "nvpohanh",
       "state": "open",
       "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-18T14:27:59Z",
+      "updated_at": "2026-12-19T10:52:12Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 59561,
+      "title": "[Bug][ROCm] Phi-3-mini-4k-instruct returns incoherent text with the aiter attention backend on MI300X (triton is fine)",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-12-19T04:05:58Z",
+      "updated_at": "2026-12-19T08:23:48Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59561",
+      "labels": []
+    },
+    {
+      "number": 46900,
+      "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
+      "author": "vivienfanghuagood",
+      "state": "open",
+      "created_at": "2026-10-28T00:39:48Z",
+      "updated_at": "2026-12-19T07:52:40Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46900",
+      "labels": []
+    },
+    {
+      "number": 59591,
+      "title": "[RFC] Declarative MoE Execution, Weight-Layout & Capacity Budget Planner",
+      "author": "007Taylor",
+      "state": "open",
+      "created_at": "2026-12-19T06:51:22Z",
+      "updated_at": "2026-12-19T06:52:30Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59591",
+      "labels": []
+    },
+    {
+      "number": 59387,
+      "title": "[RFC] Add HostShmAllreduce fallback for non-XGMI / non-P2P PCIe multi-GPU (RDNA3/RDNA4 gfx1100/gfx1201 & consumer CUDA)",
+      "author": "znwang-gpu",
+      "state": "open",
+      "created_at": "2026-12-18T11:08:26Z",
+      "updated_at": "2026-12-19T06:19:46Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59387",
+      "labels": []
+    },
+    {
+      "number": 57311,
+      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
+      "author": "vincentzed",
+      "state": "open",
+      "created_at": "2026-12-11T14:38:05Z",
+      "updated_at": "2026-12-19T02:05:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
+      "labels": []
+    },
+    {
+      "number": 55240,
+      "title": "AMD Qwen4 Day-0",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-12-04T05:13:28Z",
+      "updated_at": "2026-12-18T17:41:27Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55240",
+      "labels": []
+    },
+    {
+      "number": 48968,
+      "title": "[Bug] [AMD] --enable-deterministic-inference fails at startup on RDNA: batch-invariant matmul needs 99 KB LDS (64 KB available)",
+      "author": "twoask",
+      "state": "open",
+      "created_at": "2026-11-06T21:15:13Z",
+      "updated_at": "2026-12-18T17:29:32Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/48968",
+      "labels": []
+    },
+    {
+      "number": 47167,
+      "title": "[Bug] Tools + JSON-schema format cannot be combined: Kimi-K3 returns 400, glm47 / DeepSeek silently drop tool calls and invent the answer (breaks Codex --output-schema)",
+      "author": "Monstertail",
+      "state": "open",
+      "created_at": "2026-10-29T01:39:05Z",
+      "updated_at": "2026-12-18T15:34:44Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/47167",
       "labels": []
     },
     {
@@ -19,16 +141,6 @@
       "created_at": "2026-10-20T10:04:23Z",
       "updated_at": "2026-12-18T14:21:11Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45373",
-      "labels": []
-    },
-    {
-      "number": 57311,
-      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
-      "author": "vincentzed",
-      "state": "open",
-      "created_at": "2026-12-11T14:38:05Z",
-      "updated_at": "2026-12-18T14:05:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
       "labels": []
     },
     {
@@ -44,28 +156,6 @@
       ]
     },
     {
-      "number": 17050,
-      "title": "[Tracking] CI Test Failures and Fixes",
-      "author": "alisonshao",
-      "state": "open",
-      "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-18T13:48:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
-      "labels": []
-    },
-    {
-      "number": 45847,
-      "title": "[Failure Tracker] PR Test (AMD)",
-      "author": "bingxche",
-      "state": "open",
-      "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-18T13:43:11Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
-      "labels": [
-        "ci-failure-tracker"
-      ]
-    },
-    {
       "number": 58049,
       "title": "[NPU] Follow-up: align FP8 SwiGLU clamp-before-SiLU and move npu_clipped_swiglu into sgl-kernel-npu",
       "author": "IceShip423",
@@ -73,26 +163,6 @@
       "created_at": "2026-12-14T13:15:26Z",
       "updated_at": "2026-12-18T11:59:43Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/58049",
-      "labels": []
-    },
-    {
-      "number": 46900,
-      "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
-      "author": "vivienfanghuagood",
-      "state": "open",
-      "created_at": "2026-10-28T00:39:48Z",
-      "updated_at": "2026-12-18T11:51:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46900",
-      "labels": []
-    },
-    {
-      "number": 59387,
-      "title": "[RFC] Add HostShmAllreduce fallback for non-XGMI / non-P2P PCIe multi-GPU (RDNA3/RDNA4 gfx1100/gfx1201 & consumer CUDA)",
-      "author": "znwang-gpu",
-      "state": "open",
-      "created_at": "2026-12-18T11:08:26Z",
-      "updated_at": "2026-12-18T11:44:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59387",
       "labels": []
     },
     {
@@ -176,26 +246,6 @@
       "labels": [
         "ci"
       ]
-    },
-    {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-12-17T03:04:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
-      "labels": []
-    },
-    {
-      "number": 48968,
-      "title": "[Bug] [AMD] --enable-deterministic-inference fails at startup on RDNA: batch-invariant matmul needs 99 KB LDS (64 KB available)",
-      "author": "twoask",
-      "state": "open",
-      "created_at": "2026-11-06T21:15:13Z",
-      "updated_at": "2026-12-17T01:48:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/48968",
-      "labels": []
     },
     {
       "number": 55973,
@@ -362,16 +412,6 @@
       "labels": []
     },
     {
-      "number": 57534,
-      "title": "[Feature] HiCache TMA transfer: spread the 4 CTAs over both dies on B200 (host loads stop at ~37 GB/s instead of ~52 GB/s on 1024 B KV rows)",
-      "author": "taekyounghan",
-      "state": "open",
-      "created_at": "2026-12-12T16:54:30Z",
-      "updated_at": "2026-12-12T17:18:19Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57534",
-      "labels": []
-    },
-    {
       "number": 57486,
       "title": "[Bug] Mori PD transfer backend accepts unauthenticated REGISTER/TRANSFER control messages and unbounded memory-descriptor lists on the prefill rank socket",
       "author": "yyymk",
@@ -379,29 +419,6 @@
       "created_at": "2026-12-12T10:03:41Z",
       "updated_at": "2026-12-12T11:21:02Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/57486",
-      "labels": []
-    },
-    {
-      "number": 51383,
-      "title": "[Feature] [RFC] diffusion: Cold start in about 20 s for diffusion models (MiniMax-H3 80 \u2192 20 s; same PRs on Wan 2.1 and LTX-2.5)",
-      "author": "weiyan-creatify",
-      "state": "open",
-      "created_at": "2026-11-19T00:12:45Z",
-      "updated_at": "2026-12-12T09:46:03Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/51383",
-      "labels": [
-        "diffusion",
-        "highest-priority"
-      ]
-    },
-    {
-      "number": 57300,
-      "title": "[Bug] DSV4 fused Triton sparse MLA decode kernels crash on topk_length=None, total_tokens >= 65536, empty batches, >2GB KV cache on CUDA, and perform OOB global reads on invalid indices",
-      "author": "Chosen-David",
-      "state": "open",
-      "created_at": "2026-12-11T13:06:42Z",
-      "updated_at": "2026-12-11T13:06:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57300",
       "labels": []
     },
     {
@@ -443,38 +460,6 @@
       "updated_at": "2026-12-10T07:58:11Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/56971",
       "labels": []
-    },
-    {
-      "number": 56873,
-      "title": "[Bug] [AMD] v1.0.0 MI300X image: routed-expert swiglu_limit not applied (bundled aiter 581579ab); fixed on main",
-      "author": "kevinwang-gfx9",
-      "state": "open",
-      "created_at": "2026-12-10T02:17:42Z",
-      "updated_at": "2026-12-10T02:17:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/56873",
-      "labels": []
-    },
-    {
-      "number": 48766,
-      "title": "[RFC] Support SID-based generative retrieval with constrained decoding and optimized beam search",
-      "author": "vedantjh2",
-      "state": "open",
-      "created_at": "2026-11-06T01:42:25Z",
-      "updated_at": "2026-12-09T22:37:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/48766",
-      "labels": []
-    },
-    {
-      "number": 50045,
-      "title": "SGLang 1.0 Release Tracker",
-      "author": "hnyls2002",
-      "state": "open",
-      "created_at": "2026-11-12T07:42:20Z",
-      "updated_at": "2026-12-09T14:10:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/50045",
-      "labels": [
-        "roadmap"
-      ]
     },
     {
       "number": 56686,
@@ -534,36 +519,6 @@
       "created_at": "2026-12-04T16:22:42Z",
       "updated_at": "2026-12-05T03:38:48Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/55394",
-      "labels": []
-    },
-    {
-      "number": 54722,
-      "title": "[Bug] `--attention-backend aiter` without aiter installed fails deep in forward with `NameError` instead of a clear startup error",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-02T14:31:36Z",
-      "updated_at": "2026-12-02T14:31:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54722",
-      "labels": []
-    },
-    {
-      "number": 54290,
-      "title": "[Bug] Baichuan2-13B-Base silently drops ALiBi on CUDA under default attention selection",
-      "author": "sha7doww",
-      "state": "open",
-      "created_at": "2026-12-01T02:53:30Z",
-      "updated_at": "2026-12-01T04:54:38Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54290",
-      "labels": []
-    },
-    {
-      "number": 53652,
-      "title": "[Bug] ROCm Qwen3.5 MoE FP8: decode CUDA graph capture fails at batch size > 1",
-      "author": "florianleibert",
-      "state": "open",
-      "created_at": "2026-11-28T00:31:30Z",
-      "updated_at": "2026-11-29T20:10:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/53652",
       "labels": []
     }
   ]

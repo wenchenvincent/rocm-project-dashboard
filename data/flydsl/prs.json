@@ -1,15 +1,55 @@
 {
-  "collected_at": "2026-12-18T14:30:17Z",
+  "collected_at": "2026-12-19T13:42:08Z",
   "prs": [
     {
-      "number": 1631,
-      "title": "[Runtime] Cover gfx1100-gfx1153 and gfx1200 in the LDS capacity map",
-      "author": "mgehre-amd",
+      "number": 1634,
+      "title": "[DSL][Bugfix] Use arith and vector bitcasts for narrow-float experimental.inst operands",
+      "author": "jhinpan",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-18T12:20:24Z",
-      "updated_at": "2026-12-18T12:40:14Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1631",
+      "created_at": "2026-12-19T10:32:13Z",
+      "updated_at": "2026-12-19T10:36:03Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1634",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1632,
+      "title": "[Kernel][Bugfix] Use K_SWZ_ROWMASK for FlashAttention K LDS DMA swizzle",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-19T10:32:03Z",
+      "updated_at": "2026-12-19T10:35:59Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1632",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1633,
+      "title": "[Kernel][Bugfix] Lower block_m=256 FlashAttention K/V row guards to scf.if",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-19T10:32:08Z",
+      "updated_at": "2026-12-19T10:35:31Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1633",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1629,
+      "title": "[Kernel] Add QSA sparse decode attention for gfx950",
+      "author": "Arist12",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T10:46:31Z",
+      "updated_at": "2026-12-19T10:28:40Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1629",
       "labels": [],
       "draft": false
     },
@@ -20,10 +60,34 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-17T09:27:52Z",
-      "updated_at": "2026-12-18T10:11:55Z",
+      "updated_at": "2026-12-19T02:25:17Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1628",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 1626,
+      "title": "[Bugfix] Convert vectors to the tensor element type in Tensor.store",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T08:26:34Z",
+      "updated_at": "2026-12-19T02:05:43Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1626",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1624,
+      "title": "[LLVM] Update pin to CoExecScheduler base 1cc8189160",
+      "author": "jli-melchior",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T02:11:45Z",
+      "updated_at": "2026-12-18T15:22:17Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1624",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 1596,
@@ -41,18 +105,6 @@
       "draft": false
     },
     {
-      "number": 1624,
-      "title": "[LLVM] Update pin to CoExecScheduler base 1cc8189160",
-      "author": "jli-melchior",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T02:11:45Z",
-      "updated_at": "2026-12-18T02:51:55Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1624",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1603,
       "title": "[Kernel][Perf] Launch rmsnorm_autotuned through a cached compiled handle",
       "author": "menglcai-amd",
@@ -64,18 +116,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1626,
-      "title": "[Bugfix] Convert vectors to the tensor element type in Tensor.store",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T08:26:34Z",
-      "updated_at": "2026-12-17T22:56:56Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1626",
-      "labels": [],
       "draft": false
     },
     {
@@ -123,32 +163,6 @@
       "created_at": "2026-12-08T02:54:34Z",
       "updated_at": "2026-12-17T12:41:21Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1625,
-      "title": "[gfx1250] Add opt-in IOD-local BF16 MAB GEMM weights",
-      "author": "Zzz9990",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T08:02:38Z",
-      "updated_at": "2026-12-17T12:39:31Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1625",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1629,
-      "title": "[Kernel] Add QSA sparse decode attention for gfx950",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T10:46:31Z",
-      "updated_at": "2026-12-17T10:46:33Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1629",
       "labels": [],
       "draft": false
     },
@@ -202,20 +216,6 @@
       "updated_at": "2026-12-17T09:24:12Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1537",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1627,
-      "title": "[Bugfix] Skip invalid expert ids in MoE sorting",
-      "author": "Arist12",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T08:45:48Z",
-      "updated_at": "2026-12-17T08:46:08Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1627",
-      "labels": [
-        "kernels"
-      ],
       "draft": false
     },
     {
@@ -1568,6 +1568,46 @@
       "updated_at": "2026-08-20T09:11:05Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1012",
       "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1631,
+      "title": "[Runtime] Cover gfx1100-gfx1153 and gfx1200 in the LDS capacity map",
+      "author": "mgehre-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-18T12:20:24Z",
+      "updated_at": "2026-12-19T02:09:00Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1631",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1627,
+      "title": "[Bugfix] Skip invalid expert ids in MoE sorting",
+      "author": "Arist12",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-17T08:45:48Z",
+      "updated_at": "2026-12-19T02:06:37Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1627",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1625,
+      "title": "[gfx1250] Add opt-in IOD-local BF16 MAB GEMM weights",
+      "author": "Zzz9990",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-17T08:02:38Z",
+      "updated_at": "2026-12-19T01:28:38Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1625",
+      "labels": [
+        "kernels"
+      ],
       "draft": false
     },
     {
