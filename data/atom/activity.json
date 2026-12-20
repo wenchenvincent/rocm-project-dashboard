@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-19T13:44:54Z",
+  "collected_at": "2026-12-20T13:56:30Z",
   "project": "atom",
   "repo": "ROCm/ATOM",
   "pr_velocity": {
     "this_week": {
-      "opened": 188,
-      "merged": 85,
-      "closed": 85
+      "opened": 190,
+      "merged": 79,
+      "closed": 86
     },
     "last_week": {
-      "opened": 190,
-      "merged": 91,
-      "closed": 45
+      "opened": 177,
+      "merged": 94,
+      "closed": 44
     },
-    "median_time_to_merge_hours": 96.6,
-    "merge_count": 180,
-    "stale_prs": 182
+    "median_time_to_merge_hours": 99.8,
+    "merge_count": 178,
+    "stale_prs": 190
   },
   "contributors": {
     "active_this_week": 55,
@@ -28,16 +28,16 @@
         "commits": 4
       },
       {
+        "author": "ZhiweiYan-96",
+        "prs_submitted": 40,
+        "prs_merged": 2,
+        "commits": 8
+      },
+      {
         "author": "JiaoliangYu",
         "prs_submitted": 39,
         "prs_merged": 0,
         "commits": 14
-      },
-      {
-        "author": "ZhiweiYan-96",
-        "prs_submitted": 38,
-        "prs_merged": 2,
-        "commits": 9
       },
       {
         "author": "wanzhenchn",
@@ -46,34 +46,34 @@
         "commits": 23
       },
       {
+        "author": "whx-sjtu",
+        "prs_submitted": 29,
+        "prs_merged": 8,
+        "commits": 32
+      },
+      {
         "author": "yhl-amd",
         "prs_submitted": 29,
         "prs_merged": 0,
         "commits": 28
       },
       {
-        "author": "whx-sjtu",
-        "prs_submitted": 28,
-        "prs_merged": 8,
-        "commits": 33
-      },
-      {
         "author": "Jasen2201",
         "prs_submitted": 28,
         "prs_merged": 0,
-        "commits": 20
+        "commits": 18
       },
       {
         "author": "ZhangLirong-amd",
-        "prs_submitted": 24,
-        "prs_merged": 4,
+        "prs_submitted": 26,
+        "prs_merged": 5,
         "commits": 39
       },
       {
         "author": "MengqingCao",
         "prs_submitted": 22,
         "prs_merged": 1,
-        "commits": 18
+        "commits": 17
       },
       {
         "author": "Boss2002n",
@@ -85,15 +85,15 @@
     "bus_factor": 5
   },
   "issue_health": {
-    "total_open": 180,
+    "total_open": 182,
     "opened_this_week": 16,
     "closed_this_week": 1,
-    "unanswered": 42
+    "unanswered": 44
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 2.3,
+    "days_since_last": 3.3,
     "avg_interval_days": 7.7,
     "total_releases": 5,
     "latest_tag": "atomesh-v0.2.0"

@@ -1,6 +1,31 @@
 {
-  "collected_at": "2026-12-19T13:41:58Z",
+  "collected_at": "2026-12-20T13:54:04Z",
   "issues": [
+    {
+      "number": 4667,
+      "title": "[atomrl] Pre-rollout prompt filtering (GRESO): skip likely zero-variance prompts before rollout",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2026-12-20T04:29:44Z",
+      "updated_at": "2026-12-20T04:31:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4667",
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "number": 4665,
+      "title": "[Perf Regression] 8 config(s) regressed @ 09f0f52c",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-19T23:26:56Z",
+      "updated_at": "2026-12-19T23:26:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4665",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
     {
       "number": 4567,
       "title": "[gfx1250] NVFP4 MLA KV (kv_cache_dtype=nvfp4) crashes in DP decode warmup before KV sizing: Nvfp4MlaFormat.cache is None",

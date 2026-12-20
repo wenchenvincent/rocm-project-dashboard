@@ -1,43 +1,43 @@
 {
-  "collected_at": "2026-12-19T13:43:11Z",
+  "collected_at": "2026-12-20T13:54:58Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 26,
-      "merged": 18,
-      "closed": 3
+      "opened": 25,
+      "merged": 12,
+      "closed": 4
     },
     "last_week": {
-      "opened": 52,
-      "merged": 30,
-      "closed": 11
+      "opened": 49,
+      "merged": 34,
+      "closed": 10
     },
     "median_time_to_merge_hours": 74.3,
-    "merge_count": 49,
-    "stale_prs": 73
+    "merge_count": 47,
+    "stale_prs": 75
   },
   "contributors": {
-    "active_this_week": 17,
+    "active_this_week": 14,
     "total_contributors": 67,
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 38,
-        "prs_merged": 16,
-        "commits": 27
+        "prs_submitted": 37,
+        "prs_merged": 15,
+        "commits": 25
       },
       {
         "author": "pfultz2",
         "prs_submitted": 36,
         "prs_merged": 2,
-        "commits": 6
+        "commits": 4
       },
       {
         "author": "VishalX",
         "prs_submitted": 16,
         "prs_merged": 16,
-        "commits": 18
+        "commits": 17
       },
       {
         "author": "menglcai-amd",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 22.1,
+    "days_since_last": 23.1,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

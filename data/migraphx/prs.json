@@ -1,6 +1,186 @@
 {
-  "collected_at": "2026-12-19T13:41:10Z",
+  "collected_at": "2026-12-20T13:53:18Z",
   "prs": [
+    {
+      "number": 5562,
+      "title": "split_sym_dim: specialize the branches of an If with a run-time condition",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T16:49:27Z",
+      "updated_at": "2026-12-20T12:47:42Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5562",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5520,
+      "title": "Resolve Slice bounds computed from a comparison of the axis length",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T05:54:07Z",
+      "updated_at": "2026-12-20T10:30:56Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5520",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5680,
+      "title": "Evaluate loops with constant inputs at compile time",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T12:42:22Z",
+      "updated_at": "2026-12-20T08:56:13Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5680",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5661,
+      "title": "Enable the FP16 Winograd F(2,3) kernel on gfx1100",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T02:04:51Z",
+      "updated_at": "2026-12-20T08:11:44Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5661",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5740,
+      "title": "Fix GPU If argument binding and branches that return an outer input",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-20T06:37:52Z",
+      "updated_at": "2026-12-20T06:38:47Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5740",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5522,
+      "title": "Lower a bounded dynamic_range to the host on the GPU",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T06:24:01Z",
+      "updated_at": "2026-12-20T05:53:48Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5522",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5686,
+      "title": "Sort only the boxes that reach the score threshold in the GPU NonMaxSuppression sort",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T20:05:30Z",
+      "updated_at": "2026-12-20T05:28:20Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5686",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5684,
+      "title": "Compare boxes only with selected boxes in the GPU NonMaxSuppression filter",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T14:27:58Z",
+      "updated_at": "2026-12-20T05:26:16Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5684",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5560,
+      "title": "Allow If branches with different symbolic output shapes",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T16:31:21Z",
+      "updated_at": "2026-12-20T00:12:17Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5560",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5555,
+      "title": "Keep the rank of a one-element tensor in rewrites that meet a scalar",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T13:41:33Z",
+      "updated_at": "2026-12-19T23:52:44Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5555",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5538,
+      "title": "Fix a GPU Loop body that returns a fixed_pad",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-14T09:11:51Z",
+      "updated_at": "2026-12-19T23:44:25Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5538",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5521,
+      "title": "Accept Loop body outputs with fixed symbolic shapes",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T05:54:11Z",
+      "updated_at": "2026-12-19T22:57:45Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5521",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5514,
+      "title": "Support symbolic pads in pad and parse Pad with pads that resolve to symbolic expressions",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T01:51:45Z",
+      "updated_at": "2026-12-19T21:42:09Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5514",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5683,
+      "title": "Use hip::load_scalar for single-element slice bounds on the GPU",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T13:09:26Z",
+      "updated_at": "2026-12-19T19:31:13Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5683",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5556,
+      "title": "split_sym_dim: specialize attention over a variable KV cache",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T13:41:49Z",
+      "updated_at": "2026-12-19T17:20:41Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5556",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 5554,
       "title": "Unify the symbolic dims an elementwise op requires to be equal across a parameter",
@@ -8,8 +188,20 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-17T12:29:28Z",
-      "updated_at": "2026-12-19T13:27:24Z",
+      "updated_at": "2026-12-19T15:11:15Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5554",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5724,
+      "title": "Mixed FP8/FP4, E4M3 block scales and block 16 for scaled GEMMs on gfx1250",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T14:32:21Z",
+      "updated_at": "2026-12-19T14:35:51Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5724",
       "labels": [],
       "draft": false
     },
@@ -130,30 +322,6 @@
       "draft": false
     },
     {
-      "number": 5724,
-      "title": "Mixed FP8/FP4, E4M3 block scales and block 16 for scaled GEMMs on gfx1250",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T14:32:21Z",
-      "updated_at": "2026-12-18T09:32:57Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5724",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5520,
-      "title": "Resolve Slice bounds computed from a comparison of the axis length",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T05:54:07Z",
-      "updated_at": "2026-12-17T22:54:41Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5520",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5638,
       "title": "Fix ConvTranspose output_padding when pads are not zero",
       "author": "menglcai-amd",
@@ -176,18 +344,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5523",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 5656,
-      "title": "Gate conv3x3s2 on gfx11 and gfx12 and run its GPU test there",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T01:16:02Z",
-      "updated_at": "2026-12-17T15:38:13Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5656",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 5728,
@@ -424,78 +580,6 @@
       "draft": true
     },
     {
-      "number": 5522,
-      "title": "Lower a bounded dynamic_range to the host on the GPU",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T06:24:01Z",
-      "updated_at": "2026-12-15T13:22:53Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5522",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5555,
-      "title": "Keep the rank of a one-element tensor in rewrites that meet a scalar",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:41:33Z",
-      "updated_at": "2026-12-15T13:22:27Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5555",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5521,
-      "title": "Accept Loop body outputs with fixed symbolic shapes",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T05:54:11Z",
-      "updated_at": "2026-12-15T13:22:16Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5521",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5538,
-      "title": "Fix a GPU Loop body that returns a fixed_pad",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-14T09:11:51Z",
-      "updated_at": "2026-12-15T13:20:29Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5538",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5514,
-      "title": "Support symbolic pads in pad and parse Pad with pads that resolve to symbolic expressions",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T01:51:45Z",
-      "updated_at": "2026-12-15T05:49:48Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5514",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5556,
-      "title": "split_sym_dim: specialize attention over a variable KV cache",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:41:49Z",
-      "updated_at": "2026-12-15T05:44:33Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5556",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5716,
       "title": "simplify_algebra: merge constant clip chains (replaces #5691)",
       "author": "GraceWangA",
@@ -559,18 +643,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/4381",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 5562,
-      "title": "split_sym_dim: specialize the branches of an If with a run-time condition",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T16:49:27Z",
-      "updated_at": "2026-12-12T07:04:22Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5562",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 3478,
@@ -659,18 +731,6 @@
       "draft": false
     },
     {
-      "number": 5661,
-      "title": "Enable the FP16 Winograd F(2,3) kernel on gfx1100",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T02:04:51Z",
-      "updated_at": "2026-12-11T02:32:49Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5661",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5498,
       "title": "Add rewrite_gather_dot pass to compute MoE expert dots as one batched dot",
       "author": "pfultz2",
@@ -730,18 +790,6 @@
       "labels": [
         "DO NOT MERGE"
       ],
-      "draft": false
-    },
-    {
-      "number": 5560,
-      "title": "Allow If branches with different symbolic output shapes",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T16:31:21Z",
-      "updated_at": "2026-12-10T05:31:34Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5560",
-      "labels": [],
       "draft": false
     },
     {
@@ -815,54 +863,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5688",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 5686,
-      "title": "Sort only the boxes that reach the score threshold in the GPU NonMaxSuppression sort",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T20:05:30Z",
-      "updated_at": "2026-12-09T11:39:03Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5686",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 5684,
-      "title": "Compare boxes only with selected boxes in the GPU NonMaxSuppression filter",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T14:27:58Z",
-      "updated_at": "2026-12-08T14:27:58Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5684",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 5683,
-      "title": "Use hip::load_scalar for single-element slice bounds on the GPU",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T13:09:26Z",
-      "updated_at": "2026-12-08T13:09:26Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5683",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 5680,
-      "title": "Evaluate loops with constant inputs at compile time",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T12:42:22Z",
-      "updated_at": "2026-12-08T12:42:22Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5680",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 5677,
@@ -3099,18 +3099,6 @@
       "created_at": "2026-11-17T16:10:59Z",
       "updated_at": "2026-12-02T08:58:13Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5558",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5548,
-      "title": "Let the ONNX parser use given values for an input",
-      "author": "klin-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-17T08:22:09Z",
-      "updated_at": "2026-12-02T07:06:29Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5548",
       "labels": [],
       "draft": false
     }

@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T13:41:03Z",
+  "collected_at": "2026-12-20T13:53:13Z",
   "issues": [
     {
       "number": 45847,
@@ -7,7 +7,7 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-19T13:32:51Z",
+      "updated_at": "2026-12-20T13:39:11Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -19,8 +19,98 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-19T12:55:02Z",
+      "updated_at": "2026-12-20T13:19:36Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 59908,
+      "title": "[Bug] RotaryEmbedding crashes with RuntimeError or SIGFPE (0/0 integer division) on idle DP-Attention ranks under DpPaddingMode.SUM_LEN",
+      "author": "frezcirno",
+      "state": "open",
+      "created_at": "2026-12-20T13:14:58Z",
+      "updated_at": "2026-12-20T13:14:58Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59908",
+      "labels": []
+    },
+    {
+      "number": 59888,
+      "title": "[Bug] `--speculative-adaptive` + `--speculative-use-rejection-sampling`: server crashes on the first sampled steps=0 round (`ValueError: Rejection sampling requires a target-vocab draft proposal distribution`)",
+      "author": "zhenwen-liang",
+      "state": "open",
+      "created_at": "2026-12-20T11:29:45Z",
+      "updated_at": "2026-12-20T11:29:45Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59888",
+      "labels": []
+    },
+    {
+      "number": 59235,
+      "title": "[RFC] Partitioned unified-memory devices: quota detection and weight-aware KV sizing (follow-up to #47655)",
+      "author": "Woody-Hu",
+      "state": "open",
+      "created_at": "2026-12-18T01:26:36Z",
+      "updated_at": "2026-12-20T06:18:21Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59235",
+      "labels": []
+    },
+    {
+      "number": 59561,
+      "title": "[Bug][ROCm] Phi-3-mini-4k-instruct returns incoherent text with the aiter attention backend on MI300X (triton is fine)",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-12-19T04:05:58Z",
+      "updated_at": "2026-12-20T05:22:38Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59561",
+      "labels": []
+    },
+    {
+      "number": 46900,
+      "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
+      "author": "vivienfanghuagood",
+      "state": "open",
+      "created_at": "2026-10-28T00:39:48Z",
+      "updated_at": "2026-12-20T02:50:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46900",
+      "labels": []
+    },
+    {
+      "number": 59387,
+      "title": "[RFC] Add HostShmAllreduce fallback for non-XGMI / non-P2P PCIe multi-GPU (RDNA3/RDNA4 gfx1100/gfx1201 & consumer CUDA)",
+      "author": "znwang-gpu",
+      "state": "open",
+      "created_at": "2026-12-18T11:08:26Z",
+      "updated_at": "2026-12-20T02:50:16Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59387",
+      "labels": []
+    },
+    {
+      "number": 57311,
+      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
+      "author": "vincentzed",
+      "state": "open",
+      "created_at": "2026-12-11T14:38:05Z",
+      "updated_at": "2026-12-20T02:05:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
+      "labels": []
+    },
+    {
+      "number": 59710,
+      "title": "PagedTokenToKVPoolAllocator's decode accounting assumes page_size > 1, and only the SWA allocator enforces it",
+      "author": "DsThakurRawat",
+      "state": "open",
+      "created_at": "2026-12-19T18:29:49Z",
+      "updated_at": "2026-12-19T18:29:49Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59710",
+      "labels": []
+    },
+    {
+      "number": 59591,
+      "title": "[RFC] Declarative MoE Execution, Weight-Layout & Capacity Budget Planner",
+      "author": "007Taylor",
+      "state": "open",
+      "created_at": "2026-12-19T06:51:22Z",
+      "updated_at": "2026-12-19T18:14:37Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59591",
       "labels": []
     },
     {
@@ -54,56 +144,6 @@
       "labels": []
     },
     {
-      "number": 59561,
-      "title": "[Bug][ROCm] Phi-3-mini-4k-instruct returns incoherent text with the aiter attention backend on MI300X (triton is fine)",
-      "author": "SRKRZ23",
-      "state": "open",
-      "created_at": "2026-12-19T04:05:58Z",
-      "updated_at": "2026-12-19T08:23:48Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59561",
-      "labels": []
-    },
-    {
-      "number": 46900,
-      "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
-      "author": "vivienfanghuagood",
-      "state": "open",
-      "created_at": "2026-10-28T00:39:48Z",
-      "updated_at": "2026-12-19T07:52:40Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46900",
-      "labels": []
-    },
-    {
-      "number": 59591,
-      "title": "[RFC] Declarative MoE Execution, Weight-Layout & Capacity Budget Planner",
-      "author": "007Taylor",
-      "state": "open",
-      "created_at": "2026-12-19T06:51:22Z",
-      "updated_at": "2026-12-19T06:52:30Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59591",
-      "labels": []
-    },
-    {
-      "number": 59387,
-      "title": "[RFC] Add HostShmAllreduce fallback for non-XGMI / non-P2P PCIe multi-GPU (RDNA3/RDNA4 gfx1100/gfx1201 & consumer CUDA)",
-      "author": "znwang-gpu",
-      "state": "open",
-      "created_at": "2026-12-18T11:08:26Z",
-      "updated_at": "2026-12-19T06:19:46Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59387",
-      "labels": []
-    },
-    {
-      "number": 57311,
-      "title": "[NVIDIA] Qwen4-35B-A3B Blackwell Perf Tracking",
-      "author": "vincentzed",
-      "state": "open",
-      "created_at": "2026-12-11T14:38:05Z",
-      "updated_at": "2026-12-19T02:05:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57311",
-      "labels": []
-    },
-    {
       "number": 55240,
       "title": "AMD Qwen4 Day-0",
       "author": "HaiShaw",
@@ -121,16 +161,6 @@
       "created_at": "2026-11-06T21:15:13Z",
       "updated_at": "2026-12-18T17:29:32Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/48968",
-      "labels": []
-    },
-    {
-      "number": 47167,
-      "title": "[Bug] Tools + JSON-schema format cannot be combined: Kimi-K3 returns 400, glm47 / DeepSeek silently drop tool calls and invent the answer (breaks Codex --output-schema)",
-      "author": "Monstertail",
-      "state": "open",
-      "created_at": "2026-10-29T01:39:05Z",
-      "updated_at": "2026-12-18T15:34:44Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/47167",
       "labels": []
     },
     {
@@ -193,16 +223,6 @@
       "created_at": "2026-12-17T15:41:15Z",
       "updated_at": "2026-12-18T05:01:32Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/59142",
-      "labels": []
-    },
-    {
-      "number": 59235,
-      "title": "[RFC] Partitioned unified-memory devices: quota detection and weight-aware KV sizing (follow-up to #47655)",
-      "author": "Woody-Hu",
-      "state": "open",
-      "created_at": "2026-12-18T01:26:36Z",
-      "updated_at": "2026-12-18T01:26:36Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59235",
       "labels": []
     },
     {
@@ -509,16 +529,6 @@
       "created_at": "2026-12-01T12:01:04Z",
       "updated_at": "2026-12-05T08:34:23Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/54418",
-      "labels": []
-    },
-    {
-      "number": 55394,
-      "title": "sglang: no pip path for RDNA iGPU (gfx1151) \u2014 torch pin gap + CDNA-only srt_hip extras",
-      "author": "bobwei192-star",
-      "state": "open",
-      "created_at": "2026-12-04T16:22:42Z",
-      "updated_at": "2026-12-05T03:38:48Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55394",
       "labels": []
     }
   ]

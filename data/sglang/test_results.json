@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-19T13:42:48Z",
+  "collected_at": "2026-12-20T13:54:38Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "Nightly Test (AMD)",
-    "run_id": 50452380491,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/50452380491",
-    "run_date": "2026-12-19T08:59:27Z",
+    "run_id": 50589842640,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/50589842640",
+    "run_date": "2026-12-20T13:19:10Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 5,
@@ -16,7 +16,7 @@
     },
     "suites": [
       {
-        "name": "nightly-test-1-gpu-unit (rocm724, linux-mi300-1gpu-sglang) part 2",
+        "name": "nightly-test-1-gpu-unit (rocm720, linux-mi300-1gpu-sglang) part 1",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -25,7 +25,7 @@
         "errors": null
       },
       {
-        "name": "nightly-test-1-gpu-mi35x (rocm724, linux-mi35x-gpu-1)",
+        "name": "nightly-test-1-gpu-kernel (rocm720, linux-mi300-1gpu-sglang)",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -34,7 +34,7 @@
         "errors": null
       },
       {
-        "name": "nightly-test-1-gpu-unit (rocm724, linux-mi300-1gpu-sglang) part 1",
+        "name": "nightly-test-1-gpu-unit (rocm720, linux-mi300-1gpu-sglang) part 0",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -43,7 +43,7 @@
         "errors": null
       },
       {
-        "name": "nightly-test-1-gpu-unit (rocm724, linux-mi300-1gpu-sglang) part 0",
+        "name": "nightly-test-1-gpu-mi35x (rocm720, linux-mi35x-gpu-1)",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -52,7 +52,7 @@
         "errors": null
       },
       {
-        "name": "nightly-test-1-gpu-kernel (rocm724, linux-mi300-1gpu-sglang)",
+        "name": "nightly-test-1-gpu-unit (rocm720, linux-mi300-1gpu-sglang) part 2",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -64,30 +64,21 @@
   },
   "cuda": {
     "workflow_name": "PR Test",
-    "run_id": 50494322075,
-    "run_url": "https://github.com/sgl-project/sglang/actions/runs/50494322075",
-    "run_date": "2026-12-19T13:41:33Z",
+    "run_id": 50633552084,
+    "run_url": "https://github.com/sgl-project/sglang/actions/runs/50633552084",
+    "run_date": "2026-12-20T13:50:59Z",
     "conclusion": "failure",
     "summary": {
-      "total_jobs": 14,
+      "total_jobs": 15,
       "passed": 0,
       "failed": 1,
-      "skipped": 13,
+      "skipped": 14,
       "pass_rate": 0.0
     },
     "suites": [
       {
         "name": "call-pr-test-extra",
         "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "pr-test-finish",
-        "conclusion": "failure",
         "tests": null,
         "passed": null,
         "failed": null,
@@ -104,16 +95,7 @@
         "errors": null
       },
       {
-        "name": "base-b-test-${{ matrix.runner_config }}",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "base-a-test-cpu",
+        "name": "diffusion-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -140,7 +122,7 @@
         "errors": null
       },
       {
-        "name": "cli-test-cpu",
+        "name": "base-a-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -149,7 +131,7 @@
         "errors": null
       },
       {
-        "name": "base-c-test-${{ matrix.runner_config }}",
+        "name": "base-b-test-${{ matrix.runner_config }}",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -158,16 +140,7 @@
         "errors": null
       },
       {
-        "name": "NVIDIA base-c-test-4-gpu-gb300",
-        "conclusion": "skipped",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "diffusion-test-cpu",
+        "name": "vlm-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -177,6 +150,24 @@
       },
       {
         "name": "call-sgl-kernel-tests",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "pr-test-finish",
+        "conclusion": "failure",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "cli-test-cpu",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,
@@ -195,6 +186,24 @@
       },
       {
         "name": "base-c-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "base-c-test-${{ matrix.runner_config }}",
+        "conclusion": "skipped",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "NVIDIA base-c-test-4-gpu-gb300",
         "conclusion": "skipped",
         "tests": null,
         "passed": null,

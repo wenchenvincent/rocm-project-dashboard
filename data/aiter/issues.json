@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T13:41:44Z",
+  "collected_at": "2026-12-20T13:53:51Z",
   "issues": [
     {
       "number": 9218,
@@ -7,11 +7,21 @@
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-19T09:30:11Z",
+      "updated_at": "2026-12-20T07:42:09Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
         "triton-nightly"
       ]
+    },
+    {
+      "number": 9993,
+      "title": "[FlyDSL][Windows] import aiter crashes on Windows: unguarded os.register_at_fork in aot/flydsl warm-up modules",
+      "author": "aksugat",
+      "state": "open",
+      "created_at": "2026-12-20T06:18:28Z",
+      "updated_at": "2026-12-20T06:18:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9993",
+      "labels": []
     },
     {
       "number": 9933,

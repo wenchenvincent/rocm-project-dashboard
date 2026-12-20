@@ -1,31 +1,95 @@
 {
-  "collected_at": "2026-12-19T13:42:02Z",
+  "collected_at": "2026-12-20T13:54:06Z",
   "prs": [
     {
-      "number": 1265,
-      "title": "fix(build): keep frame pointers so abseil's stack walk stays on the stack",
+      "number": 1268,
+      "title": "refactor(umbp): drop unused block state and obsolete standalone branches",
       "author": "TianDi101",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-19T12:34:40Z",
-      "updated_at": "2026-12-19T12:39:15Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1265",
+      "created_at": "2026-12-20T12:17:46Z",
+      "updated_at": "2026-12-20T13:05:01Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1268",
       "labels": [
         "review-effort-high"
       ],
       "draft": false
     },
     {
+      "number": 1221,
+      "title": "feat(umbp): mori.umbp_tuning, what a tuner of pool rules needs to know",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T15:48:04Z",
+      "updated_at": "2026-12-20T12:16:10Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1221",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1260,
+      "title": "feat(umbp_tuning): the settings document tells a weight's log scale and a protected class's caution",
+      "author": "lixiufei-leo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T05:18:13Z",
+      "updated_at": "2026-12-20T11:47:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1260",
+      "labels": [
+        "review-effort-medium"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1258,
+      "title": "feat(umbp): reserve L1 slots while eviction writes drain",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T03:48:24Z",
+      "updated_at": "2026-12-20T08:47:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1258",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1211,
+      "title": "feat(umbp): peer-aware last copy for the L1 pools' backing store",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T06:33:17Z",
+      "updated_at": "2026-12-20T08:47:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1211",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1263,
-      "title": "fix(io,cco): reset HIP's last error on FabricMalloc and ccoMemAlloc failure returns",
+      "title": "fix(io,cco): reset HIP's last error when FabricMalloc, ccoMemAlloc or ccoDevCommCreate fails",
       "author": "JiaoliangYu",
       "state": "open",
       "merged": false,
       "created_at": "2026-12-19T09:31:03Z",
-      "updated_at": "2026-12-19T09:31:46Z",
+      "updated_at": "2026-12-20T04:32:16Z",
       "html_url": "https://github.com/ROCm/mori/pull/1263",
       "labels": [],
-      "draft": true
+      "draft": false
+    },
+    {
+      "number": 1200,
+      "title": "perf(umbp-l1): DRAM-tier loads copy to all of a pool's GPUs at once",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T12:52:05Z",
+      "updated_at": "2026-12-20T02:29:08Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1200",
+      "labels": [],
+      "draft": false
     },
     {
       "number": 1257,
@@ -34,7 +98,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-17T18:01:43Z",
-      "updated_at": "2026-12-19T08:15:10Z",
+      "updated_at": "2026-12-20T02:04:14Z",
       "html_url": "https://github.com/ROCm/mori/pull/1257",
       "labels": [
         "claude-review"
@@ -42,17 +106,55 @@
       "draft": false
     },
     {
-      "number": 1119,
-      "title": "feat(umbp): support multipart FABRIC HBM and canonical DRAM sharing",
-      "author": "wuyl1",
+      "number": 1115,
+      "title": "mori-ras CI : Add ASan/UBSan, TSan, MSan checks and nightly protocol fuzzing",
+      "author": "linchen1-robot",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-30T13:32:52Z",
-      "updated_at": "2026-12-19T07:53:53Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1119",
+      "created_at": "2026-11-30T06:52:02Z",
+      "updated_at": "2026-12-20T01:54:22Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1115",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1217,
+      "title": "feat(umbp): lock each SSD directory",
+      "author": "Hoipang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T10:27:08Z",
+      "updated_at": "2026-12-20T01:41:40Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1217",
       "labels": [
         "review-effort-high"
       ],
+      "draft": false
+    },
+    {
+      "number": 1216,
+      "title": "fix(umbp): CRC fixes in the SSD tier",
+      "author": "Hoipang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T10:24:19Z",
+      "updated_at": "2026-12-20T01:29:42Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1216",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1175,
+      "title": "fix(umbp): measure transfer time from Submit, not Wait",
+      "author": "Flink-ddd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T07:41:16Z",
+      "updated_at": "2026-12-20T01:14:51Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1175",
+      "labels": [],
       "draft": false
     },
     {
@@ -80,20 +182,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1256",
       "labels": [
         "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1260,
-      "title": "feat(umbp_tuning): the settings document tells a weight's log scale and a protected class's caution",
-      "author": "lixiufei-leo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T05:18:13Z",
-      "updated_at": "2026-12-19T01:50:30Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1260",
-      "labels": [
-        "review-effort-medium"
       ],
       "draft": false
     },
@@ -146,44 +234,6 @@
       "draft": true
     },
     {
-      "number": 1249,
-      "title": "fix(ep): make the internode lane-prefix count independent of the wavefront size",
-      "author": "paklui",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T00:24:12Z",
-      "updated_at": "2026-12-18T15:28:57Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1249",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1221,
-      "title": "feat(umbp): mori.umbp_tuning, what a tuner of pool rules needs to know",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T15:48:04Z",
-      "updated_at": "2026-12-18T13:22:26Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1221",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1175,
-      "title": "fix(umbp): measure transfer time from Submit, not Wait",
-      "author": "Flink-ddd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T07:41:16Z",
-      "updated_at": "2026-12-18T05:41:30Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1175",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1259,
       "title": "feat(umbp): switch L1 writeback policy on backing store pressure",
       "author": "TianDi101",
@@ -192,18 +242,6 @@
       "created_at": "2026-12-18T03:49:09Z",
       "updated_at": "2026-12-18T03:49:09Z",
       "html_url": "https://github.com/ROCm/mori/pull/1259",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1258,
-      "title": "feat(umbp): reserve L1 slots while eviction writes drain",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T03:48:24Z",
-      "updated_at": "2026-12-18T03:48:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1258",
       "labels": [],
       "draft": false
     },
@@ -258,20 +296,6 @@
       "draft": false
     },
     {
-      "number": 1216,
-      "title": "fix(umbp): CRC fixes in the SSD tier",
-      "author": "Hoipang",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T10:24:19Z",
-      "updated_at": "2026-12-17T09:40:36Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1216",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
       "number": 1163,
       "title": "fix(io): wait for CQ events instead of spinning in EVENT poll mode",
       "author": "Arist12",
@@ -281,20 +305,6 @@
       "updated_at": "2026-12-17T09:28:44Z",
       "html_url": "https://github.com/ROCm/mori/pull/1163",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1217,
-      "title": "feat(umbp): lock each SSD directory",
-      "author": "Hoipang",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T10:27:08Z",
-      "updated_at": "2026-12-17T09:19:56Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1217",
-      "labels": [
-        "review-effort-high"
-      ],
       "draft": false
     },
     {
@@ -334,18 +344,6 @@
       "created_at": "2026-12-16T12:17:29Z",
       "updated_at": "2026-12-17T03:22:29Z",
       "html_url": "https://github.com/ROCm/mori/pull/1246",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1115,
-      "title": "mori-ras CI : Add ASan/UBSan, TSan, MSan checks and nightly protocol fuzzing",
-      "author": "linchen1-robot",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T06:52:02Z",
-      "updated_at": "2026-12-17T01:44:38Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1115",
       "labels": [],
       "draft": false
     },
@@ -562,20 +560,6 @@
       "draft": false
     },
     {
-      "number": 1192,
-      "title": "feat(umbp): load-and-remove for the L1 pools' backing store",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T18:27:23Z",
-      "updated_at": "2026-12-15T08:43:21Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1192",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
       "number": 1227,
       "title": "ci(claude-review): a review cut short is a failed job, not a posted review",
       "author": "TianDi101",
@@ -620,18 +604,6 @@
       "created_at": "2026-12-02T11:34:29Z",
       "updated_at": "2026-12-14T14:59:24Z",
       "html_url": "https://github.com/ROCm/mori/pull/1144",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1211,
-      "title": "feat(umbp): peer-aware last copy for the L1 pools' backing store",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T06:33:17Z",
-      "updated_at": "2026-12-14T06:33:17Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1211",
       "labels": [],
       "draft": false
     },
@@ -684,18 +656,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1109",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 1200,
-      "title": "perf(umbp-l1): DRAM-tier loads copy to all of a pool's GPUs at once",
-      "author": "kawhil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T12:52:05Z",
-      "updated_at": "2026-12-10T14:06:14Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1200",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 997,
@@ -2006,6 +1966,102 @@
       "draft": false
     },
     {
+      "number": 1269,
+      "title": "test(umbp): remove unused test scaffolding and exercise empty KV updates",
+      "author": "TianDi101",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-20T12:17:49Z",
+      "updated_at": "2026-12-20T13:34:31Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1269",
+      "labels": [
+        "review-effort-low"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1267,
+      "title": "docs(umbp): retire obsolete guides and trim stale source comments",
+      "author": "TianDi101",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-20T12:17:44Z",
+      "updated_at": "2026-12-20T13:34:01Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1267",
+      "labels": [
+        "review-effort-low"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1266,
+      "title": "chore(umbp): remove unused metric definitions and five stale Grafana panels",
+      "author": "TianDi101",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-20T12:14:48Z",
+      "updated_at": "2026-12-20T13:33:29Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1266",
+      "labels": [
+        "review-effort-low"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1192,
+      "title": "feat(umbp): load-and-remove for the L1 pools' backing store",
+      "author": "TianDi101",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-09T18:27:23Z",
+      "updated_at": "2026-12-20T09:08:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1192",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1249,
+      "title": "fix(ep): make the internode lane-prefix count independent of the wavefront size",
+      "author": "paklui",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-17T00:24:12Z",
+      "updated_at": "2026-12-20T02:54:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1249",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1119,
+      "title": "feat(umbp): support multipart FABRIC HBM and canonical DRAM sharing",
+      "author": "wuyl1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-11-30T13:32:52Z",
+      "updated_at": "2026-12-20T02:37:28Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1119",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1265,
+      "title": "fix(umbp): keep frame pointers in UMBP so abseil's stack walk stays on the stack",
+      "author": "TianDi101",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-19T12:34:40Z",
+      "updated_at": "2026-12-19T16:04:20Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1265",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
       "number": 1044,
       "title": "feat(umbp): pool rules, a per-pool table for the put, evict, move and get decisions",
       "author": "TianDi101",
@@ -2922,78 +2978,6 @@
       "created_at": "2026-12-02T06:03:20Z",
       "updated_at": "2026-12-02T06:50:42Z",
       "html_url": "https://github.com/ROCm/mori/pull/1137",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1114,
-      "title": "feat(umbp): register HIP GEM buffers with the standalone server through their dma-buf",
-      "author": "isytwu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T05:01:59Z",
-      "updated_at": "2026-12-02T04:01:20Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1114",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1135,
-      "title": "feat(umbp): opt-in madvise THP for prefaulted anonymous host buffers",
-      "author": "seungrokj",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-01T21:56:33Z",
-      "updated_at": "2026-12-02T00:57:01Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1135",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1024,
-      "title": "feat(umbp): one-hop UALink fabric paths between DRAM and HBM across trays",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-17T04:38:13Z",
-      "updated_at": "2026-12-01T16:08:46Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1024",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1074,
-      "title": "feat(umbp): add direct native L1 sharing across trays",
-      "author": "wuyl1",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-23T05:33:31Z",
-      "updated_at": "2026-12-01T15:19:08Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1074",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1051,
-      "title": "feat(rdma): HIP GEM allocator so RDMA-registered KV caches are counted once by KFD",
-      "author": "isytwu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T07:12:14Z",
-      "updated_at": "2026-12-01T11:09:02Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1051",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1050,
-      "title": "fix(umbp): a lookup leases the keys it finds instead of renewing them",
-      "author": "isytwu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-19T07:01:12Z",
-      "updated_at": "2026-12-01T11:03:35Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1050",
       "labels": [],
       "draft": false
     }
