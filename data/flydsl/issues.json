@@ -1,13 +1,13 @@
 {
-  "collected_at": "2026-12-20T13:54:13Z",
+  "collected_at": "2026-12-21T17:22:30Z",
   "issues": [
     {
       "number": 1636,
-      "title": "[Issue]: gfx950: aiter's non-prefetch MXFP8 preshuffle GEMM runs 14-19% slower from FlyDSL 0.5.5 on (vs 0.5.4)",
+      "title": "gfx950: aiter's non-prefetch MXFP8 preshuffle GEMM runs 2-9% slower from FlyDSL 0.5.5 on (vs 0.5.4)",
       "author": "Arist12",
       "state": "open",
       "created_at": "2026-12-19T17:44:05Z",
-      "updated_at": "2026-12-19T18:21:28Z",
+      "updated_at": "2026-12-21T16:52:59Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1636",
       "labels": []
     },

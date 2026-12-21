@@ -1,17 +1,313 @@
 {
-  "collected_at": "2026-12-20T13:53:51Z",
+  "collected_at": "2026-12-21T17:22:01Z",
   "issues": [
+    {
+      "number": 10045,
+      "title": "[ASM] gfx950 fmha_v3 hd256 bf16 group fwd: scalar load clause overwrites its own base register (XNACK replay hazard) \u2014 fix in source",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-21T09:21:16Z",
+      "updated_at": "2026-12-21T16:35:07Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10045",
+      "labels": [
+        "ASM"
+      ]
+    },
+    {
+      "number": 9780,
+      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
+      "author": "Bye-legumes",
+      "state": "open",
+      "created_at": "2026-12-15T18:03:35Z",
+      "updated_at": "2026-12-21T16:18:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9780",
+      "labels": []
+    },
+    {
+      "number": 9650,
+      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:58:01Z",
+      "updated_at": "2026-12-21T15:46:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9650",
+      "labels": []
+    },
+    {
+      "number": 10046,
+      "title": "[ASM] gfx950 fmha_v4 Sol-Attn fwd_hd128_mxfp8_sol_64x64: scalar load clause overwrites its own base register (XNACK replay hazard) \u2014 fix in source",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-21T09:21:17Z",
+      "updated_at": "2026-12-21T10:45:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10046",
+      "labels": [
+        "ASM"
+      ]
+    },
+    {
+      "number": 8738,
+      "title": "[ASM] [gfx942] Rebuild mhc_seam residual_out with RNE (ATOM and vLLM DeepSeek-V4.1)",
+      "author": "Arist12",
+      "state": "open",
+      "created_at": "2026-11-26T07:49:19Z",
+      "updated_at": "2026-12-21T10:07:37Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8738",
+      "labels": []
+    },
+    {
+      "number": 9917,
+      "title": "[op_tests] Reduce redundant CI tests 12/13: FlyDSL attention / indexer / other kernels",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:30Z",
+      "updated_at": "2026-12-21T09:30:39Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9917",
+      "labels": []
+    },
+    {
+      "number": 10043,
+      "title": "[ASM] gfx950 fmoe: scalar load clause overwrites its own base register (XNACK replay hazard, 418 objects) \u2014 fix in source",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-21T09:16:43Z",
+      "updated_at": "2026-12-21T09:16:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10043",
+      "labels": [
+        "ASM"
+      ]
+    },
+    {
+      "number": 10017,
+      "title": "[CI] linux-aiter-mi35x-1 runners: docker pull of rocm/pytorch fails (auth.docker.io unauthorized / TLS timeout)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-21T06:05:51Z",
+      "updated_at": "2026-12-21T09:14:58Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10017",
+      "labels": []
+    },
+    {
+      "number": 9338,
+      "title": "gfx942: `fmoe_stage1_bf16_pertokenFp8_blockscale_g1u1_*` reads MFMA results before the required wait states, giving wrong, run-to-run varying MoE output on MI300X",
+      "author": "dk-blackfuel",
+      "state": "open",
+      "created_at": "2026-12-06T20:33:12Z",
+      "updated_at": "2026-12-21T09:04:10Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9338",
+      "labels": []
+    },
     {
       "number": 9218,
       "title": "Triton nightly status",
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-20T07:42:09Z",
+      "updated_at": "2026-12-21T07:57:15Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
         "triton-nightly"
       ]
+    },
+    {
+      "number": 10030,
+      "title": "[Bug]: FlyDSL MoE Stage 1 & Stage 2 produce deterministic NaN with intermediate_pad > 0 and non-divisible-by-8 XCD grids on gfx950",
+      "author": "isky-cai",
+      "state": "open",
+      "created_at": "2026-12-21T07:02:24Z",
+      "updated_at": "2026-12-21T07:02:24Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10030",
+      "labels": []
+    },
+    {
+      "number": 10026,
+      "title": "topk_softmax_asm aborts the process (SIGABRT) for configs without a heuristic kernel instead of raising",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-12-21T06:52:16Z",
+      "updated_at": "2026-12-21T06:52:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10026",
+      "labels": []
+    },
+    {
+      "number": 10025,
+      "title": "[Bug] gemm_a8w8_blockscale: memory access fault when M*K > 2^31 on gfx942 (bpreshuffle variant is fine)",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-12-21T06:52:14Z",
+      "updated_at": "2026-12-21T06:52:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10025",
+      "labels": []
+    },
+    {
+      "number": 9713,
+      "title": "[Bug] Tracker: Signed int32 pointer-offset overflow across Triton kernels",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T17:17:07Z",
+      "updated_at": "2026-12-21T06:52:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9713",
+      "labels": []
+    },
+    {
+      "number": 9527,
+      "title": "[MLA] gfx942 FP8 decode mla_a8w8_qh8_qseqlen1_gqaratio8_v1: intermittent illegal memory access at ctx >= 4096",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:06:01Z",
+      "updated_at": "2026-12-21T06:40:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9527",
+      "labels": []
+    },
+    {
+      "number": 9647,
+      "title": "[ASM] gfx942 sliding-window MHA backward reads past softmax_lse and can return non-finite gradients",
+      "author": "rumisle",
+      "state": "open",
+      "created_at": "2026-12-13T10:57:32Z",
+      "updated_at": "2026-12-21T06:38:10Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9647",
+      "labels": []
+    },
+    {
+      "number": 10012,
+      "title": "FlashKDA: Triton and gfx1250 K2 routes give NaN with a large incoming state (unguarded fp16 casts)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-21T05:06:46Z",
+      "updated_at": "2026-12-21T05:06:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10012",
+      "labels": []
+    },
+    {
+      "number": 9368,
+      "title": "[Triton/Gluon] [Bug] Silent OOB write on yscale and OOB read on xscale in SmoothQuant/DynamicQuant RMSNorm and LayerNorm",
+      "author": "Zhu-Jingwen",
+      "state": "open",
+      "created_at": "2026-12-07T08:17:53Z",
+      "updated_at": "2026-12-21T02:58:25Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9368",
+      "labels": []
+    },
+    {
+      "number": 9918,
+      "title": "[op_tests] Reduce redundant CI tests 13/13: JIT / build / misc small tests",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:32Z",
+      "updated_at": "2026-12-21T02:50:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9918",
+      "labels": []
+    },
+    {
+      "number": 9916,
+      "title": "[op_tests] Reduce redundant CI tests 11/13: FlyDSL MoE",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:28Z",
+      "updated_at": "2026-12-21T02:50:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9916",
+      "labels": []
+    },
+    {
+      "number": 9915,
+      "title": "[op_tests] Reduce redundant CI tests 10/13: Triton (op_tests/triton_tests)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:25Z",
+      "updated_at": "2026-12-21T02:50:08Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9915",
+      "labels": []
+    },
+    {
+      "number": 9914,
+      "title": "[op_tests] Reduce redundant CI tests 9/13: Norm / quant / activation / mHC",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:23Z",
+      "updated_at": "2026-12-21T02:50:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9914",
+      "labels": []
+    },
+    {
+      "number": 9913,
+      "title": "[op_tests] Reduce redundant CI tests 8/13: TopK",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:20Z",
+      "updated_at": "2026-12-21T02:50:03Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9913",
+      "labels": []
+    },
+    {
+      "number": 9912,
+      "title": "[op_tests] Reduce redundant CI tests 7/13: RoPE",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:18Z",
+      "updated_at": "2026-12-21T02:50:00Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9912",
+      "labels": []
+    },
+    {
+      "number": 9911,
+      "title": "[op_tests] Reduce redundant CI tests 6/13: GEMM",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:15Z",
+      "updated_at": "2026-12-21T02:49:57Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9911",
+      "labels": []
+    },
+    {
+      "number": 9910,
+      "title": "[op_tests] Reduce redundant CI tests 5/13: MoE",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:13Z",
+      "updated_at": "2026-12-21T02:49:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9910",
+      "labels": []
+    },
+    {
+      "number": 9909,
+      "title": "[op_tests] Reduce redundant CI tests 4/13: PA + indexer",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:11Z",
+      "updated_at": "2026-12-21T02:49:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9909",
+      "labels": []
+    },
+    {
+      "number": 9908,
+      "title": "[op_tests] Reduce redundant CI tests 3/13: MHA / FMHA / batch prefill",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:09Z",
+      "updated_at": "2026-12-21T02:49:48Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9908",
+      "labels": []
+    },
+    {
+      "number": 9907,
+      "title": "[op_tests] Reduce redundant CI tests 2/13: MLA / DSA",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:06Z",
+      "updated_at": "2026-12-21T02:49:46Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9907",
+      "labels": []
+    },
+    {
+      "number": 9906,
+      "title": "[op_tests] Reduce redundant CI tests 1/13: CI framework (stop timing in correctness runs, silent tests, shared refs)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:04Z",
+      "updated_at": "2026-12-21T02:49:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9906",
+      "labels": []
     },
     {
       "number": 9993,
@@ -64,136 +360,6 @@
       "labels": []
     },
     {
-      "number": 9906,
-      "title": "[op_tests] Reduce redundant CI tests 1/13: CI framework (stop timing in correctness runs, silent tests, shared refs)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:04Z",
-      "updated_at": "2026-12-18T08:29:34Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9906",
-      "labels": []
-    },
-    {
-      "number": 9918,
-      "title": "[op_tests] Reduce redundant CI tests 13/13: JIT / build / misc small tests",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:32Z",
-      "updated_at": "2026-12-18T08:29:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9918",
-      "labels": []
-    },
-    {
-      "number": 9917,
-      "title": "[op_tests] Reduce redundant CI tests 12/13: FlyDSL attention / indexer / other kernels",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:30Z",
-      "updated_at": "2026-12-18T08:29:30Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9917",
-      "labels": []
-    },
-    {
-      "number": 9916,
-      "title": "[op_tests] Reduce redundant CI tests 11/13: FlyDSL MoE",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:28Z",
-      "updated_at": "2026-12-18T08:29:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9916",
-      "labels": []
-    },
-    {
-      "number": 9915,
-      "title": "[op_tests] Reduce redundant CI tests 10/13: Triton (op_tests/triton_tests)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:25Z",
-      "updated_at": "2026-12-18T08:29:26Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9915",
-      "labels": []
-    },
-    {
-      "number": 9914,
-      "title": "[op_tests] Reduce redundant CI tests 9/13: Norm / quant / activation / mHC",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:23Z",
-      "updated_at": "2026-12-18T08:29:23Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9914",
-      "labels": []
-    },
-    {
-      "number": 9913,
-      "title": "[op_tests] Reduce redundant CI tests 8/13: TopK",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:20Z",
-      "updated_at": "2026-12-18T08:29:21Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9913",
-      "labels": []
-    },
-    {
-      "number": 9912,
-      "title": "[op_tests] Reduce redundant CI tests 7/13: RoPE",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:18Z",
-      "updated_at": "2026-12-18T08:29:19Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9912",
-      "labels": []
-    },
-    {
-      "number": 9911,
-      "title": "[op_tests] Reduce redundant CI tests 6/13: GEMM",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:15Z",
-      "updated_at": "2026-12-18T08:29:16Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9911",
-      "labels": []
-    },
-    {
-      "number": 9910,
-      "title": "[op_tests] Reduce redundant CI tests 5/13: MoE",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:13Z",
-      "updated_at": "2026-12-18T08:29:14Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9910",
-      "labels": []
-    },
-    {
-      "number": 9909,
-      "title": "[op_tests] Reduce redundant CI tests 4/13: PA + indexer",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:11Z",
-      "updated_at": "2026-12-18T08:29:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9909",
-      "labels": []
-    },
-    {
-      "number": 9908,
-      "title": "[op_tests] Reduce redundant CI tests 3/13: MHA / FMHA / batch prefill",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:09Z",
-      "updated_at": "2026-12-18T08:29:09Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9908",
-      "labels": []
-    },
-    {
-      "number": 9907,
-      "title": "[op_tests] Reduce redundant CI tests 2/13: MLA / DSA",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:06Z",
-      "updated_at": "2026-12-18T08:29:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9907",
-      "labels": []
-    },
-    {
       "number": 9897,
       "title": "[Bug] `csrc/kernels/groupnorm.cu`: unclamped single-pass variance `E[x^2] - E[x]^2` becomes negative and returns `rsqrt = NaN` on constant finite inputs",
       "author": "xfluxor",
@@ -221,26 +387,6 @@
       "created_at": "2026-12-17T21:55:31Z",
       "updated_at": "2026-12-17T21:55:31Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9885",
-      "labels": []
-    },
-    {
-      "number": 9780,
-      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
-      "author": "Bye-legumes",
-      "state": "open",
-      "created_at": "2026-12-15T18:03:35Z",
-      "updated_at": "2026-12-17T20:52:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9780",
-      "labels": []
-    },
-    {
-      "number": 9650,
-      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:58:01Z",
-      "updated_at": "2026-12-17T12:56:41Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9650",
       "labels": []
     },
     {
@@ -344,16 +490,6 @@
       "labels": []
     },
     {
-      "number": 9713,
-      "title": "[Bug] Tracker: Signed int32 pointer-offset overflow across Triton kernels",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T17:17:07Z",
-      "updated_at": "2026-12-15T07:27:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9713",
-      "labels": []
-    },
-    {
       "number": 9745,
       "title": "[gfx1250] fp32/bf16 hipBLASLt GEMM faults near address 0 when launched right after hipFree (torch-only repro)",
       "author": "fangche123",
@@ -434,16 +570,6 @@
       "labels": []
     },
     {
-      "number": 9733,
-      "title": "[Bug] gfx942 ASM 1x128 stage1 MoE kernels are non-deterministic, causing test_moev2_differential.py flakes",
-      "author": "akii96",
-      "state": "open",
-      "created_at": "2026-12-15T00:56:04Z",
-      "updated_at": "2026-12-15T00:56:04Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9733",
-      "labels": []
-    },
-    {
       "number": 9641,
       "title": "[gfx1250] fused_qk_rope_cat_and_cache_mla(q_nope_prestored=True): nondeterministic wrong q_pe in q_out for decode batches > 128 tokens",
       "author": "srinivamd",
@@ -471,16 +597,6 @@
       "created_at": "2026-12-13T10:57:22Z",
       "updated_at": "2026-12-14T01:05:05Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9646",
-      "labels": []
-    },
-    {
-      "number": 9647,
-      "title": "[ASM] gfx942 sliding-window MHA backward reads past softmax_lse and can return non-finite gradients",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:57:32Z",
-      "updated_at": "2026-12-14T01:05:03Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9647",
       "labels": []
     },
     {
@@ -654,16 +770,6 @@
       "labels": []
     },
     {
-      "number": 9368,
-      "title": "[Triton/Gluon] [Bug] Silent OOB write on yscale and OOB read on xscale in SmoothQuant/DynamicQuant RMSNorm and LayerNorm",
-      "author": "Zhu-Jingwen",
-      "state": "open",
-      "created_at": "2026-12-07T08:17:53Z",
-      "updated_at": "2026-12-10T02:23:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9368",
-      "labels": []
-    },
-    {
       "number": 9400,
       "title": "[JIT] No prebuilt-only mode: a missing module builds on first call, and a read-only JIT dir fails at build/lock_<module>",
       "author": "Arist12",
@@ -744,16 +850,6 @@
       "labels": []
     },
     {
-      "number": 9527,
-      "title": "[MLA] gfx942 FP8 decode mla_a8w8_qh8_qseqlen1_gqaratio8_v1: intermittent illegal memory access at ctx >= 4096",
-      "author": "alexioslyrakis-amd",
-      "state": "open",
-      "created_at": "2026-12-09T16:06:01Z",
-      "updated_at": "2026-12-10T02:23:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9527",
-      "labels": []
-    },
-    {
       "number": 9528,
       "title": "[MLA] test_mla_persistent_round_robin.py: unit FP8 scales and no failing output check",
       "author": "alexioslyrakis-amd",
@@ -811,16 +907,6 @@
       "created_at": "2026-11-17T04:19:49Z",
       "updated_at": "2026-12-08T14:26:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8080",
-      "labels": []
-    },
-    {
-      "number": 9338,
-      "title": "gfx942: `fmoe_stage1_bf16_pertokenFp8_blockscale_g1u1_*` reads MFMA results before the required wait states, giving wrong, run-to-run varying MoE output on MI300X",
-      "author": "dk-blackfuel",
-      "state": "open",
-      "created_at": "2026-12-06T20:33:12Z",
-      "updated_at": "2026-12-08T09:59:45Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9338",
       "labels": []
     },
     {
@@ -1873,16 +1959,6 @@
       "created_at": "2026-11-25T23:54:47Z",
       "updated_at": "2026-11-27T01:42:50Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8715",
-      "labels": []
-    },
-    {
-      "number": 8738,
-      "title": "[ASM] [gfx942] Rebuild mhc_seam residual_out with RNE (the ATOM DeepSeek-V4.1 path)",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-11-26T07:49:19Z",
-      "updated_at": "2026-11-27T01:42:44Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8738",
       "labels": []
     },
     {

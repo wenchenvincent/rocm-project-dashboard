@@ -1,17 +1,31 @@
 {
-  "collected_at": "2026-12-20T13:54:14Z",
+  "collected_at": "2026-12-21T17:22:33Z",
   "prs": [
     {
-      "number": 846,
-      "title": "Add opt-in MI450 (gfx1250) fused attention backend from te-mi450-attn-kernels",
-      "author": "Micky774",
+      "number": 705,
+      "title": "TE-wide kernel autotuning",
+      "author": "matthiasdiener",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-18T21:42:55Z",
-      "updated_at": "2026-12-18T21:47:30Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/846",
-      "labels": [],
+      "created_at": "2026-08-18T15:42:54Z",
+      "updated_at": "2026-12-21T14:29:26Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/705",
+      "labels": [
+        "P2"
+      ],
       "draft": true
+    },
+    {
+      "number": 845,
+      "title": "Update microbenchmark shapes",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T23:48:21Z",
+      "updated_at": "2026-12-21T13:09:53Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/845",
+      "labels": [],
+      "draft": false
     },
     {
       "number": 837,
@@ -20,7 +34,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-18T05:46:10Z",
+      "updated_at": "2026-12-21T06:09:08Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
       "labels": [
         "dependencies",
@@ -35,7 +49,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-18T05:45:15Z",
+      "updated_at": "2026-12-21T06:08:07Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
       "labels": [
         "dependencies",
@@ -44,30 +58,16 @@
       "draft": false
     },
     {
-      "number": 845,
-      "title": "Update microbenchmark shapes",
-      "author": "alextmagro",
+      "number": 846,
+      "title": "Add opt-in MI450 (gfx1250) fused attention backend from te-mi450-attn-kernels",
+      "author": "Micky774",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-17T23:48:21Z",
-      "updated_at": "2026-12-17T23:52:06Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/845",
+      "created_at": "2026-12-18T21:42:55Z",
+      "updated_at": "2026-12-18T21:47:30Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/846",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 829,
-      "title": "[TE] Mark Unfused attention BMM views for CPU offload",
-      "author": "AllenFarcas",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T20:05:27Z",
-      "updated_at": "2026-12-17T23:22:14Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/829",
-      "labels": [
-        "ci-level 3"
-      ],
-      "draft": false
+      "draft": true
     },
     {
       "number": 810,
@@ -109,20 +109,6 @@
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/815",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 705,
-      "title": "TE-wide kernel autotuning",
-      "author": "matthiasdiener",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-18T15:42:54Z",
-      "updated_at": "2026-12-16T23:11:19Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/705",
-      "labels": [
-        "P2"
-      ],
-      "draft": true
     },
     {
       "number": 796,
@@ -933,6 +919,20 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 829,
+      "title": "[TE] Mark Unfused attention BMM views for CPU offload",
+      "author": "AllenFarcas",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-07T20:05:27Z",
+      "updated_at": "2026-12-21T15:04:46Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/829",
+      "labels": [
+        "ci-level 3"
       ],
       "draft": false
     },

@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-12-20T13:52:52Z",
+  "collected_at": "2026-12-21T17:20:42Z",
   "releases": [
+    {
+      "tag_name": "jax-v0.12.2",
+      "name": "JAX v0.12.2",
+      "published_at": "2026-12-21T12:26:27Z",
+      "html_url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.12.2",
+      "prerelease": false
+    },
     {
       "tag_name": "jax-v0.12.1",
       "name": "JAX v0.12.1",
@@ -27,13 +34,6 @@
       "name": "JAX v0.11.2",
       "published_at": "2026-09-17T23:43:51Z",
       "html_url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.11.2",
-      "prerelease": false
-    },
-    {
-      "tag_name": "jax-v0.11.1",
-      "name": "JAX v0.11.1",
-      "published_at": "2026-08-17T20:45:31Z",
-      "html_url": "https://github.com/jax-ml/jax/releases/tag/jax-v0.11.1",
       "prerelease": false
     }
   ]

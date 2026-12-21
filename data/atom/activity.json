@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-20T13:56:30Z",
+  "collected_at": "2026-12-21T17:25:23Z",
   "project": "atom",
   "repo": "ROCm/ATOM",
   "pr_velocity": {
     "this_week": {
-      "opened": 190,
-      "merged": 79,
-      "closed": 86
+      "opened": 204,
+      "merged": 78,
+      "closed": 69
     },
     "last_week": {
-      "opened": 177,
-      "merged": 94,
-      "closed": 44
+      "opened": 186,
+      "merged": 100,
+      "closed": 51
     },
-    "median_time_to_merge_hours": 99.8,
-    "merge_count": 178,
-    "stale_prs": 190
+    "median_time_to_merge_hours": 98.3,
+    "merge_count": 181,
+    "stale_prs": 196
   },
   "contributors": {
-    "active_this_week": 55,
-    "total_contributors": 126,
+    "active_this_week": 57,
+    "total_contributors": 127,
     "top_contributors": [
       {
         "author": "PerryZhang01",
@@ -40,22 +40,34 @@
         "commits": 14
       },
       {
+        "author": "ZhangLirong-amd",
+        "prs_submitted": 32,
+        "prs_merged": 12,
+        "commits": 46
+      },
+      {
+        "author": "yhl-amd",
+        "prs_submitted": 32,
+        "prs_merged": 0,
+        "commits": 28
+      },
+      {
         "author": "wanzhenchn",
         "prs_submitted": 30,
-        "prs_merged": 8,
-        "commits": 23
+        "prs_merged": 7,
+        "commits": 24
+      },
+      {
+        "author": "MengqingCao",
+        "prs_submitted": 29,
+        "prs_merged": 1,
+        "commits": 18
       },
       {
         "author": "whx-sjtu",
         "prs_submitted": 29,
-        "prs_merged": 8,
-        "commits": 32
-      },
-      {
-        "author": "yhl-amd",
-        "prs_submitted": 29,
-        "prs_merged": 0,
-        "commits": 28
+        "prs_merged": 10,
+        "commits": 34
       },
       {
         "author": "Jasen2201",
@@ -64,36 +76,24 @@
         "commits": 18
       },
       {
-        "author": "ZhangLirong-amd",
-        "prs_submitted": 26,
-        "prs_merged": 5,
-        "commits": 39
-      },
-      {
-        "author": "MengqingCao",
-        "prs_submitted": 22,
-        "prs_merged": 1,
-        "commits": 17
-      },
-      {
         "author": "Boss2002n",
         "prs_submitted": 19,
         "prs_merged": 0,
         "commits": 0
       }
     ],
-    "bus_factor": 5
+    "bus_factor": 4
   },
   "issue_health": {
-    "total_open": 182,
-    "opened_this_week": 16,
-    "closed_this_week": 1,
-    "unanswered": 44
+    "total_open": 185,
+    "opened_this_week": 18,
+    "closed_this_week": 0,
+    "unanswered": 45
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 3.3,
+    "days_since_last": 4.5,
     "avg_interval_days": 7.7,
     "total_releases": 5,
     "latest_tag": "atomesh-v0.2.0"

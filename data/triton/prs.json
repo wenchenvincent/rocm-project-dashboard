@@ -1,6 +1,66 @@
 {
-  "collected_at": "2026-12-20T13:53:15Z",
+  "collected_at": "2026-12-21T17:21:19Z",
   "prs": [
+    {
+      "number": 13246,
+      "title": "[AMD] Drop the per-element NaN select after scaled upcasts on CDNA3/CDNA4/CDNA5",
+      "author": "njriasan",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-12T23:26:47Z",
+      "updated_at": "2026-12-21T16:24:45Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13246",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13234,
+      "title": "[AMD] [gfx1251] gfx1251 target basic enablement",
+      "author": "erizheng-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T20:39:31Z",
+      "updated_at": "2026-12-21T16:23:04Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13234",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13372,
+      "title": "[AMD] Preserve loop attributes in OptimizeBufferOpPtr",
+      "author": "sriharinmn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-21T16:03:04Z",
+      "updated_at": "2026-12-21T16:14:48Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13372",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13336,
+      "title": "[AMD] Keep E4M3 NaN and round bf16 in the software scaled upcast",
+      "author": "njriasan",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-19T03:17:59Z",
+      "updated_at": "2026-12-21T15:11:10Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13336",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12645,
+      "title": "[AMD][TritonGPU] Keep the partition when reshaping a partitioned memdesc",
+      "author": "Dewei-Wang-sh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T03:14:14Z",
+      "updated_at": "2026-12-21T14:38:49Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12645",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 13340,
       "title": "[AMD] [gfx1251] Enable FP64 WMMA for tl.dot and Gluon",
@@ -8,20 +68,44 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-19T07:23:05Z",
-      "updated_at": "2026-12-19T07:23:05Z",
+      "updated_at": "2026-12-21T13:44:05Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13340",
       "labels": [],
       "draft": true
     },
     {
-      "number": 13336,
-      "title": "[AMD] Keep E4M3 NaN and round bf16 in the software scaled upcast",
-      "author": "njriasan",
+      "number": 13268,
+      "title": "[AMD] Use 32x16x128 scaled WMMA for FP4 x FP4 dots on gfx1250",
+      "author": "umangyadav",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T19:25:21Z",
+      "updated_at": "2026-12-21T13:22:52Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13268",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13371,
+      "title": "[AMD] Add HIP support for libdevice.cbrt",
+      "author": "huadeng408",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-19T03:17:59Z",
-      "updated_at": "2026-12-19T03:18:00Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13336",
+      "created_at": "2026-12-21T13:15:06Z",
+      "updated_at": "2026-12-21T13:15:07Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13371",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13203,
+      "title": "[AMD] Verify row-major shared layout for TDM load/store into a plain (non-partitioned) buffer",
+      "author": "tnguyeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T14:26:53Z",
+      "updated_at": "2026-12-21T10:26:07Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13203",
       "labels": [],
       "draft": false
     },
@@ -32,8 +116,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-15T21:32:01Z",
-      "updated_at": "2026-12-18T23:13:04Z",
+      "updated_at": "2026-12-21T09:01:53Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13272",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13128,
+      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
+      "author": "djsaunde",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-05T04:28:59Z",
+      "updated_at": "2026-12-21T08:44:03Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13128",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13330,
+      "title": "[AMD][GSan] Support TDM copies, barriers, and clusters",
+      "author": "willghatch",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T20:28:05Z",
+      "updated_at": "2026-12-21T00:23:53Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13330",
       "labels": [],
       "draft": false
     },
@@ -50,30 +158,6 @@
       "draft": true
     },
     {
-      "number": 13330,
-      "title": "[AMD][GSan] Support TDM copies, barriers, and clusters",
-      "author": "willghatch",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T20:28:05Z",
-      "updated_at": "2026-12-18T20:29:08Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13330",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13234,
-      "title": "[AMD] [gfx1251] gfx1251 target basic enablement",
-      "author": "erizheng-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T20:39:31Z",
-      "updated_at": "2026-12-18T20:12:38Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13234",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 13307,
       "title": "[AMD][GSan] expand support to buffer ops and direct async copies",
       "author": "willghatch",
@@ -82,30 +166,6 @@
       "created_at": "2026-12-17T18:33:49Z",
       "updated_at": "2026-12-18T19:54:41Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13307",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12747,
-      "title": "[AMD] Add RDNA1/RDNA2 (gfx10) target support",
-      "author": "PelaGB17",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T12:15:43Z",
-      "updated_at": "2026-12-18T14:41:06Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12747",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12645,
-      "title": "[AMD][TritonGPU] Keep the partition when reshaping a partitioned memdesc",
-      "author": "Dewei-Wang-sh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T03:14:14Z",
-      "updated_at": "2026-12-18T02:45:27Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12645",
       "labels": [],
       "draft": false
     },
@@ -142,18 +202,6 @@
       "created_at": "2026-12-11T16:13:03Z",
       "updated_at": "2026-12-17T19:14:21Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13232",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13268,
-      "title": "[AMD] Use 32x16x128 scaled WMMA for FP4 x FP4 dots on gfx1250",
-      "author": "umangyadav",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T19:25:21Z",
-      "updated_at": "2026-12-17T15:28:53Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13268",
       "labels": [],
       "draft": false
     },
@@ -290,30 +338,6 @@
       "draft": false
     },
     {
-      "number": 13128,
-      "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
-      "author": "djsaunde",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T04:28:59Z",
-      "updated_at": "2026-12-16T08:25:17Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13128",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13246,
-      "title": "[AMD] Drop the per-element NaN select after scaled upcasts on CDNA3/CDNA4/CDNA5",
-      "author": "njriasan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T23:26:47Z",
-      "updated_at": "2026-12-16T00:11:11Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13246",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12593,
       "title": "[AMD][CDNA5] Emulate descriptor reductions with global atomics",
       "author": "nzaghen",
@@ -410,18 +434,6 @@
       "draft": false
     },
     {
-      "number": 13203,
-      "title": "[AMD] Verify row-major shared layout for TDM load/store into a plain (non-partitioned) buffer",
-      "author": "tnguyeng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T14:26:53Z",
-      "updated_at": "2026-12-10T20:54:38Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13203",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 12948,
       "title": "[AMD] Fix signed tl.atomic_max / tl.atomic_min in intra-wave reduction",
       "author": "shotsan",
@@ -470,6 +482,18 @@
       "draft": false
     },
     {
+      "number": 12734,
+      "title": "[AMD]Support FP6 in Gluon on CDNA4",
+      "author": "knwng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T00:57:09Z",
+      "updated_at": "2026-12-10T01:25:00Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12734",
+      "labels": [],
+      "draft": true
+    },
+    {
       "number": 12233,
       "title": "[AMD] Support scheduling and LDS prefetch for sliced GEMM kernels ",
       "author": "plognjen",
@@ -516,6 +540,30 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13072",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 13183,
+      "title": "[AMD] Scale CDNA3 software MXFP4 upcast in f32 before the single bf16 truncation",
+      "author": "tnguyeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T13:44:29Z",
+      "updated_at": "2026-12-09T14:40:16Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13183",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12887,
+      "title": "[LLVM] Update LLVM to 7c265aff and AMD CodeGen to 1cc81891",
+      "author": "antiagainst",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-21T05:16:54Z",
+      "updated_at": "2026-12-09T00:52:37Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12887",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 13021,
@@ -670,54 +718,6 @@
       "created_at": "2026-11-19T06:58:23Z",
       "updated_at": "2026-11-28T23:58:44Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12838",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12964,
-      "title": "[AMD] Accept buffer descriptors and soffset in buffer atomic RMW/CAS ops",
-      "author": "justinrosner",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-26T20:13:20Z",
-      "updated_at": "2026-11-27T18:06:36Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12964",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12857,
-      "title": "[AMD] Remove MoveUpPrologueLoads pass",
-      "author": "lijinpei-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-20T09:44:40Z",
-      "updated_at": "2026-11-27T16:16:52Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12857",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12691,
-      "title": "[AMD][Gluon] Fix scaled_downcast for CDNA4 verification and repeated registers",
-      "author": "lijinpei-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T03:01:31Z",
-      "updated_at": "2026-11-27T16:09:21Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12691",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12937,
-      "title": "[AMD][BUILD] Add missing amd build script for `dev-install-llvm LLVM_BUILD=amd`",
-      "author": "AlexAUT",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-24T11:29:39Z",
-      "updated_at": "2026-11-26T22:43:07Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12937",
       "labels": [],
       "draft": false
     }
