@@ -1,35 +1,29 @@
 {
-  "collected_at": "2026-12-21T17:23:20Z",
+  "collected_at": "2026-12-22T15:23:53Z",
   "project": "vllm",
   "repo": "vllm-project/vllm",
   "pr_velocity": {
     "this_week": {
-      "opened": 80,
-      "merged": 78,
-      "closed": 1
+      "opened": 76,
+      "merged": 76,
+      "closed": 3
     },
     "last_week": {
-      "opened": 11,
-      "merged": 0,
+      "opened": 18,
+      "merged": 3,
       "closed": 0
     },
-    "median_time_to_merge_hours": 123.4,
-    "merge_count": 78,
+    "median_time_to_merge_hours": 151.4,
+    "merge_count": 79,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 110,
-    "total_contributors": 110,
+    "active_this_week": 115,
+    "total_contributors": 116,
     "top_contributors": [
       {
         "author": "kevinwang-gfx9",
-        "prs_submitted": 10,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "Li-Jicheng",
-        "prs_submitted": 9,
+        "prs_submitted": 8,
         "prs_merged": 0,
         "commits": 0
       },
@@ -40,27 +34,39 @@
         "commits": 0
       },
       {
-        "author": "maeehart",
+        "author": "sahirema",
         "prs_submitted": 3,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "mawong-amd",
+        "author": "lucamotz",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "lucas-santos-amd",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "phambinhfin",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "ZJY0516",
         "prs_submitted": 3,
         "prs_merged": 2,
         "commits": 0
       },
       {
-        "author": "roberteg16",
+        "author": "Li-Jicheng",
         "prs_submitted": 3,
-        "prs_merged": 2,
-        "commits": 0
-      },
-      {
-        "author": "guan404ming",
-        "prs_submitted": 3,
-        "prs_merged": 3,
+        "prs_merged": 0,
         "commits": 0
       },
       {
@@ -70,30 +76,24 @@
         "commits": 0
       },
       {
-        "author": "kirillbilchenko",
-        "prs_submitted": 2,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "krisclarkdev",
+        "author": "kxyk99",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       }
     ],
-    "bus_factor": 26
+    "bus_factor": 28
   },
   "issue_health": {
-    "total_open": 73,
-    "opened_this_week": 54,
-    "closed_this_week": 115,
+    "total_open": 68,
+    "opened_this_week": 41,
+    "closed_this_week": 113,
     "unanswered": 0
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 13.3,
+    "days_since_last": 14.2,
     "avg_interval_days": 16.0,
     "total_releases": 5,
     "latest_tag": "v0.35.0"

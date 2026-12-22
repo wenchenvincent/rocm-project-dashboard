@@ -1,19 +1,17 @@
 {
-  "collected_at": "2026-12-21T17:20:40Z",
+  "collected_at": "2026-12-22T15:21:58Z",
   "prs": [
     {
-      "number": 42666,
-      "title": "Partial eval rule for xla_metadata_call",
-      "author": "mminutoli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-16T18:05:34Z",
-      "updated_at": "2026-12-18T20:20:00Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/42666",
+      "number": 42612,
+      "title": "[ROCm] Build debug-symbol and ASAN ROCm wheels in nightly and continuous CI",
+      "author": "gulsumgudukbay",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-14T05:36:33Z",
+      "updated_at": "2026-12-22T09:21:01Z",
+      "html_url": "https://github.com/jax-ml/jax/pull/42612",
       "labels": [
-        "bug",
-        "pull ready",
-        "AMD GPU"
+        "pull ready"
       ],
       "draft": false
     },
@@ -59,20 +57,6 @@
       "labels": [
         "pull ready",
         "AMD GPU"
-      ],
-      "draft": false
-    },
-    {
-      "number": 42612,
-      "title": "[ROCm] Build debug-symbol and ASAN ROCm wheels in nightly and continuous CI",
-      "author": "gulsumgudukbay",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-14T05:36:33Z",
-      "updated_at": "2026-12-15T17:01:21Z",
-      "html_url": "https://github.com/jax-ml/jax/pull/42612",
-      "labels": [
-        "pull ready"
       ],
       "draft": false
     },

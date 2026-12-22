@@ -1,30 +1,18 @@
 {
-  "collected_at": "2026-12-21T17:22:33Z",
+  "collected_at": "2026-12-22T15:23:23Z",
   "prs": [
     {
-      "number": 705,
-      "title": "TE-wide kernel autotuning",
-      "author": "matthiasdiener",
+      "number": 847,
+      "title": "[gfx1250] [CK] Fix CK MXFP8 grouped GEMM and non-blocking CK launches",
+      "author": "aris134",
       "state": "open",
       "merged": false,
-      "created_at": "2026-08-18T15:42:54Z",
-      "updated_at": "2026-12-21T14:29:26Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/705",
+      "created_at": "2026-12-21T18:38:51Z",
+      "updated_at": "2026-12-22T11:38:34Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/847",
       "labels": [
-        "P2"
+        "ci-level 3"
       ],
-      "draft": true
-    },
-    {
-      "number": 845,
-      "title": "Update microbenchmark shapes",
-      "author": "alextmagro",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T23:48:21Z",
-      "updated_at": "2026-12-21T13:09:53Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/845",
-      "labels": [],
       "draft": false
     },
     {
@@ -34,7 +22,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-21T06:09:08Z",
+      "updated_at": "2026-12-22T05:47:40Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
       "labels": [
         "dependencies",
@@ -49,12 +37,67 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-21T06:08:07Z",
+      "updated_at": "2026-12-22T05:47:34Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
       "labels": [
         "dependencies",
         "github_actions"
       ],
+      "draft": false
+    },
+    {
+      "number": 838,
+      "title": "Integrate KOSMOS fused MoE BF16 into TE",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T16:49:39Z",
+      "updated_at": "2026-12-21T23:57:25Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
+      "labels": [
+        "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 705,
+      "title": "TE-wide kernel autotuning",
+      "author": "matthiasdiener",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-18T15:42:54Z",
+      "updated_at": "2026-12-21T22:07:33Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/705",
+      "labels": [
+        "ci-level 1",
+        "P2"
+      ],
+      "draft": true
+    },
+    {
+      "number": 848,
+      "title": "[gfx950][FlyDSL] GEMM Optimizations",
+      "author": "aris134",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-21T19:11:13Z",
+      "updated_at": "2026-12-21T20:22:12Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/848",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": true
+    },
+    {
+      "number": 845,
+      "title": "Update microbenchmark shapes",
+      "author": "alextmagro",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-17T23:48:21Z",
+      "updated_at": "2026-12-21T13:09:53Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/845",
+      "labels": [],
       "draft": false
     },
     {
@@ -81,20 +124,6 @@
       "labels": [
         "ci-level 3",
         "P1"
-      ],
-      "draft": false
-    },
-    {
-      "number": 838,
-      "title": "Integrate KOSMOS fused MoE BF16 into TE",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-14T16:49:39Z",
-      "updated_at": "2026-12-17T21:10:13Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
-      "labels": [
-        "ci-level 3"
       ],
       "draft": false
     },

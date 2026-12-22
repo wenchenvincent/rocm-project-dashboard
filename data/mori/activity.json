@@ -1,49 +1,49 @@
 {
-  "collected_at": "2026-12-21T17:25:56Z",
+  "collected_at": "2026-12-22T15:26:15Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 59,
-      "merged": 51,
-      "closed": 13
+      "opened": 52,
+      "merged": 50,
+      "closed": 12
     },
     "last_week": {
-      "opened": 42,
-      "merged": 20,
-      "closed": 3
+      "opened": 50,
+      "merged": 28,
+      "closed": 4
     },
-    "median_time_to_merge_hours": 51.4,
-    "merge_count": 85,
+    "median_time_to_merge_hours": 60.8,
+    "merge_count": 92,
     "stale_prs": 64
   },
   "contributors": {
-    "active_this_week": 32,
-    "total_contributors": 61,
+    "active_this_week": 31,
+    "total_contributors": 60,
     "top_contributors": [
       {
         "author": "TianDi101",
-        "prs_submitted": 45,
-        "prs_merged": 26,
-        "commits": 33
+        "prs_submitted": 46,
+        "prs_merged": 29,
+        "commits": 36
       },
       {
         "author": "yangyuhuiling",
         "prs_submitted": 28,
-        "prs_merged": 22,
-        "commits": 8
+        "prs_merged": 23,
+        "commits": 10
       },
       {
         "author": "jhchouuu",
-        "prs_submitted": 28,
-        "prs_merged": 13,
+        "prs_submitted": 25,
+        "prs_merged": 10,
         "commits": 27
       },
       {
         "author": "isytwu",
-        "prs_submitted": 17,
-        "prs_merged": 3,
-        "commits": 10
+        "prs_submitted": 18,
+        "prs_merged": 4,
+        "commits": 11
       },
       {
         "author": "kawhil-amd",
@@ -64,16 +64,16 @@
         "commits": 2
       },
       {
-        "author": "wuyl1",
-        "prs_submitted": 6,
-        "prs_merged": 1,
-        "commits": 2
-      },
-      {
         "author": "BKP",
         "prs_submitted": 6,
         "prs_merged": 0,
         "commits": 0
+      },
+      {
+        "author": "wuyl1",
+        "prs_submitted": 5,
+        "prs_merged": 1,
+        "commits": 2
       },
       {
         "author": "BadrBasowid",
@@ -86,14 +86,14 @@
   },
   "issue_health": {
     "total_open": 49,
-    "opened_this_week": 4,
+    "opened_this_week": 3,
     "closed_this_week": 1,
-    "unanswered": 15
+    "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 45.4,
+    "days_since_last": 46.3,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

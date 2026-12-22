@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-21T17:23:24Z",
+  "collected_at": "2026-12-22T15:23:56Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 15,
-      "merged": 9,
+      "opened": 16,
+      "merged": 8,
       "closed": 0
     },
     "last_week": {
@@ -18,19 +18,13 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 22,
-    "total_contributors": 36,
+    "active_this_week": 21,
+    "total_contributors": 37,
     "top_contributors": [
       {
         "author": "umangyadav",
         "prs_submitted": 6,
         "prs_merged": 6,
-        "commits": 0
-      },
-      {
-        "author": "njriasan",
-        "prs_submitted": 3,
-        "prs_merged": 2,
         "commits": 0
       },
       {
@@ -40,9 +34,9 @@
         "commits": 0
       },
       {
-        "author": "tnguyeng",
+        "author": "Liang-jianhao97",
         "prs_submitted": 3,
-        "prs_merged": 1,
+        "prs_merged": 2,
         "commits": 0
       },
       {
@@ -52,9 +46,21 @@
         "commits": 0
       },
       {
-        "author": "Liang-jianhao97",
+        "author": "AlexAUT",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "njriasan",
         "prs_submitted": 3,
         "prs_merged": 2,
+        "commits": 0
+      },
+      {
+        "author": "tnguyeng",
+        "prs_submitted": 2,
+        "prs_merged": 1,
         "commits": 0
       },
       {
@@ -74,12 +80,6 @@
         "prs_submitted": 2,
         "prs_merged": 1,
         "commits": 0
-      },
-      {
-        "author": "he-yufeng",
-        "prs_submitted": 2,
-        "prs_merged": 0,
-        "commits": 0
       }
     ],
     "bus_factor": 6
@@ -87,7 +87,7 @@
   "issue_health": {
     "total_open": 28,
     "opened_this_week": 0,
-    "closed_this_week": 6,
+    "closed_this_week": 7,
     "unanswered": 11
   },
   "ci_health": {
@@ -110,7 +110,7 @@
     }
   },
   "release_cadence": {
-    "days_since_last": 54.9,
+    "days_since_last": 55.9,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"
