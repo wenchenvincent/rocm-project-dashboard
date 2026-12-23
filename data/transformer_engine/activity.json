@@ -1,24 +1,24 @@
 {
-  "collected_at": "2026-12-22T15:26:35Z",
+  "collected_at": "2026-12-23T15:22:18Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
     "this_week": {
-      "opened": 7,
-      "merged": 3,
+      "opened": 9,
+      "merged": 2,
       "closed": 0
     },
     "last_week": {
-      "opened": 11,
-      "merged": 13,
-      "closed": 3
+      "opened": 10,
+      "merged": 12,
+      "closed": 1
     },
-    "median_time_to_merge_hours": 211.9,
-    "merge_count": 16,
-    "stale_prs": 38
+    "median_time_to_merge_hours": 306.2,
+    "merge_count": 14,
+    "stale_prs": 39
   },
   "contributors": {
-    "active_this_week": 8,
+    "active_this_week": 6,
     "total_contributors": 28,
     "top_contributors": [
       {
@@ -29,15 +29,15 @@
       },
       {
         "author": "AllenFarcas",
-        "prs_submitted": 20,
+        "prs_submitted": 21,
         "prs_merged": 19,
         "commits": 10
       },
       {
         "author": "aris134",
         "prs_submitted": 15,
-        "prs_merged": 7,
-        "commits": 3
+        "prs_merged": 8,
+        "commits": 4
       },
       {
         "author": "VeeraRajasekhar",
@@ -70,16 +70,16 @@
         "commits": 1
       },
       {
+        "author": "wenchenvincent",
+        "prs_submitted": 5,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
         "author": "leo-automation",
         "prs_submitted": 4,
         "prs_merged": 1,
         "commits": 1
-      },
-      {
-        "author": "sudhu2k",
-        "prs_submitted": 3,
-        "prs_merged": 0,
-        "commits": 0
       }
     ],
     "bus_factor": 3
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 41.6,
+    "days_since_last": 42.6,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

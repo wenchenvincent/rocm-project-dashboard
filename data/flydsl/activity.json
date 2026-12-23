@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-12-22T15:26:25Z",
+  "collected_at": "2026-12-23T15:22:08Z",
   "project": "flydsl",
   "repo": "ROCm/FlyDSL",
   "pr_velocity": {
     "this_week": {
-      "opened": 18,
-      "merged": 11,
+      "opened": 22,
+      "merged": 10,
       "closed": 5
     },
     "last_week": {
-      "opened": 18,
-      "merged": 8,
-      "closed": 6
+      "opened": 12,
+      "merged": 10,
+      "closed": 4
     },
-    "median_time_to_merge_hours": 61.9,
-    "merge_count": 19,
-    "stale_prs": 55
+    "median_time_to_merge_hours": 74.4,
+    "merge_count": 20,
+    "stale_prs": 59
   },
   "contributors": {
-    "active_this_week": 16,
-    "total_contributors": 56,
+    "active_this_week": 17,
+    "total_contributors": 57,
     "top_contributors": [
       {
         "author": "sjfeng1999",
-        "prs_submitted": 17,
+        "prs_submitted": 19,
         "prs_merged": 11,
-        "commits": 13
+        "commits": 11
       },
       {
         "author": "jhinpan",
@@ -40,16 +40,16 @@
         "commits": 6
       },
       {
-        "author": "coderfeli",
-        "prs_submitted": 14,
-        "prs_merged": 10,
-        "commits": 14
-      },
-      {
         "author": "Phil-amd",
         "prs_submitted": 13,
         "prs_merged": 4,
         "commits": 4
+      },
+      {
+        "author": "coderfeli",
+        "prs_submitted": 13,
+        "prs_merged": 9,
+        "commits": 10
       },
       {
         "author": "Monstertail",
@@ -67,7 +67,7 @@
         "author": "jli-melchior",
         "prs_submitted": 8,
         "prs_merged": 3,
-        "commits": 4
+        "commits": 3
       },
       {
         "author": "merrittttt",
@@ -86,14 +86,14 @@
   },
   "issue_health": {
     "total_open": 70,
-    "opened_this_week": 2,
-    "closed_this_week": 2,
+    "opened_this_week": 1,
+    "closed_this_week": 0,
     "unanswered": 30
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 2.5,
+    "days_since_last": 3.5,
     "avg_interval_days": 9.7,
     "total_releases": 5,
     "latest_tag": "v0.6.0"

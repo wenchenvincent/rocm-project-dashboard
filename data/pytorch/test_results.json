@@ -1,19 +1,19 @@
 {
-  "collected_at": "2026-12-22T15:23:24Z",
+  "collected_at": "2026-12-23T15:19:17Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "rocm-mi300",
-    "run_id": 51016317098,
-    "run_url": "https://github.com/pytorch/pytorch/actions/runs/51016317098",
-    "run_date": "2026-12-22T10:56:13Z",
+    "run_id": 51252383972,
+    "run_url": "https://github.com/pytorch/pytorch/actions/runs/51252383972",
+    "run_date": "2026-12-23T06:54:05Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 10,
-      "total_tests": 41097,
-      "passed": 39880,
+      "total_tests": 19748,
+      "passed": 19197,
       "failed": 96,
-      "skipped": 1121,
-      "pass_rate": 99.76
+      "skipped": 455,
+      "pass_rate": 99.5
     },
     "suites": [
       {
@@ -985,7 +985,7 @@
         "errors": 0
       },
       {
-        "name": "TestCustomBackend-20261222101030",
+        "name": "TestCustomBackend-20261223061710",
         "tests": 2,
         "passed": 2,
         "failed": 0,
@@ -1153,14 +1153,6 @@
         "errors": 0
       },
       {
-        "name": "cpp.AsyncE2ECpuTraceTest",
-        "tests": 1,
-        "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "cpp.Dict_test",
         "tests": 47,
         "passed": 47,
@@ -1180,14 +1172,6 @@
         "name": "cpp.atest",
         "tests": 16,
         "passed": 16,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "cpp.basic",
-        "tests": 8,
-        "passed": 8,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1362,8 +1346,8 @@
       },
       {
         "name": "cpp.test_jit",
-        "tests": 615,
-        "passed": 614,
+        "tests": 616,
+        "passed": 615,
         "failed": 0,
         "skipped": 1,
         "errors": 0
@@ -1409,6 +1393,14 @@
         "errors": 0
       },
       {
+        "name": "custom_operator.test_out_variant",
+        "tests": 26,
+        "passed": 26,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed._composable.fsdp.test_fully_shard_compile",
         "tests": 2,
         "passed": 2,
@@ -1417,15 +1409,7 @@
         "errors": 0
       },
       {
-        "name": "distributed._composable.fsdp.test_fully_shard_dtensor",
-        "tests": 6,
-        "passed": 6,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed._composable.fsdp.test_fully_shard_overlap",
+        "name": "distributed._composable.fsdp.test_fully_shard_logging",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1433,15 +1417,7 @@
         "errors": 0
       },
       {
-        "name": "distributed._composable.fsdp.test_fully_shard_state_dict",
-        "tests": 1,
-        "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed._composable.test_composability.test_2d_composability",
+        "name": "distributed._composable.fsdp.test_fully_shard_overlap",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1489,7 +1465,7 @@
         "errors": 0
       },
       {
-        "name": "distributed._tools.test_fsdp2_mem_tracker",
+        "name": "distributed._tools.test_sac_ilp",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1497,7 +1473,7 @@
         "errors": 0
       },
       {
-        "name": "distributed._tools.test_sac_ilp",
+        "name": "distributed.algorithms.ddp_comm_hooks.test_ddp_hooks",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1513,7 +1489,7 @@
         "errors": 0
       },
       {
-        "name": "distributed.checkpoint.test_checkpoint",
+        "name": "distributed.algorithms.test_join",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1553,6 +1529,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.checkpoint.test_pg_transport",
+        "tests": 15,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.checkpoint.test_state_dict",
         "tests": 2,
         "passed": 2,
@@ -1561,9 +1545,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.checkpoint.test_state_dict_stager",
-        "tests": 14,
-        "passed": 14,
+        "name": "distributed.checkpoint.test_state_dict_utils",
+        "tests": 4,
+        "passed": 4,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1577,14 +1561,6 @@
         "errors": 0
       },
       {
-        "name": "distributed.elastic.multiprocessing.test_api",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.elastic.test_control_plane",
         "tests": 3,
         "passed": 3,
@@ -1593,25 +1569,17 @@
         "errors": 0
       },
       {
-        "name": "distributed.fsdp.test_checkpoint_wrapper",
+        "name": "distributed.flight_recorder.test_fr_analysis",
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.flight_recorder.test_loader",
         "tests": 3,
         "passed": 3,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.fsdp.test_fsdp_comm_hooks",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.fsdp.test_fsdp_core",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1625,41 +1593,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.fsdp.test_fsdp_meta",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.fsdp.test_fsdp_misc",
         "tests": 2,
         "passed": 2,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.fsdp.test_fsdp_mixed_precision",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.fsdp.test_fsdp_optim_state",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.fsdp.test_fsdp_sharded_grad_scaler",
-        "tests": 10,
-        "passed": 10,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1681,9 +1617,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.pipelining.test_dtensor_pp_unit_tests",
-        "tests": 0,
-        "passed": 0,
+        "name": "distributed.pipelining.test_backward",
+        "tests": 13,
+        "passed": 13,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1714,8 +1650,24 @@
       },
       {
         "name": "distributed.tensor.debug.test_debug_mode",
-        "tests": 36,
-        "passed": 36,
+        "tests": 17,
+        "passed": 17,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.tensor.debug.test_op_coverage",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.tensor.experimental.test_local_map",
+        "tests": 9,
+        "passed": 9,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1729,6 +1681,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.tensor.parallel.test_parallelize_api",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.tensor.test_attention",
         "tests": 3,
         "passed": 3,
@@ -1737,9 +1697,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_convolution_ops",
-        "tests": 0,
-        "passed": 0,
+        "name": "distributed.tensor.test_decompositions",
+        "tests": 10,
+        "passed": 10,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1753,31 +1713,31 @@
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_dtensor_compile",
-        "tests": 76,
-        "passed": 76,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.tensor.test_dtensor_export",
-        "tests": 10,
-        "passed": 10,
+        "tests": 9,
+        "passed": 9,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_dtensor_ops",
-        "tests": 0,
-        "passed": 0,
+        "name": "distributed.tensor.test_dtensor_logging",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_experimental_ops",
+        "name": "distributed.tensor.test_dtensor_testbase",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.tensor.test_dynamic",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1793,25 +1753,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_matrix_ops",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.tensor.test_optimizers",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.tensor.test_random_ops",
-        "tests": 0,
-        "passed": 0,
+        "name": "distributed.tensor.test_op_schema",
+        "tests": 10,
+        "passed": 10,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1825,11 +1769,11 @@
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_tensor_ops",
-        "tests": 0,
+        "name": "distributed.tensor.test_xla_integration",
+        "tests": 3,
         "passed": 0,
         "failed": 0,
-        "skipped": 0,
+        "skipped": 3,
         "errors": 0
       },
       {
@@ -1841,9 +1785,33 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_c10d_gloo",
-        "tests": 19,
-        "passed": 19,
+        "name": "distributed.test_backends",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_c10d_fault_tolerance",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_c10d_fr_hook",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_c10d_nccl",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1857,7 +1825,31 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_c10d_ops_nccl",
+        "name": "distributed.test_c10d_nccl4py",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_c10d_pybackend",
+        "tests": 247,
+        "passed": 247,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_c10d_window",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_ce_colls",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -1876,14 +1868,6 @@
         "name": "distributed.test_device_mesh",
         "tests": 11,
         "passed": 11,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.test_distributed_spawn",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -1929,6 +1913,22 @@
         "errors": 0
       },
       {
+        "name": "distributed.test_multigpu_marker",
+        "tests": 12,
+        "passed": 12,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_nan_check",
+        "tests": 21,
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.test_nccl",
         "tests": 2,
         "passed": 2,
@@ -1953,6 +1953,22 @@
         "errors": 0
       },
       {
+        "name": "distributed.test_rocshmem_flydsl",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_serialization",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.test_token_switch",
         "tests": 0,
         "passed": 0,
@@ -1964,6 +1980,38 @@
         "name": "distributed.test_transport_bootstrap",
         "tests": 13,
         "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_transport_cuda_stream",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_transport_nixl_native",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_transport_nixl_work",
+        "tests": 11,
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_transport_registry",
+        "tests": 42,
+        "passed": 42,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2049,15 +2097,15 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_bytecode_utils",
-        "tests": 19,
-        "passed": 19,
+        "name": "dynamo.test_buffers_override",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "dynamo.test_call_protocol",
+        "name": "dynamo.test_bytecode_debugger",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2073,17 +2121,17 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_check_type_id",
-        "tests": 3,
-        "passed": 3,
+        "name": "dynamo.test_compile",
+        "tests": 24,
+        "passed": 24,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "dynamo.test_compile",
-        "tests": 24,
-        "passed": 24,
+        "name": "dynamo.test_complex",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2097,31 +2145,7 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_comptime",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_config",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_constant_variable_tables",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_contains_protocol",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2138,14 +2162,6 @@
       },
       {
         "name": "dynamo.test_cudagraphs",
-        "tests": 11,
-        "passed": 11,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_cudagraphs_expandable_segments",
         "tests": 11,
         "passed": 11,
         "failed": 0,
@@ -2177,14 +2193,6 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_dynamic_shapes",
-        "tests": 1407,
-        "passed": 1395,
-        "failed": 0,
-        "skipped": 12,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_dynamic_spec",
         "tests": 0,
         "passed": 0,
@@ -2196,14 +2204,6 @@
         "name": "dynamo.test_dynamo_decompositions",
         "tests": 14,
         "passed": 14,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_dynamo_profiler",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2233,15 +2233,7 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_exceptions",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_exitstack",
+        "name": "dynamo.test_exc",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2252,14 +2244,6 @@
         "name": "dynamo.test_export",
         "tests": 2,
         "passed": 2,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_export_mutations",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2313,7 +2297,7 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_generator",
+        "name": "dynamo.test_global",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2321,15 +2305,7 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_getitem",
-        "tests": 1,
-        "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_global",
+        "name": "dynamo.test_graph_deduplication",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2345,27 +2321,11 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_guard_manager",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_guard_serialization",
         "tests": 3,
         "passed": 3,
         "failed": 0,
         "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_higher_order_ops",
-        "tests": 231,
-        "passed": 230,
-        "failed": 0,
-        "skipped": 1,
         "errors": 0
       },
       {
@@ -2380,22 +2340,6 @@
         "name": "dynamo.test_input_attr_tracking",
         "tests": 0,
         "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_install_free_tensors",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_interop",
-        "tests": 5,
-        "passed": 5,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2417,22 +2361,6 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_mapping_ops",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_model_output",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_modules",
         "tests": 1,
         "passed": 1,
@@ -2449,55 +2377,7 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_nb_float",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_nb_floordiv",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_nb_int",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_nb_xor",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_nested_graph_breaks",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_nested_graph_breaks_wrapped",
-        "tests": 1247,
-        "passed": 1212,
-        "failed": 0,
-        "skipped": 35,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_nops",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2537,31 +2417,23 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_pre_dispatch",
-        "tests": 0,
-        "passed": 0,
+        "name": "dynamo.test_precompile_context",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "dynamo.test_precompile_package",
+        "tests": 109,
+        "passed": 109,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
         "name": "dynamo.test_profiler",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_pycode",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_python_autograd",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2601,35 +2473,11 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_reorder_logs",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_repr_protocol",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_repros",
         "tests": 51,
         "passed": 50,
         "failed": 0,
         "skipped": 1,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_sdpa",
-        "tests": 7,
-        "passed": 7,
-        "failed": 0,
-        "skipped": 0,
         "errors": 0
       },
       {
@@ -2641,15 +2489,15 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_sets",
-        "tests": 247,
-        "passed": 247,
+        "name": "dynamo.test_side_effect_replay_registry",
+        "tests": 4,
+        "passed": 4,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "dynamo.test_skip_non_tensor",
+        "name": "dynamo.test_skip_guard_eval_unsafe",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2667,15 +2515,23 @@
       {
         "name": "dynamo.test_streams",
         "tests": 151,
-        "passed": 142,
+        "passed": 145,
         "failed": 0,
-        "skipped": 9,
+        "skipped": 6,
         "errors": 0
       },
       {
-        "name": "dynamo.test_subgraphs",
-        "tests": 0,
-        "passed": 0,
+        "name": "dynamo.test_structured_trace",
+        "tests": 31,
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "dynamo.test_test_case",
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2697,33 +2553,9 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_tp_slots",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_trace_rules",
         "tests": 1,
         "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_tree_map",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_unittest",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2737,25 +2569,9 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_user_defined_object",
-        "tests": 28,
-        "passed": 28,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_utils",
         "tests": 1,
         "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_verify_correctness",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2793,22 +2609,6 @@
         "errors": 0
       },
       {
-        "name": "export.test_dynamic_spec_export",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "export.test_experimental",
-        "tests": 14,
-        "passed": 14,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "export.test_export_opinfo",
         "tests": 9,
         "passed": 9,
@@ -2817,7 +2617,7 @@
         "errors": 0
       },
       {
-        "name": "export.test_lift_unlift",
+        "name": "export.test_functionalized_assertions",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2833,25 +2633,17 @@
         "errors": 0
       },
       {
-        "name": "export.test_package",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "export.test_pass_infra",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "export.test_passes",
         "tests": 8,
         "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "export.test_schema",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -2865,14 +2657,6 @@
         "errors": 0
       },
       {
-        "name": "export.test_tools",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "export.test_torchbind",
         "tests": 4,
         "passed": 4,
@@ -2881,7 +2665,15 @@
         "errors": 0
       },
       {
-        "name": "export.test_verifier",
+        "name": "export.test_unflatten",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "export.test_unflatten_training_ir",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -2953,6 +2745,14 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_async_compile",
+        "tests": 34,
+        "passed": 34,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_auto_functionalize",
         "tests": 0,
         "passed": 0,
@@ -2970,6 +2770,30 @@
       },
       {
         "name": "inductor.test_autows_utils",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_avoid_modular_indexing",
+        "tests": 57,
+        "passed": 57,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_b2b_gemm",
+        "tests": 56,
+        "passed": 56,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_backward_symint_guards",
         "tests": 1,
         "passed": 1,
         "failed": 0,
@@ -3017,6 +2841,22 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_cache",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_caching",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_choices_composition",
         "tests": 23,
         "passed": 23,
@@ -3025,17 +2865,49 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_ck_backend",
+        "tests": 92,
+        "passed": 90,
+        "failed": 0,
+        "skipped": 2,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_codegen_heuristics_registry_lazy_imports",
+        "tests": 1,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_codegen_triton",
-        "tests": 130,
-        "passed": 130,
+        "tests": 133,
+        "passed": 133,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
+        "name": "inductor.test_collective_autotuning",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_combo_kernels",
+        "tests": 198,
+        "passed": 196,
+        "failed": 0,
+        "skipped": 2,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_compile",
-        "tests": 37,
-        "passed": 37,
+        "tests": 15,
+        "passed": 15,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3073,14 +2945,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_compiled_autograd",
-        "tests": 1048,
-        "passed": 1044,
-        "failed": 0,
-        "skipped": 4,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_compiled_fx_graph_serialization",
         "tests": 0,
         "passed": 0,
@@ -3113,14 +2977,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_cooperative_reductions",
-        "tests": 167,
-        "passed": 167,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_coordinate_descent_tuner",
         "tests": 42,
         "passed": 42,
@@ -3140,6 +2996,14 @@
         "name": "inductor.test_cpp_wrapper_asserts",
         "tests": 6,
         "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_cpp_wrapper_custom_ops",
+        "tests": 15,
+        "passed": 15,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3177,6 +3041,30 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_cudagraph_fqn_annotations",
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_cudagraph_pool_borrow",
+        "tests": 63,
+        "passed": 63,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_cudagraph_trees",
+        "tests": 328,
+        "passed": 328,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_custom_lowering",
         "tests": 5,
         "passed": 5,
@@ -3193,6 +3081,14 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_custom_op_out_lowering",
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_custom_post_grad_passes",
         "tests": 9,
         "passed": 9,
@@ -3202,6 +3098,14 @@
       },
       {
         "name": "inductor.test_cutedsl_grouped_mm",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_cutedsl_kernels",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -3241,14 +3145,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_debug_graph_dump",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_debug_trace",
         "tests": 1,
         "passed": 1,
@@ -3260,6 +3156,14 @@
         "name": "inductor.test_decompose_mem_bound_mm",
         "tests": 55,
         "passed": 55,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_decompose_shard_dim_alltoall",
+        "tests": 5,
+        "passed": 5,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3305,17 +3209,49 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_dropout_align_random_eager",
-        "tests": 13,
+        "name": "inductor.test_efficient_conv_bn_eval",
+        "tests": 12,
         "passed": 10,
         "failed": 0,
-        "skipped": 3,
+        "skipped": 2,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_embedding",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_exc_lowering_stack_trace",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
         "name": "inductor.test_extension_backend",
         "tests": 13,
         "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_external_callables",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_extra_kernel_configs",
+        "tests": 14,
+        "passed": 14,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3334,6 +3270,14 @@
         "passed": 24,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_flex_decoding",
+        "tests": 480,
+        "passed": 478,
+        "failed": 0,
+        "skipped": 2,
         "errors": 0
       },
       {
@@ -3377,17 +3321,17 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_foreach",
-        "tests": 627,
-        "passed": 626,
-        "failed": 0,
-        "skipped": 1,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_fp8",
         "tests": 261,
         "passed": 261,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_free_threading",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3426,16 +3370,8 @@
       },
       {
         "name": "inductor.test_fxir_backend",
-        "tests": 131,
-        "passed": 131,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_gpu_cpp_wrapper",
-        "tests": 341,
-        "passed": 341,
+        "tests": 132,
+        "passed": 132,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3497,6 +3433,22 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_inductor_lite_mode",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_inductor_ops",
+        "tests": 3,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_inductor_scheduler",
         "tests": 232,
         "passed": 232,
@@ -3529,9 +3481,41 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_interval_mask_packing",
+        "tests": 18,
+        "passed": 18,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_kernel_benchmark",
+        "tests": 20,
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_kernel_configs",
+        "tests": 50,
+        "passed": 50,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_kernel_optimization",
         "tests": 1,
         "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_layout_freezing",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3553,19 +3537,11 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_loop_ordering",
-        "tests": 133,
-        "passed": 133,
+        "name": "inductor.test_max_autotune",
+        "tests": 555,
+        "passed": 533,
         "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_low_contention_collectives",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
+        "skipped": 22,
         "errors": 0
       },
       {
@@ -3588,14 +3564,6 @@
         "name": "inductor.test_memory",
         "tests": 15,
         "passed": 15,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_memory_planning",
-        "tests": 25,
-        "passed": 25,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3641,9 +3609,49 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_mmdecomp",
+        "tests": 129,
+        "passed": 129,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_module_level_kernels",
+        "tests": 39,
+        "passed": 39,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_move_constructors_to_gpu",
-        "tests": 10,
-        "passed": 10,
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_multi_kernel",
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_nan_check_codegen",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_native_matmul",
+        "tests": 66,
+        "passed": 66,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3657,9 +3665,33 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_nested_reduction_lanes",
+        "tests": 257,
+        "passed": 257,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_no_fusion",
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_nv_universal_gemm",
         "tests": 119,
         "passed": 119,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_online_softmax",
+        "tests": 41,
+        "passed": 41,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3713,9 +3745,25 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_pad_mm",
+        "tests": 20,
+        "passed": 20,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_pad_mm_utils",
         "tests": 0,
         "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_padding",
+        "tests": 58,
+        "passed": 58,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3732,6 +3780,22 @@
         "name": "inductor.test_pattern_matcher",
         "tests": 172,
         "passed": 172,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_perf",
+        "tests": 75,
+        "passed": 75,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_persistent_reduction_lanes",
+        "tests": 19,
+        "passed": 19,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -3761,19 +3825,27 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_regional_aoti",
-        "tests": 1,
-        "passed": 1,
+        "name": "inductor.test_reorder_for_locality_in_training",
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "inductor.test_remote_cache",
+        "name": "inductor.test_rocm_layout_constraints",
         "tests": 0,
         "passed": 0,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_rounded_conversion",
+        "tests": 37,
+        "passed": 30,
+        "failed": 0,
+        "skipped": 7,
         "errors": 0
       },
       {
@@ -3857,6 +3929,14 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_strided_mm_to_bmm",
+        "tests": 69,
+        "passed": 69,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_subgraph_choice",
         "tests": 11,
         "passed": 3,
@@ -3897,6 +3977,22 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_tiling",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_timm_emulate_precision_casts",
+        "tests": 2,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 2,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_torchbind",
         "tests": 1,
         "passed": 1,
@@ -3913,11 +4009,11 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_torchinductor_dynamic_shapes",
-        "tests": 1635,
-        "passed": 1627,
+        "name": "inductor.test_torchinductor_codegen_dynamic_shapes",
+        "tests": 1435,
+        "passed": 1333,
         "failed": 0,
-        "skipped": 8,
+        "skipped": 102,
         "errors": 0
       },
       {
@@ -3946,16 +4042,16 @@
       },
       {
         "name": "inductor.test_triton_heuristics",
-        "tests": 283,
-        "passed": 277,
+        "tests": 288,
+        "passed": 279,
         "failed": 0,
-        "skipped": 6,
+        "skipped": 9,
         "errors": 0
       },
       {
         "name": "inductor.test_triton_kernels",
-        "tests": 543,
-        "passed": 541,
+        "tests": 544,
+        "passed": 542,
         "failed": 0,
         "skipped": 2,
         "errors": 0
@@ -3985,6 +4081,14 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_tunableop_pretune",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_tunableop_worker",
         "tests": 2,
         "passed": 2,
@@ -3994,10 +4098,18 @@
       },
       {
         "name": "inductor.test_unbacked_symints",
-        "tests": 81,
-        "passed": 81,
+        "tests": 85,
+        "passed": 85,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_user_streams",
+        "tests": 80,
+        "passed": 75,
+        "failed": 0,
+        "skipped": 5,
         "errors": 0
       },
       {
@@ -4033,35 +4145,19 @@
         "errors": 0
       },
       {
-        "name": "nn.test_embedding",
-        "tests": 148,
-        "passed": 148,
+        "name": "test_content_store",
+        "tests": 7,
+        "passed": 7,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "test_cuda",
-        "tests": 484,
-        "passed": 465,
+        "name": "test_deterministic_policy",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
-        "skipped": 19,
-        "errors": 0
-      },
-      {
-        "name": "test_cuda_graph_utils",
-        "tests": 46,
-        "passed": 43,
-        "failed": 0,
-        "skipped": 3,
-        "errors": 0
-      },
-      {
-        "name": "test_custom_ops",
-        "tests": 405,
-        "passed": 399,
-        "failed": 0,
-        "skipped": 6,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -4073,35 +4169,27 @@
         "errors": 0
       },
       {
-        "name": "test_foreach",
-        "tests": 3872,
-        "passed": 3804,
+        "name": "test_fake_tensor",
+        "tests": 384,
+        "passed": 351,
         "failed": 0,
-        "skipped": 68,
-        "errors": 0
-      },
-      {
-        "name": "test_fx",
-        "tests": 20,
-        "passed": 20,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "test_indexing",
-        "tests": 316,
-        "passed": 316,
-        "failed": 0,
-        "skipped": 0,
+        "skipped": 33,
         "errors": 0
       },
       {
         "name": "test_linalg",
-        "tests": 2570,
-        "passed": 2568,
+        "tests": 2574,
+        "passed": 2572,
         "failed": 0,
         "skipped": 2,
+        "errors": 0
+      },
+      {
+        "name": "test_mkldnn",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -4113,19 +4201,19 @@
         "errors": 0
       },
       {
-        "name": "test_multiprocessing",
-        "tests": 33,
-        "passed": 28,
+        "name": "test_mps",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
-        "skipped": 5,
+        "skipped": 0,
         "errors": 0
       },
       {
-        "name": "test_nn",
-        "tests": 2832,
-        "passed": 2741,
+        "name": "test_opaque_obj_v2",
+        "tests": 4,
+        "passed": 4,
         "failed": 0,
-        "skipped": 91,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -4137,33 +4225,9 @@
         "errors": 0
       },
       {
-        "name": "test_shape_ops",
-        "tests": 105,
-        "passed": 105,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "test_torch",
-        "tests": 1377,
-        "passed": 1361,
-        "failed": 0,
-        "skipped": 16,
-        "errors": 0
-      },
-      {
-        "name": "test_transformers",
-        "tests": 9653,
-        "passed": 9075,
-        "failed": 0,
-        "skipped": 578,
-        "errors": 0
-      },
-      {
-        "name": "test_utils",
-        "tests": 92,
-        "passed": 92,
+        "name": "test_torch_config_hash_determinism",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -4172,17 +4236,17 @@
   },
   "cuda": {
     "workflow_name": "trunk",
-    "run_id": 51057068079,
-    "run_url": "https://github.com/pytorch/pytorch/actions/runs/51057068079",
-    "run_date": "2026-12-22T15:08:25Z",
+    "run_id": 51339954027,
+    "run_url": "https://github.com/pytorch/pytorch/actions/runs/51339954027",
+    "run_date": "2026-12-23T15:04:43Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 125,
-      "total_tests": 41773,
-      "passed": 40777,
+      "total_tests": 33209,
+      "passed": 32115,
       "failed": 168,
-      "skipped": 828,
-      "pass_rate": 99.59
+      "skipped": 926,
+      "pass_rate": 99.48
     },
     "suites": [
       {
@@ -4763,24 +4827,24 @@
       },
       {
         "name": "Memory/0",
-        "tests": 3,
-        "passed": 3,
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
         "name": "Memory/1",
-        "tests": 3,
-        "passed": 3,
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
         "name": "Memory/2",
-        "tests": 3,
-        "passed": 3,
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -4803,30 +4867,6 @@
       },
       {
         "name": "Memory/5",
-        "tests": 3,
-        "passed": 3,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "Memory/6",
-        "tests": 3,
-        "passed": 3,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "Memory/7",
-        "tests": 3,
-        "passed": 3,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "Memory/8",
         "tests": 3,
         "passed": 3,
         "failed": 0,
@@ -5178,9 +5218,25 @@
         "errors": 0
       },
       {
-        "name": "TestCustomBackend-20261222131613",
+        "name": "TestCustomBackend-20261223140202",
         "tests": 2,
         "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "TestDeviceBackendAutoload-20261223135241",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "TestDeviceBackendAutoload-20261223135542",
+        "tests": 1,
+        "passed": 1,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -5317,6 +5373,14 @@
         "name": "VecMaskTests/4",
         "tests": 12,
         "passed": 12,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "benchmark_utils.test_benchmark_utils",
+        "tests": 5,
+        "passed": 5,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -5571,8 +5635,8 @@
       },
       {
         "name": "cpp.test_jit",
-        "tests": 615,
-        "passed": 614,
+        "tests": 616,
+        "passed": 615,
         "failed": 0,
         "skipped": 1,
         "errors": 0
@@ -5618,6 +5682,22 @@
         "errors": 0
       },
       {
+        "name": "cpp_extensions.test_target_version_guard",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "custom_operator.test_infer_schema_annotation",
+        "tests": 7,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
         "name": "custom_operator.test_inplace_tag",
         "tests": 25,
         "passed": 25,
@@ -5634,14 +5714,6 @@
         "errors": 0
       },
       {
-        "name": "distributed._composable.fsdp.test_fully_shard_autograd",
-        "tests": 4,
-        "passed": 4,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed._composable.fsdp.test_fully_shard_clip_grad_norm_",
         "tests": 1,
         "passed": 1,
@@ -5651,16 +5723,16 @@
       },
       {
         "name": "distributed._composable.fsdp.test_fully_shard_compile",
-        "tests": 6,
-        "passed": 6,
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
         "name": "distributed._composable.fsdp.test_fully_shard_dtensor",
-        "tests": 2,
-        "passed": 2,
+        "tests": 8,
+        "passed": 8,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -5731,8 +5803,8 @@
       },
       {
         "name": "distributed._composable.fsdp.test_fully_shard_state_dict",
-        "tests": 5,
-        "passed": 5,
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -5771,8 +5843,8 @@
       },
       {
         "name": "distributed._composable.test_replicate",
-        "tests": 0,
-        "passed": 0,
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -5907,8 +5979,8 @@
       },
       {
         "name": "distributed._shard.sharded_tensor.test_sharded_tensor",
-        "tests": 2,
-        "passed": 0,
+        "tests": 10,
+        "passed": 8,
         "failed": 0,
         "skipped": 2,
         "errors": 0
@@ -5931,8 +6003,8 @@
       },
       {
         "name": "distributed._shard.sharding_spec.test_sharding_spec",
-        "tests": 1,
-        "passed": 1,
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -5951,6 +6023,14 @@
         "passed": 1,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed._tools.test_fsdp2_mem_tracker",
+        "tests": 3,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 1,
         "errors": 0
       },
       {
@@ -6018,9 +6098,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.algorithms.test_join",
-        "tests": 0,
-        "passed": 0,
+        "name": "distributed.checkpoint.e2e.test_e2e_save_and_load",
+        "tests": 4,
+        "passed": 4,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6050,23 +6130,7 @@
         "errors": 0
       },
       {
-        "name": "distributed.checkpoint.test_async_process_executor",
-        "tests": 5,
-        "passed": 5,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.checkpoint.test_compatibility",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.checkpoint.test_consolidate_hf_safetensors",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -6098,6 +6162,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.checkpoint.test_file_system_checkpoint",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.checkpoint.test_file_system_checkpoint_cpu",
         "tests": 10,
         "passed": 10,
@@ -6107,8 +6179,8 @@
       },
       {
         "name": "distributed.checkpoint.test_format_utils",
-        "tests": 3,
-        "passed": 3,
+        "tests": 1,
+        "passed": 1,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6133,6 +6205,22 @@
         "name": "distributed.checkpoint.test_fsdp_tp_checkpoint_conversion",
         "tests": 1,
         "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.checkpoint.test_fsspec",
+        "tests": 34,
+        "passed": 34,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.checkpoint.test_hf_safetensor_e2e",
+        "tests": 17,
+        "passed": 17,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6163,8 +6251,8 @@
       },
       {
         "name": "distributed.checkpoint.test_pg_transport",
-        "tests": 6,
-        "passed": 6,
+        "tests": 21,
+        "passed": 21,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6203,16 +6291,16 @@
       },
       {
         "name": "distributed.checkpoint.test_state_dict_stager",
-        "tests": 2,
-        "passed": 2,
+        "tests": 16,
+        "passed": 16,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
         "name": "distributed.checkpoint.test_state_dict_utils",
-        "tests": 4,
-        "passed": 4,
+        "tests": 8,
+        "passed": 8,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6235,8 +6323,48 @@
       },
       {
         "name": "distributed.checkpoint.test_utils",
-        "tests": 2,
-        "passed": 2,
+        "tests": 15,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.events.lib_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.metrics.api_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.multiprocessing.api_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.multiprocessing.test_api",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.rendezvous.test_dynamic_rendezvous",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6250,9 +6378,65 @@
         "errors": 0
       },
       {
-        "name": "distributed.fsdp.test_checkpoint_wrapper",
+        "name": "distributed.elastic.timer.local_timer_example",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.timer.local_timer_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.utils.distributed_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.utils.logging_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.elastic.utils.util_test",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.flight_recorder.test_fr_analysis",
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.flight_recorder.test_loader",
         "tests": 3,
         "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.fsdp.test_checkpoint_wrapper",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6282,9 +6466,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.fsdp.test_fsdp_checkpoint",
-        "tests": 17,
-        "passed": 17,
+        "name": "distributed.fsdp.test_fsdp_comm",
+        "tests": 14,
+        "passed": 14,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6314,14 +6498,6 @@
         "errors": 0
       },
       {
-        "name": "distributed.fsdp.test_fsdp_fine_tune",
-        "tests": 4,
-        "passed": 4,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.fsdp.test_fsdp_flatten_params",
         "tests": 14,
         "passed": 14,
@@ -6338,9 +6514,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.fsdp.test_fsdp_grad_acc",
-        "tests": 8,
-        "passed": 8,
+        "name": "distributed.fsdp.test_fsdp_hybrid_shard",
+        "tests": 1,
+        "passed": 1,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6357,6 +6533,14 @@
         "name": "distributed.fsdp.test_fsdp_meta",
         "tests": 8,
         "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.fsdp.test_fsdp_misc",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6410,6 +6594,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.fsdp.test_fsdp_use_orig_params",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.fsdp.test_hsdp_dtensor_state_dict",
         "tests": 0,
         "passed": 0,
@@ -6442,11 +6634,35 @@
         "errors": 0
       },
       {
-        "name": "distributed.optim.test_zero_redundancy_optimizer",
-        "tests": 40,
-        "passed": 32,
+        "name": "distributed.ibverbs.test_ibverbs",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
-        "skipped": 8,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.launcher.test_api",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.local_tensor_tutorial_examples.test_local_tensor_tutorial_examples",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.pipelining.test_backward",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -6458,9 +6674,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.pipelining.test_schedule",
-        "tests": 14,
-        "passed": 14,
+        "name": "distributed.pipelining.test_pipe",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6474,9 +6690,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.tensor.debug.test_debug_mode",
-        "tests": 3,
-        "passed": 3,
+        "name": "distributed.pipelining.test_stage",
+        "tests": 33,
+        "passed": 33,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6485,6 +6701,14 @@
         "name": "distributed.tensor.debug.test_op_coverage",
         "tests": 0,
         "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.tensor.experimental.test_local_map",
+        "tests": 9,
+        "passed": 9,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6522,6 +6746,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.tensor.test_attention",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.tensor.test_common_rules",
         "tests": 10,
         "passed": 10,
@@ -6538,6 +6770,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.tensor.test_dtensor",
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.tensor.test_dtensor_dispatch_overhead",
         "tests": 0,
         "passed": 0,
@@ -6546,17 +6786,17 @@
         "errors": 0
       },
       {
-        "name": "distributed.tensor.test_dtensor_export",
-        "tests": 10,
-        "passed": 10,
+        "name": "distributed.tensor.test_dtensor_logging",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
         "name": "distributed.tensor.test_dtensor_testbase",
-        "tests": 4,
-        "passed": 4,
+        "tests": 3,
+        "passed": 3,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6586,11 +6826,43 @@
         "errors": 0
       },
       {
+        "name": "distributed.tensor.test_op_schema",
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.tensor.test_pointwise_ops",
+        "tests": 209,
+        "passed": 201,
+        "failed": 0,
+        "skipped": 8,
+        "errors": 0
+      },
+      {
+        "name": "distributed.tensor.test_redistribute",
+        "tests": 21,
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.tensor.test_xla_integration",
         "tests": 3,
         "passed": 0,
         "failed": 0,
         "skipped": 3,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_aten_comm_compute_reordering",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -6618,14 +6890,6 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_c10d_group_helpers",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.test_c10d_hooks",
         "tests": 1,
         "passed": 1,
@@ -6642,23 +6906,7 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_c10d_nccl2",
-        "tests": 322,
-        "passed": 318,
-        "failed": 0,
-        "skipped": 4,
-        "errors": 0
-      },
-      {
         "name": "distributed.test_c10d_nccl4py",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.test_c10d_object_collectives",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -6690,14 +6938,6 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_c10d_suspend_resume",
-        "tests": 6,
-        "passed": 6,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.test_c10d_window",
         "tests": 28,
         "passed": 28,
@@ -6717,6 +6957,14 @@
         "name": "distributed.test_composability",
         "tests": 1,
         "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_compute_comm_reordering",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6762,17 +7010,17 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_inductor_collectives",
-        "tests": 81,
-        "passed": 81,
+        "name": "distributed.test_multigpu_marker",
+        "tests": 12,
+        "passed": 12,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "distributed.test_inductor_compile_collectives",
-        "tests": 0,
-        "passed": 0,
+        "name": "distributed.test_nan_check",
+        "tests": 21,
+        "passed": 21,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6786,27 +7034,11 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_overlap_bucketing_unit",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "distributed.test_p2p_ipc",
         "tests": 4,
         "passed": 2,
         "failed": 0,
         "skipped": 2,
-        "errors": 0
-      },
-      {
-        "name": "distributed.test_pg_wrapper",
-        "tests": 0,
-        "passed": 0,
-        "failed": 0,
-        "skipped": 0,
         "errors": 0
       },
       {
@@ -6818,25 +7050,9 @@
         "errors": 0
       },
       {
-        "name": "distributed.test_shmem_triton",
+        "name": "distributed.test_token_switch",
         "tests": 0,
         "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.test_token_switch",
-        "tests": 54,
-        "passed": 54,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "distributed.test_transport_bootstrap",
-        "tests": 13,
-        "passed": 13,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6850,6 +7066,14 @@
         "errors": 0
       },
       {
+        "name": "distributed.test_transport_fake",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "distributed.test_transport_nixl_native",
         "tests": 0,
         "passed": 0,
@@ -6858,11 +7082,27 @@
         "errors": 0
       },
       {
-        "name": "distributions.test_distributions",
-        "tests": 154,
-        "passed": 154,
+        "name": "distributed.test_transport_nixl_work",
+        "tests": 11,
+        "passed": 11,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributed.test_transport_registry",
+        "tests": 42,
+        "passed": 42,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "distributions.test_constraints",
+        "tests": 68,
+        "passed": 66,
+        "failed": 0,
+        "skipped": 2,
         "errors": 0
       },
       {
@@ -6895,14 +7135,6 @@
         "passed": 1,
         "failed": 0,
         "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_aot_compile",
-        "tests": 351,
-        "passed": 350,
-        "failed": 0,
-        "skipped": 1,
         "errors": 0
       },
       {
@@ -6962,9 +7194,9 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_bytecode_debugger",
-        "tests": 0,
-        "passed": 0,
+        "name": "dynamo.test_bytearray",
+        "tests": 188,
+        "passed": 188,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -6997,30 +7229,6 @@
         "name": "dynamo.test_check_type_id",
         "tests": 3,
         "passed": 3,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_compile",
-        "tests": 24,
-        "passed": 24,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_compiler_bisector",
-        "tests": 8,
-        "passed": 8,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_complex",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -7138,6 +7346,14 @@
         "errors": 0
       },
       {
+        "name": "dynamo.test_dynamic_shapes",
+        "tests": 1416,
+        "passed": 1404,
+        "failed": 0,
+        "skipped": 12,
+        "errors": 0
+      },
+      {
         "name": "dynamo.test_dynamic_spec",
         "tests": 0,
         "passed": 0,
@@ -7162,6 +7378,14 @@
         "errors": 0
       },
       {
+        "name": "dynamo.test_einops",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "dynamo.test_enum",
         "tests": 0,
         "passed": 0,
@@ -7173,14 +7397,6 @@
         "name": "dynamo.test_error_messages",
         "tests": 1,
         "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "dynamo.test_exc",
-        "tests": 0,
-        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -7243,6 +7459,14 @@
       },
       {
         "name": "dynamo.test_frame_init",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "dynamo.test_free_threading",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -7354,14 +7578,6 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_higher_order_ops",
-        "tests": 231,
-        "passed": 230,
-        "failed": 0,
-        "skipped": 1,
-        "errors": 0
-      },
-      {
         "name": "dynamo.test_hooks",
         "tests": 2,
         "passed": 2,
@@ -7442,7 +7658,23 @@
         "errors": 0
       },
       {
+        "name": "dynamo.test_logging",
+        "tests": 74,
+        "passed": 74,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "dynamo.test_mapping_ops",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "dynamo.test_metrics_context",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -7674,15 +7906,15 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_precompile_package",
-        "tests": 109,
-        "passed": 109,
+        "name": "dynamo.test_profiler",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "dynamo.test_profiler",
+        "name": "dynamo.test_protobuf",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -7733,6 +7965,14 @@
         "name": "dynamo.test_reconstruct",
         "tests": 8,
         "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "dynamo.test_regional_inductor",
+        "tests": 48,
+        "passed": 48,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -7810,6 +8050,14 @@
         "errors": 0
       },
       {
+        "name": "dynamo.test_side_effect_replay_registry",
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "dynamo.test_skip_guard_eval_unsafe",
         "tests": 0,
         "passed": 0,
@@ -7874,6 +8122,14 @@
         "errors": 0
       },
       {
+        "name": "dynamo.test_test_case",
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "dynamo.test_torchrec",
         "tests": 0,
         "passed": 0,
@@ -7906,17 +8162,25 @@
         "errors": 0
       },
       {
-        "name": "dynamo.test_trace_rules",
-        "tests": 1,
-        "passed": 1,
+        "name": "dynamo.test_tp_setattro",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "dynamo.test_tree_map",
+        "name": "dynamo.test_tp_slots",
         "tests": 0,
         "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "dynamo.test_trace_rules",
+        "tests": 1,
+        "passed": 1,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -7994,17 +8258,17 @@
         "errors": 0
       },
       {
-        "name": "export.test_db",
-        "tests": 0,
-        "passed": 0,
+        "name": "export.test_draft_export",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "export.test_draft_export",
-        "tests": 2,
-        "passed": 2,
+        "name": "export.test_dynamic_shapes",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8026,17 +8290,17 @@
         "errors": 0
       },
       {
-        "name": "export.test_export",
-        "tests": 503,
-        "passed": 501,
+        "name": "export.test_functionalized_assertions",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
-        "skipped": 2,
+        "skipped": 0,
         "errors": 0
       },
       {
-        "name": "export.test_export_opinfo",
-        "tests": 9,
-        "passed": 9,
+        "name": "export.test_lift_unlift",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8074,17 +8338,17 @@
         "errors": 0
       },
       {
-        "name": "export.test_serialize",
-        "tests": 8,
-        "passed": 8,
+        "name": "export.test_schema",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "export.test_swap",
-        "tests": 0,
-        "passed": 0,
+        "name": "export.test_serialize",
+        "tests": 8,
+        "passed": 8,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8106,6 +8370,14 @@
         "errors": 0
       },
       {
+        "name": "export.test_tree_utils",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "export.test_unflatten",
         "tests": 0,
         "passed": 0,
@@ -8114,7 +8386,7 @@
         "errors": 0
       },
       {
-        "name": "export.test_unflatten_training_ir",
+        "name": "export.test_upgrader",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -8130,9 +8402,49 @@
         "errors": 0
       },
       {
+        "name": "functorch.dim.test_getsetitem",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "functorch.dim.test_split",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "functorch.test_ac_knapsack",
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "functorch.test_ac_logging",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "functorch.test_aot_joint_with_descriptors",
         "tests": 1,
         "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "functorch.test_aotdispatch",
+        "tests": 107,
+        "passed": 107,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8202,6 +8514,14 @@
         "errors": 0
       },
       {
+        "name": "functorch.test_eager_transforms",
+        "tests": 347,
+        "passed": 346,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
         "name": "functorch.test_leaf_function",
         "tests": 0,
         "passed": 0,
@@ -8218,9 +8538,33 @@
         "errors": 0
       },
       {
+        "name": "functorch.test_memory_efficient_fusion",
+        "tests": 7,
+        "passed": 7,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "functorch.test_minifier",
         "tests": 0,
         "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "functorch.test_parsing",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "functorch.test_rearrange",
+        "tests": 12,
+        "passed": 12,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8235,6 +8579,14 @@
       },
       {
         "name": "functorch.test_subclass_codegen",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "higher_order_ops.test_debug_log",
         "tests": 0,
         "passed": 0,
         "failed": 0,
@@ -8263,6 +8615,14 @@
         "passed": 0,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "higher_order_ops.test_print",
+        "tests": 8,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 8,
         "errors": 0
       },
       {
@@ -8299,16 +8659,16 @@
       },
       {
         "name": "inductor.test_aot_inductor",
-        "tests": 1212,
-        "passed": 1132,
+        "tests": 1218,
+        "passed": 1136,
         "failed": 0,
-        "skipped": 80,
+        "skipped": 82,
         "errors": 0
       },
       {
-        "name": "inductor.test_aot_inductor_custom_ops",
-        "tests": 47,
-        "passed": 47,
+        "name": "inductor.test_aot_inductor_constant_buffer_cycles",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8330,9 +8690,9 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_aoti_cache_dir",
-        "tests": 1,
-        "passed": 1,
+        "name": "inductor.test_aoti_pdl",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8346,9 +8706,9 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_async_compile",
-        "tests": 34,
-        "passed": 34,
+        "name": "inductor.test_augmented_graph_helper",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8394,14 +8754,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_backward_symint_guards",
-        "tests": 1,
-        "passed": 1,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_benchmark_fusion",
         "tests": 24,
         "passed": 23,
@@ -8442,6 +8794,14 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_cache_dir_utils",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_caching",
         "tests": 0,
         "passed": 0,
@@ -8458,9 +8818,33 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_codegen_heuristics_registry_lazy_imports",
+        "tests": 1,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_codegen_triton",
-        "tests": 130,
-        "passed": 130,
+        "tests": 133,
+        "passed": 133,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_collective_autotuning",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_comm_analysis",
+        "tests": 6,
+        "passed": 6,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8490,14 +8874,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_compile_subprocess",
-        "tests": 1302,
-        "passed": 1285,
-        "failed": 0,
-        "skipped": 17,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_compile_to_python",
         "tests": 18,
         "passed": 18,
@@ -8514,27 +8890,11 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_compiled_autograd",
-        "tests": 1048,
-        "passed": 1044,
-        "failed": 0,
-        "skipped": 4,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_compiled_fx_graph_serialization",
         "tests": 0,
         "passed": 0,
         "failed": 0,
         "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_compiled_optimizers",
-        "tests": 806,
-        "passed": 804,
-        "failed": 0,
-        "skipped": 2,
         "errors": 0
       },
       {
@@ -8557,14 +8917,6 @@
         "name": "inductor.test_control_deps",
         "tests": 17,
         "passed": 17,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_cooperative_reductions",
-        "tests": 167,
-        "passed": 167,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8658,6 +9010,22 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_cutedsl_grouped_mm",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_cutedsl_kernels",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_cutedsl_template",
         "tests": 0,
         "passed": 0,
@@ -8683,8 +9051,8 @@
       },
       {
         "name": "inductor.test_cutlass_fallback",
-        "tests": 12,
-        "passed": 12,
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8709,6 +9077,14 @@
         "name": "inductor.test_decompose_mem_bound_mm",
         "tests": 55,
         "passed": 55,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_decompose_shard_dim_alltoall",
+        "tests": 5,
+        "passed": 5,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8746,17 +9122,9 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_device_backends",
-        "tests": 16,
-        "passed": 16,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_distributed_patterns",
-        "tests": 20,
-        "passed": 20,
+        "tests": 3,
+        "passed": 3,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8778,14 +9146,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_embedding",
-        "tests": 3,
-        "passed": 3,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_exc_lowering_stack_trace",
         "tests": 0,
         "passed": 0,
@@ -8797,14 +9157,6 @@
         "name": "inductor.test_extension_backend",
         "tests": 13,
         "passed": 13,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_external_callables",
-        "tests": 3,
-        "passed": 3,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8858,6 +9210,14 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_free_threading",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_fusion_regions",
         "tests": 7,
         "passed": 7,
@@ -8877,14 +9237,6 @@
         "name": "inductor.test_fx_fusion",
         "tests": 0,
         "passed": 0,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_fxir_backend",
-        "tests": 131,
-        "passed": 131,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -8938,11 +9290,11 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_inductor_lite_mode",
+        "name": "inductor.test_inductor_ops",
         "tests": 3,
-        "passed": 3,
+        "passed": 2,
         "failed": 0,
-        "skipped": 0,
+        "skipped": 1,
         "errors": 0
       },
       {
@@ -8970,17 +9322,17 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_kernel_benchmark",
-        "tests": 20,
-        "passed": 20,
+        "name": "inductor.test_kernel_optimization",
+        "tests": 1,
+        "passed": 1,
         "failed": 0,
         "skipped": 0,
         "errors": 0
       },
       {
-        "name": "inductor.test_kernel_optimization",
-        "tests": 1,
-        "passed": 1,
+        "name": "inductor.test_layout_freezing",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9002,9 +9354,25 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_low_contention_collectives",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_max_autotune_blackwell",
         "tests": 17,
         "passed": 17,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_mem_estimation",
+        "tests": 4,
+        "passed": 4,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9058,25 +9426,9 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_module_level_kernels",
-        "tests": 39,
-        "passed": 39,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_move_constructors_to_gpu",
-        "tests": 10,
-        "passed": 10,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
-        "name": "inductor.test_multi_kernel",
-        "tests": 23,
-        "passed": 23,
+        "tests": 7,
+        "passed": 7,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9114,9 +9466,25 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_optimize_indexing",
+        "tests": 18,
+        "passed": 18,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_optimize_loop_body",
         "tests": 3,
         "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_ordered_set",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9141,6 +9509,14 @@
         "name": "inductor.test_pad_mm_utils",
         "tests": 0,
         "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_padding",
+        "tests": 58,
+        "passed": 58,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9186,14 +9562,6 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_provenance_tracing",
-        "tests": 42,
-        "passed": 42,
-        "failed": 0,
-        "skipped": 0,
-        "errors": 0
-      },
-      {
         "name": "inductor.test_quantization",
         "tests": 3,
         "passed": 3,
@@ -9226,9 +9594,9 @@
         "errors": 0
       },
       {
-        "name": "inductor.test_scatter_optimization",
-        "tests": 45,
-        "passed": 45,
+        "name": "inductor.test_segmented_tree",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9291,8 +9659,8 @@
       },
       {
         "name": "inductor.test_static_triton_launcher",
-        "tests": 77,
-        "passed": 76,
+        "tests": 79,
+        "passed": 78,
         "failed": 0,
         "skipped": 1,
         "errors": 0
@@ -9346,6 +9714,22 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_tiling",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_timm_emulate_precision_casts",
+        "tests": 2,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 2,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_torchbind",
         "tests": 1,
         "passed": 1,
@@ -9370,6 +9754,22 @@
         "errors": 0
       },
       {
+        "name": "inductor.test_torchinductor_dynamic_shapes",
+        "tests": 1669,
+        "passed": 1659,
+        "failed": 0,
+        "skipped": 10,
+        "errors": 0
+      },
+      {
+        "name": "inductor.test_torchinductor_strided_blocks",
+        "tests": 83,
+        "passed": 83,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "inductor.test_triton_extension_backend",
         "tests": 4,
         "passed": 4,
@@ -9387,10 +9787,10 @@
       },
       {
         "name": "inductor.test_triton_heuristics",
-        "tests": 283,
-        "passed": 277,
+        "tests": 288,
+        "passed": 279,
         "failed": 0,
-        "skipped": 6,
+        "skipped": 9,
         "errors": 0
       },
       {
@@ -9419,8 +9819,8 @@
       },
       {
         "name": "inductor.test_unbacked_symints",
-        "tests": 81,
-        "passed": 81,
+        "tests": 85,
+        "passed": 85,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9428,9 +9828,9 @@
       {
         "name": "inductor.test_user_streams",
         "tests": 80,
-        "passed": 75,
+        "passed": 76,
         "failed": 0,
-        "skipped": 5,
+        "skipped": 4,
         "errors": 0
       },
       {
@@ -9466,9 +9866,161 @@
         "errors": 0
       },
       {
+        "name": "jit.test_prepare_scriptable",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "lazy.test_bindings",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "lazy.test_debug_util",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "lazy.test_functionalization",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "lazy.test_generator",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "lazy.test_reuse_ir",
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "lazy.test_step_closures",
+        "tests": 4,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "lazy.test_ts_opinfo",
         "tests": 0,
         "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.attention.test_cudnn",
+        "tests": 10,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 10,
+        "errors": 0
+      },
+      {
+        "name": "nn.attention.test_fa3",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.attention.test_fa4",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.attention.test_open_registry",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_dropout",
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_embedding",
+        "tests": 148,
+        "passed": 148,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_init",
+        "tests": 22,
+        "passed": 22,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_lazy_modules",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_load_state_dict",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_module_hooks",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_multihead_attention",
+        "tests": 13,
+        "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "nn.test_packed_sequence",
+        "tests": 4,
+        "passed": 4,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9482,11 +10034,107 @@
         "errors": 0
       },
       {
+        "name": "nn.test_pruning",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "optim.test_stateless",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_cpp_thread",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_cupti_pm_sampling",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_cupti_python",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_cuspy",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_cuspy_decoder",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_cuspy_node_timer",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_execution_trace",
+        "tests": 11,
+        "passed": 11,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_kineto",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_kineto_registration",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "profiler.test_memory_profiler",
         "tests": 13,
         "passed": 13,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_profiler",
+        "tests": 65,
+        "passed": 64,
+        "failed": 0,
+        "skipped": 1,
         "errors": 0
       },
       {
@@ -9498,11 +10146,187 @@
         "errors": 0
       },
       {
+        "name": "profiler.test_python_tracer",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_record_function",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_torch_tidy",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_trace_validator",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_xpu_profiler",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "profiler.test_xpu_scope_profiler",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_cutedsl_smoketest",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "python_native.test_decomp",
         "tests": 8,
         "passed": 8,
         "failed": 0,
         "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_dsl_registry",
+        "tests": 15,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_flydsl_cache",
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_flydsl_rmsnorm_fwd",
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_flydsl_utils",
+        "tests": 37,
+        "passed": 37,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_instrumentation",
+        "tests": 38,
+        "passed": 38,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_lce_fused_grad_logits_kernel",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_linear_cross_entropy_override",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_native_aot",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_native_scalar_coercion",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_native_utils",
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_override_declarations",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_pointwise_cutedsl",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_pointwise_kernel",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_pointwise_tma",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_quack_vendor",
+        "tests": 3,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 1,
         "errors": 0
       },
       {
@@ -9522,6 +10346,46 @@
         "errors": 0
       },
       {
+        "name": "python_native.test_rng_dsl",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_sum_inner_tree_plan",
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_tensor_utils",
+        "tests": 13,
+        "passed": 13,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_topk_cutedsl",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_topk_cutedsl_eligibility",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "python_native.test_topk_flydsl",
         "tests": 190,
         "passed": 190,
@@ -9530,11 +10394,67 @@
         "errors": 0
       },
       {
-        "name": "test_accelerator",
-        "tests": 52,
-        "passed": 51,
+        "name": "python_native.test_topk_radix_kernel",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
-        "skipped": 1,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "python_native.test_torch_backends",
+        "tests": 22,
+        "passed": 22,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "scripts.codeowners.test_check_taxonomy",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "scripts.codeowners.test_generate_codeowners",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "scripts.codeowners.test_owners",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_ao_sparsity",
+        "tests": 56,
+        "passed": 56,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_appending_byte_serializer",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_as_strided",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -9546,9 +10466,41 @@
         "errors": 0
       },
       {
+        "name": "test_autograd_fallback",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_autoload",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_comparison_utils",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_compile_benchmark_util",
         "tests": 1,
         "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_complex",
+        "tests": 17,
+        "passed": 17,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9570,11 +10522,83 @@
         "errors": 0
       },
       {
+        "name": "test_cpp_extensions_aot_no_ninja",
+        "tests": 6,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_cpp_extensions_mtia_backend",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_cpp_extensions_stream_and_event",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_cpython_diff_sync",
+        "tests": 10,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_cuda_compatibility",
+        "tests": 17,
+        "passed": 17,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_cuda_graph_utils",
         "tests": 46,
         "passed": 43,
         "failed": 0,
         "skipped": 3,
+        "errors": 0
+      },
+      {
+        "name": "test_cuda_nvml_based_avail",
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_cuda_sanitizer",
+        "tests": 31,
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_cudnn_sdpa",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_deterministic_policy",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -9594,6 +10618,14 @@
         "errors": 0
       },
       {
+        "name": "test_extension_utils",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_fake_tensor",
         "tests": 384,
         "passed": 351,
@@ -9602,9 +10634,33 @@
         "errors": 0
       },
       {
+        "name": "test_file_check",
+        "tests": 19,
+        "passed": 19,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_flop_counter",
         "tests": 11,
         "passed": 11,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_function_schema",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_functional_optim",
+        "tests": 0,
+        "passed": 0,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9626,6 +10682,14 @@
         "errors": 0
       },
       {
+        "name": "test_futures",
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_fx",
         "tests": 20,
         "passed": 20,
@@ -9642,6 +10706,22 @@
         "errors": 0
       },
       {
+        "name": "test_fx_graph_print",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_fx_passes",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_fx_reinplace_pass",
         "tests": 0,
         "passed": 0,
@@ -9650,11 +10730,99 @@
         "errors": 0
       },
       {
-        "name": "test_linalg",
-        "tests": 2571,
-        "passed": 2570,
+        "name": "test_gpu_trace",
+        "tests": 13,
+        "passed": 13,
         "failed": 0,
-        "skipped": 1,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_hop_infra",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_inspect_utils",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_itt",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_legacy_vmap",
+        "tests": 29,
+        "passed": 29,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_license",
+        "tests": 14,
+        "passed": 14,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_linalg",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_mkldnn",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_model_exports_to_core_aten",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_module_tracker",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_modules",
+        "tests": 3294,
+        "passed": 3250,
+        "failed": 0,
+        "skipped": 44,
+        "errors": 0
+      },
+      {
+        "name": "test_monitor",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -9674,6 +10842,38 @@
         "errors": 0
       },
       {
+        "name": "test_namedtuple_return_api",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_native_functions",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_numa_binding",
+        "tests": 21,
+        "passed": 21,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_numba_integration",
+        "tests": 1,
+        "passed": 1,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_numpy_interop",
         "tests": 23,
         "passed": 23,
@@ -9690,17 +10890,41 @@
         "errors": 0
       },
       {
-        "name": "test_ops",
-        "tests": 16316,
-        "passed": 15873,
+        "name": "test_openmp",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
-        "skipped": 443,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_ops",
+        "tests": 14,
+        "passed": 10,
+        "failed": 0,
+        "skipped": 4,
+        "errors": 0
+      },
+      {
+        "name": "test_ops_unbacked",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
         "name": "test_out_dtype_op",
         "tests": 3,
         "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_package",
+        "tests": 74,
+        "passed": 74,
         "failed": 0,
         "skipped": 0,
         "errors": 0
@@ -9714,11 +10938,11 @@
         "errors": 0
       },
       {
-        "name": "test_precompile",
-        "tests": 595,
-        "passed": 594,
+        "name": "test_privateuseone_python_backend",
+        "tests": 2,
+        "passed": 2,
         "failed": 0,
-        "skipped": 1,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -9727,6 +10951,14 @@
         "passed": 5,
         "failed": 0,
         "skipped": 10,
+        "errors": 0
+      },
+      {
+        "name": "test_pruning_op",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -9746,11 +10978,115 @@
         "errors": 0
       },
       {
+        "name": "test_quantize_tensor",
+        "tests": 23,
+        "passed": 23,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_rename_privateuse1_to_existing_device",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_reuse_old_whl",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_scaled_matmul_cuda",
+        "tests": 494,
+        "passed": 476,
+        "failed": 0,
+        "skipped": 18,
+        "errors": 0
+      },
+      {
+        "name": "test_scatter_gather_ops",
+        "tests": 166,
+        "passed": 165,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
+        "name": "test_segment_reductions",
+        "tests": 76,
+        "passed": 76,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_set_default_mobile_cpu_allocator",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_sparse_semi_structured",
+        "tests": 138,
+        "passed": 138,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
         "name": "test_stateless_rng",
         "tests": 584,
         "passed": 583,
         "failed": 0,
         "skipped": 1,
+        "errors": 0
+      },
+      {
+        "name": "test_stream",
+        "tests": 18,
+        "passed": 18,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_subclass",
+        "tests": 114,
+        "passed": 106,
+        "failed": 0,
+        "skipped": 8,
+        "errors": 0
+      },
+      {
+        "name": "test_sympy_utils",
+        "tests": 31,
+        "passed": 31,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_tensor_iterator",
+        "tests": 25,
+        "passed": 25,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_testing",
+        "tests": 2264,
+        "passed": 2252,
+        "failed": 0,
+        "skipped": 12,
         "errors": 0
       },
       {
@@ -9770,11 +11106,339 @@
         "errors": 0
       },
       {
+        "name": "test_torchfuzz_repros",
+        "tests": 6,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 6,
+        "errors": 0
+      },
+      {
+        "name": "test_triton_utils",
+        "tests": 3,
+        "passed": 3,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_tsan",
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_type_hints",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_type_info",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_utils_config_module",
+        "tests": 88,
+        "passed": 88,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_utils_filelock",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "test_xnnpack_integration",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_dlpack",
+        "tests": 52,
+        "passed": 49,
+        "failed": 0,
+        "skipped": 3,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_dtype",
+        "tests": 55,
+        "passed": 54,
+        "failed": 0,
+        "skipped": 1,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_getlimits",
+        "tests": 9,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 4,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_indexing",
+        "tests": 52,
+        "passed": 42,
+        "failed": 0,
+        "skipped": 10,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_numeric",
+        "tests": 243,
+        "passed": 181,
+        "failed": 0,
+        "skipped": 62,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_numerictypes",
+        "tests": 33,
+        "passed": 27,
+        "failed": 0,
+        "skipped": 6,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_scalar_ctors",
+        "tests": 65,
+        "passed": 63,
+        "failed": 0,
+        "skipped": 2,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_scalar_methods",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_scalarinherit",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.core.test_shape_base",
+        "tests": 118,
+        "passed": 97,
+        "failed": 0,
+        "skipped": 21,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.fft.test_helper",
+        "tests": 8,
+        "passed": 8,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.fft.test_pocketfft",
+        "tests": 79,
+        "passed": 55,
+        "failed": 0,
+        "skipped": 24,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_arraypad",
+        "tests": 8,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 3,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_arraysetops",
+        "tests": 9,
+        "passed": 6,
+        "failed": 0,
+        "skipped": 3,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_function_base",
+        "tests": 371,
+        "passed": 262,
+        "failed": 0,
+        "skipped": 109,
+        "errors": 0
+      },
+      {
         "name": "torch_np.numpy_tests.lib.test_histograms",
         "tests": 59,
         "passed": 32,
         "failed": 0,
         "skipped": 27,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_index_tricks",
+        "tests": 45,
+        "passed": 13,
+        "failed": 0,
+        "skipped": 32,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_shape_base_",
+        "tests": 65,
+        "passed": 52,
+        "failed": 0,
+        "skipped": 13,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_twodim_base",
+        "tests": 32,
+        "passed": 26,
+        "failed": 0,
+        "skipped": 6,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.numpy_tests.lib.test_type_check",
+        "tests": 45,
+        "passed": 39,
+        "failed": 0,
+        "skipped": 6,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_binary_ufuncs",
+        "tests": 38,
+        "passed": 38,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_dtype",
+        "tests": 44,
+        "passed": 15,
+        "failed": 0,
+        "skipped": 29,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_function_base",
+        "tests": 2,
+        "passed": 2,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_indexing",
+        "tests": 5,
+        "passed": 5,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_ndarray_methods",
+        "tests": 343,
+        "passed": 319,
+        "failed": 0,
+        "skipped": 24,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_nep50_examples",
+        "tests": 1721,
+        "passed": 1721,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_random",
+        "tests": 41,
+        "passed": 41,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_reductions",
+        "tests": 432,
+        "passed": 423,
+        "failed": 0,
+        "skipped": 9,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_scalars_0D_arrays",
+        "tests": 33,
+        "passed": 33,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_ufuncs_basic",
+        "tests": 355,
+        "passed": 295,
+        "failed": 0,
+        "skipped": 60,
+        "errors": 0
+      },
+      {
+        "name": "torch_np.test_unary_ufuncs",
+        "tests": 42,
+        "passed": 42,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torchci.test_populate_clickhouse_owners",
+        "tests": 16,
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "torchci.test_testing",
+        "tests": 26,
+        "passed": 26,
+        "failed": 0,
+        "skipped": 0,
+        "errors": 0
+      },
+      {
+        "name": "typing.test_python_operators",
+        "tests": 0,
+        "passed": 0,
+        "failed": 0,
+        "skipped": 0,
         "errors": 0
       },
       {
@@ -9796,9 +11460,9 @@
     ]
   },
   "cuda_parity": {
-    "ratio": 97.6,
-    "rocm_count": 39976,
-    "cuda_count": 40945,
+    "ratio": 59.8,
+    "rocm_count": 19293,
+    "cuda_count": 32283,
     "level": "test"
   }
 }

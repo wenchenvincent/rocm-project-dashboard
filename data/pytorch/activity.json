@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-22T15:23:49Z",
+  "collected_at": "2026-12-23T15:19:41Z",
   "project": "pytorch",
   "repo": "pytorch/pytorch",
   "pr_velocity": {
     "this_week": {
-      "opened": 22,
+      "opened": 13,
       "merged": 1,
-      "closed": 0
+      "closed": 1
     },
     "last_week": {
-      "opened": 9,
-      "merged": 6,
+      "opened": 12,
+      "merged": 5,
       "closed": 0
     },
     "median_time_to_merge_hours": 775.0,
@@ -18,8 +18,8 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 45,
-    "total_contributors": 52,
+    "active_this_week": 44,
+    "total_contributors": 50,
     "top_contributors": [
       {
         "author": "atalman",
@@ -28,56 +28,56 @@
         "commits": 0
       },
       {
-        "author": "tszulist-hbn",
+        "author": "KarhouTam",
         "prs_submitted": 5,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "daisyden",
+        "author": "felipemello1",
+        "prs_submitted": 4,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "Isalia20",
+        "prs_submitted": 2,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "fjankovi",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "hoshibara",
+        "author": "can-gaa-hou",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "etaf",
+        "author": "chunhuanMeng",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "zhaoyizhang-ai",
+        "author": "jananisriram",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "pablo-garay",
+        "author": "leewayx",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "menglcai-amd",
+        "author": "andriy-ca",
         "prs_submitted": 2,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "cinnamonica02",
-        "prs_submitted": 1,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "AndreasBis",
-        "prs_submitted": 1,
         "prs_merged": 0,
         "commits": 0
       }
@@ -85,43 +85,43 @@
     "bus_factor": 1
   },
   "issue_health": {
-    "total_open": 58,
-    "opened_this_week": 28,
-    "closed_this_week": 150,
+    "total_open": 54,
+    "opened_this_week": 32,
+    "closed_this_week": 170,
     "unanswered": 0
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 10,
-      "failed": 4,
-      "success_rate": 50.0
-    },
-    "cuda": {
-      "total_runs": 20,
       "succeeded": 15,
       "failed": 3,
       "success_rate": 75.0
+    },
+    "cuda": {
+      "total_runs": 20,
+      "succeeded": 12,
+      "failed": 6,
+      "success_rate": 60.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 101.2,
+      "median_minutes": 111.8,
       "p90_minutes": 118.7,
-      "min_minutes": 23.3,
+      "min_minutes": 37.6,
       "max_minutes": 238.8
     },
     "cuda": {
-      "sample_size": 20,
-      "median_minutes": 178.8,
-      "p90_minutes": 266.9,
-      "min_minutes": 2.1,
-      "max_minutes": 339.4
+      "sample_size": 17,
+      "median_minutes": 172.7,
+      "p90_minutes": 254.8,
+      "min_minutes": 72.8,
+      "max_minutes": 282.2
     }
   },
   "release_cadence": {
-    "days_since_last": 4.9,
+    "days_since_last": 5.9,
     "avg_interval_days": 40.5,
     "total_releases": 5,
     "latest_tag": "v2.16.0"

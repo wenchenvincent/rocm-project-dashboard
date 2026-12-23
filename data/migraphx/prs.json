@@ -1,17 +1,43 @@
 {
-  "collected_at": "2026-12-22T15:22:27Z",
+  "collected_at": "2026-12-23T15:18:20Z",
   "prs": [
     {
-      "number": 5707,
-      "title": "Run Jenkins CI for fork and Dependabot PRs only after a maintainer approves them",
-      "author": "apinapak-amd",
+      "number": 5749,
+      "title": "Quantize only convolution and dot in quantize_fp8 ",
+      "author": "anupsing-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-10T14:27:35Z",
-      "updated_at": "2026-12-22T13:03:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5707",
+      "created_at": "2026-12-23T14:38:19Z",
+      "updated_at": "2026-12-23T15:16:30Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5749",
       "labels": [],
       "draft": false
+    },
+    {
+      "number": 5669,
+      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
+      "author": "urpetkov-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T10:32:58Z",
+      "updated_at": "2026-12-23T15:00:39Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5695,
+      "title": "[AIRADSW-1247] Do not fuse concat inputs whose other users feed the concat",
+      "author": "ppetrovi-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T16:04:23Z",
+      "updated_at": "2026-12-23T12:50:40Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5695",
+      "labels": [
+        "Windows"
+      ],
+      "draft": true
     },
     {
       "number": 5746,
@@ -20,7 +46,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-22T09:40:13Z",
-      "updated_at": "2026-12-22T12:47:46Z",
+      "updated_at": "2026-12-23T12:45:25Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5746",
       "labels": [
         "dependencies",
@@ -35,8 +61,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-15T17:26:29Z",
-      "updated_at": "2026-12-22T09:38:09Z",
+      "updated_at": "2026-12-23T08:08:44Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5727",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5744,
+      "title": "Bound the channelwise_conv exhaustive tuning grid ",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-21T09:39:09Z",
+      "updated_at": "2026-12-23T05:50:35Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5744",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5707,
+      "title": "Run Jenkins CI for fork and Dependabot PRs only after a maintainer approves them",
+      "author": "apinapak-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T14:27:35Z",
+      "updated_at": "2026-12-22T13:03:02Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5707",
       "labels": [],
       "draft": false
     },
@@ -133,18 +183,6 @@
       "created_at": "2026-12-18T10:55:03Z",
       "updated_at": "2026-12-21T10:16:32Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5735",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5744,
-      "title": "Bound the channelwise_conv exhaustive tuning grid ",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-21T09:39:09Z",
-      "updated_at": "2026-12-21T09:40:00Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5744",
       "labels": [],
       "draft": false
     },
@@ -402,18 +440,6 @@
       "created_at": "2026-11-13T07:09:48Z",
       "updated_at": "2026-12-17T16:03:57Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5523",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5669,
-      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
-      "author": "urpetkov-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T10:32:58Z",
-      "updated_at": "2026-12-17T11:29:50Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
       "labels": [],
       "draft": false
     },
@@ -755,18 +781,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5660",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 5695,
-      "title": "[AIRADSW-1247] Do not fuse concat inputs whose other users feed the concat",
-      "author": "ppetrovi-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T16:04:23Z",
-      "updated_at": "2026-12-09T16:05:31Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5695",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 5693,
@@ -2066,6 +2080,18 @@
       "draft": true
     },
     {
+      "number": 5747,
+      "title": "Parse quantized ONNX ops on inputs with a dynamic shape",
+      "author": "SanjayAMD",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-23T11:19:12Z",
+      "updated_at": "2026-12-23T13:57:16Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5747",
+      "labels": [],
+      "draft": true
+    },
+    {
       "number": 5724,
       "title": "Mixed FP8/FP4, E4M3 block scales and block 16 for scaled GEMMs on gfx1250",
       "author": "SanjayAMD",
@@ -3033,20 +3059,6 @@
       "created_at": "2026-11-12T13:13:44Z",
       "updated_at": "2026-12-03T05:29:49Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5506",
-      "labels": [
-        "Windows"
-      ],
-      "draft": false
-    },
-    {
-      "number": 5502,
-      "title": "Enable OCP fp8 for gfx117x",
-      "author": "ppetrovi-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-11T18:57:59Z",
-      "updated_at": "2026-12-03T05:28:59Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5502",
       "labels": [
         "Windows"
       ],

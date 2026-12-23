@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T15:23:23Z",
+  "collected_at": "2026-12-23T15:19:16Z",
   "prs": [
     {
       "number": 847,
@@ -8,7 +8,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-21T18:38:51Z",
-      "updated_at": "2026-12-22T11:38:34Z",
+      "updated_at": "2026-12-23T11:22:17Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/847",
       "labels": [
         "ci-level 3"
@@ -22,7 +22,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-22T05:47:40Z",
+      "updated_at": "2026-12-23T05:47:50Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
       "labels": [
         "dependencies",
@@ -37,7 +37,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-22T05:47:34Z",
+      "updated_at": "2026-12-23T05:46:57Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
       "labels": [
         "dependencies",
@@ -46,16 +46,72 @@
       "draft": false
     },
     {
-      "number": 838,
-      "title": "Integrate KOSMOS fused MoE BF16 into TE",
+      "number": 848,
+      "title": "[gfx950][FlyDSL] GEMM Optimizations",
       "author": "aris134",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-14T16:49:39Z",
-      "updated_at": "2026-12-21T23:57:25Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
+      "created_at": "2026-12-21T19:11:13Z",
+      "updated_at": "2026-12-22T22:02:24Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/848",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": true
+    },
+    {
+      "number": 852,
+      "title": "[TE] Quantize fused MXFP8 norm output from FP32",
+      "author": "AllenFarcas",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T20:09:20Z",
+      "updated_at": "2026-12-22T20:12:54Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/852",
       "labels": [
         "ci-level 3"
+      ],
+      "draft": false
+    },
+    {
+      "number": 851,
+      "title": "[TE] Check CP per-step backend configs with the layout CP actually runs",
+      "author": "wenchenvincent",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T15:49:48Z",
+      "updated_at": "2026-12-22T17:50:42Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/851",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 850,
+      "title": "[ROCm] CK: reject dropout for 128 < head_dim_qk <= 192 with head_dim_v <= 128",
+      "author": "wenchenvincent",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T15:49:46Z",
+      "updated_at": "2026-12-22T17:50:41Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/850",
+      "labels": [
+        "ci-level 1"
+      ],
+      "draft": false
+    },
+    {
+      "number": 849,
+      "title": "[ROCm] Use TECUDAGuard for every device guard in the PyTorch extensions",
+      "author": "wenchenvincent",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T15:49:44Z",
+      "updated_at": "2026-12-22T17:50:41Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/849",
+      "labels": [
+        "ci-level 1"
       ],
       "draft": false
     },
@@ -71,20 +127,6 @@
       "labels": [
         "ci-level 1",
         "P2"
-      ],
-      "draft": true
-    },
-    {
-      "number": 848,
-      "title": "[gfx950][FlyDSL] GEMM Optimizations",
-      "author": "aris134",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-21T19:11:13Z",
-      "updated_at": "2026-12-21T20:22:12Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/848",
-      "labels": [
-        "ci-level 1"
       ],
       "draft": true
     },
@@ -948,6 +990,20 @@
         "ci-level 3",
         "community-contribution",
         "P2"
+      ],
+      "draft": false
+    },
+    {
+      "number": 838,
+      "title": "Integrate KOSMOS fused MoE BF16 into TE",
+      "author": "aris134",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-14T16:49:39Z",
+      "updated_at": "2026-12-22T20:04:55Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/838",
+      "labels": [
+        "ci-level 3"
       ],
       "draft": false
     },
@@ -2150,18 +2206,6 @@
       "created_at": "2026-07-17T17:33:32Z",
       "updated_at": "2026-09-11T04:11:24Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/673",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 715,
-      "title": "Do not mark replicated weights as tensor-model-parallel",
-      "author": "wenchenvincent",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-08-25T02:42:16Z",
-      "updated_at": "2026-09-11T04:03:57Z",
-      "html_url": "https://github.com/ROCm/TransformerEngine/pull/715",
       "labels": [],
       "draft": false
     }

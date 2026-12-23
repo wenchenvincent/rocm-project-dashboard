@@ -1,6 +1,56 @@
 {
-  "collected_at": "2026-12-22T15:23:12Z",
+  "collected_at": "2026-12-23T15:19:05Z",
   "issues": [
+    {
+      "number": 3515,
+      "title": "[Tracking] Qwen3.8-Flash-Next prefix-hit prefill and MTP decode: SGLang ATOM / Native ATOM optimization PRs",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-11-18T08:51:11Z",
+      "updated_at": "2026-12-23T12:56:41Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3515",
+      "labels": []
+    },
+    {
+      "number": 4769,
+      "title": "[AtomRL] Insight P2 follow-ups from the #4287 review",
+      "author": "MeiFei-May",
+      "state": "open",
+      "created_at": "2026-12-23T08:51:01Z",
+      "updated_at": "2026-12-23T08:51:01Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4769",
+      "labels": []
+    },
+    {
+      "number": 4765,
+      "title": "[Bug] `minimax_m3/sparse_attn.py`: `_gqa_sparse_fwd_kernel` and `_merge_topk_attn_out_kernel` produce 100% `NaN` on leading causally-masked top-k blocks or empty (`real_topk == 0`) rows",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-23T07:30:11Z",
+      "updated_at": "2026-12-23T07:30:11Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4765",
+      "labels": []
+    },
+    {
+      "number": 4745,
+      "title": "[gfx1250] DeepSeek-V4-Pro EP4 + DP-attention: decode TPOT ~31 ms flat for C<=32, drops to ~12-15 ms at C=64",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-22T21:31:11Z",
+      "updated_at": "2026-12-22T21:31:11Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4745",
+      "labels": []
+    },
+    {
+      "number": 4744,
+      "title": "[Bug] `atomrl` `_merge_partials` Triton kernel produces 100% NaN on all-`-inf` LSE partitions (`exp(-inf - (-inf))`) and zero-partition rows (`0.0 / 0.0`)",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-22T16:45:39Z",
+      "updated_at": "2026-12-22T16:45:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4744",
+      "labels": []
+    },
     {
       "number": 3918,
       "title": "[RFC][Feature]: AtomRL Insight, full-stack RL observability and performance analysis",
@@ -12,29 +62,6 @@
       "labels": []
     },
     {
-      "number": 3515,
-      "title": "[Tracking] Qwen3.8-Flash-Next prefix-hit prefill and MTP decode: SGLang ATOM / Native ATOM optimization PRs",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "created_at": "2026-11-18T08:51:11Z",
-      "updated_at": "2026-12-22T02:39:49Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3515",
-      "labels": []
-    },
-    {
-      "number": 4719,
-      "title": "[Perf Regression] 4 config(s) regressed @ 1456b722",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-22T01:46:57Z",
-      "updated_at": "2026-12-22T01:46:57Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4719",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 4687,
       "title": "[SGLang plugin] Memory fault / hang on first batched prefill (Qwen3-30B-A3B, fp8 KV, page 16) on ROCm 7.2.4 and 10.3",
       "author": "zufayu",
@@ -43,32 +70,6 @@
       "updated_at": "2026-12-21T06:32:24Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4687",
       "labels": []
-    },
-    {
-      "number": 4675,
-      "title": "[Perf Regression] 10 config(s) regressed @ 3e3c9c31",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-20T22:31:24Z",
-      "updated_at": "2026-12-20T22:31:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4675",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4673,
-      "title": "[Perf Regression] 13 config(s) regressed @ 09f0f52c",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-20T14:11:43Z",
-      "updated_at": "2026-12-20T14:11:43Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4673",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 4667,
@@ -83,19 +84,6 @@
       ]
     },
     {
-      "number": 4665,
-      "title": "[Perf Regression] 8 config(s) regressed @ 09f0f52c",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-19T23:26:56Z",
-      "updated_at": "2026-12-19T23:26:56Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4665",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 4648,
       "title": "gfx950: graph side streams make MiniMax-M3.1 dual-stream MoE decode 8-22% slower than single-stream",
       "author": "PerryZhang01",
@@ -106,19 +94,6 @@
       "labels": []
     },
     {
-      "number": 4647,
-      "title": "[Perf Regression] 8 config(s) regressed @ 09f0f52c",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-19T01:36:22Z",
-      "updated_at": "2026-12-19T01:36:22Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4647",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 4613,
       "title": "Stop strings end the reasoning on /v1/messages, /v1/responses and atomesh chat",
       "author": "whx-sjtu",
@@ -127,19 +102,6 @@
       "updated_at": "2026-12-18T03:39:26Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4613",
       "labels": []
-    },
-    {
-      "number": 4612,
-      "title": "[Perf Regression] 8 config(s) regressed @ b6912e15",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-18T02:55:37Z",
-      "updated_at": "2026-12-18T02:55:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4612",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 4610,
@@ -162,19 +124,6 @@
       "labels": []
     },
     {
-      "number": 4569,
-      "title": "[Perf Regression] 7 config(s) regressed @ cb55b491",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-16T23:43:10Z",
-      "updated_at": "2026-12-16T23:43:10Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4569",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 4440,
       "title": "[DeepSeek-V4.1-Flash][gfx1250] TP4 c8 DSpark hangs at first agentic prefill: regression between a2375afa6 and 51ba0aa",
       "author": "srinivamd",
@@ -193,19 +142,6 @@
       "updated_at": "2026-12-16T15:11:39Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4562",
       "labels": []
-    },
-    {
-      "number": 4532,
-      "title": "[Perf Regression] 5 config(s) regressed @ 039e86a4",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-16T02:13:23Z",
-      "updated_at": "2026-12-16T02:13:23Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4532",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 4502,
@@ -228,84 +164,6 @@
       "labels": []
     },
     {
-      "number": 4492,
-      "title": "[Perf Regression] 6 config(s) regressed @ 2881755f",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-14T22:35:41Z",
-      "updated_at": "2026-12-14T22:35:41Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4492",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4461,
-      "title": "[Perf Regression] 10 config(s) regressed @ 4677a612",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-13T22:28:05Z",
-      "updated_at": "2026-12-13T22:28:05Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4461",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4458,
-      "title": "[Perf Regression] 18 config(s) regressed @ 03621fc0",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-13T11:54:55Z",
-      "updated_at": "2026-12-13T11:54:55Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4458",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4456,
-      "title": "[Perf Regression] 3 config(s) regressed @ 61e2df6c",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-12T23:06:32Z",
-      "updated_at": "2026-12-12T23:06:32Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4456",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4441,
-      "title": "[Perf Regression] 11 config(s) regressed @ bed02ebf",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-11T23:54:12Z",
-      "updated_at": "2026-12-11T23:54:12Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4441",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4425,
-      "title": "[Perf Regression] 5 config(s) regressed @ f74a2976",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-11T01:35:31Z",
-      "updated_at": "2026-12-11T01:35:31Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4425",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 4268,
       "title": "[DeepSeek-V4][MiniMax-M3.1] One per-request state resume floor for V4's bounded replay and the draft ring's rebuild",
       "author": "MengqingCao",
@@ -314,110 +172,6 @@
       "updated_at": "2026-12-10T03:16:30Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4268",
       "labels": []
-    },
-    {
-      "number": 4377,
-      "title": "[Perf Regression] 6 config(s) regressed @ 03a8c50c",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-10T02:48:31Z",
-      "updated_at": "2026-12-10T02:48:31Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4377",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4341,
-      "title": "[Perf Regression] 13 config(s) regressed @ a2375afa",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-09T02:31:30Z",
-      "updated_at": "2026-12-09T02:31:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4341",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4291,
-      "title": "[Perf Regression] 8 config(s) regressed @ 2aaec2ff",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-08T03:14:08Z",
-      "updated_at": "2026-12-08T03:14:08Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4291",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4282,
-      "title": "[Perf Regression] 10 config(s) regressed @ 2823a5a3",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-07T08:20:12Z",
-      "updated_at": "2026-12-07T08:20:12Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4282",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4276,
-      "title": "[Perf Regression] 8 config(s) regressed @ 2823a5a3",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-07T06:33:10Z",
-      "updated_at": "2026-12-07T06:33:10Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4276",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4267,
-      "title": "[Perf Regression] 16 config(s) regressed @ 6858df15",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-06T16:24:26Z",
-      "updated_at": "2026-12-06T16:24:26Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4267",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4247,
-      "title": "[Perf Regression] 6 config(s) regressed @ 30ef37fc",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-06T02:27:24Z",
-      "updated_at": "2026-12-06T02:27:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4247",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4242,
-      "title": "[Perf Regression] 16 config(s) regressed @ 73442a39",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-05T14:09:54Z",
-      "updated_at": "2026-12-05T14:09:54Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4242",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 4121,
@@ -440,19 +194,6 @@
       "labels": []
     },
     {
-      "number": 4179,
-      "title": "[Perf Regression] 11 config(s) regressed @ 47afc135",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T04:59:27Z",
-      "updated_at": "2026-12-04T04:59:27Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4179",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 4066,
       "title": "[RFC][Feature]: siphon, pull-based weight sync for AtomRL",
       "author": "sudhu2k",
@@ -471,19 +212,6 @@
       "updated_at": "2026-12-03T09:54:54Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4138",
       "labels": []
-    },
-    {
-      "number": 4124,
-      "title": "[Perf Regression] 11 config(s) regressed @ 0d1da623",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-03T04:35:01Z",
-      "updated_at": "2026-12-03T04:35:01Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4124",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 4122,
@@ -534,32 +262,6 @@
       "updated_at": "2026-12-02T12:47:34Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4109",
       "labels": []
-    },
-    {
-      "number": 4067,
-      "title": "[Perf Regression] 8 config(s) regressed @ 2b40c34b",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-02T01:55:35Z",
-      "updated_at": "2026-12-02T01:55:35Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4067",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 4065,
-      "title": "[Perf Regression] 2 config(s) regressed @ 16a45e52",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-02T01:34:58Z",
-      "updated_at": "2026-12-02T01:34:58Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4065",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 3958,
@@ -732,32 +434,6 @@
       "labels": []
     },
     {
-      "number": 3692,
-      "title": "[Perf Regression] 28 config(s) regressed @ cccc96a0",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-22T10:07:30Z",
-      "updated_at": "2026-11-22T10:07:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3692",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3687,
-      "title": "[Perf Regression] 17 config(s) regressed @ cccc96a0",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-21T22:28:17Z",
-      "updated_at": "2026-11-21T22:28:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3687",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 1497,
       "title": "Optimize the ATOM CI Execution Time",
       "author": "gyohuangxin",
@@ -767,19 +443,6 @@
       "html_url": "https://github.com/ROCm/ATOM/issues/1497",
       "labels": [
         "frameworks-devops"
-      ]
-    },
-    {
-      "number": 3649,
-      "title": "[Perf Regression] 20 config(s) regressed @ fb130472",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-21T00:40:52Z",
-      "updated_at": "2026-11-21T00:40:52Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3649",
-      "labels": [
-        "performance",
-        "regression"
       ]
     },
     {
@@ -801,19 +464,6 @@
       "updated_at": "2026-11-20T03:37:31Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3595",
       "labels": []
-    },
-    {
-      "number": 3605,
-      "title": "[Perf Regression] 16 config(s) regressed @ 83d073f0",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-19T23:54:09Z",
-      "updated_at": "2026-11-19T23:54:09Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3605",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 13,
@@ -1215,32 +865,6 @@
       "labels": []
     },
     {
-      "number": 2769,
-      "title": "[Perf Regression] 10 config(s) regressed @ fbb82673",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-10-28T01:31:09Z",
-      "updated_at": "2026-11-19T07:43:39Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2769",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 2832,
-      "title": "[Perf Regression] 15 config(s) regressed @ 66796d40",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-10-30T01:23:26Z",
-      "updated_at": "2026-11-19T07:43:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2832",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 2861,
       "title": "Qwen3.8 PLE host table: share one page-locked copy across the DP ranks of a node",
       "author": "ZLkanyo009",
@@ -1271,32 +895,6 @@
       "labels": []
     },
     {
-      "number": 2875,
-      "title": "[Perf Regression] 16 config(s) regressed @ 43eed2fd",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-10-31T22:45:12Z",
-      "updated_at": "2026-11-19T07:43:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2875",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 2879,
-      "title": "[Perf Regression] 49 config(s) regressed @ d246797d",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-01T09:13:52Z",
-      "updated_at": "2026-11-19T07:43:21Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2879",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 2892,
       "title": "Qwen3.8-Flash-Next-Quark-MXFP4 with -dp 2 (TP1, MTP 3): ModelRunner dies in PLE compute_ngram_ids (ngram_context shape mismatch) near the end of GSM8K, reproduces on main",
       "author": "ZLkanyo009",
@@ -1305,19 +903,6 @@
       "updated_at": "2026-11-19T07:43:18Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/2892",
       "labels": []
-    },
-    {
-      "number": 2931,
-      "title": "[Perf Regression] 13 config(s) regressed @ 974414f1",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-03T00:17:38Z",
-      "updated_at": "2026-11-19T07:43:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2931",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 2974,
@@ -1390,19 +975,6 @@
       "labels": []
     },
     {
-      "number": 3239,
-      "title": "[Perf Regression] 17 config(s) regressed @ 47e0c707",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-12T11:47:35Z",
-      "updated_at": "2026-11-19T07:42:46Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3239",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 3260,
       "title": "MiniMax-M3.1 MXFP4 KV: route sparse PA decode through run_pa_decode and drop the segment plan loop",
       "author": "ganyi1996ppo",
@@ -1443,45 +1015,6 @@
       "labels": []
     },
     {
-      "number": 3322,
-      "title": "[Perf Regression] 20 config(s) regressed @ 5b744ee3",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-13T13:20:52Z",
-      "updated_at": "2026-11-19T07:42:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3322",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3360,
-      "title": "[Perf Regression] 25 config(s) regressed @ 95a7147f",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-14T22:00:44Z",
-      "updated_at": "2026-11-19T07:42:27Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3360",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3368,
-      "title": "[Perf Regression] 42 config(s) regressed @ 7a79a147",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-15T12:30:15Z",
-      "updated_at": "2026-11-19T07:42:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3368",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 3377,
       "title": "mesh: route DeepSeek V3.2/V4 chats by tokens, rendered with ATOM defaults",
       "author": "wanzhenchn",
@@ -1502,45 +1035,6 @@
       "labels": []
     },
     {
-      "number": 3380,
-      "title": "[Perf Regression] 19 config(s) regressed @ 0c94a00a",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-15T22:40:27Z",
-      "updated_at": "2026-11-19T07:42:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3380",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3397,
-      "title": "[Perf Regression] 6 config(s) regressed @ 8220b81a",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-16T06:02:44Z",
-      "updated_at": "2026-11-19T07:42:14Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3397",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3468,
-      "title": "[Perf Regression] 15 config(s) regressed @ 7762f29a",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-17T10:52:25Z",
-      "updated_at": "2026-11-19T07:42:11Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3468",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 3480,
       "title": "[TBO] TP all-reduce / DP reduce-scatter outputs not held: reuse race gives silently wrong values",
       "author": "yitingw1",
@@ -1553,19 +1047,6 @@
       ]
     },
     {
-      "number": 3484,
-      "title": "[Perf Regression] 22 config(s) regressed @ 8713a5e9",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-18T00:47:06Z",
-      "updated_at": "2026-11-19T07:42:06Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3484",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
       "number": 3522,
       "title": "Isolate CPU Spur tests from host GPU monitor tools",
       "author": "whx-sjtu",
@@ -1574,19 +1055,6 @@
       "updated_at": "2026-11-19T07:42:01Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3522",
       "labels": []
-    },
-    {
-      "number": 3530,
-      "title": "[Perf Regression] 18 config(s) regressed @ 9b2e67b7",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-19T00:48:00Z",
-      "updated_at": "2026-11-19T07:41:59Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3530",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 3369,
@@ -1619,123 +1087,6 @@
       "updated_at": "2026-11-11T03:28:11Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3190",
       "labels": []
-    },
-    {
-      "number": 3175,
-      "title": "[Perf Regression] 3 config(s) regressed @ 724f7bf4",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-10T14:07:36Z",
-      "updated_at": "2026-11-10T14:07:36Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3175",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3096,
-      "title": "[Perf Regression] 7 config(s) regressed @ 6d22f7db",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-08T19:41:42Z",
-      "updated_at": "2026-11-08T19:41:42Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3096",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3094,
-      "title": "[Perf Regression] 13 config(s) regressed @ 6d22f7db",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-07T21:45:32Z",
-      "updated_at": "2026-11-07T21:45:32Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3094",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3089,
-      "title": "[Perf Regression] 11 config(s) regressed @ 6d22f7db",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-07T08:09:10Z",
-      "updated_at": "2026-11-07T08:09:10Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3089",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3047,
-      "title": "[Perf Regression] 23 config(s) regressed @ 64412f10",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-06T01:50:54Z",
-      "updated_at": "2026-11-06T01:50:54Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3047",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 3037,
-      "title": "[Perf Regression] 13 config(s) regressed @ 083891e9",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-05T11:23:05Z",
-      "updated_at": "2026-11-05T11:23:05Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3037",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 2991,
-      "title": "[Perf Regression] 1 config(s) regressed @ 16ebac2e",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-04T10:25:12Z",
-      "updated_at": "2026-11-04T10:25:12Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2991",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 2955,
-      "title": "[Perf Regression] 3 config(s) regressed @ ce260d2e",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-03T15:49:30Z",
-      "updated_at": "2026-11-03T15:49:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2955",
-      "labels": [
-        "performance",
-        "regression"
-      ]
-    },
-    {
-      "number": 2950,
-      "title": "[Perf Regression] 15 config(s) regressed @ 974414f1",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-11-03T12:19:44Z",
-      "updated_at": "2026-11-03T12:19:44Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2950",
-      "labels": [
-        "performance",
-        "regression"
-      ]
     },
     {
       "number": 2360,
