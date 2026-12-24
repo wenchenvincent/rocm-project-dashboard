@@ -1,18 +1,18 @@
 {
-  "collected_at": "2026-12-23T15:19:39Z",
+  "collected_at": "2026-12-24T15:12:25Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "TransformerEngine CI",
-    "run_id": 51156313220,
-    "run_url": "https://github.com/ROCm/TransformerEngine/actions/runs/51156313220",
-    "run_date": "2026-12-23T00:21:24Z",
-    "conclusion": "success",
+    "run_id": 51377203540,
+    "run_url": "https://github.com/ROCm/TransformerEngine/actions/runs/51377203540",
+    "run_date": "2026-12-23T19:18:17Z",
+    "conclusion": "failure",
     "summary": {
       "total_jobs": 6,
-      "passed": 6,
-      "failed": 0,
+      "passed": 4,
+      "failed": 2,
       "skipped": 0,
-      "pass_rate": 100.0
+      "pass_rate": 66.67
     },
     "suites": [
       {
@@ -26,6 +26,15 @@
       },
       {
         "name": "Emulated gfx1250 Tests",
+        "conclusion": "failure",
+        "tests": null,
+        "passed": null,
+        "failed": null,
+        "skipped": null,
+        "errors": null
+      },
+      {
+        "name": "sGPU Tests (mi35x)",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -35,7 +44,7 @@
       },
       {
         "name": "mGPU Tests (mi30x)",
-        "conclusion": "success",
+        "conclusion": "failure",
         "tests": null,
         "passed": null,
         "failed": null,
@@ -44,15 +53,6 @@
       },
       {
         "name": "mGPU Tests (mi35x)",
-        "conclusion": "success",
-        "tests": null,
-        "passed": null,
-        "failed": null,
-        "skipped": null,
-        "errors": null
-      },
-      {
-        "name": "sGPU Tests (mi35x)",
         "conclusion": "success",
         "tests": null,
         "passed": null,

@@ -1,6 +1,106 @@
 {
-  "collected_at": "2026-12-23T15:19:14Z",
+  "collected_at": "2026-12-24T15:12:09Z",
   "issues": [
+    {
+      "number": 1668,
+      "title": "[Issue]: gfx950: dense paged flydsl_flash_attn_func attends max_seqlen_kv keys for every batch when seqlen_k is ragged",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:44:38Z",
+      "updated_at": "2026-12-23T20:44:38Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1668",
+      "labels": []
+    },
+    {
+      "number": 1666,
+      "title": "[Issue]: gfx950: a16wmix MoE gemm1/gemm2 accept TILE_K < 128 and read LDS that no thread wrote (silently wrong output)",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:44:34Z",
+      "updated_at": "2026-12-23T20:44:34Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1666",
+      "labels": []
+    },
+    {
+      "number": 1664,
+      "title": "[Issue]: gfx950: fp4_gemm_4wave accepts K = 512 but reduces over 1024 K values",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:44:22Z",
+      "updated_at": "2026-12-23T20:44:22Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1664",
+      "labels": []
+    },
+    {
+      "number": 1662,
+      "title": "[Issue]: gfx950: fp8_gemm_4wave / fp8_gemm_8wave accept K == 128 and add the next row's dot product into C",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:43:36Z",
+      "updated_at": "2026-12-23T20:43:36Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1662",
+      "labels": []
+    },
+    {
+      "number": 1660,
+      "title": "[Issue]: gfx950: fp8_gemm_4wave (256x256 tile): block 4 refills LDS buffer A1 while other waves may still be reading it",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:43:32Z",
+      "updated_at": "2026-12-23T20:43:32Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1660",
+      "labels": []
+    },
+    {
+      "number": 1658,
+      "title": "[Issue]: gfx950: fp8_gemm_8wave: one wave group refills LDS buffer B0 while the other may still be reading it",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:43:28Z",
+      "updated_at": "2026-12-23T20:43:28Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1658",
+      "labels": []
+    },
+    {
+      "number": 1656,
+      "title": "[Issue]: gfx950: moe_gemm_2stage stage 1 with doweight_stage1=True returns silu(gate * w) * up instead of silu(gate) * up * w",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:43:24Z",
+      "updated_at": "2026-12-23T20:43:24Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1656",
+      "labels": []
+    },
+    {
+      "number": 1654,
+      "title": "[Issue]: gfx950: generic flash attention, path_tag=\"N128\": KV padding mask skipped when seq_len % 64 == 0 but seq_len % 128 != 0",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:34:34Z",
+      "updated_at": "2026-12-23T20:34:34Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1654",
+      "labels": []
+    },
+    {
+      "number": 1652,
+      "title": "[Issue]: gfx950: monokernel gemm_a16w16 HTI kernel still has the LDS races fixed by #1269 and #1502 in kernels/gemm",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:33:46Z",
+      "updated_at": "2026-12-23T20:33:46Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1652",
+      "labels": []
+    },
+    {
+      "number": 1651,
+      "title": "[Issue]: gfx950: fp8 flash attention (FA_PP=1): the next K/V copy can overwrite V that the late wave group is still reading",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T20:32:59Z",
+      "updated_at": "2026-12-23T20:32:59Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1651",
+      "labels": []
+    },
     {
       "number": 1617,
       "title": "[Issue]: gfx950: an 8-wave FP8 GEMM spills 11 VGPRs (LDS addresses) and runs 1.5% slower after FlyDSL 0.4.2 -> 0.5.5 (bundled LLVM 941a04e6 -> e2ce52c8); the IR entering codegen is nearly the same",

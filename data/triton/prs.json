@@ -1,6 +1,78 @@
 {
-  "collected_at": "2026-12-23T15:18:17Z",
+  "collected_at": "2026-12-24T15:11:15Z",
   "prs": [
+    {
+      "number": 13413,
+      "title": "[AMD] Add sdot8 and udot8 to libdevice",
+      "author": "harrisonGPU",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T09:04:14Z",
+      "updated_at": "2026-12-24T10:19:37Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13413",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13402,
+      "title": "[AMD] Support TDM load padding intervals above 1024 bytes with iteration",
+      "author": "yanxuer-999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T11:18:39Z",
+      "updated_at": "2026-12-24T07:23:12Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13402",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 12828,
+      "title": "[AMD] Swizzle the LDS buffer of a dot operand reached through tt.trans",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T15:44:00Z",
+      "updated_at": "2026-12-24T05:10:55Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12828",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12115,
+      "title": "[AMD] Use native F8F6F4 MFMAs when scales are absent",
+      "author": "dhernandez0",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-05T10:00:49Z",
+      "updated_at": "2026-12-24T03:54:00Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12115",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13409,
+      "title": "[AMD] Use LLVM intrinsics in hip memrealtime and smid",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T23:01:07Z",
+      "updated_at": "2026-12-23T23:46:27Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13409",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12133,
+      "title": "[AMD] Allow chain-dot detection across one level of scf.if",
+      "author": "amd-sonsingh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-05T22:44:04Z",
+      "updated_at": "2026-12-23T23:12:10Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12133",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 13372,
       "title": "[AMD] Preserve loop attributes in OptimizeBufferOpPtr",
@@ -48,18 +120,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13403",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13402,
-      "title": "[AMD] Support TDM load padding intervals above 1024 bytes with iteration",
-      "author": "yanxuer-999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T11:18:39Z",
-      "updated_at": "2026-12-23T11:18:39Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13402",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 13203,
@@ -154,18 +214,6 @@
       "created_at": "2026-12-11T20:08:50Z",
       "updated_at": "2026-12-23T05:55:33Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13233",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12133,
-      "title": "[AMD] Allow chain-dot detection across one level of scf.if",
-      "author": "amd-sonsingh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-05T22:44:04Z",
-      "updated_at": "2026-12-23T02:01:33Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12133",
       "labels": [],
       "draft": false
     },
@@ -506,30 +554,6 @@
       "draft": false
     },
     {
-      "number": 13200,
-      "title": "[AMD] Fuse TDM subtiled loads into whole-tile copies",
-      "author": "plognjen",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T13:24:37Z",
-      "updated_at": "2026-12-10T13:39:05Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13200",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12877,
-      "title": "[AMD] Enable ConSan on gfx950 with warp-scheduling guards",
-      "author": "Max191",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-20T19:46:14Z",
-      "updated_at": "2026-12-10T12:33:02Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12877",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13062,
       "title": "[AMD] Saturate nested loop trip count in range analysis",
       "author": "Liang-jianhao97",
@@ -540,18 +564,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13062",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 12734,
-      "title": "[AMD]Support FP6 in Gluon on CDNA4",
-      "author": "knwng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T00:57:09Z",
-      "updated_at": "2026-12-10T01:25:00Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12734",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 12233,
@@ -598,18 +610,6 @@
       "created_at": "2026-12-03T18:06:15Z",
       "updated_at": "2026-12-09T15:57:48Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13072",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13183,
-      "title": "[AMD] Scale CDNA3 software MXFP4 upcast in f32 before the single bf16 truncation",
-      "author": "tnguyeng",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T13:44:29Z",
-      "updated_at": "2026-12-09T14:40:16Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13183",
       "labels": [],
       "draft": false
     },

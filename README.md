@@ -1,22 +1,22 @@
 # Project Dashboard
 
-Auto-updated tracking of AMD GPU ecosystem projects. Last updated: **2026-12-23 15:22 UTC**
+Auto-updated tracking of AMD GPU ecosystem projects. Last updated: **2026-12-24 15:15 UTC**
 
 ## Overview
 
 | Project | Role | Latest Release | Open PRs | Open Issues | Links |
 |---------|------|----------------|----------|-------------|-------|
-| **pytorch** | watch | v2.16.0 | 56 | 54 | [repo](https://github.com/pytorch/pytorch) |
+| **pytorch** | watch | v2.16.0 | 55 | 54 | [repo](https://github.com/pytorch/pytorch) |
 | **jax** | watch | jax-v0.12.2 | 17 | 23 | [repo](https://github.com/jax-ml/jax) |
-| **vllm** | watch | v0.35.0 | 76 | 66 | [repo](https://github.com/vllm-project/vllm) / [fork](https://github.com/sunway513/vllm) |
-| **sglang** | watch | v1.0.1 | 59 | 48 | [repo](https://github.com/sgl-project/sglang) |
-| **triton** | watch | v3.9.0 | 30 | 28 | [repo](https://github.com/triton-lang/triton) |
-| **migraphx** | dev | rocm-10.2 | 169 | 254 | [repo](https://github.com/ROCm/AMDMIGraphX) |
-| **aiter** | dev | v0.1.33 | 1418 | 478 | [repo](https://github.com/ROCm/aiter) / [fork](https://github.com/sunway513/aiter) |
-| **atom** | dev | atomesh-v0.2.0 | 673 | 136 | [repo](https://github.com/ROCm/ATOM) / [fork](https://github.com/sunway513/ATOM) |
-| **mori** | dev | v1.2.5 | 152 | 50 | [repo](https://github.com/ROCm/mori) / [fork](https://github.com/sunway513/mori) |
-| **flydsl** | dev | v0.6.0 | 121 | 70 | [repo](https://github.com/ROCm/FlyDSL) / [fork](https://github.com/sunway513/FlyDSL) |
-| **transformer_engine** | dev | v2.19_rocm | 70 | 10 | [repo](https://github.com/ROCm/TransformerEngine) |
+| **vllm** | watch | v0.35.0 | 76 | 53 | [repo](https://github.com/vllm-project/vllm) / [fork](https://github.com/sunway513/vllm) |
+| **sglang** | watch | v1.0.1 | 58 | 50 | [repo](https://github.com/sgl-project/sglang) |
+| **triton** | watch | v3.9.0 | 30 | 29 | [repo](https://github.com/triton-lang/triton) |
+| **migraphx** | dev | rocm-10.2 | 171 | 254 | [repo](https://github.com/ROCm/AMDMIGraphX) |
+| **aiter** | dev | v0.1.33 | 1432 | 480 | [repo](https://github.com/ROCm/aiter) / [fork](https://github.com/sunway513/aiter) |
+| **atom** | dev | atomesh-v0.2.0 | 679 | 137 | [repo](https://github.com/ROCm/ATOM) / [fork](https://github.com/sunway513/ATOM) |
+| **mori** | dev | v1.2.5 | 150 | 50 | [repo](https://github.com/ROCm/mori) / [fork](https://github.com/sunway513/mori) |
+| **flydsl** | dev | v0.6.0 | 124 | 80 | [repo](https://github.com/ROCm/FlyDSL) / [fork](https://github.com/sunway513/FlyDSL) |
+| **transformer_engine** | dev | v2.19_rocm | 69 | 10 | [repo](https://github.com/ROCm/TransformerEngine) |
 
 ## Live Dashboard
 

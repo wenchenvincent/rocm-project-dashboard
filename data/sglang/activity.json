@@ -1,113 +1,113 @@
 {
-  "collected_at": "2026-12-23T15:19:45Z",
+  "collected_at": "2026-12-24T15:12:30Z",
   "project": "sglang",
   "repo": "sgl-project/sglang",
   "pr_velocity": {
     "this_week": {
-      "opened": 50,
-      "merged": 58,
+      "opened": 51,
+      "merged": 57,
       "closed": 0
     },
     "last_week": {
-      "opened": 19,
+      "opened": 11,
       "merged": 0,
       "closed": 0
     },
-    "median_time_to_merge_hours": 110.4,
-    "merge_count": 58,
+    "median_time_to_merge_hours": 222.7,
+    "merge_count": 57,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 68,
-    "total_contributors": 68,
+    "active_this_week": 80,
+    "total_contributors": 80,
     "top_contributors": [
       {
-        "author": "ch-wan",
-        "prs_submitted": 11,
-        "prs_merged": 11,
+        "author": "mickqian",
+        "prs_submitted": 5,
+        "prs_merged": 3,
         "commits": 0
       },
       {
-        "author": "amd-pedghazi",
-        "prs_submitted": 10,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "BBuf",
-        "prs_submitted": 6,
+        "author": "bingxche",
+        "prs_submitted": 5,
         "prs_merged": 4,
         "commits": 0
       },
       {
-        "author": "mqhc2020",
-        "prs_submitted": 5,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "chenxb002",
+        "author": "BBuf",
         "prs_submitted": 4,
-        "prs_merged": 2,
+        "prs_merged": 4,
         "commits": 0
       },
       {
-        "author": "eppaneamd",
-        "prs_submitted": 4,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "akao-amd",
-        "prs_submitted": 3,
-        "prs_merged": 2,
-        "commits": 0
-      },
-      {
-        "author": "XiaoyuanWang111",
+        "author": "IceShip423",
         "prs_submitted": 3,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "shun8686",
+        "author": "chenxb002",
+        "prs_submitted": 3,
+        "prs_merged": 2,
+        "commits": 0
+      },
+      {
+        "author": "mqhc2020",
+        "prs_submitted": 3,
+        "prs_merged": 1,
+        "commits": 0
+      },
+      {
+        "author": "yuychang",
         "prs_submitted": 3,
         "prs_merged": 3,
         "commits": 0
       },
       {
-        "author": "aarnetalman",
-        "prs_submitted": 3,
-        "prs_merged": 1,
+        "author": "vstone-w",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "vincentzed",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "lizhongliang1031",
+        "prs_submitted": 2,
+        "prs_merged": 2,
         "commits": 0
       }
     ],
-    "bus_factor": 10
+    "bus_factor": 12
   },
   "issue_health": {
-    "total_open": 48,
+    "total_open": 50,
     "opened_this_week": 23,
-    "closed_this_week": 121,
-    "unanswered": 2
+    "closed_this_week": 125,
+    "unanswered": 1
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 10,
-      "failed": 9,
-      "success_rate": 50.0
+      "succeeded": 11,
+      "failed": 8,
+      "success_rate": 55.0
     },
     "cuda": {
       "total_runs": 20,
       "succeeded": 0,
-      "failed": 20,
+      "failed": 18,
       "success_rate": 0.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 251.9,
+      "median_minutes": 244.1,
       "p90_minutes": 432.8,
       "min_minutes": 44.1,
       "max_minutes": 1161.1
@@ -116,12 +116,12 @@
       "sample_size": 20,
       "median_minutes": 0.6,
       "p90_minutes": 0.8,
-      "min_minutes": 0.5,
-      "max_minutes": 1.1
+      "min_minutes": 0.2,
+      "max_minutes": 4.0
     }
   },
   "release_cadence": {
-    "days_since_last": 1.4,
+    "days_since_last": 2.4,
     "avg_interval_days": 20.3,
     "total_releases": 5,
     "latest_tag": "v1.0.1"

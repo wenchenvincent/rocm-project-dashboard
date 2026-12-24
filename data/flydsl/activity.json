@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-23T15:22:08Z",
+  "collected_at": "2026-12-24T15:14:48Z",
   "project": "flydsl",
   "repo": "ROCm/FlyDSL",
   "pr_velocity": {
     "this_week": {
-      "opened": 22,
-      "merged": 10,
-      "closed": 5
+      "opened": 28,
+      "merged": 15,
+      "closed": 7
     },
     "last_week": {
-      "opened": 12,
+      "opened": 17,
       "merged": 10,
       "closed": 4
     },
-    "median_time_to_merge_hours": 74.4,
-    "merge_count": 20,
-    "stale_prs": 59
+    "median_time_to_merge_hours": 61.9,
+    "merge_count": 25,
+    "stale_prs": 60
   },
   "contributors": {
     "active_this_week": 17,
@@ -24,14 +24,14 @@
       {
         "author": "sjfeng1999",
         "prs_submitted": 19,
-        "prs_merged": 11,
-        "commits": 11
+        "prs_merged": 13,
+        "commits": 13
       },
       {
         "author": "jhinpan",
         "prs_submitted": 15,
-        "prs_merged": 4,
-        "commits": 4
+        "prs_merged": 6,
+        "commits": 6
       },
       {
         "author": "thechenli",
@@ -40,16 +40,22 @@
         "commits": 6
       },
       {
+        "author": "coderfeli",
+        "prs_submitted": 12,
+        "prs_merged": 8,
+        "commits": 10
+      },
+      {
         "author": "Phil-amd",
-        "prs_submitted": 13,
-        "prs_merged": 4,
+        "prs_submitted": 11,
+        "prs_merged": 3,
         "commits": 4
       },
       {
-        "author": "coderfeli",
-        "prs_submitted": 13,
-        "prs_merged": 9,
-        "commits": 10
+        "author": "francois141",
+        "prs_submitted": 10,
+        "prs_merged": 0,
+        "commits": 0
       },
       {
         "author": "Monstertail",
@@ -60,8 +66,8 @@
       {
         "author": "Arist12",
         "prs_submitted": 9,
-        "prs_merged": 6,
-        "commits": 6
+        "prs_merged": 7,
+        "commits": 7
       },
       {
         "author": "jli-melchior",
@@ -74,26 +80,20 @@
         "prs_submitted": 7,
         "prs_merged": 2,
         "commits": 2
-      },
-      {
-        "author": "menglcai-amd",
-        "prs_submitted": 6,
-        "prs_merged": 2,
-        "commits": 2
       }
     ],
     "bus_factor": 4
   },
   "issue_health": {
-    "total_open": 70,
-    "opened_this_week": 1,
+    "total_open": 80,
+    "opened_this_week": 11,
     "closed_this_week": 0,
     "unanswered": 30
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 3.5,
+    "days_since_last": 4.5,
     "avg_interval_days": 9.7,
     "total_releases": 5,
     "latest_tag": "v0.6.0"

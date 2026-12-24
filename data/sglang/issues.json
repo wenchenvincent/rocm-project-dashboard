@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T15:18:16Z",
+  "collected_at": "2026-12-24T15:11:13Z",
   "issues": [
     {
       "number": 45847,
@@ -7,7 +7,7 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-23T14:41:34Z",
+      "updated_at": "2026-12-24T14:44:50Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -19,8 +19,78 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-23T14:24:46Z",
+      "updated_at": "2026-12-24T14:25:06Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 60673,
+      "title": "[Feature][RFC] Declare capabilities for all SGLang attention backends and make FA3 hardware-agnostic",
+      "author": "dlal-sgl",
+      "state": "open",
+      "created_at": "2026-12-23T00:46:19Z",
+      "updated_at": "2026-12-24T13:51:37Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/60673",
+      "labels": []
+    },
+    {
+      "number": 61278,
+      "title": "[Feature] [RFC] [HiCache] Pluggable Auxiliary Memory Tier",
+      "author": "megumi2022",
+      "state": "open",
+      "created_at": "2026-12-24T13:35:30Z",
+      "updated_at": "2026-12-24T13:35:30Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/61278",
+      "labels": []
+    },
+    {
+      "number": 61250,
+      "title": "[Bug] hash_topk: out-of-range input_id reads past tid2eid (silent wrong routing / CUDA IMA)",
+      "author": "YZS17",
+      "state": "open",
+      "created_at": "2026-12-24T11:18:43Z",
+      "updated_at": "2026-12-24T11:26:57Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/61250",
+      "labels": []
+    },
+    {
+      "number": 47562,
+      "title": "[AITER-Upgrade] PR readiness gfx1250 (MI45x)",
+      "author": "kangwangamd",
+      "state": "open",
+      "created_at": "2026-10-31T01:10:06Z",
+      "updated_at": "2026-12-24T08:56:08Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/47562",
+      "labels": []
+    },
+    {
+      "number": 58450,
+      "title": "[Bug] UnifiedRadixCache.release_host_resources() destroys host pools without waiting for _fenced_write_acks",
+      "author": "Niezehua",
+      "state": "open",
+      "created_at": "2026-12-15T13:26:19Z",
+      "updated_at": "2026-12-24T08:20:42Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58450",
+      "labels": []
+    },
+    {
+      "number": 21302,
+      "title": "[AITER-Upgrade] PR readiness",
+      "author": "HaiShaw",
+      "state": "open",
+      "created_at": "2026-03-24T09:28:38Z",
+      "updated_at": "2026-12-24T01:07:09Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/21302",
+      "labels": []
+    },
+    {
+      "number": 61025,
+      "title": "[Bug] fused_qk_gemma_rmsnorm_cpu divides by zero when head_dim=0",
+      "author": "YZS17",
+      "state": "open",
+      "created_at": "2026-12-24T00:35:47Z",
+      "updated_at": "2026-12-24T00:36:39Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/61025",
       "labels": []
     },
     {
@@ -64,16 +134,6 @@
       "labels": []
     },
     {
-      "number": 58450,
-      "title": "[Bug] UnifiedRadixCache.release_host_resources() destroys host pools without waiting for _fenced_write_acks",
-      "author": "Niezehua",
-      "state": "open",
-      "created_at": "2026-12-15T13:26:19Z",
-      "updated_at": "2026-12-23T05:46:57Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58450",
-      "labels": []
-    },
-    {
       "number": 43098,
       "title": "Agentic Cache Scheduling System Roadmap (Q4)",
       "author": "hzh0425",
@@ -81,16 +141,6 @@
       "created_at": "2026-10-08T11:44:11Z",
       "updated_at": "2026-12-23T04:00:36Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/43098",
-      "labels": []
-    },
-    {
-      "number": 60673,
-      "title": "[Feature][RFC] Declare capabilities for all SGLang attention backends and make FA3 hardware-agnostic",
-      "author": "dlal-sgl",
-      "state": "open",
-      "created_at": "2026-12-23T00:46:19Z",
-      "updated_at": "2026-12-23T01:56:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/60673",
       "labels": []
     },
     {
@@ -216,7 +266,7 @@
     {
       "number": 60130,
       "title": "[Bug] [AMD] dsa: k-pool index keys store -0 as 0x80, which the gfx942 decode / verify scorer reads as NaN, so the pool scores 0",
-      "author": "amd-tianlwan",
+      "author": "amd-Wang-TianLe",
       "state": "open",
       "created_at": "2026-12-21T08:39:13Z",
       "updated_at": "2026-12-21T08:44:49Z",
@@ -426,28 +476,6 @@
       "labels": []
     },
     {
-      "number": 54161,
-      "title": "[Bug] Device memory outside the KV/mamba pool grows monotonically on a hybrid Mamba/GDN embedding server (v0.5.23); only a restart reclaims it",
-      "author": "JSJ189",
-      "state": "open",
-      "created_at": "2026-11-30T15:05:53Z",
-      "updated_at": "2026-12-17T11:14:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/54161",
-      "labels": []
-    },
-    {
-      "number": 58941,
-      "title": "[CI] Approved fork-PR workflow runs (including required Lint) sometimes stay queued with zero jobs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-12-17T04:29:31Z",
-      "updated_at": "2026-12-17T06:22:50Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58941",
-      "labels": [
-        "ci"
-      ]
-    },
-    {
       "number": 55973,
       "title": "[RFC] Zero-patch frontier-model onboarding for out-of-tree platforms",
       "author": "devanshi-code18",
@@ -475,16 +503,6 @@
       "created_at": "2026-12-14T17:21:42Z",
       "updated_at": "2026-12-15T07:26:42Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/58104",
-      "labels": []
-    },
-    {
-      "number": 58140,
-      "title": "[Bug] Signed int32 pointer-offset overflow in fused QK Gemma RMSNorm Triton kernels (qk_norm.py)",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T20:48:42Z",
-      "updated_at": "2026-12-14T21:10:23Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58140",
       "labels": []
     }
   ]

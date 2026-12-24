@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-23T15:18:18Z",
+  "collected_at": "2026-12-24T15:11:15Z",
   "issues": [
+    {
+      "number": 13415,
+      "title": "[AMD] `tl.dot_scaled` crashes in `TritonAMDGPUAccelerateMatmul` when a scale comes from a 1-D load or a reduction",
+      "author": "merlinsun",
+      "state": "open",
+      "created_at": "2026-12-24T11:00:05Z",
+      "updated_at": "2026-12-24T11:00:05Z",
+      "html_url": "https://github.com/triton-lang/triton/issues/13415",
+      "labels": [
+        "bug"
+      ]
+    },
     {
       "number": 12926,
       "title": "[AMD] gfx950 coexec scheduler aborts in LLVM: \"Virtual register defs don't dominate all uses\" (split-K tl.dot + atomic_add)",

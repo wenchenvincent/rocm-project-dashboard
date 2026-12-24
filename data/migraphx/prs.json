@@ -1,15 +1,84 @@
 {
-  "collected_at": "2026-12-23T15:18:20Z",
+  "collected_at": "2026-12-24T15:11:18Z",
   "prs": [
     {
-      "number": 5749,
-      "title": "Quantize only convolution and dot in quantize_fp8 ",
-      "author": "anupsing-amd",
+      "number": 5755,
+      "title": "Avoid materializing shared widening conversions in split_reduce",
+      "author": "ppetrovi-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-23T14:38:19Z",
-      "updated_at": "2026-12-23T15:16:30Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5749",
+      "created_at": "2026-12-24T10:31:19Z",
+      "updated_at": "2026-12-24T15:04:51Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5755",
+      "labels": [
+        "Windows"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5750,
+      "title": "[AIRADSW-1247] Prefer contiguous groups when splitting multi-axis reductions",
+      "author": "ppetrovi-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T15:45:38Z",
+      "updated_at": "2026-12-24T15:04:34Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5750",
+      "labels": [
+        "Windows"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5695,
+      "title": "[AIRADSW-1247] Do not fuse concat inputs whose other users feed the concat",
+      "author": "ppetrovi-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T16:04:23Z",
+      "updated_at": "2026-12-24T15:04:16Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5695",
+      "labels": [
+        "Windows"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5753,
+      "title": "Bump the github-actions group across 1 directory with 15 updates",
+      "author": "dependabot[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T17:13:28Z",
+      "updated_at": "2026-12-24T12:47:37Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5753",
+      "labels": [
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5751,
+      "title": "Fix Concat parsing when an input is an empty ONNX constant",
+      "author": "urpetkov-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T15:56:22Z",
+      "updated_at": "2026-12-24T10:38:49Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5751",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5754,
+      "title": "Apply MatMulInteger zero points in the quant_dot builder",
+      "author": "royzhang-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T10:14:24Z",
+      "updated_at": "2026-12-24T10:14:26Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5754",
       "labels": [],
       "draft": false
     },
@@ -20,49 +89,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-07T10:32:58Z",
-      "updated_at": "2026-12-23T15:00:39Z",
+      "updated_at": "2026-12-24T04:38:49Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
       "labels": [],
       "draft": false
     },
     {
-      "number": 5695,
-      "title": "[AIRADSW-1247] Do not fuse concat inputs whose other users feed the concat",
-      "author": "ppetrovi-amd",
+      "number": 5752,
+      "title": "Fix two fused_concat fp8 compile failures that abort the driver (ROCM-34902)",
+      "author": "VishalX",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-09T16:04:23Z",
-      "updated_at": "2026-12-23T12:50:40Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5695",
-      "labels": [
-        "Windows"
-      ],
-      "draft": true
-    },
-    {
-      "number": 5746,
-      "title": "Bump the github-actions group across 1 directory with 14 updates",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T09:40:13Z",
-      "updated_at": "2026-12-23T12:45:25Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5746",
-      "labels": [
-        "dependencies",
-        "github_actions"
-      ],
+      "created_at": "2026-12-23T17:04:32Z",
+      "updated_at": "2026-12-23T17:15:58Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5752",
+      "labels": [],
       "draft": false
     },
     {
-      "number": 5727,
-      "title": "Gate CI for Dependabot and docs-only pull requests",
-      "author": "apinapak-amd",
+      "number": 5749,
+      "title": "Quantize only convolution and dot in quantize_fp8 ",
+      "author": "anupsing-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-15T17:26:29Z",
-      "updated_at": "2026-12-23T08:08:44Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5727",
+      "created_at": "2026-12-23T14:38:19Z",
+      "updated_at": "2026-12-23T17:13:12Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5749",
       "labels": [],
       "draft": false
     },
@@ -75,18 +127,6 @@
       "created_at": "2026-12-21T09:39:09Z",
       "updated_at": "2026-12-23T05:50:35Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5744",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5707,
-      "title": "Run Jenkins CI for fork and Dependabot PRs only after a maintainer approves them",
-      "author": "apinapak-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T14:27:35Z",
-      "updated_at": "2026-12-22T13:03:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5707",
       "labels": [],
       "draft": false
     },
@@ -671,18 +711,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/3416",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 5412,
-      "title": "Apply MatMulInteger zero-point corrections in int32",
-      "author": "royzhang-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-20T06:15:40Z",
-      "updated_at": "2026-12-11T07:08:50Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5412",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 5566,
@@ -2080,6 +2108,30 @@
       "draft": true
     },
     {
+      "number": 5707,
+      "title": "Run Jenkins CI for fork and Dependabot PRs only after a maintainer approves them",
+      "author": "apinapak-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-10T14:27:35Z",
+      "updated_at": "2026-12-24T05:04:49Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5707",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5727,
+      "title": "Gate CI for Dependabot and docs-only pull requests",
+      "author": "apinapak-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-15T17:26:29Z",
+      "updated_at": "2026-12-23T17:10:04Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5727",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 5747,
       "title": "Parse quantized ONNX ops on inputs with a dynamic shape",
       "author": "SanjayAMD",
@@ -3012,56 +3064,6 @@
       "updated_at": "2026-12-03T14:51:46Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5630",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5493,
-      "title": "Direct FP32 3x3 stride-2 convolution kernel for gfx12 (conv3x3s2)",
-      "author": "kazhang2",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-09T02:03:29Z",
-      "updated_at": "2026-12-03T13:17:46Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5493",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5633,
-      "title": "Update CI for 10.2",
-      "author": "VishalX",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-02T12:30:38Z",
-      "updated_at": "2026-12-03T12:55:20Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5633",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5512,
-      "title": "MaskRCNN and SSD examples",
-      "author": "CharlieL7",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-13T00:45:13Z",
-      "updated_at": "2026-12-03T06:01:49Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5512",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5506,
-      "title": "Support in-memory external initializers and avoid stack overflow",
-      "author": "ivarusic-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T13:13:44Z",
-      "updated_at": "2026-12-03T05:29:49Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5506",
-      "labels": [
-        "Windows"
-      ],
       "draft": false
     }
   ]

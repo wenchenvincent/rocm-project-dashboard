@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-23T15:19:09Z",
+  "collected_at": "2026-12-24T15:12:05Z",
   "issues": [
+    {
+      "number": 920,
+      "title": "UMBP SSD: layer group 0 reads the whole object when a packed draft layer makes its ranges non-contiguous (#781 extent is [min, max))",
+      "author": "TianDi101",
+      "state": "open",
+      "created_at": "2026-11-05T06:07:38Z",
+      "updated_at": "2026-12-23T15:30:02Z",
+      "html_url": "https://github.com/ROCm/mori/issues/920",
+      "labels": []
+    },
     {
       "number": 1254,
       "title": "[RFC][UMBP] Reuse sealed KV objects for sparse decode refill",
@@ -84,16 +94,6 @@
       "labels": [
         "enhancement"
       ]
-    },
-    {
-      "number": 920,
-      "title": "UMBP SSD: layer group 0 reads the whole object when a packed draft layer makes its ranges non-contiguous (#781 extent is [min, max))",
-      "author": "TianDi101",
-      "state": "open",
-      "created_at": "2026-11-05T06:07:38Z",
-      "updated_at": "2026-12-11T15:45:46Z",
-      "html_url": "https://github.com/ROCm/mori/issues/920",
-      "labels": []
     },
     {
       "number": 1070,
