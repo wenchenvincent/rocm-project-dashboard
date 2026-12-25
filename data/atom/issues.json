@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T15:12:01Z",
+  "collected_at": "2026-12-25T15:18:38Z",
   "issues": [
     {
       "number": 3515,
@@ -7,7 +7,7 @@
       "author": "ZLkanyo009",
       "state": "open",
       "created_at": "2026-11-18T08:51:11Z",
-      "updated_at": "2026-12-24T14:21:15Z",
+      "updated_at": "2026-12-25T10:43:19Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3515",
       "labels": []
     },
@@ -17,10 +17,244 @@
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-24T00:48:42Z",
-      "updated_at": "2026-12-24T00:48:42Z",
+      "updated_at": "2026-12-25T08:13:02Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4775",
       "labels": [
         "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 4799,
+      "title": "[Perf Regression] 12 config(s) regressed @ 6b08b8d4",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-24T23:21:20Z",
+      "updated_at": "2026-12-25T08:13:00Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4799",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 922,
+      "title": "[Perf Regression] 47 config(s) regressed @ 24e4367b",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-05-26T05:04:17Z",
+      "updated_at": "2026-12-25T08:12:59Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/922",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 988,
+      "title": "ATOM Development Roadmap (2026 Q2)",
+      "author": "sunway513",
+      "state": "open",
+      "created_at": "2026-05-31T02:54:50Z",
+      "updated_at": "2026-12-25T08:10:56Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/988",
+      "labels": []
+    },
+    {
+      "number": 989,
+      "title": "ATOM Development Roadmap (2026 Q3)",
+      "author": "sunway513",
+      "state": "open",
+      "created_at": "2026-05-31T02:54:52Z",
+      "updated_at": "2026-12-25T08:10:54Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/989",
+      "labels": []
+    },
+    {
+      "number": 3369,
+      "title": "Mono mailbox polling can stall next to concurrent copy kernels on gfx950 (root cause open; backoff in #3350 is a mitigation)",
+      "author": "ZhangLirong-amd",
+      "state": "open",
+      "created_at": "2026-11-15T12:51:05Z",
+      "updated_at": "2026-12-25T08:09:31Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3369",
+      "labels": []
+    },
+    {
+      "number": 4667,
+      "title": "[atomrl] Pre-rollout prompt filtering (GRESO): skip likely zero-variance prompts before rollout",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2026-12-20T04:29:44Z",
+      "updated_at": "2026-12-25T08:07:00Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4667",
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "number": 68,
+      "title": "[Feature]: Add Model recipes",
+      "author": "sunway513",
+      "state": "open",
+      "created_at": "2025-12-17T17:56:14Z",
+      "updated_at": "2026-12-25T08:06:44Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/68",
+      "labels": []
+    },
+    {
+      "number": 201,
+      "title": "[RFC] Enable ATOM as vLLM out-of-tree Platform",
+      "author": "zejunchen-zejun",
+      "state": "open",
+      "created_at": "2026-02-09T03:20:55Z",
+      "updated_at": "2026-12-25T08:06:42Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/201",
+      "labels": []
+    },
+    {
+      "number": 295,
+      "title": "[RFC] Introduce ATOM as model implementation backend of SGLang",
+      "author": "zejunchen-zejun",
+      "state": "open",
+      "created_at": "2026-03-10T08:09:15Z",
+      "updated_at": "2026-12-25T08:06:40Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/295",
+      "labels": []
+    },
+    {
+      "number": 359,
+      "title": "[RFC] Introduce ATOM as external model package of SGLang",
+      "author": "zhuyuhua-v",
+      "state": "open",
+      "created_at": "2026-03-19T08:53:13Z",
+      "updated_at": "2026-12-25T08:06:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/359",
+      "labels": []
+    },
+    {
+      "number": 521,
+      "title": "[Feature]: Make it so vLLM + OOT ATOM Plugin works with MiniMax 2.5",
+      "author": "rasmith",
+      "state": "open",
+      "created_at": "2026-04-08T20:01:18Z",
+      "updated_at": "2026-12-25T08:06:36Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/521",
+      "labels": []
+    },
+    {
+      "number": 716,
+      "title": "[RFC]: Enable ATOM as vLLM-Omni's out-of-tree Plugin",
+      "author": "Phi-C",
+      "state": "open",
+      "created_at": "2026-05-08T02:22:07Z",
+      "updated_at": "2026-12-25T08:06:34Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/716",
+      "labels": []
+    },
+    {
+      "number": 758,
+      "title": "[ATOM-Plugin][Attention] Refactor ATOM-Plugin Attention Architecture",
+      "author": "zejunchen-zejun",
+      "state": "open",
+      "created_at": "2026-05-12T01:58:00Z",
+      "updated_at": "2026-12-25T08:06:32Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/758",
+      "labels": []
+    },
+    {
+      "number": 1130,
+      "title": "[RFC]: Enable DeepSeek V4 in vLLM Plugin",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-06-08T08:49:28Z",
+      "updated_at": "2026-12-25T08:06:30Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/1130",
+      "labels": []
+    },
+    {
+      "number": 1935,
+      "title": "[Issue]: ATOM build holds **~16 GB/GPU more resident memory than SGLang without ATOM for the identical model**",
+      "author": "ibeattyo",
+      "state": "open",
+      "created_at": "2026-08-17T16:45:12Z",
+      "updated_at": "2026-12-25T08:06:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/1935",
+      "labels": []
+    },
+    {
+      "number": 1957,
+      "title": "[Issue]:",
+      "author": "ibeattyo",
+      "state": "open",
+      "created_at": "2026-08-19T17:34:00Z",
+      "updated_at": "2026-12-25T08:06:26Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/1957",
+      "labels": []
+    },
+    {
+      "number": 2062,
+      "title": "[Issue]: ATOM: TP-DSA decode hang in the plugin forward-relay",
+      "author": "ibeattyo",
+      "state": "open",
+      "created_at": "2026-08-27T17:00:29Z",
+      "updated_at": "2026-12-25T08:06:24Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2062",
+      "labels": []
+    },
+    {
+      "number": 2136,
+      "title": "[Feature]: vllm atom plugin to support deepseek v4 flash 0731",
+      "author": "peizhang56",
+      "state": "open",
+      "created_at": "2026-09-03T19:11:16Z",
+      "updated_at": "2026-12-25T08:06:23Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2136",
+      "labels": []
+    },
+    {
+      "number": 2316,
+      "title": "GLM-5.3-Flash does not work with vllm serve on rocm/atom-dev:vllm-latest",
+      "author": "sajandhy",
+      "state": "open",
+      "created_at": "2026-09-20T16:03:42Z",
+      "updated_at": "2026-12-25T08:06:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2316",
+      "labels": []
+    },
+    {
+      "number": 2360,
+      "title": "vLLM plugin pin (2cf0a6915, Aug 23) predates GLM-5.3-Flash support; no published atom-dev image can serve it",
+      "author": "npoulad1",
+      "state": "open",
+      "created_at": "2026-09-22T21:04:46Z",
+      "updated_at": "2026-12-25T08:06:19Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/2360",
+      "labels": [
+        "bug",
+        "enhancement"
+      ]
+    },
+    {
+      "number": 3190,
+      "title": "vLLM plugin refactor: design",
+      "author": "PerryZhang01",
+      "state": "open",
+      "created_at": "2026-11-11T03:28:11Z",
+      "updated_at": "2026-12-25T08:06:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3190",
+      "labels": []
+    },
+    {
+      "number": 4803,
+      "title": "[vLLM plugin] In-process KV offload does not start for models with separate K and V since the vLLM 0.31.0 upgrade",
+      "author": "yitingw1",
+      "state": "open",
+      "created_at": "2026-12-25T02:05:20Z",
+      "updated_at": "2026-12-25T08:05:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4803",
+      "labels": [
+        "bug",
         "regression"
       ]
     },
@@ -30,7 +264,7 @@
       "author": "MeiFei-May",
       "state": "open",
       "created_at": "2026-12-23T08:51:01Z",
-      "updated_at": "2026-12-23T08:51:01Z",
+      "updated_at": "2026-12-25T08:03:18Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4769",
       "labels": []
     },
@@ -40,18 +274,8 @@
       "author": "xfluxor",
       "state": "open",
       "created_at": "2026-12-23T07:30:11Z",
-      "updated_at": "2026-12-23T07:30:11Z",
+      "updated_at": "2026-12-25T08:01:00Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4765",
-      "labels": []
-    },
-    {
-      "number": 4745,
-      "title": "[gfx1250] DeepSeek-V4-Pro EP4 + DP-attention: decode TPOT ~31 ms flat for C<=32, drops to ~12-15 ms at C=64",
-      "author": "srinivamd",
-      "state": "open",
-      "created_at": "2026-12-22T21:31:11Z",
-      "updated_at": "2026-12-22T21:31:11Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4745",
       "labels": []
     },
     {
@@ -60,8 +284,118 @@
       "author": "xfluxor",
       "state": "open",
       "created_at": "2026-12-22T16:45:39Z",
-      "updated_at": "2026-12-22T16:45:39Z",
+      "updated_at": "2026-12-25T08:00:56Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4744",
+      "labels": []
+    },
+    {
+      "number": 4745,
+      "title": "[gfx1250] DeepSeek-V4-Pro EP4 + DP-attention: decode TPOT ~31 ms flat for C<=32, drops to ~12-15 ms at C=64",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-22T21:31:11Z",
+      "updated_at": "2026-12-25T08:00:54Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4745",
+      "labels": []
+    },
+    {
+      "number": 4648,
+      "title": "gfx950: graph side streams make MiniMax-M3.1 dual-stream MoE decode 8-22% slower than single-stream",
+      "author": "PerryZhang01",
+      "state": "open",
+      "created_at": "2026-12-19T01:58:21Z",
+      "updated_at": "2026-12-25T08:00:50Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4648",
+      "labels": []
+    },
+    {
+      "number": 4610,
+      "title": "[atomesh] Router rejects top_k: 0 (HTTP 400), which the MLPerf Endpoints agentic client requires",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-12-18T01:39:09Z",
+      "updated_at": "2026-12-25T08:00:48Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4610",
+      "labels": []
+    },
+    {
+      "number": 4613,
+      "title": "Stop strings end the reasoning on /v1/messages, /v1/responses and atomesh chat",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-18T03:39:26Z",
+      "updated_at": "2026-12-25T08:00:46Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4613",
+      "labels": []
+    },
+    {
+      "number": 4562,
+      "title": "Qwen VL misreads images when image requests are batched (correct one at a time)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-16T15:11:39Z",
+      "updated_at": "2026-12-25T08:00:43Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4562",
+      "labels": []
+    },
+    {
+      "number": 4499,
+      "title": "DeepSeek-V4 builder: FP4 prefill indexer bands against the decode-sized logits plane",
+      "author": "ZhiweiYan-96",
+      "state": "open",
+      "created_at": "2026-12-15T04:06:42Z",
+      "updated_at": "2026-12-25T08:00:40Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4499",
+      "labels": []
+    },
+    {
+      "number": 4502,
+      "title": "[Tracking] Kimi-K3 on gfx1250: upstream PRs from k3-455-dev to main (ZLkanyo009)",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-12-15T06:15:56Z",
+      "updated_at": "2026-12-25T08:00:38Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4502",
+      "labels": []
+    },
+    {
+      "number": 4111,
+      "title": "[CI] docker-release build fails when the CuPy wheel download exhausts pip retries",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-02T12:47:40Z",
+      "updated_at": "2026-12-25T07:58:17Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4111",
+      "labels": []
+    },
+    {
+      "number": 4110,
+      "title": "[CI] Invalid Llama-3.1-405B model_path breaks the Tuesday accuracy nightly",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-02T12:47:37Z",
+      "updated_at": "2026-12-25T07:58:14Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4110",
+      "labels": []
+    },
+    {
+      "number": 4109,
+      "title": "[CI] Empty run list makes atom-nightly-deadline exit silently before cancellation",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-02T12:47:34Z",
+      "updated_at": "2026-12-25T07:58:10Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4109",
+      "labels": []
+    },
+    {
+      "number": 4687,
+      "title": "[SGLang plugin] Memory fault / hang on first batched prefill (Qwen3-30B-A3B, fp8 KV, page 16) on ROCm 7.2.4 and 10.3",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-21T06:32:23Z",
+      "updated_at": "2026-12-25T02:41:28Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4687",
       "labels": []
     },
     {
@@ -72,58 +406,6 @@
       "created_at": "2026-11-27T02:11:50Z",
       "updated_at": "2026-12-22T12:12:26Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3918",
-      "labels": []
-    },
-    {
-      "number": 4687,
-      "title": "[SGLang plugin] Memory fault / hang on first batched prefill (Qwen3-30B-A3B, fp8 KV, page 16) on ROCm 7.2.4 and 10.3",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-21T06:32:23Z",
-      "updated_at": "2026-12-21T06:32:24Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4687",
-      "labels": []
-    },
-    {
-      "number": 4667,
-      "title": "[atomrl] Pre-rollout prompt filtering (GRESO): skip likely zero-variance prompts before rollout",
-      "author": "ZhangDanyang-AMD",
-      "state": "open",
-      "created_at": "2026-12-20T04:29:44Z",
-      "updated_at": "2026-12-20T04:31:34Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4667",
-      "labels": [
-        "enhancement"
-      ]
-    },
-    {
-      "number": 4648,
-      "title": "gfx950: graph side streams make MiniMax-M3.1 dual-stream MoE decode 8-22% slower than single-stream",
-      "author": "PerryZhang01",
-      "state": "open",
-      "created_at": "2026-12-19T01:58:21Z",
-      "updated_at": "2026-12-19T01:58:21Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4648",
-      "labels": []
-    },
-    {
-      "number": 4613,
-      "title": "Stop strings end the reasoning on /v1/messages, /v1/responses and atomesh chat",
-      "author": "whx-sjtu",
-      "state": "open",
-      "created_at": "2026-12-18T03:39:26Z",
-      "updated_at": "2026-12-18T03:39:26Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4613",
-      "labels": []
-    },
-    {
-      "number": 4610,
-      "title": "[atomesh] Router rejects top_k: 0 (HTTP 400), which the MLPerf Endpoints agentic client requires",
-      "author": "srinivamd",
-      "state": "open",
-      "created_at": "2026-12-18T01:39:09Z",
-      "updated_at": "2026-12-18T01:41:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4610",
       "labels": []
     },
     {
@@ -144,36 +426,6 @@
       "created_at": "2026-12-11T22:36:40Z",
       "updated_at": "2026-12-16T21:05:42Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4440",
-      "labels": []
-    },
-    {
-      "number": 4562,
-      "title": "Qwen VL misreads images when image requests are batched (correct one at a time)",
-      "author": "whx-sjtu",
-      "state": "open",
-      "created_at": "2026-12-16T15:11:39Z",
-      "updated_at": "2026-12-16T15:11:39Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4562",
-      "labels": []
-    },
-    {
-      "number": 4502,
-      "title": "[Tracking] Kimi-K3 on gfx1250: upstream PRs from k3-455-dev to main (ZLkanyo009)",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "created_at": "2026-12-15T06:15:56Z",
-      "updated_at": "2026-12-15T06:15:56Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4502",
-      "labels": []
-    },
-    {
-      "number": 4499,
-      "title": "DeepSeek-V4 builder: FP4 prefill indexer bands against the decode-sized logits plane",
-      "author": "ZhiweiYan-96",
-      "state": "open",
-      "created_at": "2026-12-15T04:06:42Z",
-      "updated_at": "2026-12-15T04:06:42Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4499",
       "labels": []
     },
     {
@@ -244,36 +496,6 @@
       "created_at": "2026-12-02T04:40:43Z",
       "updated_at": "2026-12-03T01:25:27Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4077",
-      "labels": []
-    },
-    {
-      "number": 4111,
-      "title": "[CI] docker-release: Build Docker image \u65e0 pip \u91cd\u8bd5\uff0ccupy wheel \u65ad\u8fde\u5373\u5931\u8d25",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-02T12:47:40Z",
-      "updated_at": "2026-12-02T12:47:40Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4111",
-      "labels": []
-    },
-    {
-      "number": 4110,
-      "title": "[CI] oot_models_accuracy.json: Llama-3.1-405B model_path \u975e\u6cd5\uff0c\u5468\u4e8c nightly \u5fc5\u6302",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-02T12:47:37Z",
-      "updated_at": "2026-12-02T12:47:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4110",
-      "labels": []
-    },
-    {
-      "number": 4109,
-      "title": "[CI] atom-nightly-deadline \u7a7a run \u5217\u8868\u5bfc\u81f4\u9759\u9ed8 exit 1\uff1a\u8fde\u7eed 8 \u8f6e\u7ea2\uff0ccancel \u903b\u8f91\u4e0d\u6267\u884c",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-02T12:47:34Z",
-      "updated_at": "2026-12-02T12:47:34Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4109",
       "labels": []
     },
     {
@@ -1070,16 +1292,6 @@
       "labels": []
     },
     {
-      "number": 3369,
-      "title": "Mono mailbox polling can stall next to concurrent copy kernels on gfx950 (root cause open; backoff in #3350 is a mitigation)",
-      "author": "ZhangLirong-amd",
-      "state": "open",
-      "created_at": "2026-11-15T12:51:05Z",
-      "updated_at": "2026-11-16T13:43:45Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3369",
-      "labels": []
-    },
-    {
       "number": 3222,
       "title": "--kv_cache_dtype fp4 not supported on public main (required by DSV4.1-Flash DEP4 recipe)",
       "author": "srinivamd",
@@ -1090,39 +1302,6 @@
       "labels": [
         "bug"
       ]
-    },
-    {
-      "number": 3190,
-      "title": "vLLM plugin refactor: design",
-      "author": "PerryZhang01",
-      "state": "open",
-      "created_at": "2026-11-11T03:28:11Z",
-      "updated_at": "2026-11-11T03:28:11Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3190",
-      "labels": []
-    },
-    {
-      "number": 2360,
-      "title": "vLLM plugin pin (2cf0a6915, Aug 23) predates GLM-5.3-Flash support; no published atom-dev image can serve it",
-      "author": "npoulad1",
-      "state": "open",
-      "created_at": "2026-09-22T21:04:46Z",
-      "updated_at": "2026-09-22T21:05:47Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2360",
-      "labels": [
-        "bug",
-        "enhancement"
-      ]
-    },
-    {
-      "number": 2316,
-      "title": "GLM-5.3-Flash does not work with vllm serve on rocm/atom-dev:vllm-latest",
-      "author": "sajandhy",
-      "state": "open",
-      "created_at": "2026-09-20T16:03:42Z",
-      "updated_at": "2026-09-20T16:03:42Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2316",
-      "labels": []
     },
     {
       "number": 2022,
@@ -1145,16 +1324,6 @@
       "labels": []
     },
     {
-      "number": 2136,
-      "title": "[Feature]: vllm atom plugin to support deepseek v4 flash 0731",
-      "author": "peizhang56",
-      "state": "open",
-      "created_at": "2026-09-03T19:11:16Z",
-      "updated_at": "2026-09-03T19:11:16Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2136",
-      "labels": []
-    },
-    {
       "number": 1959,
       "title": "[Issue]: Kimi K3 ATOM+SGLang has ~309KB per token for KV while SGLang with no atom plugin uses only 26KB",
       "author": "ibeattyo",
@@ -1165,16 +1334,6 @@
       "labels": []
     },
     {
-      "number": 2062,
-      "title": "[Issue]: ATOM: TP-DSA decode hang in the plugin forward-relay",
-      "author": "ibeattyo",
-      "state": "open",
-      "created_at": "2026-08-27T17:00:29Z",
-      "updated_at": "2026-08-27T17:00:29Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2062",
-      "labels": []
-    },
-    {
       "number": 69,
       "title": "[Issue]: ATOM nightly docker can not run on gfx942",
       "author": "sunway513",
@@ -1182,16 +1341,6 @@
       "created_at": "2025-12-17T18:57:20Z",
       "updated_at": "2026-08-25T18:11:28Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/69",
-      "labels": []
-    },
-    {
-      "number": 1957,
-      "title": "[Issue]:",
-      "author": "ibeattyo",
-      "state": "open",
-      "created_at": "2026-08-19T17:34:00Z",
-      "updated_at": "2026-08-20T08:42:59Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/1957",
       "labels": []
     },
     {
@@ -1212,16 +1361,6 @@
       "created_at": "2026-08-17T11:17:01Z",
       "updated_at": "2026-08-17T16:47:33Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/1929",
-      "labels": []
-    },
-    {
-      "number": 1935,
-      "title": "[Issue]: ATOM build holds **~16 GB/GPU more resident memory than SGLang without ATOM for the identical model**",
-      "author": "ibeattyo",
-      "state": "open",
-      "created_at": "2026-08-17T16:45:12Z",
-      "updated_at": "2026-08-17T16:45:12Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/1935",
       "labels": []
     },
     {
@@ -1265,56 +1404,6 @@
       "labels": []
     },
     {
-      "number": 989,
-      "title": "ATOM Development Roadmap (2026 Q3)",
-      "author": "sunway513",
-      "state": "open",
-      "created_at": "2026-05-31T02:54:52Z",
-      "updated_at": "2026-06-10T19:27:18Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/989",
-      "labels": []
-    },
-    {
-      "number": 1130,
-      "title": "[RFC]: Enable DeepSeek V4 in vLLM Plugin",
-      "author": "whx-sjtu",
-      "state": "open",
-      "created_at": "2026-06-08T08:49:28Z",
-      "updated_at": "2026-06-08T10:26:43Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/1130",
-      "labels": []
-    },
-    {
-      "number": 988,
-      "title": "ATOM Development Roadmap (2026 Q2)",
-      "author": "sunway513",
-      "state": "open",
-      "created_at": "2026-05-31T02:54:50Z",
-      "updated_at": "2026-06-02T03:05:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/988",
-      "labels": []
-    },
-    {
-      "number": 758,
-      "title": "[ATOM-Plugin][Attention] Refactor ATOM-Plugin Attention Architecture",
-      "author": "zejunchen-zejun",
-      "state": "open",
-      "created_at": "2026-05-12T01:58:00Z",
-      "updated_at": "2026-05-27T02:11:18Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/758",
-      "labels": []
-    },
-    {
-      "number": 716,
-      "title": "[RFC]: Enable ATOM as vLLM-Omni's out-of-tree Plugin",
-      "author": "Phi-C",
-      "state": "open",
-      "created_at": "2026-05-08T02:22:07Z",
-      "updated_at": "2026-05-08T02:22:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/716",
-      "labels": []
-    },
-    {
       "number": 688,
       "title": "[Issue]: `/v1/chat/completions` not respecting `--random-output-len`",
       "author": "ozziemoreno",
@@ -1351,36 +1440,6 @@
       ]
     },
     {
-      "number": 521,
-      "title": "[Feature]: Make it so vLLM + OOT ATOM Plugin works with MiniMax 2.5",
-      "author": "rasmith",
-      "state": "open",
-      "created_at": "2026-04-08T20:01:18Z",
-      "updated_at": "2026-04-08T20:01:18Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/521",
-      "labels": []
-    },
-    {
-      "number": 359,
-      "title": "[RFC] Introduce ATOM as external model package of SGLang",
-      "author": "zhuyuhua-v",
-      "state": "open",
-      "created_at": "2026-03-19T08:53:13Z",
-      "updated_at": "2026-04-08T02:46:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/359",
-      "labels": []
-    },
-    {
-      "number": 295,
-      "title": "[RFC] Introduce ATOM as model implementation backend of SGLang",
-      "author": "zejunchen-zejun",
-      "state": "open",
-      "created_at": "2026-03-10T08:09:15Z",
-      "updated_at": "2026-03-12T12:45:17Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/295",
-      "labels": []
-    },
-    {
       "number": 255,
       "title": "CI/CD: Add incremental test coverage for Plugin Mode (vLLM/SGLang)",
       "author": "sunway513",
@@ -1388,26 +1447,6 @@
       "created_at": "2026-03-03T00:49:17Z",
       "updated_at": "2026-03-12T07:35:10Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/255",
-      "labels": []
-    },
-    {
-      "number": 201,
-      "title": "[RFC] Enable ATOM as vLLM out-of-tree Platform",
-      "author": "zejunchen-zejun",
-      "state": "open",
-      "created_at": "2026-02-09T03:20:55Z",
-      "updated_at": "2026-03-02T08:33:15Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/201",
-      "labels": []
-    },
-    {
-      "number": 68,
-      "title": "[Feature]: Add Model recipes",
-      "author": "sunway513",
-      "state": "open",
-      "created_at": "2025-12-17T17:56:14Z",
-      "updated_at": "2025-12-17T17:56:14Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/68",
       "labels": []
     }
   ]

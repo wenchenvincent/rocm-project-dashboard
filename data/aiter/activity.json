@@ -1,35 +1,35 @@
 {
-  "collected_at": "2026-12-24T15:13:01Z",
+  "collected_at": "2026-12-25T15:20:03Z",
   "project": "aiter",
   "repo": "ROCm/aiter",
   "pr_velocity": {
     "this_week": {
-      "opened": 301,
-      "merged": 188,
-      "closed": 53
+      "opened": 305,
+      "merged": 174,
+      "closed": 49
     },
     "last_week": {
-      "opened": 259,
-      "merged": 137,
-      "closed": 71
+      "opened": 260,
+      "merged": 148,
+      "closed": 72
     },
-    "median_time_to_merge_hours": 188.8,
-    "merge_count": 332,
-    "stale_prs": 228
+    "median_time_to_merge_hours": 193.1,
+    "merge_count": 329,
+    "stale_prs": 237
   },
   "contributors": {
-    "active_this_week": 253,
-    "total_contributors": 364,
+    "active_this_week": 249,
+    "total_contributors": 369,
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 111,
-        "prs_merged": 26,
-        "commits": 40
+        "prs_submitted": 118,
+        "prs_merged": 29,
+        "commits": 41
       },
       {
         "author": "kevinwang-gfx9",
-        "prs_submitted": 39,
+        "prs_submitted": 45,
         "prs_merged": 0,
         "commits": 0
       },
@@ -40,21 +40,21 @@
         "commits": 5
       },
       {
-        "author": "Boss2002n",
-        "prs_submitted": 31,
-        "prs_merged": 2,
-        "commits": 7
+        "author": "jgong5",
+        "prs_submitted": 30,
+        "prs_merged": 3,
+        "commits": 8
       },
       {
-        "author": "jgong5",
-        "prs_submitted": 28,
+        "author": "Boss2002n",
+        "prs_submitted": 30,
         "prs_merged": 1,
         "commits": 6
       },
       {
         "author": "AndreasKaratzas",
-        "prs_submitted": 27,
-        "prs_merged": 2,
+        "prs_submitted": 26,
+        "prs_merged": 1,
         "commits": 6
       },
       {
@@ -77,23 +77,23 @@
       },
       {
         "author": "jcaraban",
-        "prs_submitted": 19,
+        "prs_submitted": 20,
         "prs_merged": 2,
-        "commits": 16
+        "commits": 15
       }
     ],
-    "bus_factor": 6
+    "bus_factor": 5
   },
   "issue_health": {
-    "total_open": 480,
-    "opened_this_week": 39,
+    "total_open": 493,
+    "opened_this_week": 33,
     "closed_this_week": 10,
-    "unanswered": 38
+    "unanswered": 33
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 4.2,
+    "days_since_last": 5.3,
     "avg_interval_days": 4.5,
     "total_releases": 5,
     "latest_tag": "v0.1.33"

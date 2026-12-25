@@ -1,43 +1,15 @@
 {
-  "collected_at": "2026-12-24T15:11:18Z",
+  "collected_at": "2026-12-25T15:17:56Z",
   "prs": [
     {
-      "number": 5755,
-      "title": "Avoid materializing shared widening conversions in split_reduce",
+      "number": 5756,
+      "title": "[AIRADSW-1247] Fold convolution input layout changes into concat literals",
       "author": "ppetrovi-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-24T10:31:19Z",
-      "updated_at": "2026-12-24T15:04:51Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5755",
-      "labels": [
-        "Windows"
-      ],
-      "draft": false
-    },
-    {
-      "number": 5750,
-      "title": "[AIRADSW-1247] Prefer contiguous groups when splitting multi-axis reductions",
-      "author": "ppetrovi-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T15:45:38Z",
-      "updated_at": "2026-12-24T15:04:34Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5750",
-      "labels": [
-        "Windows"
-      ],
-      "draft": false
-    },
-    {
-      "number": 5695,
-      "title": "[AIRADSW-1247] Do not fuse concat inputs whose other users feed the concat",
-      "author": "ppetrovi-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T16:04:23Z",
-      "updated_at": "2026-12-24T15:04:16Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5695",
+      "created_at": "2026-12-25T10:34:34Z",
+      "updated_at": "2026-12-25T13:05:32Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5756",
       "labels": [
         "Windows"
       ],
@@ -50,7 +22,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-23T17:13:28Z",
-      "updated_at": "2026-12-24T12:47:37Z",
+      "updated_at": "2026-12-25T12:45:28Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5753",
       "labels": [
         "dependencies",
@@ -59,15 +31,43 @@
       "draft": false
     },
     {
-      "number": 5751,
-      "title": "Fix Concat parsing when an input is an empty ONNX constant",
+      "number": 5757,
+      "title": "Standardize GPU outputs after eliminate_contiguous",
       "author": "urpetkov-amd",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-23T15:56:22Z",
-      "updated_at": "2026-12-24T10:38:49Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5751",
+      "created_at": "2026-12-25T12:18:20Z",
+      "updated_at": "2026-12-25T12:19:57Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5757",
       "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5750,
+      "title": "[AIRADSW-1247] Prefer contiguous groups when splitting multi-axis reductions",
+      "author": "ppetrovi-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T15:45:38Z",
+      "updated_at": "2026-12-25T10:59:25Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5750",
+      "labels": [
+        "Windows"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5755,
+      "title": "[AIRADSW-1247] Avoid materializing shared widening conversions in split_reduce",
+      "author": "ppetrovi-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T10:31:19Z",
+      "updated_at": "2026-12-25T10:52:25Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5755",
+      "labels": [
+        "Windows"
+      ],
       "draft": false
     },
     {
@@ -77,32 +77,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-24T10:14:24Z",
-      "updated_at": "2026-12-24T10:14:26Z",
+      "updated_at": "2026-12-25T02:18:31Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5754",
       "labels": [],
       "draft": false
     },
     {
-      "number": 5669,
-      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
-      "author": "urpetkov-amd",
+      "number": 5733,
+      "title": "Prevent FP16 scale overflow in quantized add and concat",
+      "author": "drakestapleton",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-07T10:32:58Z",
-      "updated_at": "2026-12-24T04:38:49Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
+      "created_at": "2026-12-17T22:02:49Z",
+      "updated_at": "2026-12-24T22:42:20Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5733",
       "labels": [],
       "draft": false
     },
     {
-      "number": 5752,
-      "title": "Fix two fused_concat fp8 compile failures that abort the driver (ROCM-34902)",
-      "author": "VishalX",
+      "number": 5735,
+      "title": "Require exact 1/-1 matching in unit op simplification",
+      "author": "drakestapleton",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-23T17:04:32Z",
-      "updated_at": "2026-12-23T17:15:58Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5752",
+      "created_at": "2026-12-18T10:55:03Z",
+      "updated_at": "2026-12-24T22:42:18Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5735",
       "labels": [],
       "draft": false
     },
@@ -113,8 +113,142 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-23T14:38:19Z",
-      "updated_at": "2026-12-23T17:13:12Z",
+      "updated_at": "2026-12-24T22:36:16Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5749",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5713,
+      "title": "Calculate auto_pad pooling padding when parsing if only the batch is dynamic",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T18:55:30Z",
+      "updated_at": "2026-12-24T22:09:07Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5713",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5751,
+      "title": "Fix Concat parsing when an input is an empty ONNX constant",
+      "author": "urpetkov-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T15:56:22Z",
+      "updated_at": "2026-12-24T22:01:52Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5751",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5669,
+      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
+      "author": "urpetkov-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T10:32:58Z",
+      "updated_at": "2026-12-24T21:59:33Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5695,
+      "title": "[AIRADSW-1247] Do not fuse concat inputs whose other users feed the concat",
+      "author": "ppetrovi-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T16:04:23Z",
+      "updated_at": "2026-12-24T21:05:23Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5695",
+      "labels": [
+        "Windows"
+      ],
+      "draft": false
+    },
+    {
+      "number": 5556,
+      "title": "split_sym_dim: specialize attention over a variable KV cache",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T13:41:49Z",
+      "updated_at": "2026-12-24T21:04:09Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5556",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5562,
+      "title": "split_sym_dim: specialize the branches of an If with a run-time condition",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-17T16:49:27Z",
+      "updated_at": "2026-12-24T21:04:05Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5562",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5664,
+      "title": "Keep constant Resize scales and sizes when the input is dynamic",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T18:02:37Z",
+      "updated_at": "2026-12-24T21:04:02Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5664",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5738,
+      "title": "Remove additions of zero on symbolic shapes before split_sym_dim",
+      "author": "anilmartha",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T16:41:20Z",
+      "updated_at": "2026-12-24T21:03:03Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5738",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5740,
+      "title": "Fix GPU If argument binding and branches that return an outer input",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-20T06:37:52Z",
+      "updated_at": "2026-12-24T21:03:02Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5740",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5736,
+      "title": "Fix split_sym_dim symbolic compile for values absorbed by multiple blocks",
+      "author": "anilmartha",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T12:52:08Z",
+      "updated_at": "2026-12-24T21:02:08Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5736",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5752,
+      "title": "Fix two fused_concat fp8 compile failures that abort the driver (ROCM-34902)",
+      "author": "VishalX",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T17:04:32Z",
+      "updated_at": "2026-12-24T17:17:47Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5752",
       "labels": [],
       "draft": false
     },
@@ -179,54 +313,6 @@
       "draft": false
     },
     {
-      "number": 5713,
-      "title": "Calculate auto_pad pooling padding when parsing if only the batch is dynamic",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T18:55:30Z",
-      "updated_at": "2026-12-21T18:34:04Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5713",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5664,
-      "title": "Keep constant Resize scales and sizes when the input is dynamic",
-      "author": "menglcai-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T18:02:37Z",
-      "updated_at": "2026-12-21T10:35:40Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5664",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5733,
-      "title": "Prevent FP16 scale overflow in quantized add and concat",
-      "author": "drakestapleton",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T22:02:49Z",
-      "updated_at": "2026-12-21T10:16:33Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5733",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5735,
-      "title": "Require exact 1/-1 matching in unit op simplification",
-      "author": "drakestapleton",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T10:55:03Z",
-      "updated_at": "2026-12-21T10:16:32Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5735",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5522,
       "title": "Lower a bounded dynamic_range to the host on the GPU",
       "author": "klin-amd",
@@ -239,18 +325,6 @@
       "draft": false
     },
     {
-      "number": 5556,
-      "title": "split_sym_dim: specialize attention over a variable KV cache",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T13:41:49Z",
-      "updated_at": "2026-12-21T08:08:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5556",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5661,
       "title": "Enable the FP16 Winograd F(2,3) kernel on gfx1100",
       "author": "klin-amd",
@@ -259,42 +333,6 @@
       "created_at": "2026-12-06T02:04:51Z",
       "updated_at": "2026-12-21T08:03:22Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5661",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5736,
-      "title": "Fix split_sym_dim symbolic compile for values absorbed by multiple blocks",
-      "author": "anilmartha",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T12:52:08Z",
-      "updated_at": "2026-12-21T08:01:14Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5736",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5738,
-      "title": "Remove additions of zero on symbolic shapes before split_sym_dim",
-      "author": "anilmartha",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T16:41:20Z",
-      "updated_at": "2026-12-21T07:25:28Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5738",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5562,
-      "title": "split_sym_dim: specialize the branches of an If with a run-time condition",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-17T16:49:27Z",
-      "updated_at": "2026-12-21T07:14:23Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5562",
       "labels": [],
       "draft": false
     },
@@ -319,18 +357,6 @@
       "created_at": "2026-12-16T01:57:43Z",
       "updated_at": "2026-12-21T05:37:27Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5728",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5740,
-      "title": "Fix GPU If argument binding and branches that return an outer input",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-20T06:37:52Z",
-      "updated_at": "2026-12-21T05:27:33Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5740",
       "labels": [],
       "draft": false
     },

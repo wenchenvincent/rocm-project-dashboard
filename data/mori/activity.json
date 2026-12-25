@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-12-24T15:14:40Z",
+  "collected_at": "2026-12-25T15:21:56Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 45,
+      "opened": 47,
       "merged": 53,
-      "closed": 4
+      "closed": 3
     },
     "last_week": {
-      "opened": 50,
-      "merged": 37,
-      "closed": 10
+      "opened": 51,
+      "merged": 35,
+      "closed": 11
     },
     "median_time_to_merge_hours": 55.1,
-    "merge_count": 104,
-    "stale_prs": 71
+    "merge_count": 102,
+    "stale_prs": 75
   },
   "contributors": {
-    "active_this_week": 25,
+    "active_this_week": 26,
     "total_contributors": 60,
     "top_contributors": [
       {
         "author": "TianDi101",
-        "prs_submitted": 39,
-        "prs_merged": 24,
-        "commits": 37
+        "prs_submitted": 38,
+        "prs_merged": 22,
+        "commits": 34
       },
       {
         "author": "yangyuhuiling",
@@ -35,15 +35,15 @@
       },
       {
         "author": "jhchouuu",
-        "prs_submitted": 24,
+        "prs_submitted": 23,
         "prs_merged": 9,
-        "commits": 24
+        "commits": 25
       },
       {
         "author": "isytwu",
-        "prs_submitted": 19,
-        "prs_merged": 5,
-        "commits": 12
+        "prs_submitted": 22,
+        "prs_merged": 6,
+        "commits": 13
       },
       {
         "author": "amirakb89",
@@ -55,13 +55,13 @@
         "author": "kawhil-amd",
         "prs_submitted": 9,
         "prs_merged": 5,
-        "commits": 14
+        "commits": 12
       },
       {
         "author": "i-chaochen",
         "prs_submitted": 7,
         "prs_merged": 0,
-        "commits": 2
+        "commits": 1
       },
       {
         "author": "wuyl1",
@@ -87,13 +87,13 @@
   "issue_health": {
     "total_open": 50,
     "opened_this_week": 2,
-    "closed_this_week": 1,
+    "closed_this_week": 0,
     "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 48.3,
+    "days_since_last": 49.3,
     "avg_interval_days": 28.2,
     "total_releases": 5,
     "latest_tag": "v1.2.5"

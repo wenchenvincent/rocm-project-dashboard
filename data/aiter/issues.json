@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T15:11:49Z",
+  "collected_at": "2026-12-25T15:18:26Z",
   "issues": [
     {
       "number": 10081,
@@ -7,28 +7,128 @@
       "author": "kevinwang-gfx9",
       "state": "open",
       "created_at": "2026-12-22T04:27:03Z",
-      "updated_at": "2026-12-24T14:20:46Z",
+      "updated_at": "2026-12-25T09:23:08Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10081",
       "labels": []
     },
     {
-      "number": 10012,
-      "title": "FlashKDA: Triton and gfx1250 K2 routes give NaN with a large incoming state (unguarded fp16 casts)",
-      "author": "whx-sjtu",
+      "number": 10263,
+      "title": "[CI] mori smoke rank 7 SIGSEGV, always on node linux-aiter-do-mi350x-8-x5hzn",
+      "author": "zufayu",
       "state": "open",
-      "created_at": "2026-12-21T05:06:46Z",
-      "updated_at": "2026-12-24T11:42:59Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10012",
+      "created_at": "2026-12-25T01:31:45Z",
+      "updated_at": "2026-12-25T09:21:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10263",
       "labels": []
     },
     {
-      "number": 10205,
-      "title": "[ASM] gfx950 MLA a16w16 qh64 v3_ps: causal masking overwrites the K/V LDS address registers (wrong rows in 3- and 4-token verify blocks)",
-      "author": "jiaqiang-dot-liu",
+      "number": 10234,
+      "title": "[HIP] moe_fused_gate: out-of-range shared expert ids with n_share_experts_fusion >= 2 (round-robin offset never wraps)",
+      "author": "francois141",
       "state": "open",
-      "created_at": "2026-12-24T11:38:55Z",
-      "updated_at": "2026-12-24T11:38:55Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10205",
+      "created_at": "2026-12-24T23:48:59Z",
+      "updated_at": "2026-12-25T08:04:59Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10234",
+      "labels": []
+    },
+    {
+      "number": 10244,
+      "title": "[HIP] fused_qk_rope_concat_and_cache_mla: RoPE channels missing for small kv_lora_rank (per-head decode path)",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:07:51Z",
+      "updated_at": "2026-12-25T08:04:58Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10244",
+      "labels": []
+    },
+    {
+      "number": 10245,
+      "title": "[HIP] fused_qk_rope_concat_and_cache_mla: strided kv_c with several KV heads is read as zeros past the packed size",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:07:55Z",
+      "updated_at": "2026-12-25T08:04:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10245",
+      "labels": []
+    },
+    {
+      "number": 10246,
+      "title": "[HIP] concat_and_cache_mla drops the tail of k_pe when kv_lora_rank is small",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:07:58Z",
+      "updated_at": "2026-12-25T08:04:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10246",
+      "labels": []
+    },
+    {
+      "number": 10247,
+      "title": "[HIP] fused_qk_norm_rope_cache_pts_quant_shuffle uses the wrong strides for a flat KV cache (block_size=0)",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:08:01Z",
+      "updated_at": "2026-12-25T08:04:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10247",
+      "labels": []
+    },
+    {
+      "number": 10248,
+      "title": "[HIP] fused_split_gdr_update accesses memory out of bounds when head_dim is not a multiple of 16",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:08:05Z",
+      "updated_at": "2026-12-25T08:04:50Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10248",
+      "labels": []
+    },
+    {
+      "number": 10249,
+      "title": "[HIP] sytrd compute_w_col_kernel: LDS race between consecutive block reductions",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:08:08Z",
+      "updated_at": "2026-12-25T08:04:48Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10249",
+      "labels": []
+    },
+    {
+      "number": 10250,
+      "title": "[HIP] LLMM1 (LLGemm1_kernel) returns wrong results when K / 8 is not a power-of-two number of waves",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-25T00:08:11Z",
+      "updated_at": "2026-12-25T08:04:47Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10250",
+      "labels": []
+    },
+    {
+      "number": 10259,
+      "title": "[HIP] paged_attention_ragged silently drops head dims for some head sizes (Phi-3 96, Phi-2 80)",
+      "author": "blackdragoon26",
+      "state": "open",
+      "created_at": "2026-12-25T00:46:20Z",
+      "updated_at": "2026-12-25T08:04:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10259",
+      "labels": []
+    },
+    {
+      "number": 10260,
+      "title": "[ASM] gfx950 fmoe novs_gelu_32x384 still wrong in 2/2000 launches after #9344",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-25T01:07:39Z",
+      "updated_at": "2026-12-25T08:04:43Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10260",
+      "labels": []
+    },
+    {
+      "number": 10262,
+      "title": "[Triton] [CI] test_gemm_a16wfp4[True-False-False-True-16-4096-11008] gives NaN on MI35X in every full run since b46c22abf",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-25T01:31:37Z",
+      "updated_at": "2026-12-25T08:04:40Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10262",
       "labels": []
     },
     {
@@ -37,40 +137,98 @@
       "author": "jiaqiang-dot-liu",
       "state": "open",
       "created_at": "2026-12-24T11:38:51Z",
-      "updated_at": "2026-12-24T11:38:51Z",
+      "updated_at": "2026-12-25T08:00:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10204",
       "labels": []
     },
     {
-      "number": 10025,
-      "title": "[Bug] gemm_a8w8_blockscale: memory access fault when M*K > 2^31 on gfx942 (bpreshuffle variant is fine)",
-      "author": "SRKRZ23",
+      "number": 10205,
+      "title": "[ASM] gfx950 MLA a16w16 qh64 v3_ps: causal masking overwrites the K/V LDS address registers (wrong rows in 3- and 4-token verify blocks)",
+      "author": "jiaqiang-dot-liu",
       "state": "open",
-      "created_at": "2026-12-21T06:52:14Z",
-      "updated_at": "2026-12-24T09:27:26Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10025",
+      "created_at": "2026-12-24T11:38:55Z",
+      "updated_at": "2026-12-25T08:00:31Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10205",
       "labels": []
     },
     {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
+      "number": 10221,
+      "title": "[Bug]: chunked_pa_prefill.py `_kernel_paged_attention_2d` computes `tl.sum(K * Q[:, None], axis=0)` in FP16/BF16 before adding to FP32 `S`, overflowing to `NaN`",
+      "author": "xfluxor",
       "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-24T07:16:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
+      "created_at": "2026-12-24T16:20:42Z",
+      "updated_at": "2026-12-25T08:00:29Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10221",
+      "labels": []
     },
     {
-      "number": 10155,
-      "title": "[Triton] Skip the gradient copy for row-strided inputs in tiled RMSNorm backward",
-      "author": "Lzeray",
+      "number": 10232,
+      "title": "[HIP] silu_and_mul_quant: wrong scales and out-of-bounds scale writes for 4096 < d <= 6144 (VecSize 24 does not divide group_size)",
+      "author": "francois141",
       "state": "open",
-      "created_at": "2026-12-23T10:30:18Z",
-      "updated_at": "2026-12-23T10:30:18Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10155",
+      "created_at": "2026-12-24T23:37:53Z",
+      "updated_at": "2026-12-25T08:00:27Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10232",
+      "labels": []
+    },
+    {
+      "number": 10233,
+      "title": "[HIP] fused_qk_norm_rope_cache_block_quant_shuffle drops the last token of a sequence when it is alone on a new cache page",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-24T23:37:54Z",
+      "updated_at": "2026-12-25T08:00:25Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10233",
+      "labels": []
+    },
+    {
+      "number": 10121,
+      "title": "[HIP] causal_conv1d_fwd_split_qkv writes outside v and leaves q/k uninitialized when k_dim is not a multiple of 64 (contiguous [dim, T] input)",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T00:18:17Z",
+      "updated_at": "2026-12-25T08:00:24Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10121",
+      "labels": []
+    },
+    {
+      "number": 10122,
+      "title": "[HIP] mhc_pre_big_fuse_rmsnorm: LDS race, row sums overwrite the mix coefficients while other waves may still read them",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T00:36:12Z",
+      "updated_at": "2026-12-25T08:00:22Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10122",
+      "labels": []
+    },
+    {
+      "number": 10123,
+      "title": "[HIP] moe_smooth_per_token_scaled_quant_v2: LDS race between tokens (no barrier between block_reduce calls)",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T00:48:06Z",
+      "updated_at": "2026-12-25T08:00:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10123",
+      "labels": []
+    },
+    {
+      "number": 10124,
+      "title": "[HIP] moe_fused_gate: wrong expert ids and racing writes when num_expert_group is not a power of two",
+      "author": "francois141",
+      "state": "open",
+      "created_at": "2026-12-23T00:58:28Z",
+      "updated_at": "2026-12-25T08:00:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10124",
+      "labels": []
+    },
+    {
+      "number": 10135,
+      "title": "[Bug]: `_fwd_kernel_stage2_asm` in `aiter/mla.py` initializes `e_max = -inf`, poisoning `acc`/`e_sum` to `NaN` and silently zeroing valid attention outputs when a leading KV split has `Mid_lse == -inf`",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-23T03:54:49Z",
+      "updated_at": "2026-12-25T08:00:15Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10135",
       "labels": []
     },
     {
@@ -79,8 +237,148 @@
       "author": "Lzeray",
       "state": "open",
       "created_at": "2026-12-23T10:30:12Z",
-      "updated_at": "2026-12-23T10:30:12Z",
+      "updated_at": "2026-12-25T08:00:13Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10154",
+      "labels": []
+    },
+    {
+      "number": 10155,
+      "title": "[Triton] Skip the gradient copy for row-strided inputs in tiled RMSNorm backward",
+      "author": "Lzeray",
+      "state": "open",
+      "created_at": "2026-12-23T10:30:18Z",
+      "updated_at": "2026-12-25T08:00:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10155",
+      "labels": []
+    },
+    {
+      "number": 10082,
+      "title": "[Bug] `mla_reduce_v1_impl_simple` evaluates `expf(-inf - (-inf)) = NaN` on leading `-inf` LSE splits, corrupting valid outputs to `NaN` and `final_lse` to `+inf`",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-22T04:57:09Z",
+      "updated_at": "2026-12-25T08:00:06Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10082",
+      "labels": []
+    },
+    {
+      "number": 10083,
+      "title": "[Triton] FlashKDA: segmented calls on the Triton route drift on slowly decaying channels",
+      "author": "rbrugaro-amd",
+      "state": "open",
+      "created_at": "2026-12-22T05:10:47Z",
+      "updated_at": "2026-12-25T08:00:04Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10083",
+      "labels": []
+    },
+    {
+      "number": 10012,
+      "title": "FlashKDA: Triton and gfx1250 K2 routes give NaN with a large incoming state (unguarded fp16 casts)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-21T05:06:46Z",
+      "updated_at": "2026-12-25T08:00:01Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10012",
+      "labels": []
+    },
+    {
+      "number": 10017,
+      "title": "[CI] linux-aiter-mi35x-1 runners: docker pull of rocm/pytorch fails (auth.docker.io unauthorized / TLS timeout)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-21T06:05:51Z",
+      "updated_at": "2026-12-25T08:00:00Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10017",
+      "labels": []
+    },
+    {
+      "number": 10025,
+      "title": "[Bug] gemm_a8w8_blockscale: memory access fault when M*K > 2^31 on gfx942 (bpreshuffle variant is fine)",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-12-21T06:52:14Z",
+      "updated_at": "2026-12-25T07:59:58Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10025",
+      "labels": []
+    },
+    {
+      "number": 10026,
+      "title": "topk_softmax_asm aborts the process (SIGABRT) for configs without a heuristic kernel instead of raising",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-12-21T06:52:16Z",
+      "updated_at": "2026-12-25T07:59:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10026",
+      "labels": []
+    },
+    {
+      "number": 9993,
+      "title": "[FlyDSL][Windows] import aiter crashes on Windows: unguarded os.register_at_fork in aot/flydsl warm-up modules",
+      "author": "aksugat",
+      "state": "open",
+      "created_at": "2026-12-20T06:18:28Z",
+      "updated_at": "2026-12-25T07:59:54Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9993",
+      "labels": []
+    },
+    {
+      "number": 9897,
+      "title": "[Bug] `csrc/kernels/groupnorm.cu`: unclamped single-pass variance `E[x^2] - E[x]^2` becomes negative and returns `rsqrt = NaN` on constant finite inputs",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-18T04:11:35Z",
+      "updated_at": "2026-12-25T07:59:52Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9897",
+      "labels": []
+    },
+    {
+      "number": 9923,
+      "title": "fused_moe: w1/w2 dtype guard (PR #9818) only covers the 2-stage path, not all _fused_moe_impl exits",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T09:14:29Z",
+      "updated_at": "2026-12-25T07:59:51Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9923",
+      "labels": []
+    },
+    {
+      "number": 9924,
+      "title": "cktile_moe_gemm1/2: fp8-XQ dispatch branch has no else/TORCH_CHECK, silently returns Y untouched on unsupported matched-dtype combos",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T09:14:30Z",
+      "updated_at": "2026-12-25T07:59:49Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9924",
+      "labels": []
+    },
+    {
+      "number": 9925,
+      "title": "fused_moe_dp_shared_expert.py: w1/w2 dtype guard at L616 is dead code, duplicates L176",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-18T09:14:31Z",
+      "updated_at": "2026-12-25T07:59:47Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9925",
+      "labels": []
+    },
+    {
+      "number": 9885,
+      "title": "test_moe_2stage.py: _track_ck_moe_stage1_dispatch lock only serializes cooperating callers",
+      "author": "shantipriya-amd",
+      "state": "open",
+      "created_at": "2026-12-17T21:55:31Z",
+      "updated_at": "2026-12-25T07:59:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9885",
+      "labels": []
+    },
+    {
+      "number": 9886,
+      "title": "[Bug] Zero/subnormal scale and denominator reciprocal overflow (`+inf` / `NaN`) in `fused_qk_norm_rope_cache_quant.cu` and `attention_64rows_reduce.cu`",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-17T21:57:17Z",
+      "updated_at": "2026-12-25T07:59:43Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9886",
       "labels": []
     },
     {
@@ -89,8 +387,100 @@
       "author": "kxyk99",
       "state": "open",
       "created_at": "2026-12-16T03:31:54Z",
-      "updated_at": "2026-12-23T08:16:31Z",
+      "updated_at": "2026-12-25T07:59:41Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9788",
+      "labels": []
+    },
+    {
+      "number": 9800,
+      "title": "fp8_mqa_logits on gfx950: unfolded KV-split calls are not repeatable; Gluon logits wrong at 4 heads",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-12-16T07:51:32Z",
+      "updated_at": "2026-12-25T07:59:39Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9800",
+      "labels": []
+    },
+    {
+      "number": 9801,
+      "title": "[Bug] unified_attention (gfx950 Gluon): two blocks store the same rows when num_queries_per_kv does not divide BLOCK_M",
+      "author": "aarnetalman",
+      "state": "open",
+      "created_at": "2026-12-16T08:14:22Z",
+      "updated_at": "2026-12-25T07:59:38Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9801",
+      "labels": []
+    },
+    {
+      "number": 9738,
+      "title": "[gfx1250] dense fmha_fwd_mxfp8_d128{,_causal}.co advance the 64-bit scale address with s_addk_i32 + s_addc_u32 (lost carry)",
+      "author": "fangche123",
+      "state": "open",
+      "created_at": "2026-12-15T04:02:50Z",
+      "updated_at": "2026-12-25T07:59:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9738",
+      "labels": []
+    },
+    {
+      "number": 9741,
+      "title": "[CI] test_flydsl_hgemm.py: intermittent host crash in test_hgemm_memory on MI35X (segfault / bad_alloc)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-15T05:43:58Z",
+      "updated_at": "2026-12-25T07:59:34Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9741",
+      "labels": []
+    },
+    {
+      "number": 9745,
+      "title": "[gfx1250] fp32/bf16 hipBLASLt GEMM faults near address 0 when launched right after hipFree (torch-only repro)",
+      "author": "fangche123",
+      "state": "open",
+      "created_at": "2026-12-15T06:47:53Z",
+      "updated_at": "2026-12-25T07:59:32Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9745",
+      "labels": []
+    },
+    {
+      "number": 9768,
+      "title": "[gfx1250] Gluon batched_gemm_bf16: TDM-store epilogue intermittently writes stale LDS data",
+      "author": "gbyu-amd",
+      "state": "open",
+      "created_at": "2026-12-15T13:13:04Z",
+      "updated_at": "2026-12-25T07:59:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9768",
+      "labels": []
+    },
+    {
+      "number": 9780,
+      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
+      "author": "Bye-legumes",
+      "state": "open",
+      "created_at": "2026-12-15T18:03:35Z",
+      "updated_at": "2026-12-25T07:59:28Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9780",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-25T07:22:09Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9713,
+      "title": "[Bug] Tracker: Signed int32 pointer-offset overflow across Triton kernels",
+      "author": "cervoliu",
+      "state": "open",
+      "created_at": "2026-12-14T17:17:07Z",
+      "updated_at": "2026-12-25T00:08:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9713",
       "labels": []
     },
     {
@@ -114,66 +504,6 @@
       "labels": []
     },
     {
-      "number": 10135,
-      "title": "[Bug]: `_fwd_kernel_stage2_asm` in `aiter/mla.py` initializes `e_max = -inf`, poisoning `acc`/`e_sum` to `NaN` and silently zeroing valid attention outputs when a leading KV split has `Mid_lse == -inf`",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-12-23T03:54:49Z",
-      "updated_at": "2026-12-23T03:54:49Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10135",
-      "labels": []
-    },
-    {
-      "number": 10124,
-      "title": "[HIP] moe_fused_gate: wrong expert ids and racing writes when num_expert_group is not a power of two",
-      "author": "francois141",
-      "state": "open",
-      "created_at": "2026-12-23T00:58:28Z",
-      "updated_at": "2026-12-23T00:58:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10124",
-      "labels": []
-    },
-    {
-      "number": 10123,
-      "title": "[HIP] moe_smooth_per_token_scaled_quant_v2: LDS race between tokens (no barrier between block_reduce calls)",
-      "author": "francois141",
-      "state": "open",
-      "created_at": "2026-12-23T00:48:06Z",
-      "updated_at": "2026-12-23T00:48:06Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10123",
-      "labels": []
-    },
-    {
-      "number": 10122,
-      "title": "[HIP] mhc_pre_big_fuse_rmsnorm: LDS race, row sums overwrite the mix coefficients while other waves may still read them",
-      "author": "francois141",
-      "state": "open",
-      "created_at": "2026-12-23T00:36:12Z",
-      "updated_at": "2026-12-23T00:36:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10122",
-      "labels": []
-    },
-    {
-      "number": 10121,
-      "title": "[HIP] causal_conv1d_fwd_split_qkv writes outside v and leaves q/k uninitialized when k_dim is not a multiple of 64 (contiguous [dim, T] input)",
-      "author": "francois141",
-      "state": "open",
-      "created_at": "2026-12-23T00:18:17Z",
-      "updated_at": "2026-12-23T00:19:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10121",
-      "labels": []
-    },
-    {
-      "number": 10082,
-      "title": "[Bug] `mla_reduce_v1_impl_simple` evaluates `expf(-inf - (-inf)) = NaN` on leading `-inf` LSE splits, corrupting valid outputs to `NaN` and `final_lse` to `+inf`",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-12-22T04:57:09Z",
-      "updated_at": "2026-12-22T11:50:06Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10082",
-      "labels": []
-    },
-    {
       "number": 9647,
       "title": "[ASM] gfx942 sliding-window MHA backward reads past softmax_lse and can return non-finite gradients",
       "author": "rumisle",
@@ -181,58 +511,6 @@
       "created_at": "2026-12-13T10:57:32Z",
       "updated_at": "2026-12-22T05:50:23Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9647",
-      "labels": []
-    },
-    {
-      "number": 10083,
-      "title": "[Triton] FlashKDA: segmented calls on the Triton route drift on slowly decaying channels",
-      "author": "rbrugaro-amd",
-      "state": "open",
-      "created_at": "2026-12-22T05:10:47Z",
-      "updated_at": "2026-12-22T05:10:47Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10083",
-      "labels": []
-    },
-    {
-      "number": 9897,
-      "title": "[Bug] `csrc/kernels/groupnorm.cu`: unclamped single-pass variance `E[x^2] - E[x]^2` becomes negative and returns `rsqrt = NaN` on constant finite inputs",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-12-18T04:11:35Z",
-      "updated_at": "2026-12-22T01:55:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9897",
-      "labels": []
-    },
-    {
-      "number": 10045,
-      "title": "[ASM] gfx950 fmha_v3 hd256 bf16 group fwd: scalar load clause overwrites its own base register (XNACK replay hazard) \u2014 fix in source",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-21T09:21:16Z",
-      "updated_at": "2026-12-21T16:35:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10045",
-      "labels": [
-        "ASM"
-      ]
-    },
-    {
-      "number": 9780,
-      "title": "[Issue]: top_k_per_row does not build on gfx1200: radix_topk_one_block_kernel needs 66,824 B of LDS, 1,288 B over the 64 KiB limit",
-      "author": "Bye-legumes",
-      "state": "open",
-      "created_at": "2026-12-15T18:03:35Z",
-      "updated_at": "2026-12-21T16:18:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9780",
-      "labels": []
-    },
-    {
-      "number": 9650,
-      "title": "[ASM] gfx942 fp16 MHA v3 backward rounds toward zero, so gradients are biased small",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:58:01Z",
-      "updated_at": "2026-12-21T15:46:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9650",
       "labels": []
     },
     {
@@ -266,36 +544,6 @@
       "labels": [
         "ASM"
       ]
-    },
-    {
-      "number": 10017,
-      "title": "[CI] linux-aiter-mi35x-1 runners: docker pull of rocm/pytorch fails (auth.docker.io unauthorized / TLS timeout)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-21T06:05:51Z",
-      "updated_at": "2026-12-21T09:14:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10017",
-      "labels": []
-    },
-    {
-      "number": 10026,
-      "title": "topk_softmax_asm aborts the process (SIGABRT) for configs without a heuristic kernel instead of raising",
-      "author": "SRKRZ23",
-      "state": "open",
-      "created_at": "2026-12-21T06:52:16Z",
-      "updated_at": "2026-12-21T06:52:16Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10026",
-      "labels": []
-    },
-    {
-      "number": 9713,
-      "title": "[Bug] Tracker: Signed int32 pointer-offset overflow across Triton kernels",
-      "author": "cervoliu",
-      "state": "open",
-      "created_at": "2026-12-14T17:17:07Z",
-      "updated_at": "2026-12-21T06:52:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9713",
-      "labels": []
     },
     {
       "number": 9527,
@@ -438,16 +686,6 @@
       "labels": []
     },
     {
-      "number": 9993,
-      "title": "[FlyDSL][Windows] import aiter crashes on Windows: unguarded os.register_at_fork in aot/flydsl warm-up modules",
-      "author": "aksugat",
-      "state": "open",
-      "created_at": "2026-12-20T06:18:28Z",
-      "updated_at": "2026-12-20T06:18:28Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9993",
-      "labels": []
-    },
-    {
       "number": 9933,
       "title": "Tracking: follow-ups from PR #9818 (w1/w2 dtype guard for fused_moe_2stages)",
       "author": "shantipriya-amd",
@@ -455,56 +693,6 @@
       "created_at": "2026-12-18T12:54:06Z",
       "updated_at": "2026-12-18T12:56:02Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9933",
-      "labels": []
-    },
-    {
-      "number": 9925,
-      "title": "fused_moe_dp_shared_expert.py: w1/w2 dtype guard at L616 is dead code, duplicates L176",
-      "author": "shantipriya-amd",
-      "state": "open",
-      "created_at": "2026-12-18T09:14:31Z",
-      "updated_at": "2026-12-18T09:14:31Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9925",
-      "labels": []
-    },
-    {
-      "number": 9924,
-      "title": "cktile_moe_gemm1/2: fp8-XQ dispatch branch has no else/TORCH_CHECK, silently returns Y untouched on unsupported matched-dtype combos",
-      "author": "shantipriya-amd",
-      "state": "open",
-      "created_at": "2026-12-18T09:14:30Z",
-      "updated_at": "2026-12-18T09:14:30Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9924",
-      "labels": []
-    },
-    {
-      "number": 9923,
-      "title": "fused_moe: w1/w2 dtype guard (PR #9818) only covers the 2-stage path, not all _fused_moe_impl exits",
-      "author": "shantipriya-amd",
-      "state": "open",
-      "created_at": "2026-12-18T09:14:29Z",
-      "updated_at": "2026-12-18T09:14:29Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9923",
-      "labels": []
-    },
-    {
-      "number": 9886,
-      "title": "[Bug] Zero/subnormal scale and denominator reciprocal overflow (`+inf` / `NaN`) in `fused_qk_norm_rope_cache_quant.cu` and `attention_64rows_reduce.cu`",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-12-17T21:57:17Z",
-      "updated_at": "2026-12-17T21:57:17Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9886",
-      "labels": []
-    },
-    {
-      "number": 9885,
-      "title": "test_moe_2stage.py: _track_ck_moe_stage1_dispatch lock only serializes cooperating callers",
-      "author": "shantipriya-amd",
-      "state": "open",
-      "created_at": "2026-12-17T21:55:31Z",
-      "updated_at": "2026-12-17T21:55:31Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9885",
       "labels": []
     },
     {
@@ -538,26 +726,6 @@
       "labels": []
     },
     {
-      "number": 9801,
-      "title": "[Bug] unified_attention (gfx950 Gluon): two blocks store the same rows when num_queries_per_kv does not divide BLOCK_M",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-12-16T08:14:22Z",
-      "updated_at": "2026-12-16T08:14:22Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9801",
-      "labels": []
-    },
-    {
-      "number": 9800,
-      "title": "fp8_mqa_logits on gfx950: unfolded KV-split calls are not repeatable; Gluon logits wrong at 4 heads",
-      "author": "aarnetalman",
-      "state": "open",
-      "created_at": "2026-12-16T07:51:32Z",
-      "updated_at": "2026-12-16T07:51:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9800",
-      "labels": []
-    },
-    {
       "number": 8894,
       "title": "[Bug][gfx942][fmoe] Hardcoded 0x1100 kernel_code_entry_byte_offset in 2 16x128_*_pf3.co .kd descriptors violates AMDHSA 256B entry alignment (0x2f80 vs 0x2f00 .text)",
       "author": "Vvauted",
@@ -578,16 +746,6 @@
       "labels": []
     },
     {
-      "number": 9768,
-      "title": "[gfx1250] Gluon batched_gemm_bf16: TDM-store epilogue intermittently writes stale LDS data",
-      "author": "gbyu-amd",
-      "state": "open",
-      "created_at": "2026-12-15T13:13:04Z",
-      "updated_at": "2026-12-15T13:13:04Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9768",
-      "labels": []
-    },
-    {
       "number": 9611,
       "title": "[Issue]: [FlyDSL][Conv] flydsl_conv_implicit raises under torch.inference_mode(): _prep_weight reads w._version",
       "author": "jcaraban",
@@ -595,36 +753,6 @@
       "created_at": "2026-12-11T14:06:50Z",
       "updated_at": "2026-12-15T11:10:26Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9611",
-      "labels": []
-    },
-    {
-      "number": 9745,
-      "title": "[gfx1250] fp32/bf16 hipBLASLt GEMM faults near address 0 when launched right after hipFree (torch-only repro)",
-      "author": "fangche123",
-      "state": "open",
-      "created_at": "2026-12-15T06:47:53Z",
-      "updated_at": "2026-12-15T06:47:53Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9745",
-      "labels": []
-    },
-    {
-      "number": 9741,
-      "title": "[CI] test_flydsl_hgemm.py: intermittent host crash in test_hgemm_memory on MI35X (segfault / bad_alloc)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-15T05:43:58Z",
-      "updated_at": "2026-12-15T05:43:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9741",
-      "labels": []
-    },
-    {
-      "number": 9738,
-      "title": "[gfx1250] dense fmha_fwd_mxfp8_d128{,_causal}.co advance the 64-bit scale address with s_addk_i32 + s_addc_u32 (lost carry)",
-      "author": "fangche123",
-      "state": "open",
-      "created_at": "2026-12-15T04:02:50Z",
-      "updated_at": "2026-12-15T04:02:50Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9738",
       "labels": []
     },
     {

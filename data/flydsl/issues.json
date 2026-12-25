@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-24T15:12:09Z",
+  "collected_at": "2026-12-25T15:18:47Z",
   "issues": [
+    {
+      "number": 1674,
+      "title": "quick_allreduce_pull (gemma_add_rmsnorm) 5.8 \u2192 8.5 \u00b5s on ROCm 10.3 with identical FlyDSL 0.6.0. Is the HSACO identical?",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-25T11:38:26Z",
+      "updated_at": "2026-12-25T11:38:26Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1674",
+      "labels": []
+    },
     {
       "number": 1668,
       "title": "[Issue]: gfx950: dense paged flydsl_flash_attn_func attends max_seqlen_kv keys for every batch when seqlen_k is ragged",
@@ -335,16 +345,6 @@
       "created_at": "2026-11-21T21:25:03Z",
       "updated_at": "2026-11-21T21:28:58Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1470",
-      "labels": []
-    },
-    {
-      "number": 1469,
-      "title": "[Issue]: gemm_a16w16 gfx950 half-tile interleaved (default config): cross-wave-group LDS races",
-      "author": "francois141",
-      "state": "open",
-      "created_at": "2026-11-21T21:25:01Z",
-      "updated_at": "2026-11-21T21:28:57Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1469",
       "labels": []
     },
     {

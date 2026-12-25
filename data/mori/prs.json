@@ -1,6 +1,42 @@
 {
-  "collected_at": "2026-12-24T15:12:03Z",
+  "collected_at": "2026-12-25T15:18:40Z",
   "prs": [
+    {
+      "number": 1311,
+      "title": "feat(ops): UlyssesA2AOp, the all-to-alls around Ulysses attention on the SDMA engines",
+      "author": "AMD-yanfeiwang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T14:28:35Z",
+      "updated_at": "2026-12-25T15:13:11Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1311",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1310,
+      "title": "feat(umbp): split tier transition delay by stage",
+      "author": "Flink-ddd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T13:09:57Z",
+      "updated_at": "2026-12-25T13:09:57Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1310",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1309,
+      "title": "feat(io): expose MemoryDesc fabric fields in Python and raise on fabric_copy load failure",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T08:06:56Z",
+      "updated_at": "2026-12-25T08:21:12Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1309",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1301,
       "title": "feat(io): XGMI transfers can run on the SDMA engines, posted by the CPU",
@@ -8,8 +44,48 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-24T08:44:10Z",
-      "updated_at": "2026-12-24T14:28:45Z",
+      "updated_at": "2026-12-25T04:47:36Z",
       "html_url": "https://github.com/ROCm/mori/pull/1301",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1191,
+      "title": "feat(io/xgmi): strided batch reads as 2D copy batches",
+      "author": "sudhu2k",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T17:41:58Z",
+      "updated_at": "2026-12-25T03:51:24Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1191",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1165,
+      "title": "feat(umbp): batch fragmented L1 peer copies with SDMA",
+      "author": "wuyl1",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-04T03:29:27Z",
+      "updated_at": "2026-12-25T03:39:43Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1165",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1307,
+      "title": "feat(umbp): give reused SSD keys a bounded eviction preference",
+      "author": "TianDi101",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T03:06:08Z",
+      "updated_at": "2026-12-25T03:12:06Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1307",
       "labels": [
         "review-effort-high"
       ],
@@ -22,7 +98,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-24T13:27:20Z",
-      "updated_at": "2026-12-24T14:27:30Z",
+      "updated_at": "2026-12-25T02:40:09Z",
       "html_url": "https://github.com/ROCm/mori/pull/1302",
       "labels": [
         "review-effort-high"
@@ -30,16 +106,52 @@
       "draft": false
     },
     {
-      "number": 1298,
-      "title": "refactor(umbp): one agent table and signal pool for both users of ROCr's batch copy",
+      "number": 1305,
+      "title": "feat(umbp): take the DRAM pool from hipHostMalloc where hugepages cannot be reserved",
       "author": "isytwu",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-24T04:18:44Z",
-      "updated_at": "2026-12-24T14:13:08Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1298",
+      "created_at": "2026-12-24T21:31:47Z",
+      "updated_at": "2026-12-24T22:12:21Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1305",
       "labels": [],
-      "draft": false
+      "draft": true
+    },
+    {
+      "number": 1306,
+      "title": "test(umbp): order the memset before the copy in HostRegistrationLimit",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T21:37:05Z",
+      "updated_at": "2026-12-24T21:37:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1306",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1304,
+      "title": "perf(umbp): objects of one tensor per layer take the SDMA batch copy",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T19:53:21Z",
+      "updated_at": "2026-12-24T19:53:44Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1304",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1300,
+      "title": "feat(EPv2/gfx1250): pair combine returns a TP pair's rows to both ranks",
+      "author": "EricKing626",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T05:02:33Z",
+      "updated_at": "2026-12-24T19:08:58Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1300",
+      "labels": [],
+      "draft": true
     },
     {
       "number": 1295,
@@ -116,30 +228,6 @@
       "draft": true
     },
     {
-      "number": 1300,
-      "title": "feat(EPv2/gfx1250): pair combine returns a TP pair's rows to both ranks",
-      "author": "EricKing626",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T05:02:33Z",
-      "updated_at": "2026-12-24T05:03:06Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1300",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1299,
-      "title": "fix(EPv2/gfx1250): LL128 waits never time out; add EP8 topk 8 tuning",
-      "author": "EricKing626",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T04:53:29Z",
-      "updated_at": "2026-12-24T05:02:52Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1299",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1260,
       "title": "feat(umbp_tuning): the settings document tells a weight's log scale and a protected class's caution",
       "author": "lixiufei-leo",
@@ -151,18 +239,6 @@
       "labels": [
         "review-effort-medium"
       ],
-      "draft": false
-    },
-    {
-      "number": 1191,
-      "title": "feat(io/xgmi): strided batch reads as 2D copy batches",
-      "author": "sudhu2k",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T17:41:58Z",
-      "updated_at": "2026-12-24T01:18:10Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1191",
-      "labels": [],
       "draft": false
     },
     {
@@ -256,20 +332,6 @@
       "draft": false
     },
     {
-      "number": 1282,
-      "title": "feat(mega_moe): MegaMoeInternodeOp, the MoE layer with its shared expert over 2 nodes x 8 MI355X",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-21T06:32:31Z",
-      "updated_at": "2026-12-23T08:04:51Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1282",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": true
-    },
-    {
       "number": 1234,
       "title": "feat(umbp): read-only admin HTTP API and mori umbp CLI",
       "author": "amd-weisun",
@@ -305,20 +367,6 @@
       "updated_at": "2026-12-22T16:25:47Z",
       "html_url": "https://github.com/ROCm/mori/pull/1206",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1165,
-      "title": "feat(umbp): batch fragmented L1 peer copies with SDMA",
-      "author": "wuyl1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T03:29:27Z",
-      "updated_at": "2026-12-22T07:18:18Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1165",
-      "labels": [
-        "review-effort-high"
-      ],
       "draft": false
     },
     {
@@ -1834,6 +1882,58 @@
       "draft": false
     },
     {
+      "number": 1308,
+      "title": "ci(mega_moe): two-node tests over SDMA and IBGDA, and nightly runs from the wheel",
+      "author": "jhchouuu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-25T06:42:12Z",
+      "updated_at": "2026-12-25T14:51:48Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1308",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1298,
+      "title": "refactor(umbp): one agent table and signal pool for both users of ROCr's batch copy",
+      "author": "isytwu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-24T04:18:44Z",
+      "updated_at": "2026-12-25T10:57:37Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1298",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1299,
+      "title": "fix(EPv2/gfx1250): LL128 waits never time out; add EP8 topk 8 tuning",
+      "author": "EricKing626",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-24T04:53:29Z",
+      "updated_at": "2026-12-25T07:00:01Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1299",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1282,
+      "title": "feat(mega_moe): MegaMoeInternodeOp, the MoE layer with its shared expert over SDMA and IBGDA",
+      "author": "jhchouuu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-21T06:32:31Z",
+      "updated_at": "2026-12-25T06:44:39Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1282",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
       "number": 1303,
       "title": "perf(EPv2/gfx1250): LL128 sends a token through TDM on split cards, u\u2026",
       "author": "zhangfei829",
@@ -2856,60 +2956,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1157",
       "labels": [
         "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1138,
-      "title": "feat(EPv2): v2_sdma, pure-SDMA dispatch and combine as its own kernel family",
-      "author": "jhchouuu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-02T06:18:41Z",
-      "updated_at": "2026-12-15T13:26:44Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1138",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1222,
-      "title": "feat(umbp): pool rules report what a tuner needs (lost and refused puts, reads by tier, run-time watermarks, object listing)",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-14T15:52:51Z",
-      "updated_at": "2026-12-15T09:39:40Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1222",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1149,
-      "title": "refactor(umbp): remove the Redis master metadata backend",
-      "author": "TianDi101",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-02T15:01:04Z",
-      "updated_at": "2026-12-15T08:02:17Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1149",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1131,
-      "title": "perf(cco): back-to-back SDMA packets, with a two-packet doorbell rule and gfx12.5 copy ordering",
-      "author": "jhchouuu",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-01T13:38:40Z",
-      "updated_at": "2026-12-15T08:01:32Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1131",
-      "labels": [
-        "ci:mi300x"
       ],
       "draft": false
     }

@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T15:14:57Z",
+  "collected_at": "2026-12-25T15:22:17Z",
   "project": "transformer_engine",
   "repo": "ROCm/TransformerEngine",
   "pr_velocity": {
@@ -9,17 +9,17 @@
       "closed": 0
     },
     "last_week": {
-      "opened": 9,
-      "merged": 8,
+      "opened": 8,
+      "merged": 7,
       "closed": 1
     },
-    "median_time_to_merge_hours": 281.4,
-    "merge_count": 11,
+    "median_time_to_merge_hours": 238.3,
+    "merge_count": 10,
     "stale_prs": 39
   },
   "contributors": {
-    "active_this_week": 6,
-    "total_contributors": 28,
+    "active_this_week": 7,
+    "total_contributors": 29,
     "top_contributors": [
       {
         "author": "matthiasdiener",
@@ -43,7 +43,7 @@
         "author": "VeeraRajasekhar",
         "prs_submitted": 13,
         "prs_merged": 8,
-        "commits": 2
+        "commits": 1
       },
       {
         "author": "alextmagro",
@@ -79,7 +79,7 @@
         "author": "leo-automation",
         "prs_submitted": 4,
         "prs_merged": 1,
-        "commits": 1
+        "commits": 0
       }
     ],
     "bus_factor": 3
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 43.6,
+    "days_since_last": 44.6,
     "avg_interval_days": 28.1,
     "total_releases": 5,
     "latest_tag": "v2.19_rocm"

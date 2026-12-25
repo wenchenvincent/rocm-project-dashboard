@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T15:12:11Z",
+  "collected_at": "2026-12-25T15:18:48Z",
   "prs": [
     {
       "number": 837,
@@ -8,7 +8,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:10:12Z",
-      "updated_at": "2026-12-24T05:48:26Z",
+      "updated_at": "2026-12-25T05:45:32Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/837",
       "labels": [
         "dependencies",
@@ -23,12 +23,24 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-11T15:09:21Z",
-      "updated_at": "2026-12-24T05:47:19Z",
+      "updated_at": "2026-12-25T05:44:45Z",
       "html_url": "https://github.com/ROCm/TransformerEngine/pull/836",
       "labels": [
         "dependencies",
         "github_actions"
       ],
+      "draft": false
+    },
+    {
+      "number": 853,
+      "title": "[ROCm] Skip redundant zero fills in Triton LayerNorm backward",
+      "author": "Lzeray",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T18:05:51Z",
+      "updated_at": "2026-12-24T18:56:32Z",
+      "html_url": "https://github.com/ROCm/TransformerEngine/pull/853",
+      "labels": [],
       "draft": false
     },
     {
