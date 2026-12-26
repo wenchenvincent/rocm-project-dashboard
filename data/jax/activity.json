@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T15:19:25Z",
+  "collected_at": "2026-12-26T14:33:03Z",
   "project": "jax",
   "repo": "jax-ml/jax",
   "pr_velocity": {
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 4.1,
+    "days_since_last": 5.1,
     "avg_interval_days": 23.6,
     "total_releases": 5,
     "latest_tag": "jax-v0.12.2"

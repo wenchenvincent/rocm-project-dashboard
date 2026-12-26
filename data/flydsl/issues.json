@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-25T15:18:47Z",
+  "collected_at": "2026-12-26T14:32:19Z",
   "issues": [
+    {
+      "number": 1677,
+      "title": "[RFC] CuTe-style structured sparsity and AMD 2:4 sparse MMA atoms",
+      "author": "dimitri91209",
+      "state": "open",
+      "created_at": "2026-12-26T06:21:08Z",
+      "updated_at": "2026-12-26T06:57:36Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1677",
+      "labels": []
+    },
     {
       "number": 1674,
       "title": "quick_allreduce_pull (gemma_add_rmsnorm) 5.8 \u2192 8.5 \u00b5s on ROCm 10.3 with identical FlyDSL 0.6.0. Is the HSACO identical?",

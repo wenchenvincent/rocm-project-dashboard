@@ -1,6 +1,66 @@
 {
-  "collected_at": "2026-12-25T15:18:45Z",
+  "collected_at": "2026-12-26T14:32:17Z",
   "prs": [
+    {
+      "number": 1676,
+      "title": "[Doc] Add core maintainers to every CODEOWNERS rule and extend C++ core owners",
+      "author": "coderfeli",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:15:48Z",
+      "updated_at": "2026-12-26T14:25:41Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1676",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1680,
+      "title": "[Dialect][DSL] Add CDNA3/CDNA4 SMFMAC 2:4 sparse MMA atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:23:06Z",
+      "updated_at": "2026-12-26T07:26:00Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1680",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1681,
+      "title": "[Dialect][DSL] Add GFX1250 SWMMAC 2:4 sparse MMA atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:23:08Z",
+      "updated_at": "2026-12-26T07:18:28Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1681",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1679,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:23:03Z",
+      "updated_at": "2026-12-26T07:18:25Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1679",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1678,
+      "title": "[Dialect][DSL] Add CuTe-style sparsity abstraction (SparseElem)",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:21:51Z",
+      "updated_at": "2026-12-26T06:57:37Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1678",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 1675,
       "title": "[DSL] Expose assembly-level control in experimental.inst",
@@ -8,7 +68,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-25T13:49:14Z",
-      "updated_at": "2026-12-25T14:33:28Z",
+      "updated_at": "2026-12-25T15:28:28Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1675",
       "labels": [],
       "draft": true

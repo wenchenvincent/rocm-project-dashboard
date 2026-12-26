@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T15:17:51Z",
+  "collected_at": "2026-12-26T14:31:19Z",
   "issues": [
     {
       "number": 17050,
@@ -7,7 +7,7 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-25T15:15:32Z",
+      "updated_at": "2026-12-26T13:41:01Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
       "labels": []
     },
@@ -17,11 +17,43 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-25T14:56:57Z",
+      "updated_at": "2026-12-26T13:32:21Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
       ]
+    },
+    {
+      "number": 37519,
+      "title": "[Roadmap][Feature] Support T-Head PPU",
+      "author": "Vinsmoke86",
+      "state": "open",
+      "created_at": "2026-09-02T02:58:18Z",
+      "updated_at": "2026-12-26T11:34:56Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/37519",
+      "labels": [
+        "highest-priority"
+      ]
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2026-12-26T06:33:30Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
+      "labels": []
+    },
+    {
+      "number": 57300,
+      "title": "[Bug] DSV4 fused Triton sparse MLA decode kernels crash on topk_length=None, total_tokens >= 65536, empty batches, >2GB KV cache on CUDA, and perform OOB global reads on invalid indices",
+      "author": "Chosen-David",
+      "state": "open",
+      "created_at": "2026-12-11T13:06:42Z",
+      "updated_at": "2026-12-26T04:39:25Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57300",
+      "labels": []
     },
     {
       "number": 61486,
@@ -32,18 +64,6 @@
       "updated_at": "2026-12-25T09:09:42Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/61486",
       "labels": []
-    },
-    {
-      "number": 37519,
-      "title": "[Roadmap][Feature] Support T-Head PPU",
-      "author": "Vinsmoke86",
-      "state": "open",
-      "created_at": "2026-09-02T02:58:18Z",
-      "updated_at": "2026-12-25T07:02:15Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/37519",
-      "labels": [
-        "highest-priority"
-      ]
     },
     {
       "number": 46520,
@@ -435,16 +455,6 @@
       "created_at": "2026-10-25T20:21:48Z",
       "updated_at": "2026-12-19T12:09:26Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/46462",
-      "labels": []
-    },
-    {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-12-19T11:45:57Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
       "labels": []
     },
     {

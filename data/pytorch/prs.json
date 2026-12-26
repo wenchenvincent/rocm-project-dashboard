@@ -1,6 +1,49 @@
 {
-  "collected_at": "2026-12-25T15:17:24Z",
+  "collected_at": "2026-12-26T14:30:49Z",
   "prs": [
+    {
+      "number": 211127,
+      "title": "[inductor] add `masked_scatter_backward` decomposition",
+      "author": "khushi-411",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T09:20:53Z",
+      "updated_at": "2026-12-26T14:15:58Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211127",
+      "labels": [
+        "triaged",
+        "open source",
+        "ciflow/trunk",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 210975,
+      "title": "[inductor] Prevent cross-warp replication race in in-place reduction kernels",
+      "author": "zhaoyizhang-ai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T20:29:04Z",
+      "updated_at": "2026-12-26T14:01:03Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210975",
+      "labels": [
+        "triaged",
+        "open source",
+        "module: inductor",
+        "ciflow/inductor",
+        "release notes: inductor",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review"
+      ],
+      "draft": false
+    },
     {
       "number": 203229,
       "title": "[CPU] Add USE_MKLDNN_ZENDNN to build oneDNN with ZenDNN",
@@ -8,7 +51,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-03T15:29:17Z",
-      "updated_at": "2026-12-25T15:16:25Z",
+      "updated_at": "2026-12-26T13:46:54Z",
       "html_url": "https://github.com/pytorch/pytorch/pull/203229",
       "labels": [
         "triaged",
@@ -23,42 +66,517 @@
       "draft": false
     },
     {
-      "number": 203861,
-      "title": "[Inductor] Run decompose-K on a dynamic K that no split divides",
-      "author": "jananisriram",
+      "number": 202405,
+      "title": "[inductor][xpu] Fix FlexDecoding on XPU and head-dim tiling for non-power-of-2 QK head dims",
+      "author": "NathanVoldman",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-06T20:56:11Z",
-      "updated_at": "2026-12-25T15:16:01Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/203861",
-      "labels": [
-        "ciflow/trunk",
-        "topic: not user facing",
-        "module: inductor",
-        "ciflow/inductor",
-        "ciflow/rocm-mi300",
-        "ciflow/h100",
-        "ciflow/b200",
-        "ciflow/torchtitan",
-        "ready for review",
-        "bot-triage-error",
-        "GL/human"
-      ],
-      "draft": false
-    },
-    {
-      "number": 166063,
-      "title": "Add Gluon based grouped MM kernel for Blackwell into Inductor",
-      "author": "alexsamardzic",
-      "state": "open",
-      "merged": false,
-      "created_at": "2025-10-22T11:34:05Z",
-      "updated_at": "2026-12-25T15:15:58Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/166063",
+      "created_at": "2026-10-28T15:41:31Z",
+      "updated_at": "2026-12-26T13:46:27Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/202405",
       "labels": [
         "triaged",
         "open source",
         "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "ciflow/xpu",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 209843,
+      "title": "[XPU] Add a Triton grouped_mm template for max-autotune",
+      "author": "etaf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T23:46:39Z",
+      "updated_at": "2026-12-26T13:31:02Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209843",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "ciflow/xpu",
+        "ciflow/rocm-mi300",
+        "ciflow/h100",
+        "ciflow/b200",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 210696,
+      "title": "Add deterministic CUDA backward kernel for antialiased bilinear interpolation",
+      "author": "Eppiehu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T04:38:45Z",
+      "updated_at": "2026-12-26T13:30:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210696",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: cuda",
+        "bot-triaged",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 208917,
+      "title": "[inductor] batch_invariant: auto-mark user-input batch dim as unbacked with optimization-size hint",
+      "author": "devanshi-code18",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T21:32:32Z",
+      "updated_at": "2026-12-26T12:46:03Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/208917",
+      "labels": [
+        "in progress",
+        "triaged",
+        "module: inductor",
+        "module: dynamo",
+        "ciflow/inductor",
+        "release notes: export",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ciflow/dtensor"
+      ],
+      "draft": false
+    },
+    {
+      "number": 209363,
+      "title": "[quack] Re-vendor QuACK v0.6.5 to add the SM120 PDL wait",
+      "author": "AndreasBis",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-12T20:23:18Z",
+      "updated_at": "2026-12-26T12:46:01Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209363",
+      "labels": [
+        "triaged",
+        "open source",
+        "module: inductor",
+        "ciflow/inductor",
+        "release notes: inductor",
+        "ciflow/h100",
+        "ciflow/b200",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 207742,
+      "title": "[Inductor][Windows] Fix native Windows AOTInductor CUDA artifacts and ARM64 constants",
+      "author": "fuliucansheng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T09:18:57Z",
+      "updated_at": "2026-12-26T11:15:57Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/207742",
+      "labels": [
+        "in progress",
+        "triaged",
+        "open source",
+        "module: inductor",
+        "ciflow/inductor",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "missing actionable issue"
+      ],
+      "draft": false
+    },
+    {
+      "number": 195405,
+      "title": "[Testcase Refactoring] Refactor test_repros.py for test cases classification and device generalization--part4",
+      "author": "littlexiaozhang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-31T03:57:03Z",
+      "updated_at": "2026-12-26T10:34:41Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/195405",
+      "labels": [
+        "open source",
+        "topic: not user facing",
+        "module: dynamo",
+        "ciflow/inductor",
+        "module: tests/graph"
+      ],
+      "draft": true
+    },
+    {
+      "number": 192336,
+      "title": "[Testcase Refactoring] Add hw_classification to test_cutlass_evt.py",
+      "author": "leewayx",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-06T10:42:57Z",
+      "updated_at": "2026-12-26T10:16:01Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/192336",
+      "labels": [
+        "module: cpu",
+        "triaged",
+        "module: mkldnn",
+        "open source",
+        "NNC",
+        "topic: not user facing",
+        "ciflow/mps",
+        "module: inductor",
+        "module: dynamo",
+        "ciflow/inductor",
+        "release notes: distributed (checkpoint)",
+        "module: compiled autograd",
+        "ciflow/rocm-mi300",
+        "ciflow/h100",
+        "ciflow/h100-symm-mem",
+        "ciflow/b200",
+        "ciflow/inductor-pallas",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ciflow/dtensor",
+        "module: tests/graph",
+        "ciflow/periodic-strict"
+      ],
+      "draft": false
+    },
+    {
+      "number": 198822,
+      "title": "[Testcase Refactoring] Add TestQuantizedTensorDevice and migrate device tests",
+      "author": "syg1996419",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-28T02:43:35Z",
+      "updated_at": "2026-12-26T10:15:57Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/198822",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: quantization",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/others",
+        "ready for review",
+        "module: tests/simple"
+      ],
+      "draft": false
+    },
+    {
+      "number": 193386,
+      "title": "[Testcase Refactoring][DTensor] Classify matrix operation tests by hardware",
+      "author": "zhongsuny2-prog",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-13T13:40:24Z",
+      "updated_at": "2026-12-26T10:15:53Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/193386",
+      "labels": [
+        "in progress",
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "ciflow/dtensor",
+        "module: tests/distributed"
+      ],
+      "draft": false
+    },
+    {
+      "number": 192208,
+      "title": "[Testcase Refactoring] Migrate test_fsdp_tp_integration to device-agnostic collection and hw-classification",
+      "author": "li-lizhe",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-05T09:15:33Z",
+      "updated_at": "2026-12-26T10:07:43Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/192208",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed"
+      ],
+      "draft": false
+    },
+    {
+      "number": 205465,
+      "title": "[Testcase Refactoring] Decouple test_c10d_logger from the FSDP global device selection",
+      "author": "twthighd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T06:08:47Z",
+      "updated_at": "2026-12-26T09:45:56Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/205465",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 198436,
+      "title": "[Testcase Refactoring] Declare TestStaticTritonLauncherUnit as a GENERIC hardware-classification class",
+      "author": "gavinwang269",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-24T01:00:51Z",
+      "updated_at": "2026-12-26T08:58:23Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/198436",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "bot-triaged",
+        "module: tests/graph",
+        "ready for review",
+        "bot-retriage"
+      ],
+      "draft": false
+    },
+    {
+      "number": 198080,
+      "title": "[dynamo] Compile privateuse1 stream/synchronize/exchange_device calls",
+      "author": "kingdomhit",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-22T02:10:02Z",
+      "updated_at": "2026-12-26T08:46:13Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/198080",
+      "labels": [
+        "module: cpu",
+        "triaged",
+        "module: mkldnn",
+        "open source",
+        "NNC",
+        "ciflow/binaries",
+        "ciflow/trunk",
+        "release notes: quantization",
+        "topic: not user facing",
+        "ciflow/mps",
+        "module: inductor",
+        "module: dynamo",
+        "ciflow/inductor",
+        "release notes: distributed (dtensor)",
+        "release notes: distributed (checkpoint)",
+        "module: compiled autograd",
+        "ciflow/xpu",
+        "ciflow/rocm-mi300",
+        "release notes: inductor (aoti)",
+        "ciflow/h100",
+        "ciflow/h100-symm-mem",
+        "ciflow/b200",
+        "ciflow/inductor-pallas",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ciflow/dtensor",
+        "ciflow/docker",
+        "ciflow/periodic-strict",
+        "ready for review",
+        "ciflow/distributed-rdma"
+      ],
+      "draft": false
+    },
+    {
+      "number": 193486,
+      "title": "[Testcase Refactoring] Refactor test_modes.py for test cases classification and device generalization",
+      "author": "littlexiaozhang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-14T03:50:17Z",
+      "updated_at": "2026-12-26T08:46:01Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/193486",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: dynamo",
+        "ciflow/inductor",
+        "bot-triaged",
+        "module: tests/graph"
+      ],
+      "draft": false
+    },
+    {
+      "number": 192337,
+      "title": "[Testcase Refactoring] Classify activation memory budget tests by hardware",
+      "author": "ll-pen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-06T10:43:41Z",
+      "updated_at": "2026-12-26T08:45:59Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/192337",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "ciflow/inductor",
+        "bot-triaged",
+        "module: tests/graph",
+        "module: tests/simple"
+      ],
+      "draft": false
+    },
+    {
+      "number": 205621,
+      "title": "[Inductor] Group small independent pads in high-arity CUDA cats",
+      "author": "tgghzyh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T05:12:16Z",
+      "updated_at": "2026-12-26T07:25:59Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/205621",
+      "labels": [
+        "triaged",
+        "open source",
+        "module: inductor",
+        "ciflow/inductor",
+        "release notes: inductor",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 207763,
+      "title": "[CUDA graphs] Preserve original exception when capture cleanup fails",
+      "author": "SynthReaper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T12:56:43Z",
+      "updated_at": "2026-12-26T05:01:08Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/207763",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: cuda",
+        "topic: bug fixes",
+        "bot-triaged",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 200370,
+      "title": "[Testcase Refactoring] Split TestQuantizedOps into Accelerator and CUDA classes",
+      "author": "syg1996419",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-09T03:14:28Z",
+      "updated_at": "2026-12-26T02:46:40Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/200370",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: quantization",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/others",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 205500,
+      "title": "[Testcase Refactoring] Label and split test_c10d_pypg by hardware dependency --part1",
+      "author": "twthighd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T09:40:27Z",
+      "updated_at": "2026-12-26T02:19:09Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/205500",
+      "labels": [
+        "in progress",
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed"
+      ],
+      "draft": false
+    },
+    {
+      "number": 206953,
+      "title": "[Testcase Refactoring] Split test_pg_wrapper Gloo tests by hardware dependency --part1",
+      "author": "twthighd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-28T06:43:57Z",
+      "updated_at": "2026-12-26T02:01:13Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/206953",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 195513,
+      "title": "[CUDA] Harden conditional capture teardown",
+      "author": "eee4017",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-31T22:43:31Z",
+      "updated_at": "2026-12-26T01:36:57Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/195513",
+      "labels": [
+        "open source",
+        "Stale",
+        "release notes: cuda"
+      ],
+      "draft": true
+    },
+    {
+      "number": 195511,
+      "title": "[CUDA] Extract capture DAG reachability from caching allocator",
+      "author": "eee4017",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-31T22:42:40Z",
+      "updated_at": "2026-12-26T01:36:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/195511",
+      "labels": [
+        "open source",
+        "Stale",
+        "release notes: cuda"
+      ],
+      "draft": true
+    },
+    {
+      "number": 191307,
+      "title": "[Testcase Refactoring] Make test_sharder device-generic and add hw_classification labels",
+      "author": "youlituao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-07-28T06:42:59Z",
+      "updated_at": "2026-12-26T01:16:08Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/191307",
+      "labels": [
+        "triaged",
+        "open source",
+        "ciflow/binaries",
+        "topic: not user facing",
+        "ciflow/mps",
         "module: inductor",
         "module: dynamo",
         "ciflow/inductor",
@@ -66,132 +584,82 @@
         "release notes: inductor (aoti)",
         "ciflow/h100",
         "ciflow/b200",
+        "ciflow/inductor-pallas",
         "bot-triaged",
-        "ciflow/torchtitan"
+        "ciflow/torchtitan",
+        "ciflow/docker",
+        "module: tests/distributed",
+        "ciflow/periodic-strict"
       ],
       "draft": false
     },
     {
-      "number": 203221,
-      "title": "[Inductor] Prepare Triton templates for other Triton-based DSLs and CTA clusters",
-      "author": "alexsamardzic",
+      "number": 210966,
+      "title": "[CI] Collect core dumps from ASAN test crashes",
+      "author": "malfet",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-03T15:11:20Z",
-      "updated_at": "2026-12-25T14:30:52Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/203221",
+      "created_at": "2026-12-23T17:28:42Z",
+      "updated_at": "2026-12-26T00:33:11Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210966",
+      "labels": [
+        "open source",
+        "release notes: releng"
+      ],
+      "draft": true
+    },
+    {
+      "number": 195512,
+      "title": "[CUDA] Move graph-deferred block lifecycle into CUDAGraphMemory",
+      "author": "eee4017",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-31T22:43:07Z",
+      "updated_at": "2026-12-25T23:34:33Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/195512",
+      "labels": [
+        "open source",
+        "Stale"
+      ],
+      "draft": true
+    },
+    {
+      "number": 206852,
+      "title": "[Test][XPU] Update torch/testing/_internal for XPU test enablement",
+      "author": "daisyden",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T03:37:05Z",
+      "updated_at": "2026-12-25T23:28:12Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/206852",
       "labels": [
         "in progress",
         "triaged",
         "open source",
-        "module: inductor",
-        "ciflow/inductor",
-        "ciflow/rocm-mi300",
-        "release notes: inductor (aoti)",
-        "ciflow/h100",
-        "ciflow/b200",
         "bot-triaged",
-        "ciflow/torchtitan"
+        "ciflow/periodic-strict"
       ],
       "draft": false
     },
     {
-      "number": 211127,
-      "title": "[inductor] add `masked_scatter_backward` decomposition",
-      "author": "khushi-411",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T09:20:53Z",
-      "updated_at": "2026-12-25T14:01:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211127",
-      "labels": [
-        "triaged",
-        "open source",
-        "topic: not user facing",
-        "module: inductor",
-        "ciflow/inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 199406,
-      "title": "[inductor] Fix isin_sorting missing a present inf when test_elements contain nan",
-      "author": "sshivensolanki",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-01T22:13:27Z",
-      "updated_at": "2026-12-25T13:37:10Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/199406",
-      "labels": [
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "topic: bug fixes",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ready for review",
-        "bot-retriage"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208838,
-      "title": "[Titan][inductor] Lower differing-bitwidth view.dtype to fusible Triton pointwise",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:00:52Z",
-      "updated_at": "2026-12-25T12:32:49Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208838",
-      "labels": [
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 211062,
-      "title": "[distributed] Make ZeRO state consolidation CPU copies blocking",
+      "number": 209774,
+      "title": "[quantization] Match kernel rounding in fused observer fake-quant test references",
       "author": "fjankovi",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-24T16:12:31Z",
-      "updated_at": "2026-12-25T12:32:41Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211062",
+      "created_at": "2026-12-15T16:54:59Z",
+      "updated_at": "2026-12-25T17:30:58Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209774",
       "labels": [
+        "module: rocm",
         "triaged",
         "open source",
+        "release notes: quantization",
         "topic: not user facing",
         "bot-triaged",
-        "ciflow/torchtitan",
         "ready for review"
       ],
       "draft": false
-    },
-    {
-      "number": 211131,
-      "title": "[CRCR] Split the allowlist into PerPR, Nightly and Release",
-      "author": "can-gaa-hou",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T10:38:08Z",
-      "updated_at": "2026-12-25T12:32:34Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211131",
-      "labels": [
-        "open source",
-        "topic: not user facing"
-      ],
-      "draft": true
     },
     {
       "number": 198237,
@@ -218,102 +686,6 @@
       "draft": false
     },
     {
-      "number": 208801,
-      "title": "[Titan][inductor] Skip horizontal pointwise_cat fusion for large heavy Pointwise branches",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T17:54:35Z",
-      "updated_at": "2026-12-25T12:20:39Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208801",
-      "labels": [
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208820,
-      "title": "[Titan][inductor] unroll small reductions whose reads are strided or gathered along the reduced dim",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T18:58:50Z",
-      "updated_at": "2026-12-25T12:20:38Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208820",
-      "labels": [
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208821,
-      "title": "[Titan][inductor] Cap XBLOCK x R0_BLOCK for mix-order reductions",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T18:58:55Z",
-      "updated_at": "2026-12-25T12:20:37Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208821",
-      "labels": [
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208830,
-      "title": "[Titan][inductor] Normalize expand -1 sizes before mark_reuse and realize large heavy transcendental broadcasts",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T18:59:56Z",
-      "updated_at": "2026-12-25T12:20:20Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208830",
-      "labels": [
-        "in progress",
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ciflow/torchtitan"
-      ],
-      "draft": false
-    },
-    {
-      "number": 207472,
-      "title": "[ROCm][Windows] Fix HIP configure with CMake 4.5+",
-      "author": "fjankovi",
-      "state": "closed",
-      "merged": false,
-      "created_at": "2026-12-02T09:10:30Z",
-      "updated_at": "2026-12-25T11:57:03Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/207472",
-      "labels": [
-        "module: rocm",
-        "open source",
-        "topic: not user facing"
-      ],
-      "draft": true
-    },
-    {
       "number": 197420,
       "title": "Handle float outputs from DDPOptimizer graph splits",
       "author": "razaaliraza",
@@ -336,45 +708,6 @@
       "draft": false
     },
     {
-      "number": 207763,
-      "title": "[CUDA graphs] Preserve original exception when capture cleanup fails",
-      "author": "SynthReaper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T12:56:43Z",
-      "updated_at": "2026-12-25T10:54:22Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/207763",
-      "labels": [
-        "triaged",
-        "open source",
-        "release notes: cuda",
-        "topic: bug fixes",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208886,
-      "title": "[Titan][CUDA] Avoid self->out copy in baddbmm via cuBLASLt distinct C and D",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:59:08Z",
-      "updated_at": "2026-12-25T10:31:22Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208886",
-      "labels": [
-        "triaged",
-        "release notes: cuda",
-        "ciflow/rocm-mi300",
-        "ciflow/h100",
-        "ciflow/b200",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
       "number": 207264,
       "title": "[inductor] Split pointwise inner var at a symbolic divisor in tiling analysis",
       "author": "Shan2L",
@@ -393,255 +726,6 @@
         "ciflow/torchtitan",
         "ready for review",
         "bot-retriage"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208850,
-      "title": "[Titan][inductor] Hoist expensive fp64 CPU scalar ops out of GPU Triton kernels",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:02:11Z",
-      "updated_at": "2026-12-25T10:20:14Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208850",
-      "labels": [
-        "in progress",
-        "triaged",
-        "ciflow/trunk",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "release notes: inductor (aoti)",
-        "bot-triaged",
-        "ciflow/torchtitan"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208885,
-      "title": "[Titan][inductor] Compile baddbmm(out_dtype=) without upcasting the batches",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:59:01Z",
-      "updated_at": "2026-12-25T10:16:22Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208885",
-      "labels": [
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "release notes: inductor (aoti)",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208887,
-      "title": "[Titan][dynamo][fx] Tensorify SymFloat scalars in foreach mul, div and add",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:59:15Z",
-      "updated_at": "2026-12-25T10:16:21Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208887",
-      "labels": [
-        "triaged",
-        "ciflow/trunk",
-        "module: inductor",
-        "module: dynamo",
-        "ciflow/inductor",
-        "release notes: dynamo",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208844,
-      "title": "[Titan][ATen] Add autograd and CPU kernels for the out_dtype overloads of mm, addmm, bmm and baddbmm",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:01:32Z",
-      "updated_at": "2026-12-25T10:16:19Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208844",
-      "labels": [
-        "module: cpu",
-        "triaged",
-        "release notes: cuda",
-        "module: inductor",
-        "ciflow/inductor",
-        "ciflow/rocm-mi300",
-        "release notes: inductor (aoti)",
-        "ciflow/h100",
-        "ciflow/b200",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 192163,
-      "title": "[Testcase Refactoring] Add hw_classification and instantiate_device_type_tests to test_nccl.py",
-      "author": "xjbanana258",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-05T02:32:17Z",
-      "updated_at": "2026-12-25T10:01:46Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/192163",
-      "labels": [
-        "triaged",
-        "open source",
-        "topic: not user facing",
-        "bot-triaged",
-        "module: tests/distributed"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208839,
-      "title": "[Titan][dynamo][fx] Tensorify SymFloat alpha/value kwargs, mul.Scalar, lerp.Scalar, and prims::fma",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:00:58Z",
-      "updated_at": "2026-12-25T09:46:38Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208839",
-      "labels": [
-        "triaged",
-        "ciflow/trunk",
-        "module: inductor",
-        "module: dynamo",
-        "ciflow/inductor",
-        "release notes: dynamo",
-        "release notes: inductor (aoti)",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 200330,
-      "title": "[Inductor] Offer the Blackwell WS BMM template in `tuned_bmm` and `tuned_baddbmm`",
-      "author": "jananisriram",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-08T21:40:39Z",
-      "updated_at": "2026-12-25T09:41:57Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/200330",
-      "labels": [
-        "ciflow/trunk",
-        "topic: not user facing",
-        "module: inductor",
-        "ciflow/inductor",
-        "ciflow/torchtitan",
-        "ready for review",
-        "bot-triage-error",
-        "GL/human"
-      ],
-      "draft": false
-    },
-    {
-      "number": 193783,
-      "title": "[Testcase Refactoring] Decouple test_benchmarking.py from CUDA-specific",
-      "author": "pengyeqing",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-17T09:20:37Z",
-      "updated_at": "2026-12-25T08:02:24Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/193783",
-      "labels": [
-        "triaged",
-        "open source",
-        "Stale",
-        "topic: not user facing",
-        "module: inductor",
-        "ciflow/inductor",
-        "bot-triaged",
-        "module: tests/graph"
-      ],
-      "draft": false
-    },
-    {
-      "number": 211112,
-      "title": "[autograd] Fix NaN gradients through eig and eigh JVPs",
-      "author": "mahimn01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T07:06:15Z",
-      "updated_at": "2026-12-25T08:02:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211112",
-      "labels": [
-        "triaged",
-        "open source",
-        "release notes: linalg_frontend",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 210261,
-      "title": "[Stable ABI] Use a typed C shim for torch::stable::empty",
-      "author": "janeyx99",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T20:07:42Z",
-      "updated_at": "2026-12-25T07:57:15Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/210261",
-      "labels": [
-        "in progress",
-        "release notes: cpp",
-        "topic: performance",
-        "ciflow/inductor",
-        "release notes: inductor (aoti)",
-        "GL/human"
-      ],
-      "draft": false
-    },
-    {
-      "number": 208860,
-      "title": "[Titan][inductor] Lower shared-read pointwise cat via ConcatKernel when its users realize it",
-      "author": "felipemello1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T19:03:47Z",
-      "updated_at": "2026-12-25T07:47:11Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208860",
-      "labels": [
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
-        "release notes: inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 211061,
-      "title": "[AOTAutograd] Record relative ViewMetaSequence for intermediate-aliased outputs",
-      "author": "hxaxd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T15:44:25Z",
-      "updated_at": "2026-12-25T07:31:37Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211061",
-      "labels": [
-        "in progress",
-        "triaged",
-        "open source",
-        "topic: not user facing",
-        "ciflow/inductor",
-        "bot-triaged"
       ],
       "draft": false
     },
@@ -1149,46 +1233,6 @@
         "ciflow/b200",
         "bot-triaged",
         "bot-retriage"
-      ],
-      "draft": false
-    },
-    {
-      "number": 203885,
-      "title": "[CUDA] Handle unknown process memory in torch.cuda.list_gpu_processes",
-      "author": "lsyurea",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-07T01:07:31Z",
-      "updated_at": "2026-12-23T21:43:09Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/203885",
-      "labels": [
-        "triaged",
-        "open source",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 197995,
-      "title": "[ROCm] Make rocSHMEM all_to_all_vdev fully device-driven",
-      "author": "pragupta",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-21T16:00:07Z",
-      "updated_at": "2026-12-23T20:57:55Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/197995",
-      "labels": [
-        "in progress",
-        "module: rocm",
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "release notes: distributed (c10d)",
-        "ciflow/periodic-rocm-mi300",
-        "ciflow/h100-symm-mem",
-        "bot-triaged",
-        "ciflow/rocm-preview"
       ],
       "draft": false
     },

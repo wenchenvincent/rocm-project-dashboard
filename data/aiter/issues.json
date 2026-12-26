@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T15:18:26Z",
+  "collected_at": "2026-12-26T14:31:56Z",
   "issues": [
     {
       "number": 10081,
@@ -7,8 +7,50 @@
       "author": "kevinwang-gfx9",
       "state": "open",
       "created_at": "2026-12-22T04:27:03Z",
-      "updated_at": "2026-12-25T09:23:08Z",
+      "updated_at": "2026-12-26T13:44:30Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10081",
+      "labels": []
+    },
+    {
+      "number": 10297,
+      "title": "[Issue]: op_tests/test_mhc.py fails on gfx1151 due to wrong s_waitcnt bit layout and missing LDS store wait",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-26T00:07:58Z",
+      "updated_at": "2026-12-26T11:58:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10297",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-26T07:10:30Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 9526,
+      "title": "[MLA] gfx950 FP8 non-persistent decode mla_a8w8_qh64_qseqlen4_gqaratio16 returns wrong output depending on memory state",
+      "author": "alexioslyrakis-amd",
+      "state": "open",
+      "created_at": "2026-12-09T16:03:07Z",
+      "updated_at": "2026-12-26T02:45:38Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9526",
+      "labels": []
+    },
+    {
+      "number": 10295,
+      "title": "Deterministic MHA backward returns a wrong dQ past 4 GiB of dq_acc: the CK fix (rocm-libraries#16563) is not in aiter main or any release yet",
+      "author": "sunxm2357",
+      "state": "open",
+      "created_at": "2026-12-25T20:50:27Z",
+      "updated_at": "2026-12-25T23:46:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10295",
       "labels": []
     },
     {
@@ -460,18 +502,6 @@
       "updated_at": "2026-12-25T07:59:28Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9780",
       "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-25T07:22:09Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 9713,
@@ -1063,16 +1093,6 @@
       "created_at": "2026-12-09T07:20:35Z",
       "updated_at": "2026-12-10T02:23:27Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9503",
-      "labels": []
-    },
-    {
-      "number": 9526,
-      "title": "[MLA] gfx950 FP8 non-persistent decode mla_a8w8_qh64_qseqlen4_gqaratio16 returns wrong output depending on memory state",
-      "author": "alexioslyrakis-amd",
-      "state": "open",
-      "created_at": "2026-12-09T16:03:07Z",
-      "updated_at": "2026-12-10T02:23:25Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9526",
       "labels": []
     },
     {

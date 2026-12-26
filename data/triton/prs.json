@@ -1,6 +1,78 @@
 {
-  "collected_at": "2026-12-25T15:17:53Z",
+  "collected_at": "2026-12-26T14:31:21Z",
   "prs": [
+    {
+      "number": 12604,
+      "title": "[AMD][gfx1250] Keep whole-line epilogue stores for WMMA",
+      "author": "reger-men",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-03T13:36:56Z",
+      "updated_at": "2026-12-26T03:40:28Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12604",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13295,
+      "title": "[AMD] Allow TDM copies with block dimensions above 65535",
+      "author": "Liang-jianhao97",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-17T05:01:26Z",
+      "updated_at": "2026-12-26T00:17:59Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13295",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13409,
+      "title": "[AMD] Use LLVM intrinsics in hip memrealtime and smid",
+      "author": "njriasan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T23:01:07Z",
+      "updated_at": "2026-12-26T00:16:54Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13409",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13183,
+      "title": "[AMD] Scale CDNA3 software MXFP4 upcast in f32 before the single bf16 truncation",
+      "author": "tnguyeng",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T13:44:29Z",
+      "updated_at": "2026-12-25T23:38:19Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13183",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13069,
+      "title": "[AMD] Convert bool loads and stores to buffer ops",
+      "author": "reger-men",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T16:46:55Z",
+      "updated_at": "2026-12-25T18:34:56Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13069",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13310,
+      "title": "[AMD] Fix scratch allocation and program counts for multi-CTA launches",
+      "author": "PMylon",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-17T21:00:49Z",
+      "updated_at": "2026-12-25T18:30:49Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13310",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12802,
       "title": " [AMD] Add k_warp_bases to the WMMA layout for per-warp K order",
@@ -8,8 +80,32 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-11-17T13:20:56Z",
-      "updated_at": "2026-12-25T03:39:08Z",
+      "updated_at": "2026-12-25T17:52:58Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12802",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 12645,
+      "title": "[AMD][TritonGPU] Keep the partition when reshaping a partitioned memdesc",
+      "author": "Dewei-Wang-sh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T03:14:14Z",
+      "updated_at": "2026-12-25T17:51:33Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12645",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13371,
+      "title": "[AMD] Add HIP support for libdevice.cbrt",
+      "author": "huadeng408",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-21T13:15:06Z",
+      "updated_at": "2026-12-25T15:44:24Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13371",
       "labels": [],
       "draft": false
     },
@@ -24,30 +120,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13402",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 12645,
-      "title": "[AMD][TritonGPU] Keep the partition when reshaping a partitioned memdesc",
-      "author": "Dewei-Wang-sh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T03:14:14Z",
-      "updated_at": "2026-12-25T03:20:52Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12645",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13418,
-      "title": "[AMD] Scale HIPLauncher scratch allocations by num_ctas",
-      "author": "zabr1314",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T17:46:52Z",
-      "updated_at": "2026-12-25T03:13:08Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13418",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 13413,
@@ -96,18 +168,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12115",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 13409,
-      "title": "[AMD] Use LLVM intrinsics in hip memrealtime and smid",
-      "author": "njriasan",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T23:01:07Z",
-      "updated_at": "2026-12-23T23:46:27Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13409",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 12133,
@@ -204,18 +264,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/13400",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 13295,
-      "title": "[AMD] Allow TDM copies with block dimensions above 65535",
-      "author": "Liang-jianhao97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T05:01:26Z",
-      "updated_at": "2026-12-23T09:04:55Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13295",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 13272,
@@ -326,18 +374,6 @@
       "draft": false
     },
     {
-      "number": 13371,
-      "title": "[AMD] Add HIP support for libdevice.cbrt",
-      "author": "huadeng408",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-21T13:15:06Z",
-      "updated_at": "2026-12-21T13:15:07Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13371",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13128,
       "title": "[AMD] Use shapePerCTA in AMDRotatingSharedEncodingAttr::toLinearLayout",
       "author": "djsaunde",
@@ -370,18 +406,6 @@
       "created_at": "2026-12-17T18:33:49Z",
       "updated_at": "2026-12-18T19:54:41Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13307",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13310,
-      "title": "[AMD] Fix scratch allocation and program counts for multi-CTA launches",
-      "author": "PMylon",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-17T21:00:49Z",
-      "updated_at": "2026-12-17T21:41:20Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13310",
       "labels": [],
       "draft": false
     },
@@ -458,18 +482,6 @@
       "draft": false
     },
     {
-      "number": 13069,
-      "title": "[AMD] Convert bool loads and stores to buffer ops",
-      "author": "reger-men",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T16:46:55Z",
-      "updated_at": "2026-12-16T15:46:28Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13069",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13284,
       "title": "[AMD] Add AMDGCN_ANALYZE_SMALL_TENSOR_RANGE to cache-invalidating env vars",
       "author": "Starchaser1024",
@@ -514,6 +526,18 @@
       "created_at": "2026-11-14T00:55:41Z",
       "updated_at": "2026-12-15T04:31:26Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12759",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13057,
+      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
+      "author": "krzysz00",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-02T21:06:31Z",
+      "updated_at": "2026-12-14T16:56:09Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13057",
       "labels": [],
       "draft": false
     },
@@ -694,30 +718,6 @@
       "created_at": "2026-11-30T17:11:34Z",
       "updated_at": "2026-12-04T06:12:43Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13008",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12634,
-      "title": "[AMD] Revert the change to masked offset for pointer-based buffer ops",
-      "author": "Liang-jianhao97",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-05T11:05:03Z",
-      "updated_at": "2026-12-03T05:36:09Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12634",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12686,
-      "title": "[AMD] Implement TargetFeatures with mlir::ROCDL::TargetInfo",
-      "author": "krzysz00",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-09T22:24:07Z",
-      "updated_at": "2026-12-02T18:38:04Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12686",
       "labels": [],
       "draft": false
     }

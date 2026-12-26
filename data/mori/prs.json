@@ -1,6 +1,20 @@
 {
-  "collected_at": "2026-12-25T15:18:40Z",
+  "collected_at": "2026-12-26T14:32:12Z",
   "prs": [
+    {
+      "number": 1287,
+      "title": "feat(umbp): a directory of the L1 pools in the master (UMBP_L1_MASTER)",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T05:36:45Z",
+      "updated_at": "2026-12-26T14:22:02Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1287",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
     {
       "number": 1311,
       "title": "feat(ops): UlyssesA2AOp, the all-to-alls around Ulysses attention on the SDMA engines",
@@ -8,7 +22,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-25T14:28:35Z",
-      "updated_at": "2026-12-25T15:13:11Z",
+      "updated_at": "2026-12-26T13:17:23Z",
       "html_url": "https://github.com/ROCm/mori/pull/1311",
       "labels": [],
       "draft": false
@@ -20,10 +34,24 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-25T13:09:57Z",
-      "updated_at": "2026-12-25T13:09:57Z",
+      "updated_at": "2026-12-26T10:10:35Z",
       "html_url": "https://github.com/ROCm/mori/pull/1310",
       "labels": [],
       "draft": true
+    },
+    {
+      "number": 1312,
+      "title": "fix(io,umbp): load on a ROCr without hsa_amd_memory_async_batch_copy",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T04:09:39Z",
+      "updated_at": "2026-12-26T04:51:23Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1312",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
     },
     {
       "number": 1309,
@@ -32,46 +60,22 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-25T08:06:56Z",
-      "updated_at": "2026-12-25T08:21:12Z",
+      "updated_at": "2026-12-26T04:00:12Z",
       "html_url": "https://github.com/ROCm/mori/pull/1309",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1301,
-      "title": "feat(io): XGMI transfers can run on the SDMA engines, posted by the CPU",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T08:44:10Z",
-      "updated_at": "2026-12-25T04:47:36Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1301",
       "labels": [
-        "review-effort-high"
+        "claude-review"
       ],
       "draft": false
     },
     {
-      "number": 1191,
-      "title": "feat(io/xgmi): strided batch reads as 2D copy batches",
-      "author": "sudhu2k",
+      "number": 1193,
+      "title": "feat(umbp-l1): UMBP_L1_DRAM_WRITE=off for pools that never write to the store",
+      "author": "TianDi101",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-09T17:41:58Z",
-      "updated_at": "2026-12-25T03:51:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1191",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1165,
-      "title": "feat(umbp): batch fragmented L1 peer copies with SDMA",
-      "author": "wuyl1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T03:29:27Z",
-      "updated_at": "2026-12-25T03:39:43Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1165",
+      "created_at": "2026-12-09T18:34:46Z",
+      "updated_at": "2026-12-26T01:46:05Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1193",
       "labels": [
         "review-effort-high"
       ],
@@ -84,7 +88,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-25T03:06:08Z",
-      "updated_at": "2026-12-25T03:12:06Z",
+      "updated_at": "2026-12-26T01:37:16Z",
       "html_url": "https://github.com/ROCm/mori/pull/1307",
       "labels": [
         "review-effort-high"
@@ -92,14 +96,26 @@
       "draft": false
     },
     {
-      "number": 1302,
-      "title": "fix(umbp): owner push re-asks for keys the SSD staging arena could not hold at once",
-      "author": "wuyl1",
+      "number": 1191,
+      "title": "feat(io/xgmi): strided batch reads as 2D copy batches",
+      "author": "sudhu2k",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-24T13:27:20Z",
-      "updated_at": "2026-12-25T02:40:09Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1302",
+      "created_at": "2026-12-09T17:41:58Z",
+      "updated_at": "2026-12-26T01:15:56Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1191",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1301,
+      "title": "feat(io): XGMI transfers can run on the SDMA engines, posted by the CPU",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T08:44:10Z",
+      "updated_at": "2026-12-25T04:47:36Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1301",
       "labels": [
         "review-effort-high"
       ],
@@ -216,18 +232,6 @@
       "draft": false
     },
     {
-      "number": 1287,
-      "title": "feat(umbp): a directory of the L1 pools in the master (UMBP_L1_MASTER)",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T05:36:45Z",
-      "updated_at": "2026-12-24T05:26:29Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1287",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1260,
       "title": "feat(umbp_tuning): the settings document tells a weight's log scale and a protected class's caution",
       "author": "lixiufei-leo",
@@ -239,18 +243,6 @@
       "labels": [
         "review-effort-medium"
       ],
-      "draft": false
-    },
-    {
-      "number": 1290,
-      "title": "perf(umbp): read whole blocks of an odd-length SSD value straight into the caller",
-      "author": "haoshan98",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T08:17:09Z",
-      "updated_at": "2026-12-24T01:10:47Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1290",
-      "labels": [],
       "draft": false
     },
     {
@@ -378,20 +370,6 @@
       "created_at": "2026-12-09T19:46:42Z",
       "updated_at": "2026-12-22T06:21:53Z",
       "html_url": "https://github.com/ROCm/mori/pull/1194",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1193,
-      "title": "feat(umbp-l1): UMBP_L1_DRAM_WRITE=off for pools that never write to the store",
-      "author": "TianDi101",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T18:34:46Z",
-      "updated_at": "2026-12-22T06:21:20Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1193",
       "labels": [
         "review-effort-high"
       ],
@@ -1882,6 +1860,46 @@
       "draft": false
     },
     {
+      "number": 1290,
+      "title": "perf(umbp): read whole blocks of an odd-length SSD value straight into the caller",
+      "author": "haoshan98",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-22T08:17:09Z",
+      "updated_at": "2026-12-26T08:54:27Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1290",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1302,
+      "title": "fix(umbp): owner push re-asks for keys the SSD staging arena could not hold at once",
+      "author": "wuyl1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-24T13:27:20Z",
+      "updated_at": "2026-12-26T08:09:01Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1302",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1165,
+      "title": "feat(umbp): batch fragmented L1 peer copies with SDMA",
+      "author": "wuyl1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-04T03:29:27Z",
+      "updated_at": "2026-12-26T07:47:40Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1165",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
       "number": 1308,
       "title": "ci(mega_moe): two-node tests over SDMA and IBGDA, and nightly runs from the wheel",
       "author": "jhchouuu",
@@ -2919,44 +2937,6 @@
       "updated_at": "2026-12-16T05:37:00Z",
       "html_url": "https://github.com/ROCm/mori/pull/1214",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1154,
-      "title": "feat(cco): add ccoMemAllocEx, ccoMemIsUncached, and per-allocation cached option",
-      "author": "matthewygf",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-02T18:59:18Z",
-      "updated_at": "2026-12-16T02:30:21Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1154",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1201,
-      "title": "ci(nightly): fix the MI355X-AINIC internode lanes on the rootless ubuntu24.04 hosts",
-      "author": "QizhouZhang97",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-11T02:39:13Z",
-      "updated_at": "2026-12-16T02:19:41Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1201",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1157,
-      "title": "Fix/io deregister resets peer",
-      "author": "amirakb89",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-02T20:36:00Z",
-      "updated_at": "2026-12-15T16:52:06Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1157",
-      "labels": [
-        "review-effort-high"
-      ],
       "draft": false
     }
   ]

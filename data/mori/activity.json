@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-12-25T15:21:56Z",
+  "collected_at": "2026-12-26T14:35:08Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 47,
-      "merged": 53,
+      "opened": 46,
+      "merged": 54,
       "closed": 3
     },
     "last_week": {
-      "opened": 51,
-      "merged": 35,
+      "opened": 53,
+      "merged": 37,
       "closed": 11
     },
-    "median_time_to_merge_hours": 55.1,
-    "merge_count": 102,
+    "median_time_to_merge_hours": 55.2,
+    "merge_count": 105,
     "stale_prs": 75
   },
   "contributors": {
     "active_this_week": 26,
-    "total_contributors": 60,
+    "total_contributors": 59,
     "top_contributors": [
       {
         "author": "TianDi101",
         "prs_submitted": 38,
         "prs_merged": 22,
-        "commits": 34
+        "commits": 33
       },
       {
         "author": "yangyuhuiling",
@@ -35,7 +35,7 @@
       },
       {
         "author": "jhchouuu",
-        "prs_submitted": 23,
+        "prs_submitted": 24,
         "prs_merged": 9,
         "commits": 25
       },
@@ -46,16 +46,16 @@
         "commits": 13
       },
       {
-        "author": "amirakb89",
-        "prs_submitted": 9,
-        "prs_merged": 1,
-        "commits": 1
-      },
-      {
         "author": "kawhil-amd",
         "prs_submitted": 9,
         "prs_merged": 5,
-        "commits": 12
+        "commits": 10
+      },
+      {
+        "author": "amirakb89",
+        "prs_submitted": 8,
+        "prs_merged": 0,
+        "commits": 1
       },
       {
         "author": "i-chaochen",
@@ -66,8 +66,8 @@
       {
         "author": "wuyl1",
         "prs_submitted": 6,
-        "prs_merged": 1,
-        "commits": 2
+        "prs_merged": 3,
+        "commits": 4
       },
       {
         "author": "BKP",
@@ -79,23 +79,23 @@
         "author": "Hoipang",
         "prs_submitted": 4,
         "prs_merged": 1,
-        "commits": 2
+        "commits": 1
       }
     ],
     "bus_factor": 2
   },
   "issue_health": {
     "total_open": 50,
-    "opened_this_week": 2,
+    "opened_this_week": 1,
     "closed_this_week": 0,
-    "unanswered": 16
+    "unanswered": 17
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 49.3,
-    "avg_interval_days": 28.2,
+    "days_since_last": 0.5,
+    "avg_interval_days": 27.2,
     "total_releases": 5,
-    "latest_tag": "v1.2.5"
+    "latest_tag": "v1.2.6"
   }
 }
