@@ -1,48 +1,60 @@
 {
-  "collected_at": "2026-12-26T14:33:04Z",
+  "collected_at": "2026-12-27T14:57:14Z",
   "project": "sglang",
   "repo": "sgl-project/sglang",
   "pr_velocity": {
     "this_week": {
-      "opened": 51,
-      "merged": 56,
+      "opened": 55,
+      "merged": 57,
       "closed": 0
     },
     "last_week": {
-      "opened": 15,
+      "opened": 14,
       "merged": 0,
       "closed": 0
     },
-    "median_time_to_merge_hours": 176.7,
-    "merge_count": 56,
+    "median_time_to_merge_hours": 111.4,
+    "merge_count": 57,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 74,
-    "total_contributors": 74,
+    "active_this_week": 69,
+    "total_contributors": 69,
     "top_contributors": [
       {
-        "author": "JustinTong0323",
-        "prs_submitted": 5,
-        "prs_merged": 1,
+        "author": "BBuf",
+        "prs_submitted": 16,
+        "prs_merged": 13,
         "commits": 0
       },
       {
-        "author": "BBuf",
+        "author": "zx3xyy",
         "prs_submitted": 5,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "hnyls2002",
+        "prs_submitted": 5,
+        "prs_merged": 5,
+        "commits": 0
+      },
+      {
+        "author": "mickqian",
+        "prs_submitted": 4,
         "prs_merged": 2,
         "commits": 0
       },
       {
-        "author": "vorapolsiloai",
+        "author": "JustinTong0323",
         "prs_submitted": 4,
-        "prs_merged": 3,
+        "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "yuychang",
-        "prs_submitted": 4,
-        "prs_merged": 4,
+        "author": "tnguyeng",
+        "prs_submitted": 3,
+        "prs_merged": 1,
         "commits": 0
       },
       {
@@ -52,76 +64,64 @@
         "commits": 0
       },
       {
-        "author": "Shunkangz",
-        "prs_submitted": 3,
-        "prs_merged": 2,
-        "commits": 0
-      },
-      {
-        "author": "akao-amd",
-        "prs_submitted": 3,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "sahirema",
-        "prs_submitted": 3,
-        "prs_merged": 3,
-        "commits": 0
-      },
-      {
-        "author": "pctablet505",
+        "author": "AMD-yanfeiwang",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "mickqian",
+        "author": "leonardHONG",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "amd-Wang-TianLe",
         "prs_submitted": 2,
         "prs_merged": 2,
         "commits": 0
       }
     ],
-    "bus_factor": 13
+    "bus_factor": 8
   },
   "issue_health": {
-    "total_open": 53,
-    "opened_this_week": 20,
-    "closed_this_week": 109,
-    "unanswered": 1
+    "total_open": 52,
+    "opened_this_week": 15,
+    "closed_this_week": 228,
+    "unanswered": 5
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 12,
-      "failed": 7,
-      "success_rate": 60.0
+      "succeeded": 11,
+      "failed": 8,
+      "success_rate": 55.0
     },
     "cuda": {
       "total_runs": 20,
-      "succeeded": 2,
-      "failed": 16,
-      "success_rate": 10.0
+      "succeeded": 0,
+      "failed": 19,
+      "success_rate": 0.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 209.6,
-      "p90_minutes": 432.8,
+      "median_minutes": 189.1,
+      "p90_minutes": 487.7,
       "min_minutes": 44.1,
-      "max_minutes": 487.7
+      "max_minutes": 507.2
     },
     "cuda": {
-      "sample_size": 19,
+      "sample_size": 20,
       "median_minutes": 0.6,
-      "p90_minutes": 0.7,
-      "min_minutes": 0.4,
-      "max_minutes": 6.3
+      "p90_minutes": 11.1,
+      "min_minutes": 0.5,
+      "max_minutes": 25.3
     }
   },
   "release_cadence": {
-    "days_since_last": 4.4,
+    "days_since_last": 5.4,
     "avg_interval_days": 20.3,
     "total_releases": 5,
     "latest_tag": "v1.0.1"

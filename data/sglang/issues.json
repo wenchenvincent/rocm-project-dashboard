@@ -1,27 +1,27 @@
 {
-  "collected_at": "2026-12-26T14:31:19Z",
+  "collected_at": "2026-12-27T14:55:37Z",
   "issues": [
-    {
-      "number": 17050,
-      "title": "[Tracking] CI Test Failures and Fixes",
-      "author": "alisonshao",
-      "state": "open",
-      "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-26T13:41:01Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
-      "labels": []
-    },
     {
       "number": 45847,
       "title": "[Failure Tracker] PR Test (AMD)",
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-26T13:32:21Z",
+      "updated_at": "2026-12-27T14:42:24Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
       ]
+    },
+    {
+      "number": 17050,
+      "title": "[Tracking] CI Test Failures and Fixes",
+      "author": "alisonshao",
+      "state": "open",
+      "created_at": "2026-01-14T01:49:31Z",
+      "updated_at": "2026-12-27T14:35:18Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
     },
     {
       "number": 37519,
@@ -43,16 +43,6 @@
       "created_at": "2026-09-15T01:21:47Z",
       "updated_at": "2026-12-26T06:33:30Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/39499",
-      "labels": []
-    },
-    {
-      "number": 57300,
-      "title": "[Bug] DSV4 fused Triton sparse MLA decode kernels crash on topk_length=None, total_tokens >= 65536, empty batches, >2GB KV cache on CUDA, and perform OOB global reads on invalid indices",
-      "author": "Chosen-David",
-      "state": "open",
-      "created_at": "2026-12-11T13:06:42Z",
-      "updated_at": "2026-12-26T04:39:25Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57300",
       "labels": []
     },
     {
@@ -143,16 +133,6 @@
       "created_at": "2026-03-24T09:28:38Z",
       "updated_at": "2026-12-24T01:07:09Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/21302",
-      "labels": []
-    },
-    {
-      "number": 61025,
-      "title": "[Bug] fused_qk_gemma_rmsnorm_cpu divides by zero when head_dim=0",
-      "author": "YZS17",
-      "state": "open",
-      "created_at": "2026-12-24T00:35:47Z",
-      "updated_at": "2026-12-24T00:36:39Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/61025",
       "labels": []
     },
     {
@@ -303,16 +283,6 @@
       "created_at": "2026-12-21T17:19:40Z",
       "updated_at": "2026-12-21T17:19:40Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/60276",
-      "labels": []
-    },
-    {
-      "number": 60264,
-      "title": "[Bug] Triton token filtering disagrees with the Torch implementation on strided vocabulary masks",
-      "author": "SquidwardTentacles5",
-      "state": "open",
-      "created_at": "2026-12-21T16:13:28Z",
-      "updated_at": "2026-12-21T16:13:28Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/60264",
       "labels": []
     },
     {
@@ -528,13 +498,35 @@
       "labels": []
     },
     {
-      "number": 58653,
-      "title": "[Bug] `RotaryEmbedding.forward_cuda` and `forward_native` crash with `RuntimeError` on empty (`0`-token) batches due to ambiguous `view(0, -1, head_size)`",
-      "author": "jyfct356",
+      "number": 30599,
+      "title": "[Feature][AMD] Officially support consumer Radeon RDNA3/RDNA4 (gfx1100/gfx1201) \u2014 tracking + enablement plan",
+      "author": "AIwork4me",
       "state": "open",
-      "created_at": "2026-12-16T05:35:21Z",
-      "updated_at": "2026-12-16T05:35:21Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58653",
+      "created_at": "2026-07-09T04:36:21Z",
+      "updated_at": "2026-12-13T15:35:06Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/30599",
+      "labels": [
+        "amd"
+      ]
+    },
+    {
+      "number": 57153,
+      "title": "[Feature] sampling: Support Trace Replay for Normal Decoding",
+      "author": "YuhanBai",
+      "state": "open",
+      "created_at": "2026-12-11T02:21:01Z",
+      "updated_at": "2026-12-11T02:26:41Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/57153",
+      "labels": []
+    },
+    {
+      "number": 56971,
+      "title": "[Feature] Honour an explicit speculative_use_rejection_sampling=False on HIP",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-12-10T07:58:11Z",
+      "updated_at": "2026-12-10T07:58:11Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/56971",
       "labels": []
     }
   ]

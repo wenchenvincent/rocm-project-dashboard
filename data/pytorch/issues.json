@@ -1,6 +1,317 @@
 {
-  "collected_at": "2026-12-26T14:30:51Z",
+  "collected_at": "2026-12-27T14:55:07Z",
   "issues": [
+    {
+      "number": 207509,
+      "title": "[Dynamo][CPU] Full-graph capture of clamp with mixed scalar and tensor bounds raises PendingUnbackedSymbolNotFound",
+      "author": "ourui0",
+      "state": "open",
+      "created_at": "2026-12-02T14:14:50Z",
+      "updated_at": "2026-12-27T13:56:28Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207509",
+      "labels": [
+        "triaged",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: dynamo",
+        "topic: fuzzer",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 211269,
+      "title": "torch.log1p returns NaN on CPU for complex inputs with a nonzero real part and |Im(z)| < 1/FLT_MAX",
+      "author": "memory-13579",
+      "state": "open",
+      "created_at": "2026-12-27T13:46:26Z",
+      "updated_at": "2026-12-27T13:48:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211269",
+      "labels": [
+        "triage review",
+        "module: numerical-stability",
+        "module: complex",
+        "module: NaNs and Infs",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 207592,
+      "title": "DISABLED test_hang_then_next_submission_succeeds (__main__.TunableOpRealWorkerTest)",
+      "author": "ruddhic",
+      "state": "open",
+      "created_at": "2026-12-02T18:30:36Z",
+      "updated_at": "2026-12-27T11:31:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/207592",
+      "labels": [
+        "module: tests",
+        "triaged",
+        "module: macos",
+        "skipped",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 210684,
+      "title": "[Inductor][MPS] bfloat16 flex_attention produces large numerical errors for D_V=96 and causal D_V=80",
+      "author": "qwopqwop200",
+      "state": "open",
+      "created_at": "2026-12-22T02:49:56Z",
+      "updated_at": "2026-12-27T11:11:04Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/210684",
+      "labels": [
+        "high priority",
+        "needs reproduction",
+        "triaged",
+        "module: bfloat16",
+        "module: correctness (silent)",
+        "module: mps",
+        "oncall: pt2",
+        "module: inductor",
+        "module: flex attention",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 210922,
+      "title": "[Inductor] Backward fails with stride assertion when using torch.compile with save_on_cpu(pin_memory=True)",
+      "author": "cdzhan",
+      "state": "open",
+      "created_at": "2026-12-23T11:37:09Z",
+      "updated_at": "2026-12-27T10:29:33Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/210922",
+      "labels": [
+        "triaged",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 210775,
+      "title": "[Perf] torch._scaled_grouped_mm on sm_90: use_fast_accum=False 3.08\u00d7 slower on K=1920, and use_fast_accum=True 8%\u201319% slower than False (1.05\u00d7\u20131.48\u00d7 vs Triton)",
+      "author": "RuixiZhang03",
+      "state": "open",
+      "created_at": "2026-12-22T13:04:37Z",
+      "updated_at": "2026-12-27T09:08:25Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/210775",
+      "labels": [
+        "module: performance",
+        "module: cuda",
+        "module: linear algebra",
+        "module: floatx (formerly float8)",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 211159,
+      "title": "[MPS] float32 linalg.eigh is about 10x less accurate than the CPU, for small matrices too since 2.16",
+      "author": "Prateekshit73",
+      "state": "open",
+      "created_at": "2026-12-25T22:07:36Z",
+      "updated_at": "2026-12-27T06:20:29Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211159",
+      "labels": [
+        "triage review",
+        "module: numerical-stability",
+        "module: regression",
+        "module: linear algebra",
+        "module: mps",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 211248,
+      "title": "Use-after-free at exit: the CUDA IPC limbo cleanup runs `C10_CUDA_CHECK` after `CUDAKernelLaunchRegistry` is destroyed (intermittent SIGSEGV in `has_failed()`)",
+      "author": "tongping",
+      "state": "open",
+      "created_at": "2026-12-27T03:45:16Z",
+      "updated_at": "2026-12-27T03:47:33Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211248",
+      "labels": [
+        "triage review",
+        "module: crash",
+        "module: multiprocessing",
+        "module: cuda",
+        "has workaround",
+        "bot-triaged"
+      ]
+    },
+    {
+      "number": 201649,
+      "title": "[inductor] nested_compile_region: Inductor reuses the buffer of a region input that the forward saves for backward, so gradients are wrong",
+      "author": "ad8e",
+      "state": "open",
+      "created_at": "2026-10-21T16:54:42Z",
+      "updated_at": "2026-12-27T02:12:51Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/201649",
+      "labels": [
+        "triaged",
+        "actionable",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: inductor",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 211221,
+      "title": "[xpu] Float32 scaled_dot_product_attention recompiles kernels for every new input size since 2.16",
+      "author": "lukaszsobala",
+      "state": "open",
+      "created_at": "2026-12-26T21:01:58Z",
+      "updated_at": "2026-12-26T21:05:18Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211221",
+      "labels": [
+        "triage review",
+        "module: performance",
+        "module: nn",
+        "module: mkldnn",
+        "module: regression",
+        "module: xpu",
+        "module: sdpa",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 141287,
+      "title": "MPS operator coverage tracking issue (2.6+ version)",
+      "author": "malfet",
+      "state": "open",
+      "created_at": "2024-11-21T21:15:46Z",
+      "updated_at": "2026-12-26T19:15:24Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/141287",
+      "labels": [
+        "feature",
+        "triaged",
+        "tracker",
+        "module: mps"
+      ]
+    },
+    {
+      "number": 210723,
+      "title": "[dynamo] @dynamic_spec: graph compiled after a graph break for size 0 is reused for other sizes (silent wrong result)",
+      "author": "LinLI-03",
+      "state": "open",
+      "created_at": "2026-12-22T08:14:37Z",
+      "updated_at": "2026-12-26T17:58:42Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/210723",
+      "labels": [
+        "triaged",
+        "needs design",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: dynamo",
+        "module: guards",
+        "topic: fuzzer",
+        "bot-triaged",
+        "dynamo-triaged"
+      ]
+    },
+    {
+      "number": 210897,
+      "title": "[torch.compile] Reordering an unused dict entry causes FX graph cache misses with a forward pre-hook",
+      "author": "mengph",
+      "state": "open",
+      "created_at": "2026-12-23T09:02:32Z",
+      "updated_at": "2026-12-26T17:53:39Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/210897",
+      "labels": [
+        "module: performance",
+        "triaged",
+        "actionable",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: dynamo",
+        "module: compile-time",
+        "compile-cache",
+        "bot-triaged",
+        "dynamo-triaged"
+      ]
+    },
+    {
+      "number": 211041,
+      "title": "[dynamo] `\"k\" in obj.__dict__` adds no guard, so a compiled function silently returns a wrong result for an object that has `k`",
+      "author": "peterdsharpe",
+      "state": "open",
+      "created_at": "2026-12-24T09:43:34Z",
+      "updated_at": "2026-12-26T17:43:50Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211041",
+      "labels": [
+        "high priority",
+        "triage review",
+        "triaged",
+        "module: regression",
+        "actionable",
+        "module: correctness (silent)",
+        "oncall: pt2",
+        "module: dynamo",
+        "module: guards",
+        "bot-triaged",
+        "release triage",
+        "dynamo-triaged"
+      ]
+    },
+    {
+      "number": 211036,
+      "title": "[dynamo] NameError for an unbound size symbol after a graph break when a tensor and its view are both live and a dim is empty (regression)",
+      "author": "LinLI-03",
+      "state": "open",
+      "created_at": "2026-12-24T08:50:03Z",
+      "updated_at": "2026-12-26T17:33:38Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211036",
+      "labels": [
+        "triaged",
+        "module: regression",
+        "actionable",
+        "oncall: pt2",
+        "module: dynamic shapes",
+        "module: dynamo",
+        "module: empty tensor",
+        "topic: fuzzer",
+        "bot-triaged",
+        "dynamo-triaged"
+      ]
+    },
+    {
+      "number": 197867,
+      "title": "Nested jacfwd returns incorrect higher derivatives through autograd.Function",
+      "author": "pkiers",
+      "state": "open",
+      "created_at": "2026-09-21T08:32:08Z",
+      "updated_at": "2026-12-26T16:13:42Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/197867",
+      "labels": [
+        "triaged",
+        "module: correctness (silent)",
+        "module: forward ad",
+        "module: functorch",
+        "bot-triaged",
+        "release triage"
+      ]
+    },
+    {
+      "number": 211142,
+      "title": "`nn.TransformerEncoderLayer` fast path silently binarizes floating-point additive `src_mask` / `src_key_padding_mask` (incomplete fix of #107084)",
+      "author": "HXTgithub",
+      "state": "open",
+      "created_at": "2026-12-25T16:17:47Z",
+      "updated_at": "2026-12-26T15:48:35Z",
+      "html_url": "https://github.com/pytorch/pytorch/issues/211142",
+      "labels": [
+        "triage review",
+        "module: windows",
+        "module: nn",
+        "module: NaNs and Infs",
+        "has workaround",
+        "bot-triaged"
+      ]
+    },
     {
       "number": 209560,
       "title": "[Inductor] An identity replacement with multiple outputs silently changes a row sum into a column sum",
@@ -93,23 +404,6 @@
       ]
     },
     {
-      "number": 211142,
-      "title": "`nn.TransformerEncoderLayer` fast path silently binarizes floating-point additive `src_mask` / `src_key_padding_mask` (incomplete fix of #107084)",
-      "author": "HXTgithub",
-      "state": "open",
-      "created_at": "2026-12-25T16:17:47Z",
-      "updated_at": "2026-12-26T09:04:19Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/211142",
-      "labels": [
-        "triage review",
-        "module: windows",
-        "module: nn",
-        "module: NaNs and Infs",
-        "has workaround",
-        "bot-triaged"
-      ]
-    },
-    {
       "number": 211158,
       "title": "[aot_autograd] Graph is reused when overlapping inputs are views of a different-sized base: inductor raises \"expected size 8==4\"",
       "author": "wwoosshh",
@@ -141,41 +435,6 @@
       "labels": [
         "oncall: cpu inductor",
         "bot-triaged"
-      ]
-    },
-    {
-      "number": 201649,
-      "title": "[inductor] nested_compile_region: Inductor reuses the buffer of a region input that the forward saves for backward, so gradients are wrong",
-      "author": "ad8e",
-      "state": "open",
-      "created_at": "2026-10-21T16:54:42Z",
-      "updated_at": "2026-12-25T22:24:14Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/201649",
-      "labels": [
-        "triaged",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: inductor",
-        "bot-triaged",
-        "release triage"
-      ]
-    },
-    {
-      "number": 211159,
-      "title": "[MPS] float32 linalg.eigh on small matrices is about 10x less accurate in 2.16 (it matched the CPU up to 2.15)",
-      "author": "Prateekshit73",
-      "state": "open",
-      "created_at": "2026-12-25T22:07:36Z",
-      "updated_at": "2026-12-25T22:09:39Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/211159",
-      "labels": [
-        "triage review",
-        "module: numerical-stability",
-        "module: regression",
-        "module: linear algebra",
-        "module: mps",
-        "bot-triaged",
-        "release triage"
       ]
     },
     {
@@ -301,113 +560,6 @@
       ]
     },
     {
-      "number": 208372,
-      "title": "Compiled backward ignores the negative bit of the incoming gradient, silently flipping the gradient's sign",
-      "author": "ad8e",
-      "state": "open",
-      "created_at": "2026-12-07T01:13:06Z",
-      "updated_at": "2026-12-25T15:17:29Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208372",
-      "labels": [
-        "triaged",
-        "module: complex",
-        "needs design",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: aotdispatch",
-        "module: inductor",
-        "module: pt2-dispatcher",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 208975,
-      "title": "`custom_op` with an `Any[]` argument silently drops gradients for Tensors in the list once it also contains a non-Tensor",
-      "author": "hetaozdh",
-      "state": "open",
-      "created_at": "2026-12-10T04:47:32Z",
-      "updated_at": "2026-12-25T15:13:11Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/208975",
-      "labels": [
-        "module: autograd",
-        "triaged",
-        "module: custom-operators",
-        "needs design",
-        "module: correctness (silent)",
-        "module: library",
-        "oncall: pt2",
-        "module: pt2-dispatcher",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 192629,
-      "title": "`torch.func.functionalize` hides forward-mode tangents from `unpack_dual`",
-      "author": "robertmaxton42",
-      "state": "open",
-      "created_at": "2026-08-09T07:44:14Z",
-      "updated_at": "2026-12-25T11:08:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/192629",
-      "labels": [
-        "high priority",
-        "triaged",
-        "actionable",
-        "module: correctness (silent)",
-        "module: functionalization",
-        "module: forward ad",
-        "oncall: pt2",
-        "module: functorch",
-        "module: pt2-dispatcher",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 211121,
-      "title": "DISABLED test_tensor_multiprocess (__main__.TestXPUMultiprocessing)",
-      "author": "chuanqi129",
-      "state": "open",
-      "created_at": "2026-12-25T08:53:53Z",
-      "updated_at": "2026-12-25T08:59:00Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/211121",
-      "labels": [
-        "module: tests",
-        "triaged",
-        "skipped",
-        "module: xpu",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 207279,
-      "title": "[Inductor][CPU] Fused argmax over a broadcast pointwise expression returns a wrong index",
-      "author": "ourui0",
-      "state": "open",
-      "created_at": "2026-12-01T12:57:35Z",
-      "updated_at": "2026-12-25T08:55:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/207279",
-      "labels": [
-        "actionable",
-        "oncall: pt2",
-        "oncall: cpu inductor",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 149155,
-      "title": "torch.multiprocessing.Queue Zeroes Out Tensors on Retrieval",
-      "author": "ManuelZ",
-      "state": "open",
-      "created_at": "2025-03-13T21:10:17Z",
-      "updated_at": "2026-12-25T04:13:39Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/149155",
-      "labels": [
-        "module: windows",
-        "module: multiprocessing",
-        "module: cuda",
-        "triaged"
-      ]
-    },
-    {
       "number": 210201,
       "title": "torch.std and torch.var with out= cast the input to out's dtype before computing (float64 input, float32 out: std is 0 instead of 10)",
       "author": "mythrowaway897586",
@@ -440,96 +592,6 @@
         "triaged",
         "module: regression",
         "bot-triaged"
-      ]
-    },
-    {
-      "number": 211041,
-      "title": "[dynamo] `\"k\" in obj.__dict__` adds no guard, so a compiled function silently returns a wrong result for an object that has `k`",
-      "author": "peterdsharpe",
-      "state": "open",
-      "created_at": "2026-12-24T09:43:34Z",
-      "updated_at": "2026-12-24T21:25:18Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/211041",
-      "labels": [
-        "high priority",
-        "triage review",
-        "triaged",
-        "module: regression",
-        "actionable",
-        "module: correctness (silent)",
-        "oncall: pt2",
-        "module: dynamo",
-        "module: guards",
-        "bot-triaged",
-        "release triage"
-      ]
-    },
-    {
-      "number": 141287,
-      "title": "MPS operator coverage tracking issue (2.6+ version)",
-      "author": "malfet",
-      "state": "open",
-      "created_at": "2024-11-21T21:15:46Z",
-      "updated_at": "2026-12-24T19:32:23Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/141287",
-      "labels": [
-        "feature",
-        "triaged",
-        "tracker",
-        "module: mps"
-      ]
-    },
-    {
-      "number": 211036,
-      "title": "[dynamo] NameError for an unbound size symbol after a graph break when a tensor and its view are both live and a dim is empty (regression)",
-      "author": "LinLI-03",
-      "state": "open",
-      "created_at": "2026-12-24T08:50:03Z",
-      "updated_at": "2026-12-24T16:34:44Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/211036",
-      "labels": [
-        "triaged",
-        "module: regression",
-        "actionable",
-        "oncall: pt2",
-        "module: dynamic shapes",
-        "module: dynamo",
-        "module: empty tensor",
-        "topic: fuzzer",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 88893,
-      "title": "RuntimeError: derivative for aten::mps_max_pool2d_backward is not implemented",
-      "author": "htdai",
-      "state": "open",
-      "created_at": "2022-11-11T17:48:25Z",
-      "updated_at": "2026-12-24T12:36:41Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/88893",
-      "labels": [
-        "module: autograd",
-        "triaged",
-        "module: mps"
-      ]
-    },
-    {
-      "number": 210883,
-      "title": "`_foreach_zero_` and `_foreach_lerp_` (scalar weight) don't bump the version counter on CUDA: silent wrong gradients",
-      "author": "alepot55",
-      "state": "open",
-      "created_at": "2026-12-23T08:00:07Z",
-      "updated_at": "2026-12-24T12:32:20Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/210883",
-      "labels": [
-        "module: autograd",
-        "module: cuda",
-        "triaged",
-        "actionable",
-        "module: correctness (silent)",
-        "module: mta",
-        "bot-triaged",
-        "release triage"
       ]
     },
     {
@@ -693,26 +755,6 @@
         "triaged",
         "module: vmap",
         "module: functorch",
-        "bot-triaged"
-      ]
-    },
-    {
-      "number": 210897,
-      "title": "[torch.compile] Reordering an unused dict entry causes FX graph cache misses with a forward pre-hook",
-      "author": "mengph",
-      "state": "open",
-      "created_at": "2026-12-23T09:02:32Z",
-      "updated_at": "2026-12-23T14:27:57Z",
-      "html_url": "https://github.com/pytorch/pytorch/issues/210897",
-      "labels": [
-        "module: performance",
-        "triaged",
-        "actionable",
-        "oncall: pt2",
-        "module: dynamic shapes",
-        "module: dynamo",
-        "module: compile-time",
-        "compile-cache",
         "bot-triaged"
       ]
     },

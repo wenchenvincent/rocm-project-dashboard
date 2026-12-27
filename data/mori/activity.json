@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-26T14:35:08Z",
+  "collected_at": "2026-12-27T14:59:09Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 46,
-      "merged": 54,
+      "opened": 44,
+      "merged": 46,
       "closed": 3
     },
     "last_week": {
-      "opened": 53,
-      "merged": 37,
+      "opened": 60,
+      "merged": 45,
       "closed": 11
     },
     "median_time_to_merge_hours": 55.2,
     "merge_count": 105,
-    "stale_prs": 75
+    "stale_prs": 76
   },
   "contributors": {
     "active_this_week": 26,
-    "total_contributors": 59,
+    "total_contributors": 60,
     "top_contributors": [
       {
         "author": "TianDi101",
@@ -34,16 +34,16 @@
         "commits": 13
       },
       {
+        "author": "isytwu",
+        "prs_submitted": 26,
+        "prs_merged": 6,
+        "commits": 13
+      },
+      {
         "author": "jhchouuu",
         "prs_submitted": 24,
         "prs_merged": 9,
-        "commits": 25
-      },
-      {
-        "author": "isytwu",
-        "prs_submitted": 22,
-        "prs_merged": 6,
-        "commits": 13
+        "commits": 23
       },
       {
         "author": "kawhil-amd",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 0.5,
+    "days_since_last": 1.5,
     "avg_interval_days": 27.2,
     "total_releases": 5,
     "latest_tag": "v1.2.6"

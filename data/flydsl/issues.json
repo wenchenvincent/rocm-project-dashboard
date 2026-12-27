@@ -1,14 +1,54 @@
 {
-  "collected_at": "2026-12-26T14:32:19Z",
+  "collected_at": "2026-12-27T14:56:38Z",
   "issues": [
+    {
+      "number": 1686,
+      "title": "rmsnorm_autotuned gives wrong numbers without an error for transposed bf16 tensors and an f16 output",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T12:08:06Z",
+      "updated_at": "2026-12-27T12:08:06Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1686",
+      "labels": []
+    },
+    {
+      "number": 1684,
+      "title": "[Issue]: gfx950: FlashAttention's staggered barrier overwrites SCC without a clobber",
+      "author": "Creativecole",
+      "state": "open",
+      "created_at": "2026-12-26T20:41:39Z",
+      "updated_at": "2026-12-27T07:52:38Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1684",
+      "labels": []
+    },
     {
       "number": 1677,
       "title": "[RFC] CuTe-style structured sparsity and AMD 2:4 sparse MMA atoms",
       "author": "dimitri91209",
       "state": "open",
       "created_at": "2026-12-26T06:21:08Z",
-      "updated_at": "2026-12-26T06:57:36Z",
+      "updated_at": "2026-12-27T05:04:34Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1677",
+      "labels": []
+    },
+    {
+      "number": 1682,
+      "title": "[Issue]: gfx950: fp4_gemm_4wave omits the SCC clobber on the inline M0 increment",
+      "author": "Creativecole",
+      "state": "open",
+      "created_at": "2026-12-26T20:30:38Z",
+      "updated_at": "2026-12-26T20:51:16Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1682",
+      "labels": []
+    },
+    {
+      "number": 1683,
+      "title": "[Issue]: gfx950: Preshuffle GEMM passes a B-load count as a raw s_waitcnt bitfield",
+      "author": "Creativecole",
+      "state": "open",
+      "created_at": "2026-12-26T20:30:45Z",
+      "updated_at": "2026-12-26T20:51:06Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1683",
       "labels": []
     },
     {

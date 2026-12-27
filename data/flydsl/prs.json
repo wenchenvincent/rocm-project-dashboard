@@ -1,6 +1,92 @@
 {
-  "collected_at": "2026-12-26T14:32:17Z",
+  "collected_at": "2026-12-27T14:56:35Z",
   "prs": [
+    {
+      "number": 1687,
+      "title": "[Kernel][Bugfix] Reject strided bf16/f16 rows and mixed output dtypes in rmsnorm_autotuned",
+      "author": "johnodin99",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T12:08:29Z",
+      "updated_at": "2026-12-27T12:08:47Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1687",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1681,
+      "title": "[Dialect][DSL] Add GFX1250 SWMMAC 2:4 sparse MMA atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:23:08Z",
+      "updated_at": "2026-12-27T04:55:47Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1681",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1680,
+      "title": "[Dialect][DSL] Add CDNA3/CDNA4 SMFMAC 2:4 sparse MMA atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:23:06Z",
+      "updated_at": "2026-12-27T04:55:45Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1680",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1679,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:23:03Z",
+      "updated_at": "2026-12-27T04:55:44Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1679",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1678,
+      "title": "[Dialect][DSL] Add CuTe-style sparsity abstraction (SparseElem)",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T06:21:51Z",
+      "updated_at": "2026-12-27T04:55:42Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1678",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1673,
+      "title": "[Bugfix][Dialect] Preserve alignment in UniversalCopy SSA lowering",
+      "author": "Peter9606",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T09:06:39Z",
+      "updated_at": "2026-12-27T02:49:43Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1673",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1377,
+      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-05T18:34:53Z",
+      "updated_at": "2026-12-26T19:07:54Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 1676,
       "title": "[Doc] Add core maintainers to every CODEOWNERS rule and extend C++ core owners",
@@ -14,54 +100,6 @@
       "draft": false
     },
     {
-      "number": 1680,
-      "title": "[Dialect][DSL] Add CDNA3/CDNA4 SMFMAC 2:4 sparse MMA atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T06:23:06Z",
-      "updated_at": "2026-12-26T07:26:00Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1680",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1681,
-      "title": "[Dialect][DSL] Add GFX1250 SWMMAC 2:4 sparse MMA atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T06:23:08Z",
-      "updated_at": "2026-12-26T07:18:28Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1681",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1679,
-      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T06:23:03Z",
-      "updated_at": "2026-12-26T07:18:25Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1679",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1678,
-      "title": "[Dialect][DSL] Add CuTe-style sparsity abstraction (SparseElem)",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T06:21:51Z",
-      "updated_at": "2026-12-26T06:57:37Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1678",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1675,
       "title": "[DSL] Expose assembly-level control in experimental.inst",
       "author": "sjfeng1999",
@@ -72,42 +110,6 @@
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1675",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1600,
-      "title": "[DSL][LLT] Introduce a low-level tuning framework for FlyDSL",
-      "author": "Phil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T02:54:34Z",
-      "updated_at": "2026-12-25T09:36:40Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1673,
-      "title": "[Bugfix][Dialect] Preserve alignment in UniversalCopy SSA lowering",
-      "author": "Peter9606",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T09:06:39Z",
-      "updated_at": "2026-12-25T09:06:40Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1673",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1672,
-      "title": "[Dialect] Promote register memory across GPU control flow and reuse placed lanes",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T07:50:01Z",
-      "updated_at": "2026-12-25T07:53:32Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1672",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1608,
@@ -449,18 +451,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1377,
-      "title": "[Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect atom",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-05T18:34:53Z",
-      "updated_at": "2026-12-17T20:33:22Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1377",
-      "labels": [],
       "draft": false
     },
     {
@@ -1724,6 +1714,42 @@
       "draft": false
     },
     {
+      "number": 1672,
+      "title": "[Dialect] Promote register memory across GPU control flow and reuse placed lanes",
+      "author": "sjfeng1999",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-25T07:50:01Z",
+      "updated_at": "2026-12-27T02:49:08Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1672",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1685,
+      "title": "[Misc] Bump version to 0.6.1",
+      "author": "coderfeli",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-27T02:13:15Z",
+      "updated_at": "2026-12-27T02:17:11Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1685",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1600,
+      "title": "[DSL][LLT] Introduce a low-level tuning framework for FlyDSL",
+      "author": "Phil-amd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-08T02:54:34Z",
+      "updated_at": "2026-12-27T02:05:59Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1600",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1498,
       "title": "[Bugfix] Fix the cross-wave-group C copy race in the gemm_a16w16 gfx950 HTI epilogue",
       "author": "merrittttt",
@@ -2554,32 +2580,6 @@
       "created_at": "2026-11-25T21:04:52Z",
       "updated_at": "2026-11-26T10:15:51Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1526",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1428,
-      "title": "[Bugfix] Wait for b_cur1 before the FP4 4-wave prologue reads it",
-      "author": "Arist12",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-18T01:53:09Z",
-      "updated_at": "2026-11-26T09:57:24Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1428",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1401,
-      "title": "[Feat] Introduce experimental register_allocation on ROCDL",
-      "author": "sjfeng1999",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-12T09:10:24Z",
-      "updated_at": "2026-11-26T09:32:34Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1401",
       "labels": [],
       "draft": false
     }

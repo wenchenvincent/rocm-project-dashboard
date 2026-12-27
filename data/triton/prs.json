@@ -1,6 +1,42 @@
 {
-  "collected_at": "2026-12-26T14:31:21Z",
+  "collected_at": "2026-12-27T14:55:39Z",
   "prs": [
+    {
+      "number": 12645,
+      "title": "[AMD][TritonGPU] Keep the partition when reshaping a partitioned memdesc",
+      "author": "Dewei-Wang-sh",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T03:14:14Z",
+      "updated_at": "2026-12-27T14:40:12Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/12645",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13434,
+      "title": "[AMD][Gluon] Resolve automatic layouts for scaled FP4 and FP8 downcasts",
+      "author": "Miiikuuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T08:09:31Z",
+      "updated_at": "2026-12-27T08:15:03Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13434",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 13433,
+      "title": "[AMD] Fix round-tripping of single-warp and batched WMMA layouts",
+      "author": "hxaxd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T06:21:11Z",
+      "updated_at": "2026-12-27T06:21:12Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13433",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12604,
       "title": "[AMD][gfx1250] Keep whole-line epilogue stores for WMMA",
@@ -86,18 +122,6 @@
       "draft": false
     },
     {
-      "number": 12645,
-      "title": "[AMD][TritonGPU] Keep the partition when reshaping a partitioned memdesc",
-      "author": "Dewei-Wang-sh",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T03:14:14Z",
-      "updated_at": "2026-12-25T17:51:33Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12645",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 13371,
       "title": "[AMD] Add HIP support for libdevice.cbrt",
       "author": "huadeng408",
@@ -142,18 +166,6 @@
       "created_at": "2026-12-24T16:31:36Z",
       "updated_at": "2026-12-24T16:31:37Z",
       "html_url": "https://github.com/triton-lang/triton/pull/13416",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 12828,
-      "title": "[AMD] Swizzle the LDS buffer of a dot operand reached through tt.trans",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T15:44:00Z",
-      "updated_at": "2026-12-24T05:10:55Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/12828",
       "labels": [],
       "draft": false
     },
@@ -526,18 +538,6 @@
       "created_at": "2026-11-14T00:55:41Z",
       "updated_at": "2026-12-15T04:31:26Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12759",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13057,
-      "title": "[AMD] Derive TargetFeatures capabilities from LLVM feature bits",
-      "author": "krzysz00",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T21:06:31Z",
-      "updated_at": "2026-12-14T16:56:09Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13057",
       "labels": [],
       "draft": false
     },

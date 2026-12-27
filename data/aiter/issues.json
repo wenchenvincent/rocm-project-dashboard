@@ -1,14 +1,108 @@
 {
-  "collected_at": "2026-12-26T14:31:56Z",
+  "collected_at": "2026-12-27T14:56:14Z",
   "issues": [
     {
+      "number": 8779,
+      "title": "[Bug] gfx942 emsort_16x128_pf3 fmoe kernel returns wrong output for GLM-5 FP8 decode at 9-16 tokens",
+      "author": "phambinhfin",
+      "state": "open",
+      "created_at": "2026-11-26T16:31:03Z",
+      "updated_at": "2026-12-27T13:59:36Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8779",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 10335,
+      "title": "[Issue]: fused_qk_norm_rope_cached returns wrong values for some shapes (gfx1151)",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T12:04:56Z",
+      "updated_at": "2026-12-27T12:04:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10335",
+      "labels": []
+    },
+    {
       "number": 10081,
-      "title": "[Roadmap] MI300X ahead of NVIDIA on LLM inference",
+      "title": "[Roadmap] MI300X ahead of NVIDIA on LLM inference (Phase 1 completed December 27, 2026)",
       "author": "kevinwang-gfx9",
       "state": "open",
       "created_at": "2026-12-22T04:27:03Z",
-      "updated_at": "2026-12-26T13:44:30Z",
+      "updated_at": "2026-12-27T11:12:11Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10081",
+      "labels": []
+    },
+    {
+      "number": 10333,
+      "title": "[RFC][FlyDSL][gfx942] Two-stage MXFP4 W4A8 MoE with FP8 MFMA and exact weight re-encoding",
+      "author": "guoeho",
+      "state": "open",
+      "created_at": "2026-12-27T08:27:33Z",
+      "updated_at": "2026-12-27T08:27:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10333",
+      "labels": []
+    },
+    {
+      "number": 10331,
+      "title": "[gfx950][FlyDSL] Preshuffle GEMM waits for all VMEM operations at 16 or 32 prefetched B loads",
+      "author": "Creativecole",
+      "state": "open",
+      "created_at": "2026-12-27T07:53:03Z",
+      "updated_at": "2026-12-27T07:53:03Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10331",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-27T07:15:53Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 10327,
+      "title": "[Issue]: Public FP8 quant ops silently write all-zero outputs on gfx1151 via compile-only conversion stubs",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T03:24:05Z",
+      "updated_at": "2026-12-27T03:24:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10327",
+      "labels": []
+    },
+    {
+      "number": 10320,
+      "title": "[Issue]: [HIP] pa_v1: one library per npar_loops band, and decode time increases with max_context_len",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-12-27T02:03:20Z",
+      "updated_at": "2026-12-27T02:03:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10320",
+      "labels": []
+    },
+    {
+      "number": 10317,
+      "title": "[Issue]: dynamic_per_token_quant_fp8_i8 (Triton) writes past the output when the input is row-strided",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T00:11:02Z",
+      "updated_at": "2026-12-27T00:11:02Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10317",
+      "labels": []
+    },
+    {
+      "number": 10312,
+      "title": "[Issue]: OPUS RMSNorm wrappers miscompute row stride on non-contiguous 3-D views and contiguous size-1 views",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-26T15:15:10Z",
+      "updated_at": "2026-12-26T23:44:11Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10312",
       "labels": []
     },
     {
@@ -20,18 +114,6 @@
       "updated_at": "2026-12-26T11:58:41Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10297",
       "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-26T07:10:30Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
     },
     {
       "number": 9526,
@@ -531,16 +613,6 @@
       "created_at": "2026-12-03T21:54:16Z",
       "updated_at": "2026-12-23T06:10:37Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9184",
-      "labels": []
-    },
-    {
-      "number": 9647,
-      "title": "[ASM] gfx942 sliding-window MHA backward reads past softmax_lse and can return non-finite gradients",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:57:32Z",
-      "updated_at": "2026-12-22T05:50:23Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9647",
       "labels": []
     },
     {
@@ -2186,18 +2258,6 @@
       "updated_at": "2026-11-27T01:42:35Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8775",
       "labels": []
-    },
-    {
-      "number": 8779,
-      "title": "[Bug] gfx942 emsort_16x128_pf3 fmoe kernel returns wrong output for GLM-5 FP8 decode at 9-16 tokens",
-      "author": "phambinhfin",
-      "state": "open",
-      "created_at": "2026-11-26T16:31:03Z",
-      "updated_at": "2026-11-26T16:31:05Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8779",
-      "labels": [
-        "bug"
-      ]
     },
     {
       "number": 4050,

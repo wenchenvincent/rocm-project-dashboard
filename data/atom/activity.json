@@ -1,25 +1,25 @@
 {
-  "collected_at": "2026-12-26T14:34:42Z",
+  "collected_at": "2026-12-27T14:58:42Z",
   "project": "atom",
   "repo": "ROCm/ATOM",
   "pr_velocity": {
     "this_week": {
-      "opened": 174,
-      "merged": 103,
-      "closed": 43
+      "opened": 177,
+      "merged": 101,
+      "closed": 42
     },
     "last_week": {
-      "opened": 186,
-      "merged": 84,
+      "opened": 190,
+      "merged": 77,
       "closed": 85
     },
-    "median_time_to_merge_hours": 74.2,
-    "merge_count": 187,
-    "stale_prs": 249
+    "median_time_to_merge_hours": 83.3,
+    "merge_count": 178,
+    "stale_prs": 253
   },
   "contributors": {
-    "active_this_week": 54,
-    "total_contributors": 129,
+    "active_this_week": 55,
+    "total_contributors": 130,
     "top_contributors": [
       {
         "author": "MengqingCao",
@@ -37,37 +37,37 @@
         "author": "PerryZhang01",
         "prs_submitted": 41,
         "prs_merged": 0,
-        "commits": 2
+        "commits": 1
       },
       {
         "author": "JiaoliangYu",
         "prs_submitted": 39,
         "prs_merged": 2,
-        "commits": 13
+        "commits": 10
       },
       {
         "author": "ZhangLirong-amd",
         "prs_submitted": 34,
         "prs_merged": 13,
-        "commits": 52
+        "commits": 48
       },
       {
         "author": "Jasen2201",
         "prs_submitted": 34,
         "prs_merged": 4,
-        "commits": 14
+        "commits": 11
       },
       {
         "author": "yhl-amd",
-        "prs_submitted": 31,
-        "prs_merged": 5,
-        "commits": 25
+        "prs_submitted": 32,
+        "prs_merged": 6,
+        "commits": 23
       },
       {
         "author": "wanzhenchn",
         "prs_submitted": 22,
         "prs_merged": 6,
-        "commits": 25
+        "commits": 24
       },
       {
         "author": "ganyi1996ppo",
@@ -85,15 +85,15 @@
     "bus_factor": 6
   },
   "issue_health": {
-    "total_open": 142,
-    "opened_this_week": 11,
+    "total_open": 148,
+    "opened_this_week": 16,
     "closed_this_week": 55,
     "unanswered": 3
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 9.4,
+    "days_since_last": 10.4,
     "avg_interval_days": 7.7,
     "total_releases": 5,
     "latest_tag": "atomesh-v0.2.0"

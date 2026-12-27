@@ -1,6 +1,42 @@
 {
-  "collected_at": "2026-12-26T14:32:12Z",
+  "collected_at": "2026-12-27T14:56:30Z",
   "prs": [
+    {
+      "number": 1317,
+      "title": "fix(umbp-l1): load and remove waits for a copy that has landed",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T14:52:10Z",
+      "updated_at": "2026-12-27T14:53:10Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1317",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1318,
+      "title": "feat(umbp): a read asks the L1 master where a block is",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T14:52:14Z",
+      "updated_at": "2026-12-27T14:52:14Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1318",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1316,
+      "title": "perf(umbp): keep up with full stores under the L1 master",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T12:44:29Z",
+      "updated_at": "2026-12-27T14:28:02Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1316",
+      "labels": [],
+      "draft": true
+    },
     {
       "number": 1287,
       "title": "feat(umbp): a directory of the L1 pools in the master (UMBP_L1_MASTER)",
@@ -8,8 +44,70 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-22T05:36:45Z",
-      "updated_at": "2026-12-26T14:22:02Z",
+      "updated_at": "2026-12-27T14:23:03Z",
       "html_url": "https://github.com/ROCm/mori/pull/1287",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1314,
+      "title": "fix(umbp): engines keep running when the master or the standalone server restarts",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T06:56:32Z",
+      "updated_at": "2026-12-27T14:10:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1314",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1315,
+      "title": "fix(EPv2): stale data after the FlyDSL intranode dispatch on a cached cco window",
+      "author": "AMD-yanfeiwang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T09:14:24Z",
+      "updated_at": "2026-12-27T11:48:16Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1315",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1313,
+      "title": "feat(io): fence same-node XGMI peers so their KV buffers can be reused",
+      "author": "tjtanaa",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T03:55:22Z",
+      "updated_at": "2026-12-27T03:55:59Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1313",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1206,
+      "title": "Umbp/integrity checksum",
+      "author": "amirakb89",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T06:27:33Z",
+      "updated_at": "2026-12-27T01:45:17Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1206",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1312,
+      "title": "fix(io,umbp): load on a ROCr without hsa_amd_memory_async_batch_copy",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T04:09:39Z",
+      "updated_at": "2026-12-27T01:30:18Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1312",
       "labels": [
         "review-effort-high"
       ],
@@ -38,20 +136,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1310",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1312,
-      "title": "fix(io,umbp): load on a ROCr without hsa_amd_memory_async_batch_copy",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T04:09:39Z",
-      "updated_at": "2026-12-26T04:51:23Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1312",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
     },
     {
       "number": 1309,
@@ -348,18 +432,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/816",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1206,
-      "title": "Umbp/integrity checksum",
-      "author": "amirakb89",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-13T06:27:33Z",
-      "updated_at": "2026-12-22T16:25:47Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1206",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1194,

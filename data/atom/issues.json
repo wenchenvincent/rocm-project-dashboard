@@ -1,6 +1,74 @@
 {
-  "collected_at": "2026-12-26T14:32:09Z",
+  "collected_at": "2026-12-27T14:56:27Z",
   "issues": [
+    {
+      "number": 4870,
+      "title": "[Issue]: fused_sigmoid_gating reads a strided KDA gate from the wrong address",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T12:14:15Z",
+      "updated_at": "2026-12-27T12:14:15Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4870",
+      "labels": []
+    },
+    {
+      "number": 4868,
+      "title": "[Issue]: AtomRL's --lumen-cross-entropy uses the wrong labels at micro-batch size 1",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T12:12:50Z",
+      "updated_at": "2026-12-27T12:12:50Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4868",
+      "labels": []
+    },
+    {
+      "number": 4867,
+      "title": "[Perf Regression] 26 config(s) regressed @ 98ef826b",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-27T10:51:31Z",
+      "updated_at": "2026-12-27T10:51:31Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4867",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
+    {
+      "number": 4861,
+      "title": "DFlash2 (#4125) follow-ups",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2026-12-27T02:59:56Z",
+      "updated_at": "2026-12-27T07:30:39Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4861",
+      "labels": []
+    },
+    {
+      "number": 4863,
+      "title": "[RFC][Feature]: Sparse delta weight sync and initial weight-update verification for ATOM rollouts",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2026-12-27T03:43:07Z",
+      "updated_at": "2026-12-27T03:43:07Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4863",
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "number": 4859,
+      "title": "[Perf Regression] 6 config(s) regressed @ 0f8a5933",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-26T23:59:09Z",
+      "updated_at": "2026-12-26T23:59:09Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4859",
+      "labels": [
+        "performance",
+        "regression"
+      ]
+    },
     {
       "number": 4849,
       "title": "[Issue]: Qwen3.8 Mono falls back to Native for both models when aiter selects FlyDSL for BF16 draft experts",
