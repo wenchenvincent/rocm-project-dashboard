@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-27T14:56:38Z",
+  "collected_at": "2026-12-28T18:17:29Z",
   "issues": [
+    {
+      "number": 1677,
+      "title": "[RFC] CuTe-style structured sparsity and AMD 2:4 sparse MMA atoms",
+      "author": "dimitri91209",
+      "state": "open",
+      "created_at": "2026-12-26T06:21:08Z",
+      "updated_at": "2026-12-28T15:16:54Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1677",
+      "labels": []
+    },
     {
       "number": 1686,
       "title": "rmsnorm_autotuned gives wrong numbers without an error for transposed bf16 tensors and an f16 output",
@@ -19,16 +29,6 @@
       "created_at": "2026-12-26T20:41:39Z",
       "updated_at": "2026-12-27T07:52:38Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1684",
-      "labels": []
-    },
-    {
-      "number": 1677,
-      "title": "[RFC] CuTe-style structured sparsity and AMD 2:4 sparse MMA atoms",
-      "author": "dimitri91209",
-      "state": "open",
-      "created_at": "2026-12-26T06:21:08Z",
-      "updated_at": "2026-12-27T05:04:34Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1677",
       "labels": []
     },
     {

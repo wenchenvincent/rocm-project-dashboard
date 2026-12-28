@@ -1,17 +1,15 @@
 {
-  "collected_at": "2026-12-27T14:55:37Z",
+  "collected_at": "2026-12-28T18:16:16Z",
   "issues": [
     {
-      "number": 45847,
-      "title": "[Failure Tracker] PR Test (AMD)",
-      "author": "bingxche",
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
       "state": "open",
-      "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-27T14:42:24Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
-      "labels": [
-        "ci-failure-tracker"
-      ]
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-28T18:14:44Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
     },
     {
       "number": 17050,
@@ -19,8 +17,115 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-27T14:35:18Z",
+      "updated_at": "2026-12-28T18:00:45Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 62349,
+      "title": "[RFC] Converged Model Loading Interface (Raw, Snapshot, VMM, and Live Updates)",
+      "author": "b8zhong",
+      "state": "open",
+      "created_at": "2026-12-28T04:56:34Z",
+      "updated_at": "2026-12-28T17:53:38Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/62349",
+      "labels": [
+        "RFC"
+      ]
+    },
+    {
+      "number": 45847,
+      "title": "[Failure Tracker] PR Test (AMD)",
+      "author": "bingxche",
+      "state": "open",
+      "created_at": "2026-10-22T16:44:47Z",
+      "updated_at": "2026-12-28T17:40:28Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/45847",
+      "labels": [
+        "ci-failure-tracker"
+      ]
+    },
+    {
+      "number": 51275,
+      "title": "[Bug] dsv41: Candidate graph variants can differ across attention-DP ranks (decode and DSpark verify)",
+      "author": "llying-001",
+      "state": "open",
+      "created_at": "2026-11-18T15:08:46Z",
+      "updated_at": "2026-12-28T13:12:35Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/51275",
+      "labels": []
+    },
+    {
+      "number": 46831,
+      "title": "[Bug] ROCm DCP-PD allocator reserve growth precedes HIP resource aborts under burst load",
+      "author": "dorado269",
+      "state": "open",
+      "created_at": "2026-10-27T11:17:43Z",
+      "updated_at": "2026-12-28T13:12:27Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/46831",
+      "labels": []
+    },
+    {
+      "number": 51278,
+      "title": "[Bug] [AMD] aiter MLA decode: DeepSeek-V2-Lite outputs degrade with fp8 KV cache when SGLANG_AITER_MLA_PERSIST=0",
+      "author": "yuychang",
+      "state": "open",
+      "created_at": "2026-11-18T15:36:34Z",
+      "updated_at": "2026-12-28T10:54:05Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/51278",
+      "labels": []
+    },
+    {
+      "number": 52615,
+      "title": "[Tracking] [AMD] MiMo-V2.6 serving performance on AMD Instinct MI355X (gfx950)",
+      "author": "tkarttunen",
+      "state": "open",
+      "created_at": "2026-11-23T15:49:38Z",
+      "updated_at": "2026-12-28T08:33:35Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/52615",
+      "labels": []
+    },
+    {
+      "number": 49324,
+      "title": "[ROCm][AMD] Qwen3.8-27B gfx950 / MI355X Performance Optimization (SGLang)",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "created_at": "2026-11-09T13:50:32Z",
+      "updated_at": "2026-12-28T05:26:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49324",
+      "labels": []
+    },
+    {
+      "number": 49327,
+      "title": "[ROCm][AMD] DeepSeek-V4.1-Flash gfx950 / MI355X Performance Optimization (SGLang)",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "created_at": "2026-11-09T14:17:47Z",
+      "updated_at": "2026-12-28T05:24:01Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49327",
+      "labels": []
+    },
+    {
+      "number": 16565,
+      "title": "[Roadmap][Feature] Support Moore Threads (MUSA) GPU",
+      "author": "yeahdongcn",
+      "state": "open",
+      "created_at": "2026-01-06T10:32:16Z",
+      "updated_at": "2026-12-28T01:05:22Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/16565",
+      "labels": [
+        "mthreads",
+        "inactive"
+      ]
+    },
+    {
+      "number": 58802,
+      "title": "[Bug] [AMD] test_glm_fp32_weights_bit_exact_on_rocm: bit-exactness does not hold beyond small batches on gfx1200",
+      "author": "Bye-legumes",
+      "state": "open",
+      "created_at": "2026-12-16T15:59:39Z",
+      "updated_at": "2026-12-27T16:51:49Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/58802",
       "labels": []
     },
     {
@@ -146,16 +251,6 @@
       "labels": []
     },
     {
-      "number": 52615,
-      "title": "[Tracking] [AMD] MiMo-V2.6 serving performance on AMD Instinct MI355X (gfx950)",
-      "author": "tkarttunen",
-      "state": "open",
-      "created_at": "2026-11-23T15:49:38Z",
-      "updated_at": "2026-12-23T11:49:59Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/52615",
-      "labels": []
-    },
-    {
       "number": 59561,
       "title": "[Bug][ROCm] Phi-3-mini-4k-instruct returns incoherent text with the aiter attention backend on MI300X (triton is fine)",
       "author": "SRKRZ23",
@@ -166,16 +261,6 @@
       "labels": []
     },
     {
-      "number": 49327,
-      "title": "[ROCm][AMD] DeepSeek-V4.1-Flash gfx950 / MI355X Performance Optimization (SGLang)",
-      "author": "vorapolsiloai",
-      "state": "open",
-      "created_at": "2026-11-09T14:17:47Z",
-      "updated_at": "2026-12-23T08:24:34Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49327",
-      "labels": []
-    },
-    {
       "number": 43098,
       "title": "Agentic Cache Scheduling System Roadmap (Q4)",
       "author": "hzh0425",
@@ -183,16 +268,6 @@
       "created_at": "2026-10-08T11:44:11Z",
       "updated_at": "2026-12-23T04:00:36Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/43098",
-      "labels": []
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-22T17:58:50Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
       "labels": []
     },
     {
@@ -316,16 +391,6 @@
       "labels": []
     },
     {
-      "number": 60041,
-      "title": "[Bug] `renorm_triton` (`top_p_renorm_probs_triton` and `top_k_renorm_probs_triton`) silently diverges from CUDA kernel on boundary `top_p` and `top_k = -1`",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-21T05:04:33Z",
-      "updated_at": "2026-12-21T05:04:33Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/60041",
-      "labels": []
-    },
-    {
       "number": 60016,
       "title": "[Bug] sgl-router drops a known output budget when a sibling prompt omits max_new_tokens",
       "author": "ygr9237",
@@ -378,16 +443,6 @@
       "labels": []
     },
     {
-      "number": 59235,
-      "title": "[RFC] Partitioned unified-memory devices: quota detection and weight-aware KV sizing (follow-up to #47655)",
-      "author": "Woody-Hu",
-      "state": "open",
-      "created_at": "2026-12-18T01:26:36Z",
-      "updated_at": "2026-12-20T06:18:21Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59235",
-      "labels": []
-    },
-    {
       "number": 46900,
       "title": "[Feature] [AMD] RDNA3/RDNA4 (gfx1100/gfx1201) on main: CI and upstreaming plan",
       "author": "vivienfanghuagood",
@@ -418,36 +473,6 @@
       "labels": []
     },
     {
-      "number": 46462,
-      "title": "AMD Development Roadmap (2026 Q4)",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-10-25T20:21:48Z",
-      "updated_at": "2026-12-19T12:09:26Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/46462",
-      "labels": []
-    },
-    {
-      "number": 55240,
-      "title": "AMD Qwen4 Day-0",
-      "author": "HaiShaw",
-      "state": "open",
-      "created_at": "2026-12-04T05:13:28Z",
-      "updated_at": "2026-12-18T17:41:27Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/55240",
-      "labels": []
-    },
-    {
-      "number": 45373,
-      "title": "[Tracking] GLM-5.3-Flash performance optimization on Hopper (SM90)",
-      "author": "JackChuang",
-      "state": "open",
-      "created_at": "2026-10-20T10:04:23Z",
-      "updated_at": "2026-12-18T14:21:11Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/45373",
-      "labels": []
-    },
-    {
       "number": 58049,
       "title": "[NPU] Follow-up: align FP8 SwiGLU clamp-before-SiLU and move npu_clipped_swiglu into sgl-kernel-npu",
       "author": "IceShip423",
@@ -455,26 +480,6 @@
       "created_at": "2026-12-14T13:15:26Z",
       "updated_at": "2026-12-18T11:59:43Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/58049",
-      "labels": []
-    },
-    {
-      "number": 49324,
-      "title": "[ROCm][AMD] Qwen3.8-27B gfx950 / MI355X Performance Optimization (SGLang)",
-      "author": "vorapolsiloai",
-      "state": "open",
-      "created_at": "2026-11-09T13:50:32Z",
-      "updated_at": "2026-12-18T08:26:58Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49324",
-      "labels": []
-    },
-    {
-      "number": 58802,
-      "title": "[Bug] [AMD] test_glm_fp32_weights_bit_exact_on_rocm: bit-exactness does not hold beyond small batches on gfx1200",
-      "author": "Bye-legumes",
-      "state": "open",
-      "created_at": "2026-12-16T15:59:39Z",
-      "updated_at": "2026-12-17T20:12:32Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58802",
       "labels": []
     },
     {
@@ -495,38 +500,6 @@
       "created_at": "2026-12-07T11:40:23Z",
       "updated_at": "2026-12-17T00:30:21Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/55973",
-      "labels": []
-    },
-    {
-      "number": 30599,
-      "title": "[Feature][AMD] Officially support consumer Radeon RDNA3/RDNA4 (gfx1100/gfx1201) \u2014 tracking + enablement plan",
-      "author": "AIwork4me",
-      "state": "open",
-      "created_at": "2026-07-09T04:36:21Z",
-      "updated_at": "2026-12-13T15:35:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/30599",
-      "labels": [
-        "amd"
-      ]
-    },
-    {
-      "number": 57153,
-      "title": "[Feature] sampling: Support Trace Replay for Normal Decoding",
-      "author": "YuhanBai",
-      "state": "open",
-      "created_at": "2026-12-11T02:21:01Z",
-      "updated_at": "2026-12-11T02:26:41Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/57153",
-      "labels": []
-    },
-    {
-      "number": 56971,
-      "title": "[Feature] Honour an explicit speculative_use_rejection_sampling=False on HIP",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "created_at": "2026-12-10T07:58:11Z",
-      "updated_at": "2026-12-10T07:58:11Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/56971",
       "labels": []
     }
   ]

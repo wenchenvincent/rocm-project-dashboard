@@ -1,14 +1,76 @@
 {
-  "collected_at": "2026-12-27T14:56:27Z",
+  "collected_at": "2026-12-28T18:17:16Z",
   "issues": [
     {
-      "number": 4870,
-      "title": "[Issue]: fused_sigmoid_gating reads a strided KDA gate from the wrong address",
-      "author": "johnodin99",
+      "number": 4893,
+      "title": "[Bug]: `_d1_reduce_kernel` in `atom/models/muse_balanced_attn.py` produces NaN on all-(-inf) segments, defeating the `gexp == 0.0` guard",
+      "author": "xfluxor",
       "state": "open",
-      "created_at": "2026-12-27T12:14:15Z",
-      "updated_at": "2026-12-27T12:14:15Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4870",
+      "created_at": "2026-12-28T10:13:08Z",
+      "updated_at": "2026-12-28T10:13:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4893",
+      "labels": []
+    },
+    {
+      "number": 4863,
+      "title": "[RFC][Feature]: Sparse delta weight sync and initial weight-update verification for ATOM rollouts",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2026-12-27T03:43:07Z",
+      "updated_at": "2026-12-28T09:43:42Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4863",
+      "labels": [
+        "enhancement"
+      ]
+    },
+    {
+      "number": 3893,
+      "title": "[gfx1250][FlyDSL] llvm_options restore leaves `unroll-threshold` explicitly 0 after aiter gemm_a16w16 compiles: later in-process kernels (DSV4.1 mono step) get a different, slower codegen",
+      "author": "yifehuan",
+      "state": "open",
+      "created_at": "2026-11-26T10:35:37Z",
+      "updated_at": "2026-12-28T05:51:20Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3893",
+      "labels": []
+    },
+    {
+      "number": 3913,
+      "title": "drain_nccl_works() crashes CUDA graph capture on torch 2.15: \"nccl\" is now ProcessGroupNCCL2 (nccl2), which lacks waitForPendingWorks",
+      "author": "srinivamd",
+      "state": "open",
+      "created_at": "2026-11-26T16:39:47Z",
+      "updated_at": "2026-12-28T05:47:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3913",
+      "labels": []
+    },
+    {
+      "number": 4648,
+      "title": "gfx950: graph side streams make MiniMax-M3.1 dual-stream MoE decode 8-22% slower than single-stream",
+      "author": "PerryZhang01",
+      "state": "open",
+      "created_at": "2026-12-19T01:58:21Z",
+      "updated_at": "2026-12-28T03:23:30Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4648",
+      "labels": []
+    },
+    {
+      "number": 4613,
+      "title": "Stop strings end the reasoning on /v1/messages, /v1/responses and atomesh chat",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-18T03:39:26Z",
+      "updated_at": "2026-12-28T03:17:33Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4613",
+      "labels": []
+    },
+    {
+      "number": 4861,
+      "title": "DFlash2 (#4125) follow-ups",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2026-12-27T02:59:56Z",
+      "updated_at": "2026-12-28T02:45:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4861",
       "labels": []
     },
     {
@@ -17,9 +79,32 @@
       "author": "johnodin99",
       "state": "open",
       "created_at": "2026-12-27T12:12:50Z",
-      "updated_at": "2026-12-27T12:12:50Z",
+      "updated_at": "2026-12-27T23:43:37Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4868",
       "labels": []
+    },
+    {
+      "number": 4870,
+      "title": "[Issue]: fused_sigmoid_gating reads a strided KDA gate from the wrong address",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T12:14:15Z",
+      "updated_at": "2026-12-27T23:43:35Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4870",
+      "labels": []
+    },
+    {
+      "number": 4874,
+      "title": "[Perf Regression] 10 config(s) regressed @ 98ef826b",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-27T22:59:14Z",
+      "updated_at": "2026-12-27T22:59:14Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4874",
+      "labels": [
+        "performance",
+        "regression"
+      ]
     },
     {
       "number": 4867,
@@ -32,28 +117,6 @@
       "labels": [
         "performance",
         "regression"
-      ]
-    },
-    {
-      "number": 4861,
-      "title": "DFlash2 (#4125) follow-ups",
-      "author": "ZhangDanyang-AMD",
-      "state": "open",
-      "created_at": "2026-12-27T02:59:56Z",
-      "updated_at": "2026-12-27T07:30:39Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4861",
-      "labels": []
-    },
-    {
-      "number": 4863,
-      "title": "[RFC][Feature]: Sparse delta weight sync and initial weight-update verification for ATOM rollouts",
-      "author": "ZhangDanyang-AMD",
-      "state": "open",
-      "created_at": "2026-12-27T03:43:07Z",
-      "updated_at": "2026-12-27T03:43:07Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4863",
-      "labels": [
-        "enhancement"
       ]
     },
     {
@@ -360,16 +423,6 @@
       "labels": []
     },
     {
-      "number": 4765,
-      "title": "[Bug] `minimax_m3/sparse_attn.py`: `_gqa_sparse_fwd_kernel` and `_merge_topk_attn_out_kernel` produce 100% `NaN` on leading causally-masked top-k blocks or empty (`real_topk == 0`) rows",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-12-23T07:30:11Z",
-      "updated_at": "2026-12-25T08:01:00Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4765",
-      "labels": []
-    },
-    {
       "number": 4744,
       "title": "[Bug] `atomrl` `_merge_partials` Triton kernel produces 100% NaN on all-`-inf` LSE partitions (`exp(-inf - (-inf))`) and zero-partition rows (`0.0 / 0.0`)",
       "author": "xfluxor",
@@ -390,16 +443,6 @@
       "labels": []
     },
     {
-      "number": 4648,
-      "title": "gfx950: graph side streams make MiniMax-M3.1 dual-stream MoE decode 8-22% slower than single-stream",
-      "author": "PerryZhang01",
-      "state": "open",
-      "created_at": "2026-12-19T01:58:21Z",
-      "updated_at": "2026-12-25T08:00:50Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4648",
-      "labels": []
-    },
-    {
       "number": 4610,
       "title": "[atomesh] Router rejects top_k: 0 (HTTP 400), which the MLPerf Endpoints agentic client requires",
       "author": "srinivamd",
@@ -407,16 +450,6 @@
       "created_at": "2026-12-18T01:39:09Z",
       "updated_at": "2026-12-25T08:00:48Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4610",
-      "labels": []
-    },
-    {
-      "number": 4613,
-      "title": "Stop strings end the reasoning on /v1/messages, /v1/responses and atomesh chat",
-      "author": "whx-sjtu",
-      "state": "open",
-      "created_at": "2026-12-18T03:39:26Z",
-      "updated_at": "2026-12-25T08:00:46Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4613",
       "labels": []
     },
     {
@@ -610,16 +643,6 @@
       "labels": []
     },
     {
-      "number": 2928,
-      "title": "[Issue]: Native sampler shares one exponential-noise row across all unfiltered stochastic rows of a batch (ordinary n=1 requests)",
-      "author": "yelkhamra",
-      "state": "open",
-      "created_at": "2026-11-02T19:51:54Z",
-      "updated_at": "2026-11-30T16:29:58Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/2928",
-      "labels": []
-    },
-    {
       "number": 3657,
       "title": "[RFC] ATOM gRPC interface for atomesh: token ids in, token ids out",
       "author": "Jasen2201",
@@ -677,26 +700,6 @@
       "created_at": "2026-04-20T20:47:27Z",
       "updated_at": "2026-11-28T02:30:08Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/616",
-      "labels": []
-    },
-    {
-      "number": 3893,
-      "title": "[gfx1250][FlyDSL] llvm_options restore leaves `unroll-threshold` explicitly 0 after aiter gemm_a16w16 compiles: later in-process kernels (DSV4.1 mono step) get a different, slower codegen",
-      "author": "yifehuan",
-      "state": "open",
-      "created_at": "2026-11-26T10:35:37Z",
-      "updated_at": "2026-11-27T01:42:56Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3893",
-      "labels": []
-    },
-    {
-      "number": 3913,
-      "title": "drain_nccl_works() crashes CUDA graph capture on torch 2.15: \"nccl\" is now ProcessGroupNCCL2 (nccl2), which lacks waitForPendingWorks",
-      "author": "srinivamd",
-      "state": "open",
-      "created_at": "2026-11-26T16:39:47Z",
-      "updated_at": "2026-11-27T01:42:53Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3913",
       "labels": []
     },
     {

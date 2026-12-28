@@ -1,17 +1,117 @@
 {
-  "collected_at": "2026-12-27T14:56:14Z",
+  "collected_at": "2026-12-28T18:17:01Z",
   "issues": [
     {
-      "number": 8779,
-      "title": "[Bug] gfx942 emsort_16x128_pf3 fmoe kernel returns wrong output for GLM-5 FP8 decode at 9-16 tokens",
-      "author": "phambinhfin",
+      "number": 10295,
+      "title": "Deterministic MHA backward returns a wrong dQ past 4 GiB of dq_acc: the CK fix (rocm-libraries#16563) is not in aiter main or any release yet",
+      "author": "sunxm2357",
       "state": "open",
-      "created_at": "2026-11-26T16:31:03Z",
-      "updated_at": "2026-12-27T13:59:36Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8779",
+      "created_at": "2026-12-25T20:50:27Z",
+      "updated_at": "2026-12-28T13:36:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10295",
+      "labels": []
+    },
+    {
+      "number": 10375,
+      "title": "[Bug] `_general_quant_kernel` in `sage_attention_quant.py` divides `0.0 / 0.0` on all-zero blocks, emitting FP8 `NaN` (`0xff`)",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-28T10:10:40Z",
+      "updated_at": "2026-12-28T10:10:40Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10375",
+      "labels": []
+    },
+    {
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-28T08:01:33Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
-        "bug"
+        "triton-nightly"
       ]
+    },
+    {
+      "number": 10353,
+      "title": "[Triton/Gluon][Attention][gfx1201] Add wave32 multi-token unified_attention kernel for RDNA4 (gfx1201)",
+      "author": "Zhu-Jingwen",
+      "state": "open",
+      "created_at": "2026-12-28T03:02:08Z",
+      "updated_at": "2026-12-28T07:38:10Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10353",
+      "labels": []
+    },
+    {
+      "number": 10369,
+      "title": "[Aiter Test] Low-confidence culprit candidate 0dd0a15a53: [FlyDSL] [Perf] Optimize V4.1-Flash EP8 A4W4 decode on gfx950 (#10209)",
+      "author": "aiter-bot",
+      "state": "open",
+      "created_at": "2026-12-28T07:11:59Z",
+      "updated_at": "2026-12-28T07:11:59Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10369",
+      "labels": []
+    },
+    {
+      "number": 10312,
+      "title": "[Issue]: OPUS RMSNorm wrappers miscompute row stride on non-contiguous 3-D views and contiguous size-1 views",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-26T15:15:10Z",
+      "updated_at": "2026-12-28T03:25:13Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10312",
+      "labels": []
+    },
+    {
+      "number": 10317,
+      "title": "[Issue]: dynamic_per_token_quant_fp8_i8 (Triton) writes past the output when the input is row-strided",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T00:11:02Z",
+      "updated_at": "2026-12-28T02:07:56Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10317",
+      "labels": []
+    },
+    {
+      "number": 10320,
+      "title": "[Issue]: [HIP] pa_v1: one library per npar_loops band, and decode time increases with max_context_len",
+      "author": "AndreasKaratzas",
+      "state": "open",
+      "created_at": "2026-12-27T02:03:20Z",
+      "updated_at": "2026-12-27T23:42:20Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10320",
+      "labels": []
+    },
+    {
+      "number": 10327,
+      "title": "[Issue]: Public FP8 quant ops silently write all-zero outputs on gfx1151 via compile-only conversion stubs",
+      "author": "johnodin99",
+      "state": "open",
+      "created_at": "2026-12-27T03:24:05Z",
+      "updated_at": "2026-12-27T23:42:18Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10327",
+      "labels": []
+    },
+    {
+      "number": 10331,
+      "title": "[gfx950][FlyDSL] Preshuffle GEMM waits for all VMEM operations at 16 or 32 prefetched B loads",
+      "author": "Creativecole",
+      "state": "open",
+      "created_at": "2026-12-27T07:53:03Z",
+      "updated_at": "2026-12-27T23:42:16Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10331",
+      "labels": []
+    },
+    {
+      "number": 10333,
+      "title": "[RFC][FlyDSL][gfx942] Two-stage MXFP4 W4A8 MoE with FP8 MFMA and exact weight re-encoding",
+      "author": "guoeho",
+      "state": "open",
+      "created_at": "2026-12-27T08:27:33Z",
+      "updated_at": "2026-12-27T23:42:14Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10333",
+      "labels": []
     },
     {
       "number": 10335,
@@ -19,9 +119,31 @@
       "author": "johnodin99",
       "state": "open",
       "created_at": "2026-12-27T12:04:56Z",
-      "updated_at": "2026-12-27T12:04:56Z",
+      "updated_at": "2026-12-27T23:42:12Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10335",
       "labels": []
+    },
+    {
+      "number": 9745,
+      "title": "[gfx1250] fp32/bf16 hipBLASLt GEMM faults near address 0 when launched right after hipFree (torch-only repro)",
+      "author": "fangche123",
+      "state": "open",
+      "created_at": "2026-12-15T06:47:53Z",
+      "updated_at": "2026-12-27T18:42:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9745",
+      "labels": []
+    },
+    {
+      "number": 8779,
+      "title": "[Bug] gfx942 emsort_16x128_pf3 fmoe kernel returns wrong output for GLM-5 FP8 decode at 9-16 tokens",
+      "author": "phambinhfin",
+      "state": "open",
+      "created_at": "2026-11-26T16:31:03Z",
+      "updated_at": "2026-12-27T18:36:17Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8779",
+      "labels": [
+        "bug"
+      ]
     },
     {
       "number": 10081,
@@ -31,78 +153,6 @@
       "created_at": "2026-12-22T04:27:03Z",
       "updated_at": "2026-12-27T11:12:11Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10081",
-      "labels": []
-    },
-    {
-      "number": 10333,
-      "title": "[RFC][FlyDSL][gfx942] Two-stage MXFP4 W4A8 MoE with FP8 MFMA and exact weight re-encoding",
-      "author": "guoeho",
-      "state": "open",
-      "created_at": "2026-12-27T08:27:33Z",
-      "updated_at": "2026-12-27T08:27:33Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10333",
-      "labels": []
-    },
-    {
-      "number": 10331,
-      "title": "[gfx950][FlyDSL] Preshuffle GEMM waits for all VMEM operations at 16 or 32 prefetched B loads",
-      "author": "Creativecole",
-      "state": "open",
-      "created_at": "2026-12-27T07:53:03Z",
-      "updated_at": "2026-12-27T07:53:03Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10331",
-      "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-27T07:15:53Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
-    },
-    {
-      "number": 10327,
-      "title": "[Issue]: Public FP8 quant ops silently write all-zero outputs on gfx1151 via compile-only conversion stubs",
-      "author": "johnodin99",
-      "state": "open",
-      "created_at": "2026-12-27T03:24:05Z",
-      "updated_at": "2026-12-27T03:24:05Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10327",
-      "labels": []
-    },
-    {
-      "number": 10320,
-      "title": "[Issue]: [HIP] pa_v1: one library per npar_loops band, and decode time increases with max_context_len",
-      "author": "AndreasKaratzas",
-      "state": "open",
-      "created_at": "2026-12-27T02:03:20Z",
-      "updated_at": "2026-12-27T02:03:20Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10320",
-      "labels": []
-    },
-    {
-      "number": 10317,
-      "title": "[Issue]: dynamic_per_token_quant_fp8_i8 (Triton) writes past the output when the input is row-strided",
-      "author": "johnodin99",
-      "state": "open",
-      "created_at": "2026-12-27T00:11:02Z",
-      "updated_at": "2026-12-27T00:11:02Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10317",
-      "labels": []
-    },
-    {
-      "number": 10312,
-      "title": "[Issue]: OPUS RMSNorm wrappers miscompute row stride on non-contiguous 3-D views and contiguous size-1 views",
-      "author": "johnodin99",
-      "state": "open",
-      "created_at": "2026-12-26T15:15:10Z",
-      "updated_at": "2026-12-26T23:44:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10312",
       "labels": []
     },
     {
@@ -123,16 +173,6 @@
       "created_at": "2026-12-09T16:03:07Z",
       "updated_at": "2026-12-26T02:45:38Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9526",
-      "labels": []
-    },
-    {
-      "number": 10295,
-      "title": "Deterministic MHA backward returns a wrong dQ past 4 GiB of dq_acc: the CK fix (rocm-libraries#16563) is not in aiter main or any release yet",
-      "author": "sunxm2357",
-      "state": "open",
-      "created_at": "2026-12-25T20:50:27Z",
-      "updated_at": "2026-12-25T23:46:11Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10295",
       "labels": []
     },
     {
@@ -416,16 +456,6 @@
       "labels": []
     },
     {
-      "number": 10025,
-      "title": "[Bug] gemm_a8w8_blockscale: memory access fault when M*K > 2^31 on gfx942 (bpreshuffle variant is fine)",
-      "author": "SRKRZ23",
-      "state": "open",
-      "created_at": "2026-12-21T06:52:14Z",
-      "updated_at": "2026-12-25T07:59:58Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10025",
-      "labels": []
-    },
-    {
       "number": 10026,
       "title": "topk_softmax_asm aborts the process (SIGABRT) for configs without a heuristic kernel instead of raising",
       "author": "SRKRZ23",
@@ -553,16 +583,6 @@
       "created_at": "2026-12-15T05:43:58Z",
       "updated_at": "2026-12-25T07:59:34Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9741",
-      "labels": []
-    },
-    {
-      "number": 9745,
-      "title": "[gfx1250] fp32/bf16 hipBLASLt GEMM faults near address 0 when launched right after hipFree (torch-only repro)",
-      "author": "fangche123",
-      "state": "open",
-      "created_at": "2026-12-15T06:47:53Z",
-      "updated_at": "2026-12-25T07:59:32Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9745",
       "labels": []
     },
     {

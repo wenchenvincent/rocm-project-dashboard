@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-27T14:57:08Z",
+  "collected_at": "2026-12-28T18:18:13Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "CI - Bazel ROCm tests",
-    "run_id": 52079177969,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/52079177969",
-    "run_date": "2026-12-27T08:38:44Z",
+    "run_id": 52354045681,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/52354045681",
+    "run_date": "2026-12-28T18:07:11Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,
@@ -37,9 +37,9 @@
   },
   "cuda": {
     "workflow_name": "CI - Bazel H100 and B200 CUDA tests",
-    "run_id": 52120267253,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/52120267253",
-    "run_date": "2026-12-27T14:24:24Z",
+    "run_id": 52333518146,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/52333518146",
+    "run_date": "2026-12-28T16:26:46Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,

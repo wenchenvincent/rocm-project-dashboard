@@ -1,30 +1,30 @@
 {
-  "collected_at": "2026-12-27T14:59:09Z",
+  "collected_at": "2026-12-28T18:20:52Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 44,
-      "merged": 46,
-      "closed": 3
+      "opened": 39,
+      "merged": 33,
+      "closed": 2
     },
     "last_week": {
-      "opened": 60,
-      "merged": 45,
-      "closed": 11
+      "opened": 57,
+      "merged": 51,
+      "closed": 12
     },
-    "median_time_to_merge_hours": 55.2,
-    "merge_count": 105,
-    "stale_prs": 76
+    "median_time_to_merge_hours": 60.8,
+    "merge_count": 98,
+    "stale_prs": 75
   },
   "contributors": {
-    "active_this_week": 26,
+    "active_this_week": 29,
     "total_contributors": 60,
     "top_contributors": [
       {
         "author": "TianDi101",
         "prs_submitted": 38,
-        "prs_merged": 22,
+        "prs_merged": 20,
         "commits": 33
       },
       {
@@ -35,20 +35,20 @@
       },
       {
         "author": "isytwu",
-        "prs_submitted": 26,
+        "prs_submitted": 27,
         "prs_merged": 6,
         "commits": 13
       },
       {
         "author": "jhchouuu",
         "prs_submitted": 24,
-        "prs_merged": 9,
-        "commits": 23
+        "prs_merged": 10,
+        "commits": 24
       },
       {
         "author": "kawhil-amd",
         "prs_submitted": 9,
-        "prs_merged": 5,
+        "prs_merged": 4,
         "commits": 10
       },
       {
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 1.5,
+    "days_since_last": 2.7,
     "avg_interval_days": 27.2,
     "total_releases": 5,
     "latest_tag": "v1.2.6"

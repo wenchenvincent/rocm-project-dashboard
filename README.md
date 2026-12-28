@@ -1,22 +1,22 @@
 # Project Dashboard
 
-Auto-updated tracking of AMD GPU ecosystem projects. Last updated: **2026-12-27 14:59 UTC**
+Auto-updated tracking of AMD GPU ecosystem projects. Last updated: **2026-12-28 18:21 UTC**
 
 ## Overview
 
 | Project | Role | Latest Release | Open PRs | Open Issues | Links |
 |---------|------|----------------|----------|-------------|-------|
-| **pytorch** | watch | v2.16.0 | 55 | 56 | [repo](https://github.com/pytorch/pytorch) |
-| **jax** | watch | jax-v0.12.2 | 17 | 23 | [repo](https://github.com/jax-ml/jax) |
-| **vllm** | watch | v0.36.0 | 83 | 51 | [repo](https://github.com/vllm-project/vllm) / [fork](https://github.com/sunway513/vllm) |
-| **sglang** | watch | v1.0.1 | 55 | 52 | [repo](https://github.com/sgl-project/sglang) |
+| **pytorch** | watch | v2.16.0 | 48 | 54 | [repo](https://github.com/pytorch/pytorch) |
+| **jax** | watch | jax-v0.12.2 | 18 | 23 | [repo](https://github.com/jax-ml/jax) |
+| **vllm** | watch | v0.36.0 | 76 | 53 | [repo](https://github.com/vllm-project/vllm) / [fork](https://github.com/sunway513/vllm) |
+| **sglang** | watch | v1.0.1 | 57 | 49 | [repo](https://github.com/sgl-project/sglang) |
 | **triton** | watch | v3.9.0 | 30 | 30 | [repo](https://github.com/triton-lang/triton) |
-| **migraphx** | dev | rocm-10.2 | 176 | 254 | [repo](https://github.com/ROCm/AMDMIGraphX) |
-| **aiter** | dev | v0.1.33 | 1473 | 501 | [repo](https://github.com/ROCm/aiter) / [fork](https://github.com/sunway513/aiter) |
-| **atom** | dev | atomesh-v0.2.0 | 708 | 148 | [repo](https://github.com/ROCm/ATOM) / [fork](https://github.com/sunway513/ATOM) |
-| **mori** | dev | v1.2.6 | 158 | 50 | [repo](https://github.com/ROCm/mori) / [fork](https://github.com/sunway513/mori) |
-| **flydsl** | dev | v0.6.0 | 130 | 85 | [repo](https://github.com/ROCm/FlyDSL) / [fork](https://github.com/sunway513/FlyDSL) |
-| **transformer_engine** | dev | v2.19_rocm | 70 | 10 | [repo](https://github.com/ROCm/TransformerEngine) |
+| **migraphx** | dev | rocm-10.2 | 178 | 254 | [repo](https://github.com/ROCm/AMDMIGraphX) |
+| **aiter** | dev | v0.1.34 | 1487 | 503 | [repo](https://github.com/ROCm/aiter) / [fork](https://github.com/sunway513/aiter) |
+| **atom** | dev | v0.1.13 | 709 | 148 | [repo](https://github.com/ROCm/ATOM) / [fork](https://github.com/sunway513/ATOM) |
+| **mori** | dev | v1.2.6 | 162 | 50 | [repo](https://github.com/ROCm/mori) / [fork](https://github.com/sunway513/mori) |
+| **flydsl** | dev | v0.6.0 | 132 | 85 | [repo](https://github.com/ROCm/FlyDSL) / [fork](https://github.com/sunway513/FlyDSL) |
+| **transformer_engine** | dev | v2.19_rocm | 70 | 11 | [repo](https://github.com/ROCm/TransformerEngine) |
 
 ## Live Dashboard
 

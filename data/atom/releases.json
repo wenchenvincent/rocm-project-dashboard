@@ -1,6 +1,20 @@
 {
-  "collected_at": "2026-12-27T14:56:27Z",
+  "collected_at": "2026-12-28T18:17:17Z",
   "releases": [
+    {
+      "tag_name": "v0.1.13",
+      "name": "ATOM v0.1.13",
+      "published_at": "2026-12-28T07:22:16Z",
+      "html_url": "https://github.com/ROCm/ATOM/releases/tag/v0.1.13",
+      "prerelease": false
+    },
+    {
+      "tag_name": "atom-mono-wheels",
+      "name": "atom-mono wheels",
+      "published_at": "2026-12-28T10:40:27Z",
+      "html_url": "https://github.com/ROCm/ATOM/releases/tag/atom-mono-wheels",
+      "prerelease": true
+    },
     {
       "tag_name": "atomesh-v0.2.0",
       "name": "ATOMesh 0.2.0",
@@ -21,20 +35,6 @@
       "published_at": "2026-12-08T12:27:35Z",
       "html_url": "https://github.com/ROCm/ATOM/releases/tag/atomesh-v0.2.0.dev202612080744",
       "prerelease": true
-    },
-    {
-      "tag_name": "v0.1.11",
-      "name": "ATOM v0.1.11",
-      "published_at": "2026-11-30T07:04:59Z",
-      "html_url": "https://github.com/ROCm/ATOM/releases/tag/v0.1.11",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v0.1.10",
-      "name": "ATOM v0.1.10",
-      "published_at": "2026-11-16T06:38:27Z",
-      "html_url": "https://github.com/ROCm/ATOM/releases/tag/v0.1.10",
-      "prerelease": false
     }
   ]
 }

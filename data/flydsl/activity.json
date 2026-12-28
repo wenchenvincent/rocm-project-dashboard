@@ -1,43 +1,43 @@
 {
-  "collected_at": "2026-12-27T14:59:18Z",
+  "collected_at": "2026-12-28T18:21:02Z",
   "project": "flydsl",
   "repo": "ROCm/FlyDSL",
   "pr_velocity": {
     "this_week": {
-      "opened": 29,
+      "opened": 31,
       "merged": 16,
-      "closed": 7
+      "closed": 5
     },
     "last_week": {
-      "opened": 23,
-      "merged": 9,
-      "closed": 3
+      "opened": 19,
+      "merged": 10,
+      "closed": 5
     },
-    "median_time_to_merge_hours": 61.9,
-    "merge_count": 25,
-    "stale_prs": 63
+    "median_time_to_merge_hours": 52.4,
+    "merge_count": 26,
+    "stale_prs": 64
   },
   "contributors": {
     "active_this_week": 16,
-    "total_contributors": 58,
+    "total_contributors": 57,
     "top_contributors": [
       {
         "author": "sjfeng1999",
-        "prs_submitted": 20,
+        "prs_submitted": 21,
         "prs_merged": 13,
-        "commits": 11
+        "commits": 10
+      },
+      {
+        "author": "coderfeli",
+        "prs_submitted": 15,
+        "prs_merged": 10,
+        "commits": 10
       },
       {
         "author": "jhinpan",
         "prs_submitted": 15,
         "prs_merged": 6,
         "commits": 6
-      },
-      {
-        "author": "coderfeli",
-        "prs_submitted": 14,
-        "prs_merged": 9,
-        "commits": 9
       },
       {
         "author": "thechenli",
@@ -47,7 +47,7 @@
       },
       {
         "author": "Phil-amd",
-        "prs_submitted": 10,
+        "prs_submitted": 11,
         "prs_merged": 3,
         "commits": 3
       },
@@ -73,7 +73,7 @@
         "author": "jli-melchior",
         "prs_submitted": 8,
         "prs_merged": 3,
-        "commits": 2
+        "commits": 1
       },
       {
         "author": "Arist12",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 7.5,
+    "days_since_last": 8.6,
     "avg_interval_days": 9.7,
     "total_releases": 5,
     "latest_tag": "v0.6.0"

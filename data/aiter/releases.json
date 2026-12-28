@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-12-27T14:56:14Z",
+  "collected_at": "2026-12-28T18:17:01Z",
   "releases": [
+    {
+      "tag_name": "v0.1.34",
+      "name": "AITER v0.1.34",
+      "published_at": "2026-12-28T05:58:52Z",
+      "html_url": "https://github.com/ROCm/aiter/releases/tag/v0.1.34",
+      "prerelease": false
+    },
     {
       "tag_name": "v0.1.33",
       "name": "AITER v0.1.33",
@@ -27,13 +34,6 @@
       "name": "AITER v0.1.31",
       "published_at": "2026-12-06T14:23:30Z",
       "html_url": "https://github.com/ROCm/aiter/releases/tag/v0.1.31",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v0.1.30.post2",
-      "name": "AITER v0.1.30.post2",
-      "published_at": "2026-12-02T13:21:01Z",
-      "html_url": "https://github.com/ROCm/aiter/releases/tag/v0.1.30.post2",
       "prerelease": false
     }
   ]
