@@ -1,15 +1,15 @@
 {
-  "collected_at": "2026-12-28T18:15:33Z",
+  "collected_at": "2026-12-29T16:02:32Z",
   "prs": [
     {
-      "number": 208404,
-      "title": "[inductor] Declare online-softmax support per backend and make the test portable",
-      "author": "will-fix-later",
+      "number": 211261,
+      "title": "[inductor] Round bf16/fp16 comparison operands to their dtype",
+      "author": "fr3on",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-07T09:36:22Z",
-      "updated_at": "2026-12-28T18:07:14Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208404",
+      "created_at": "2026-12-27T11:45:26Z",
+      "updated_at": "2026-12-29T16:02:19Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211261",
       "labels": [
         "in progress",
         "triaged",
@@ -17,84 +17,353 @@
         "topic: not user facing",
         "module: inductor",
         "ciflow/inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "bot-retriage"
-      ],
-      "draft": false
-    },
-    {
-      "number": 209833,
-      "title": "[inductor] Loop over column chunks in mix-order kernels whose column sums do not fit in registers (#209833)",
-      "author": "romanmeta",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T22:46:46Z",
-      "updated_at": "2026-12-28T18:06:13Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/209833",
-      "labels": [
-        "in progress",
-        "triaged",
-        "module: inductor",
-        "ciflow/inductor",
         "release notes: inductor",
-        "meta-exported",
         "bot-triaged",
-        "ciflow/torchtitan",
-        "bot-triage-error"
+        "ciflow/torchtitan"
       ],
       "draft": false
     },
     {
-      "number": 208917,
-      "title": "[inductor] batch_invariant: auto-mark user-input batch dim as unbacked with optimization-size hint",
-      "author": "devanshi-code18",
+      "number": 203229,
+      "title": "[CPU] Add USE_MKLDNN_ZENDNN to build oneDNN with ZenDNN",
+      "author": "naveenthangudu",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-09T21:32:32Z",
-      "updated_at": "2026-12-28T18:01:45Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208917",
-      "labels": [
-        "in progress",
-        "triaged",
-        "module: inductor",
-        "module: dynamo",
-        "ciflow/inductor",
-        "release notes: export",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ciflow/dtensor"
-      ],
-      "draft": false
-    },
-    {
-      "number": 198381,
-      "title": "[CUDA] Add deterministic trilinear3d backward",
-      "author": "shuo-ouyang",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-23T14:25:42Z",
-      "updated_at": "2026-12-28T18:01:40Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/198381",
+      "created_at": "2026-11-03T15:29:17Z",
+      "updated_at": "2026-12-29T16:02:01Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/203229",
       "labels": [
         "triaged",
+        "module: mkldnn",
         "open source",
-        "ciflow/trunk",
-        "release notes: nn",
+        "ciflow/binaries",
+        "release notes: build",
+        "ciflow/periodic",
         "bot-triaged",
         "ready for review"
       ],
       "draft": false
     },
     {
-      "number": 206855,
-      "title": "[Test][XPU] Enable missing core tests on XPU",
-      "author": "daisyden",
+      "number": 209646,
+      "title": "[no-ci] [CI][CD] Configure builds through variant presets",
+      "author": "zklaus",
       "state": "open",
       "merged": false,
-      "created_at": "2026-11-27T03:37:33Z",
-      "updated_at": "2026-12-28T18:01:39Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/206855",
+      "created_at": "2026-12-14T21:43:08Z",
+      "updated_at": "2026-12-29T16:01:19Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209646",
+      "labels": [
+        "open source",
+        "release notes: releng"
+      ],
+      "draft": true
+    },
+    {
+      "number": 209642,
+      "title": "[no-ci] Bind PYTORCH_VARIANT to its CMake configure preset",
+      "author": "zklaus",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T21:43:00Z",
+      "updated_at": "2026-12-29T15:59:38Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209642",
+      "labels": [
+        "open source"
+      ],
+      "draft": true
+    },
+    {
+      "number": 209641,
+      "title": "Add CMake configure presets for the build variants",
+      "author": "zklaus",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T21:42:58Z",
+      "updated_at": "2026-12-29T15:57:37Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209641",
+      "labels": [
+        "in progress",
+        "triaged",
+        "open source",
+        "release notes: releng",
+        "bot-triaged"
+      ],
+      "draft": false
+    },
+    {
+      "number": 209647,
+      "title": "[no-ci] [CD] Take wheel dependencies from pyproject.toml",
+      "author": "zklaus",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-14T21:43:09Z",
+      "updated_at": "2026-12-29T15:57:37Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209647",
+      "labels": [
+        "open source",
+        "ciflow/binaries",
+        "release notes: releng"
+      ],
+      "draft": true
+    },
+    {
+      "number": 211225,
+      "title": "[inductor] Fix fake convolution_backward grad_weight layout for ambiguous cuDNN inputs (#211225)",
+      "author": "leimao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T23:28:20Z",
+      "updated_at": "2026-12-29T15:54:49Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211225",
+      "labels": [
+        "module: inductor",
+        "ciflow/inductor",
+        "meta-exported"
+      ],
+      "draft": false
+    },
+    {
+      "number": 207130,
+      "title": "[CUDA] Avoid slow cuBLAS GEMM selection for SM120 BF16",
+      "author": "cinnamonica02",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T16:08:16Z",
+      "updated_at": "2026-12-29T15:31:40Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/207130",
+      "labels": [
+        "triaged",
+        "module: cublas",
+        "open source",
+        "release notes: cuda",
+        "topic: performance",
+        "module: inductor",
+        "ciflow/inductor",
+        "ciflow/rocm-mi300",
+        "ciflow/h100",
+        "ciflow/b200",
+        "bot-triaged",
+        "ready for review",
+        "bot-retriage"
+      ],
+      "draft": false
+    },
+    {
+      "number": 209706,
+      "title": "[CUDAGraph] Unify conditional-capture state and teardown",
+      "author": "guanam",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T07:18:07Z",
+      "updated_at": "2026-12-29T15:31:29Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209706",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: cuda",
+        "bot-triaged",
+        "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 192208,
+      "title": "[Testcase Refactoring] Migrate test_fsdp_tp_integration to device-agnostic collection and hw-classification",
+      "author": "li-lizhe",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-05T09:15:33Z",
+      "updated_at": "2026-12-29T15:04:28Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/192208",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed",
+        "module: tests/simple"
+      ],
+      "draft": false
+    },
+    {
+      "number": 206259,
+      "title": "Don't apply the uncoalesced-memory penalty to cache-resident kernels in the reindexing guard",
+      "author": "PatrykWilczewski",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T11:22:31Z",
+      "updated_at": "2026-12-29T15:01:20Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/206259",
+      "labels": [
+        "open source",
+        "ciflow/trunk",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "keep-going",
+        "ciflow/xpu",
+        "ciflow/torchtitan"
+      ],
+      "draft": true
+    },
+    {
+      "number": 211280,
+      "title": "Fix torch.accelerator.synchronize() lazy-init no-op",
+      "author": "P-r-e-m-i-u-m",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T16:22:53Z",
+      "updated_at": "2026-12-29T14:31:33Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211280",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "missing actionable issue"
+      ],
+      "draft": false
+    },
+    {
+      "number": 191307,
+      "title": "[Testcase Refactoring] Make test_sharder device-generic and add hw_classification labels",
+      "author": "youlituao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-07-28T06:42:59Z",
+      "updated_at": "2026-12-29T14:17:06Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/191307",
+      "labels": [
+        "triaged",
+        "open source",
+        "ciflow/binaries",
+        "topic: not user facing",
+        "ciflow/mps",
+        "module: inductor",
+        "module: dynamo",
+        "ciflow/inductor",
+        "ciflow/rocm-mi300",
+        "release notes: inductor (aoti)",
+        "ciflow/h100",
+        "ciflow/b200",
+        "ciflow/inductor-pallas",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ciflow/docker",
+        "module: tests/distributed",
+        "ciflow/periodic-strict",
+        "module: tests/simple"
+      ],
+      "draft": false
+    },
+    {
+      "number": 193340,
+      "title": "[Test] Decouple Triton heuristic tests from device selection",
+      "author": "ll-pen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-13T10:03:56Z",
+      "updated_at": "2026-12-29T14:16:41Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/193340",
+      "labels": [
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "module: tests/graph"
+      ],
+      "draft": true
+    },
+    {
+      "number": 210246,
+      "title": "[c10d][nccl2] Record the start event only when timing is enabled",
+      "author": "albmalamd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-18T18:14:23Z",
+      "updated_at": "2026-12-29T14:14:24Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210246",
+      "labels": [
+        "open source",
+        "ciflow/trunk",
+        "release notes: distributed (c10d)",
+        "ciflow/periodic-rocm-mi300",
+        "ciflow/periodic-rocm-mi200",
+        "ciflow/periodic-rocm-mi350"
+      ],
+      "draft": true
+    },
+    {
+      "number": 198352,
+      "title": "[Test] Split Triton heuristic test classes by hardware classification",
+      "author": "ll-pen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-23T09:53:12Z",
+      "updated_at": "2026-12-29T14:01:09Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/198352",
+      "labels": [
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "module: tests/graph"
+      ],
+      "draft": true
+    },
+    {
+      "number": 190867,
+      "title": "[RFC][Testcase Refactoring] Make distributed replicate tests device-agnostic using torch.accelerator and dist.get_default_backend_for_device",
+      "author": "zhaiyaxing001",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-07-23T07:42:56Z",
+      "updated_at": "2026-12-29T13:31:43Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/190867",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed"
+      ],
+      "draft": false
+    },
+    {
+      "number": 192713,
+      "title": "[Testcase Refactoring] Add hw_classification tags to test_max_autotune",
+      "author": "leewayx",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-10T03:04:34Z",
+      "updated_at": "2026-12-29T13:25:25Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/192713",
+      "labels": [
+        "triaged",
+        "open source",
+        "ciflow/trunk",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "ciflow/rocm-mi300",
+        "ciflow/h100",
+        "ciflow/b200",
+        "bot-triaged",
+        "module: tests/graph",
+        "module: tests/simple"
+      ],
+      "draft": false
+    },
+    {
+      "number": 204204,
+      "title": "[Test][XPU] Enable `test_stream_creation_callback` for `XPU`",
+      "author": "dominikjastrzebskix",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-10T11:24:44Z",
+      "updated_at": "2026-12-29T13:01:55Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/204204",
       "labels": [
         "in progress",
         "triaged",
@@ -103,50 +372,405 @@
         "topic: not user facing",
         "keep-going",
         "ciflow/xpu",
-        "ci-no-td",
-        "bot-triaged",
-        "ciflow/periodic-strict"
+        "bot-triaged"
       ],
       "draft": false
     },
     {
-      "number": 211335,
-      "title": "[XPU][Test] Restrict failing XPU cases in test/test_nn.py with tracking issues",
-      "author": "Stonepia",
+      "number": 190994,
+      "title": "[RFC] [Testcase Refactoring]Make distributed replicate mixed precision tests device-agnostic",
+      "author": "zhaiyaxing001",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-28T03:23:26Z",
-      "updated_at": "2026-12-28T18:01:36Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211335",
+      "created_at": "2026-07-24T08:19:07Z",
+      "updated_at": "2026-12-29T12:34:34Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/190994",
       "labels": [
         "triaged",
         "open source",
         "topic: not user facing",
+        "bot-triaged",
+        "module: tests/distributed"
+      ],
+      "draft": false
+    },
+    {
+      "number": 193118,
+      "title": "[Testcase Refactoring] Decouple and classify torchinductor tests by hardware",
+      "author": "ll-pen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-12T08:05:21Z",
+      "updated_at": "2026-12-29T12:34:22Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/193118",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "module: tests/graph"
+      ],
+      "draft": false
+    },
+    {
+      "number": 210829,
+      "title": "[ROCm][CI] Split trunk mi350 inductor tests into 4 shards",
+      "author": "georgehong",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T22:57:52Z",
+      "updated_at": "2026-12-29T12:33:22Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210829",
+      "labels": [
+        "module: rocm",
+        "triaged",
+        "ciflow/trunk",
+        "topic: not user facing",
+        "bot-triaged",
+        "ready for review",
+        "GL/approved"
+      ],
+      "draft": false
+    },
+    {
+      "number": 193346,
+      "title": "[Testcase Refactoring] Decouple Inductor utility tests by hardware",
+      "author": "ll-pen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-13T10:10:48Z",
+      "updated_at": "2026-12-29T12:01:01Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/193346",
+      "labels": [
+        "in progress",
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
+        "bot-triaged",
+        "module: tests/graph"
+      ],
+      "draft": false
+    },
+    {
+      "number": 193537,
+      "title": "[Test] Add HardwareClassification to Triton helper tests",
+      "author": "ll-pen",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-14T07:56:22Z",
+      "updated_at": "2026-12-29T11:53:09Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/193537",
+      "labels": [
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/inductor",
         "ciflow/xpu",
-        "module: xpu",
+        "bot-triaged",
+        "module: tests/graph"
+      ],
+      "draft": false
+    },
+    {
+      "number": 210856,
+      "title": "[functorch] Preserve GPU RNG semantics for chunked vmap with `randomness=\"same\"`",
+      "author": "chsu-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T04:37:28Z",
+      "updated_at": "2026-12-29T10:17:56Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210856",
+      "labels": [
+        "open source",
+        "release notes: torch.func"
+      ],
+      "draft": true
+    },
+    {
+      "number": 196280,
+      "title": "[CUDA] Add histogram and histogramdd kernels",
+      "author": "zupengwang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-08T03:50:27Z",
+      "updated_at": "2026-12-29T09:54:55Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/196280",
+      "labels": [
+        "module: cpu",
+        "open source",
+        "module: inductor",
+        "ciflow/inductor",
+        "release notes: inductor (aoti)",
+        "ciflow/periodic-strict"
+      ],
+      "draft": true
+    },
+    {
+      "number": 206620,
+      "title": "[ATen] Pack narrow rows per block in vectorized layer_norm/rms_norm forward on CUDA",
+      "author": "FelixFrenchFry",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T12:05:42Z",
+      "updated_at": "2026-12-29T09:46:11Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/206620",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: nn",
+        "topic: performance",
+        "bot-triaged",
+        "missing actionable issue"
+      ],
+      "draft": false
+    },
+    {
+      "number": 201513,
+      "title": "Fail configure when an explicitly requested option cannot be provided",
+      "author": "mycomputercrashsalot",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-20T03:54:58Z",
+      "updated_at": "2026-12-29T09:46:04Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/201513",
+      "labels": [
+        "triaged",
+        "open source",
+        "release notes: build",
+        "ciflow/s390",
         "bot-triaged",
         "ready for review"
       ],
       "draft": false
     },
     {
-      "number": 210792,
-      "title": "[autograd] Raise in double backward through intermediates saved by a custom Function",
-      "author": "pedrocormann",
+      "number": 206853,
+      "title": "[Test][XPU] Enable missing inductor tests on XPU",
+      "author": "daisyden",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-22T16:26:59Z",
-      "updated_at": "2026-12-28T18:01:20Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/210792",
+      "created_at": "2026-11-27T03:37:15Z",
+      "updated_at": "2026-12-29T09:44:43Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/206853",
+      "labels": [
+        "in progress",
+        "triaged",
+        "open source",
+        "topic: not user facing",
+        "module: inductor",
+        "ciflow/rocm-mi300",
+        "ciflow/h100",
+        "ciflow/b200",
+        "bot-triaged"
+      ],
+      "draft": false
+    },
+    {
+      "number": 210451,
+      "title": "[inductor] flex decoding: choose a default config that keeps the tile in registers",
+      "author": "almightychang",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-20T07:27:03Z",
+      "updated_at": "2026-12-29T09:27:09Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/210451",
       "labels": [
         "triaged",
         "open source",
-        "module: amp (automated mixed precision)",
-        "release notes: nn",
         "module: inductor",
         "ciflow/inductor",
+        "release notes: inductor",
         "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review",
+        "bot-triage-error"
+      ],
+      "draft": false
+    },
+    {
+      "number": 211697,
+      "title": "[inductor] Keep mutated-argument copies out of autotune timing",
+      "author": "desertfire",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T06:01:58Z",
+      "updated_at": "2026-12-29T07:31:14Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211697",
+      "labels": [
+        "module: inductor",
+        "ciflow/inductor",
+        "ciflow/torchtitan"
+      ],
+      "draft": true
+    },
+    {
+      "number": 211058,
+      "title": "[ROCm][symm_mem] FlyDSL AsyncTP: FP8 with tensor-wise and row-wise scales",
+      "author": "chinmaydk99",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T14:11:57Z",
+      "updated_at": "2026-12-29T07:03:22Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211058",
+      "labels": [
+        "module: rocm",
+        "open source",
+        "ciflow/trunk",
+        "keep-going",
+        "ci-no-td",
+        "ciflow/periodic-rocm-mi300",
+        "ciflow/h100-symm-mem",
+        "ciflow/periodic-rocm-mi200",
+        "ciflow/torchtitan",
+        "ciflow/periodic-rocm-mi350",
+        "ciflow/rocm-preview"
+      ],
+      "draft": true
+    },
+    {
+      "number": 207110,
+      "title": "[CPU] Add torch.backends.mkldnn.matmul.allow_fp16_accumulation",
+      "author": "mriganks-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T09:35:49Z",
+      "updated_at": "2026-12-29T06:45:30Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/207110",
+      "labels": [
+        "module: cpu",
+        "triaged",
+        "module: mkldnn",
+        "open source",
+        "module: inductor",
+        "module: dynamo",
+        "ciflow/inductor",
+        "release notes: cpu (x86)",
+        "bot-triaged",
+        "ciflow/torchtitan",
+        "ready for review",
+        "bot-retriage"
+      ],
+      "draft": false
+    },
+    {
+      "number": 208612,
+      "title": "[ROCm][CI] Remove DIND from the MI350 1-GPU benchmark and periodic tests",
+      "author": "amdfaa",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T16:02:29Z",
+      "updated_at": "2026-12-29T03:32:39Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/208612",
+      "labels": [
+        "module: rocm",
+        "open source",
+        "ciflow/trunk",
+        "topic: not user facing",
+        "ciflow/inductor-periodic",
+        "ciflow/op-benchmark",
+        "ciflow/inductor-perf-test-nightly-rocm-mi350"
+      ],
+      "draft": true
+    },
+    {
+      "number": 211678,
+      "title": "[ATen] Vectorize strided CUDA elementwise ops along a contiguous inner dimension",
+      "author": "pdesupinski",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T02:19:39Z",
+      "updated_at": "2026-12-29T03:26:32Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211678",
+      "labels": [
+        "in progress",
+        "triaged",
+        "meta-exported",
+        "bot-triaged"
+      ],
+      "draft": false
+    },
+    {
+      "number": 211675,
+      "title": "[Inductor] Treat non-positive autotune timings as invalid and guard the coordinate-descent ratio",
+      "author": "coryord15-ship-it",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T01:48:45Z",
+      "updated_at": "2026-12-29T02:31:53Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211675",
+      "labels": [
+        "open source",
+        "module: inductor",
+        "ciflow/inductor",
+        "ciflow/torchtitan"
+      ],
+      "draft": true
+    },
+    {
+      "number": 199916,
+      "title": "[ROCm] Rerun known-failure code skips in disabled-test mode",
+      "author": "amdfaa",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-06T14:35:05Z",
+      "updated_at": "2026-12-29T02:28:59Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/199916",
+      "labels": [
+        "module: rocm",
+        "open source",
+        "ciflow/trunk",
+        "topic: not user facing",
+        "ci-no-td",
+        "ciflow/rocm-mi300",
+        "ciflow/pull"
+      ],
+      "draft": true
+    },
+    {
+      "number": 209034,
+      "title": "[inductor] Enable scatter pre-aggregation on ROCm and remove partitioned scatter",
+      "author": "jataylo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T13:57:40Z",
+      "updated_at": "2026-12-29T02:04:48Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209034",
+      "labels": [
+        "module: rocm",
+        "open source",
+        "ciflow/trunk",
+        "release notes: fx",
+        "module: inductor",
+        "module: dynamo",
+        "ciflow/inductor",
+        "ciflow/rocm-mi300",
+        "ciflow/h100",
+        "ciflow/b200",
+        "ciflow/torchtitan",
         "ready for review"
+      ],
+      "draft": false
+    },
+    {
+      "number": 211222,
+      "title": "[CPU] Add AVX-512 NVFP4 support to scaled_mm and _scaled_mm",
+      "author": "dimitri91209",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T23:02:46Z",
+      "updated_at": "2026-12-28T22:49:54Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/211222",
+      "labels": [
+        "module: cpu",
+        "triaged",
+        "open source",
+        "release notes: cpu (x86)",
+        "bot-triaged",
+        "missing actionable issue"
       ],
       "draft": false
     },
@@ -157,7 +781,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-28T17:08:34Z",
-      "updated_at": "2026-12-28T18:01:01Z",
+      "updated_at": "2026-12-28T20:16:42Z",
       "html_url": "https://github.com/pytorch/pytorch/pull/211572",
       "labels": [
         "module: rocm",
@@ -171,35 +795,13 @@
       "draft": true
     },
     {
-      "number": 203373,
-      "title": "Enable more binary ufuncs tests on XPU",
-      "author": "AKloniecki",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T13:36:27Z",
-      "updated_at": "2026-12-28T17:46:27Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/203373",
-      "labels": [
-        "in progress",
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "topic: not user facing",
-        "keep-going",
-        "ciflow/xpu",
-        "ci-no-td",
-        "bot-triaged"
-      ],
-      "draft": false
-    },
-    {
       "number": 201138,
       "title": "[ROCm][CI] Remove unused amd-dpx runner-determinator experiment",
       "author": "amdfaa",
       "state": "open",
       "merged": false,
       "created_at": "2026-10-16T01:25:20Z",
-      "updated_at": "2026-12-28T17:46:17Z",
+      "updated_at": "2026-12-28T19:13:33Z",
       "html_url": "https://github.com/pytorch/pytorch/pull/201138",
       "labels": [
         "module: rocm",
@@ -210,81 +812,22 @@
       "draft": true
     },
     {
-      "number": 211577,
-      "title": "[test_nn] Use @onlyCUDA on ROCm-only grid_sample_2d_backward routing/policy/override tests",
-      "author": "frangelb",
+      "number": 209355,
+      "title": "Use warp-shuffle scan in CUDA cummax/cummin innermost-dim kernel",
+      "author": "djsaunde",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-28T17:23:21Z",
-      "updated_at": "2026-12-28T17:31:34Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211577",
-      "labels": [
-        "module: rocm",
-        "triaged",
-        "open source",
-        "topic: not user facing",
-        "bot-triaged",
-        "missing actionable issue"
-      ],
-      "draft": false
-    },
-    {
-      "number": 210240,
-      "title": "[c10d][UCC] Fix input shape in test_reduce_scatter_base_basics",
-      "author": "michael132",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-18T17:34:07Z",
-      "updated_at": "2026-12-28T17:27:04Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/210240",
-      "labels": [
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "topic: not user facing",
-        "bot-triaged",
-        "ready for review",
-        "bot-retriage"
-      ],
-      "draft": false
-    },
-    {
-      "number": 211275,
-      "title": "[Inductor] Guard FlexAttention's TMA alignment checks and cover grad_out",
-      "author": "jananisriram",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T15:22:16Z",
-      "updated_at": "2026-12-28T17:26:06Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211275",
-      "labels": [
-        "triaged",
-        "ciflow/trunk",
-        "module: inductor",
-        "ciflow/inductor",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review",
-        "GL/approved"
-      ],
-      "draft": false
-    },
-    {
-      "number": 207763,
-      "title": "[CUDA graphs] Preserve original exception when capture cleanup fails",
-      "author": "SynthReaper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T12:56:43Z",
-      "updated_at": "2026-12-28T17:20:48Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/207763",
+      "created_at": "2026-12-12T19:03:57Z",
+      "updated_at": "2026-12-28T19:02:29Z",
+      "html_url": "https://github.com/pytorch/pytorch/pull/209355",
       "labels": [
         "triaged",
         "open source",
         "release notes: cuda",
-        "topic: bug fixes",
         "bot-triaged",
-        "ready for review"
+        "ciflow/rocm",
+        "ready for review",
+        "missing actionable issue"
       ],
       "draft": false
     },
@@ -308,27 +851,6 @@
       "draft": false
     },
     {
-      "number": 203229,
-      "title": "[CPU] Add USE_MKLDNN_ZENDNN to build oneDNN with ZenDNN",
-      "author": "naveenthangudu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-03T15:29:17Z",
-      "updated_at": "2026-12-28T17:03:05Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/203229",
-      "labels": [
-        "triaged",
-        "module: mkldnn",
-        "open source",
-        "ciflow/binaries",
-        "release notes: build",
-        "ciflow/periodic",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
       "number": 202314,
       "title": "[PyTorch][ROCm] Remove unreachable breaks after cuSPARSELt dtype checks",
       "author": "SeaTuKeMa",
@@ -343,29 +865,6 @@
         "release notes: sparse",
         "meta-exported",
         "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 193636,
-      "title": "Migrate the CUDA 13 py3.10 CI image to gcc13",
-      "author": "tinglvv",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-14T23:19:05Z",
-      "updated_at": "2026-12-28T17:02:44Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/193636",
-      "labels": [
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "topic: not user facing",
-        "ciflow/periodic",
-        "ciflow/inductor",
-        "keep-going",
-        "ciflow/inductor-periodic",
-        "ciflow/h100",
-        "ciflow/docker"
       ],
       "draft": false
     },
@@ -385,24 +884,6 @@
         "ciflow/trunk",
         "release notes: optim",
         "bot-triaged"
-      ],
-      "draft": false
-    },
-    {
-      "number": 189247,
-      "title": "Register _foreach_clone XPU dispatch",
-      "author": "msnliu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-07-08T08:20:11Z",
-      "updated_at": "2026-12-28T17:02:33Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/189247",
-      "labels": [
-        "triaged",
-        "open source",
-        "Stale",
-        "ciflow/trunk",
-        "ciflow/xpu"
       ],
       "draft": false
     },
@@ -428,27 +909,6 @@
       "draft": false
     },
     {
-      "number": 198188,
-      "title": "[scaled_mm] Report the TN-only block-scaled layout restriction on sm_120",
-      "author": "krllx",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-22T11:37:26Z",
-      "updated_at": "2026-12-28T17:02:05Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/198188",
-      "labels": [
-        "triaged",
-        "open source",
-        "release notes: cuda",
-        "topic: improvements",
-        "ciflow/rocm-mi300",
-        "ciflow/h100",
-        "ciflow/b200",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
       "number": 187778,
       "title": "Flatten all_to_all_nd copy to fix narrow-row throughput",
       "author": "kwen2501",
@@ -466,45 +926,6 @@
         "no-stale",
         "ci-no-td",
         "ciflow/h100-symm-mem"
-      ],
-      "draft": false
-    },
-    {
-      "number": 203455,
-      "title": "[Inductor] Lower segment_reduce forward to a jagged reduction",
-      "author": "nullplay",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T20:40:00Z",
-      "updated_at": "2026-12-28T17:01:54Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/203455",
-      "labels": [
-        "in progress",
-        "module: inductor",
-        "ciflow/inductor",
-        "ciflow/torchtitan",
-        "GL/human"
-      ],
-      "draft": false
-    },
-    {
-      "number": 205732,
-      "title": "Introduce stateless shard-invariant init kernels",
-      "author": "jbschlosser",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T19:16:49Z",
-      "updated_at": "2026-12-28T17:01:42Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/205732",
-      "labels": [
-        "triaged",
-        "release notes: python_frontend",
-        "topic: improvements",
-        "module: python frontend",
-        "module: inductor",
-        "bot-triaged",
-        "ready for review",
-        "GL/superseded"
       ],
       "draft": false
     },
@@ -532,88 +953,6 @@
       "draft": false
     },
     {
-      "number": 209355,
-      "title": "Use warp-shuffle scan in CUDA cummax/cummin innermost-dim kernel",
-      "author": "djsaunde",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-12T19:03:57Z",
-      "updated_at": "2026-12-28T17:01:29Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/209355",
-      "labels": [
-        "triaged",
-        "open source",
-        "release notes: cuda",
-        "bot-triaged",
-        "ciflow/rocm",
-        "ready for review",
-        "missing actionable issue"
-      ],
-      "draft": false
-    },
-    {
-      "number": 211222,
-      "title": "[CPU] Add AVX-512 NVFP4 support to scaled_mm and _scaled_mm",
-      "author": "dimitri91209",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T23:02:46Z",
-      "updated_at": "2026-12-28T17:01:22Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211222",
-      "labels": [
-        "module: cpu",
-        "triaged",
-        "open source",
-        "release notes: cpu (x86)",
-        "bot-triaged",
-        "missing actionable issue"
-      ],
-      "draft": false
-    },
-    {
-      "number": 209932,
-      "title": "[Profiler][XPU] Link XPU kernels to CPU ops in on-demand traces",
-      "author": "pponikox",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T16:27:16Z",
-      "updated_at": "2026-12-28T16:48:58Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/209932",
-      "labels": [
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "release notes: profiler",
-        "topic: bug fixes",
-        "intel",
-        "keep-going",
-        "ciflow/xpu",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 207809,
-      "title": "[CUDA] Build MSLK kernels with PyTorch's CUTLASS so they work on SM107",
-      "author": "cjolivier01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T19:45:11Z",
-      "updated_at": "2026-12-28T16:31:28Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/207809",
-      "labels": [
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "topic: not user facing",
-        "ciflow/b200",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
       "number": 208613,
       "title": "[ROCm][CI] Run the ROCm manywheel test in the public builder image",
       "author": "amdfaa",
@@ -636,46 +975,6 @@
       "draft": false
     },
     {
-      "number": 208612,
-      "title": "[ROCm][CI] Remove DIND from the MI350 1-GPU benchmark and periodic tests",
-      "author": "amdfaa",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T16:02:29Z",
-      "updated_at": "2026-12-28T15:17:39Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/208612",
-      "labels": [
-        "module: rocm",
-        "open source",
-        "ciflow/trunk",
-        "topic: not user facing",
-        "ciflow/inductor-periodic",
-        "ciflow/op-benchmark",
-        "ciflow/inductor-perf-test-nightly-rocm-mi350"
-      ],
-      "draft": true
-    },
-    {
-      "number": 199916,
-      "title": "[ROCm] Rerun known-failure code skips in disabled-test mode",
-      "author": "amdfaa",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-06T14:35:05Z",
-      "updated_at": "2026-12-28T15:07:39Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/199916",
-      "labels": [
-        "module: rocm",
-        "open source",
-        "ciflow/trunk",
-        "topic: not user facing",
-        "ci-no-td",
-        "ciflow/rocm-mi300",
-        "ciflow/pull"
-      ],
-      "draft": true
-    },
-    {
       "number": 203782,
       "title": "[inductor] Add Turin runner labels for nightly and periodic x86 inductor jobs",
       "author": "charan-ponnada",
@@ -694,31 +993,6 @@
         "ciflow/inductor-perf-test-nightly-x86-zen",
         "bot-triaged",
         "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 207110,
-      "title": "[CPU] Add torch.backends.mkldnn.matmul.allow_fp16_accumulation",
-      "author": "mriganks-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T09:35:49Z",
-      "updated_at": "2026-12-28T13:18:35Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/207110",
-      "labels": [
-        "module: cpu",
-        "triaged",
-        "module: mkldnn",
-        "open source",
-        "module: inductor",
-        "module: dynamo",
-        "ciflow/inductor",
-        "release notes: cpu (x86)",
-        "bot-triaged",
-        "ciflow/torchtitan",
-        "ready for review",
-        "bot-retriage"
       ],
       "draft": false
     },
@@ -820,21 +1094,6 @@
       "draft": true
     },
     {
-      "number": 211286,
-      "title": "[cuda] Re-search the allocator pool after release_cached_blocks on OOM retry",
-      "author": "jaewonchoiphd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T18:44:33Z",
-      "updated_at": "2026-12-27T19:00:50Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211286",
-      "labels": [
-        "open source",
-        "release notes: cuda"
-      ],
-      "draft": true
-    },
-    {
       "number": 200774,
       "title": "[ROCm] Make expandable segment mapping failures retryable",
       "author": "zihaomu",
@@ -850,120 +1109,6 @@
         "release notes: rocm",
         "bot-triaged",
         "missing actionable issue"
-      ],
-      "draft": false
-    },
-    {
-      "number": 210673,
-      "title": "[ROCM] Digamma speed up by using working type for negative-input reflection",
-      "author": "anatoliylitv",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T02:10:13Z",
-      "updated_at": "2026-12-27T11:16:32Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/210673",
-      "labels": [
-        "module: rocm",
-        "triaged",
-        "open source",
-        "ciflow/trunk",
-        "release notes: rocm",
-        "release notes: cuda",
-        "ciflow/xpu",
-        "ciflow/rocm-mi300",
-        "bot-triaged",
-        "ready for review"
-      ],
-      "draft": false
-    },
-    {
-      "number": 206880,
-      "title": "Keep the DataLoader pin-memory thread's thread count local to it",
-      "author": "eilamc14",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T09:58:50Z",
-      "updated_at": "2026-12-27T09:19:03Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/206880",
-      "labels": [
-        "triaged",
-        "open source",
-        "release notes: dataloader",
-        "bot-triaged",
-        "ready for review",
-        "bot-retriage"
-      ],
-      "draft": false
-    },
-    {
-      "number": 202304,
-      "title": "[prototype] torch.library.register_aot_impl: compile DSL kernels into AOTI via TVM-FFI",
-      "author": "drisspg",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-27T22:07:41Z",
-      "updated_at": "2026-12-27T05:34:50Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/202304",
-      "labels": [
-        "Stale",
-        "module: inductor",
-        "ciflow/inductor",
-        "ciflow/torchtitan"
-      ],
-      "draft": true
-    },
-    {
-      "number": 211094,
-      "title": "[ROCm] Use rocBLAS for fp32 GEMM on gfx1100 when hipBLASLt is only the default",
-      "author": "sbmthakur",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T03:04:00Z",
-      "updated_at": "2026-12-26T18:31:23Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/211094",
-      "labels": [
-        "module: rocm",
-        "open source",
-        "release notes: rocm",
-        "ciflow/rocm-mi300",
-        "ciflow/h100",
-        "ciflow/b200"
-      ],
-      "draft": false
-    },
-    {
-      "number": 195511,
-      "title": "[CUDA] Extract capture DAG reachability from caching allocator",
-      "author": "eee4017",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-31T22:42:40Z",
-      "updated_at": "2026-12-26T01:36:51Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/195511",
-      "labels": [
-        "open source",
-        "Stale",
-        "release notes: cuda"
-      ],
-      "draft": true
-    },
-    {
-      "number": 209774,
-      "title": "[quantization] Match kernel rounding in fused observer fake-quant test references",
-      "author": "fjankovi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T16:54:59Z",
-      "updated_at": "2026-12-25T17:30:58Z",
-      "html_url": "https://github.com/pytorch/pytorch/pull/209774",
-      "labels": [
-        "module: rocm",
-        "triaged",
-        "open source",
-        "release notes: quantization",
-        "topic: not user facing",
-        "bot-triaged",
-        "ready for review"
       ],
       "draft": false
     },

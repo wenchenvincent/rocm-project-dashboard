@@ -3,58 +3,66 @@
 All tracked PRs across projects, grouped by project.
 
 ## pytorch (Upstream Watch)
-Repo: `pytorch/pytorch` | Last collected: 2026-12-28T18:15:33Z
+Repo: `pytorch/pytorch` | Last collected: 2026-12-29T16:02:32Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#208404](https://github.com/pytorch/pytorch/pull/208404) | [inductor] Declare online-softmax support per backend and ma... | @will-fix-later | open | 2026-12-07 | 2026-12-28 |
-| [#209833](https://github.com/pytorch/pytorch/pull/209833) | [inductor] Loop over column chunks in mix-order kernels whos... | @romanmeta | open | 2026-12-15 | 2026-12-28 |
-| [#208917](https://github.com/pytorch/pytorch/pull/208917) | [inductor] batch_invariant: auto-mark user-input batch dim a... | @devanshi-code18 | open | 2026-12-09 | 2026-12-28 |
-| [#198381](https://github.com/pytorch/pytorch/pull/198381) | [CUDA] Add deterministic trilinear3d backward | @shuo-ouyang | open | 2026-09-23 | 2026-12-28 |
-| [#206855](https://github.com/pytorch/pytorch/pull/206855) | [Test][XPU] Enable missing core tests on XPU | @daisyden | open | 2026-11-27 | 2026-12-28 |
-| [#211335](https://github.com/pytorch/pytorch/pull/211335) | [XPU][Test] Restrict failing XPU cases in test/test_nn.py wi... | @Stonepia | open | 2026-12-28 | 2026-12-28 |
-| [#210792](https://github.com/pytorch/pytorch/pull/210792) | [autograd] Raise in double backward through intermediates sa... | @pedrocormann | open | 2026-12-22 | 2026-12-28 |
-| [#211572](https://github.com/pytorch/pytorch/pull/211572) | [ROCm] Allocate NCCLSymmetricMemory peer tables from the set... | @pablo-garay | draft | 2026-12-28 | 2026-12-28 |
-| [#203373](https://github.com/pytorch/pytorch/pull/203373) | Enable more binary ufuncs tests on XPU | @AKloniecki | open | 2026-11-04 | 2026-12-28 |
-| [#201138](https://github.com/pytorch/pytorch/pull/201138) | [ROCm][CI] Remove unused amd-dpx runner-determinator experim... | @amdfaa | draft | 2026-10-16 | 2026-12-28 |
-| [#211577](https://github.com/pytorch/pytorch/pull/211577) | [test_nn] Use @onlyCUDA on ROCm-only grid_sample_2d_backward... | @frangelb | open | 2026-12-28 | 2026-12-28 |
-| [#210240](https://github.com/pytorch/pytorch/pull/210240) | [c10d][UCC] Fix input shape in test_reduce_scatter_base_basi... | @michael132 | open | 2026-12-18 | 2026-12-28 |
-| [#211275](https://github.com/pytorch/pytorch/pull/211275) | [Inductor] Guard FlexAttention's TMA alignment checks and co... | @jananisriram | open | 2026-12-27 | 2026-12-28 |
-| [#207763](https://github.com/pytorch/pytorch/pull/207763) | [CUDA graphs] Preserve original exception when capture clean... | @SynthReaper | open | 2026-12-03 | 2026-12-28 |
-| [#198790](https://github.com/pytorch/pytorch/pull/198790) | [lintrunner] Add PUBLIC_API_CHECKS for scoped public API che... | @KaiOnCode | open | 2026-09-27 | 2026-12-28 |
-| [#203229](https://github.com/pytorch/pytorch/pull/203229) | [CPU] Add USE_MKLDNN_ZENDNN to build oneDNN with ZenDNN | @naveenthangudu | open | 2026-11-03 | 2026-12-28 |
-| [#202314](https://github.com/pytorch/pytorch/pull/202314) | [PyTorch][ROCm] Remove unreachable breaks after cuSPARSELt d... | @SeaTuKeMa | open | 2026-10-27 | 2026-12-28 |
-| [#193636](https://github.com/pytorch/pytorch/pull/193636) | Migrate the CUDA 13 py3.10 CI image to gcc13 | @tinglvv | open | 2026-08-14 | 2026-12-28 |
-| [#202321](https://github.com/pytorch/pytorch/pull/202321) | [optim] Capture foreach Adam with device Tensor betas | @Lev7us | open | 2026-10-28 | 2026-12-28 |
-| [#189247](https://github.com/pytorch/pytorch/pull/189247) | Register _foreach_clone XPU dispatch | @msnliu | open | 2026-07-08 | 2026-12-28 |
-| [#208192](https://github.com/pytorch/pytorch/pull/208192) | [ROCm] Speed up cumsum/cumprod/logcumsumexp on a few long ro... | @anatoliylitv | open | 2026-12-04 | 2026-12-28 |
-| [#198188](https://github.com/pytorch/pytorch/pull/198188) | [scaled_mm] Report the TN-only block-scaled layout restricti... | @krllx | open | 2026-09-22 | 2026-12-28 |
-| [#187778](https://github.com/pytorch/pytorch/pull/187778) | Flatten all_to_all_nd copy to fix narrow-row throughput | @kwen2501 | open | 2026-06-20 | 2026-12-28 |
-| [#203455](https://github.com/pytorch/pytorch/pull/203455) | [Inductor] Lower segment_reduce forward to a jagged reductio... | @nullplay | open | 2026-11-04 | 2026-12-28 |
-| [#205732](https://github.com/pytorch/pytorch/pull/205732) | Introduce stateless shard-invariant init kernels | @jbschlosser | open | 2026-11-19 | 2026-12-28 |
-| [#204647](https://github.com/pytorch/pytorch/pull/204647) | [ROCm] Fall back to rocBLAS for _int_mm on archs without hip... | @anaathan | open | 2026-11-12 | 2026-12-28 |
-| [#209355](https://github.com/pytorch/pytorch/pull/209355) | Use warp-shuffle scan in CUDA cummax/cummin innermost-dim ke... | @djsaunde | open | 2026-12-12 | 2026-12-28 |
+| [#211261](https://github.com/pytorch/pytorch/pull/211261) | [inductor] Round bf16/fp16 comparison operands to their dtyp... | @fr3on | open | 2026-12-27 | 2026-12-29 |
+| [#203229](https://github.com/pytorch/pytorch/pull/203229) | [CPU] Add USE_MKLDNN_ZENDNN to build oneDNN with ZenDNN | @naveenthangudu | open | 2026-11-03 | 2026-12-29 |
+| [#209646](https://github.com/pytorch/pytorch/pull/209646) | [no-ci] [CI][CD] Configure builds through variant presets | @zklaus | draft | 2026-12-14 | 2026-12-29 |
+| [#209642](https://github.com/pytorch/pytorch/pull/209642) | [no-ci] Bind PYTORCH_VARIANT to its CMake configure preset | @zklaus | draft | 2026-12-14 | 2026-12-29 |
+| [#209641](https://github.com/pytorch/pytorch/pull/209641) | Add CMake configure presets for the build variants | @zklaus | open | 2026-12-14 | 2026-12-29 |
+| [#209647](https://github.com/pytorch/pytorch/pull/209647) | [no-ci] [CD] Take wheel dependencies from pyproject.toml | @zklaus | draft | 2026-12-14 | 2026-12-29 |
+| [#211225](https://github.com/pytorch/pytorch/pull/211225) | [inductor] Fix fake convolution_backward grad_weight layout ... | @leimao | open | 2026-12-26 | 2026-12-29 |
+| [#207130](https://github.com/pytorch/pytorch/pull/207130) | [CUDA] Avoid slow cuBLAS GEMM selection for SM120 BF16 | @cinnamonica02 | open | 2026-11-30 | 2026-12-29 |
+| [#209706](https://github.com/pytorch/pytorch/pull/209706) | [CUDAGraph] Unify conditional-capture state and teardown | @guanam | open | 2026-12-15 | 2026-12-29 |
+| [#192208](https://github.com/pytorch/pytorch/pull/192208) | [Testcase Refactoring] Migrate test_fsdp_tp_integration to d... | @li-lizhe | open | 2026-08-05 | 2026-12-29 |
+| [#206259](https://github.com/pytorch/pytorch/pull/206259) | Don't apply the uncoalesced-memory penalty to cache-resident... | @PatrykWilczewski | draft | 2026-11-23 | 2026-12-29 |
+| [#211280](https://github.com/pytorch/pytorch/pull/211280) | Fix torch.accelerator.synchronize() lazy-init no-op | @P-r-e-m-i-u-m | open | 2026-12-27 | 2026-12-29 |
+| [#191307](https://github.com/pytorch/pytorch/pull/191307) | [Testcase Refactoring] Make test_sharder device-generic and ... | @youlituao | open | 2026-07-28 | 2026-12-29 |
+| [#193340](https://github.com/pytorch/pytorch/pull/193340) | [Test] Decouple Triton heuristic tests from device selection | @ll-pen | draft | 2026-08-13 | 2026-12-29 |
+| [#210246](https://github.com/pytorch/pytorch/pull/210246) | [c10d][nccl2] Record the start event only when timing is ena... | @albmalamd | draft | 2026-12-18 | 2026-12-29 |
+| [#198352](https://github.com/pytorch/pytorch/pull/198352) | [Test] Split Triton heuristic test classes by hardware class... | @ll-pen | draft | 2026-09-23 | 2026-12-29 |
+| [#190867](https://github.com/pytorch/pytorch/pull/190867) | [RFC][Testcase Refactoring] Make distributed replicate tests... | @zhaiyaxing001 | open | 2026-07-23 | 2026-12-29 |
+| [#192713](https://github.com/pytorch/pytorch/pull/192713) | [Testcase Refactoring] Add hw_classification tags to test_ma... | @leewayx | open | 2026-08-10 | 2026-12-29 |
+| [#204204](https://github.com/pytorch/pytorch/pull/204204) | [Test][XPU] Enable `test_stream_creation_callback` for `XPU` | @dominikjastrzebskix | open | 2026-11-10 | 2026-12-29 |
+| [#190994](https://github.com/pytorch/pytorch/pull/190994) | [RFC] [Testcase Refactoring]Make distributed replicate mixed... | @zhaiyaxing001 | open | 2026-07-24 | 2026-12-29 |
+| [#193118](https://github.com/pytorch/pytorch/pull/193118) | [Testcase Refactoring] Decouple and classify torchinductor t... | @ll-pen | open | 2026-08-12 | 2026-12-29 |
+| [#210829](https://github.com/pytorch/pytorch/pull/210829) | [ROCm][CI] Split trunk mi350 inductor tests into 4 shards | @georgehong | open | 2026-12-22 | 2026-12-29 |
+| [#193346](https://github.com/pytorch/pytorch/pull/193346) | [Testcase Refactoring] Decouple Inductor utility tests by ha... | @ll-pen | open | 2026-08-13 | 2026-12-29 |
+| [#193537](https://github.com/pytorch/pytorch/pull/193537) | [Test] Add HardwareClassification to Triton helper tests | @ll-pen | open | 2026-08-14 | 2026-12-29 |
+| [#210856](https://github.com/pytorch/pytorch/pull/210856) | [functorch] Preserve GPU RNG semantics for chunked vmap with... | @chsu-amd | draft | 2026-12-23 | 2026-12-29 |
+| [#196280](https://github.com/pytorch/pytorch/pull/196280) | [CUDA] Add histogram and histogramdd kernels | @zupengwang | draft | 2026-09-08 | 2026-12-29 |
+| [#206620](https://github.com/pytorch/pytorch/pull/206620) | [ATen] Pack narrow rows per block in vectorized layer_norm/r... | @FelixFrenchFry | open | 2026-11-25 | 2026-12-29 |
+| [#201513](https://github.com/pytorch/pytorch/pull/201513) | Fail configure when an explicitly requested option cannot be... | @mycomputercrashsalot | open | 2026-10-20 | 2026-12-29 |
+| [#206853](https://github.com/pytorch/pytorch/pull/206853) | [Test][XPU] Enable missing inductor tests on XPU | @daisyden | open | 2026-11-27 | 2026-12-29 |
+| [#210451](https://github.com/pytorch/pytorch/pull/210451) | [inductor] flex decoding: choose a default config that keeps... | @almightychang | open | 2026-12-20 | 2026-12-29 |
+| [#211697](https://github.com/pytorch/pytorch/pull/211697) | [inductor] Keep mutated-argument copies out of autotune timi... | @desertfire | draft | 2026-12-29 | 2026-12-29 |
+| [#211058](https://github.com/pytorch/pytorch/pull/211058) | [ROCm][symm_mem] FlyDSL AsyncTP: FP8 with tensor-wise and ro... | @chinmaydk99 | draft | 2026-12-24 | 2026-12-29 |
+| [#207110](https://github.com/pytorch/pytorch/pull/207110) | [CPU] Add torch.backends.mkldnn.matmul.allow_fp16_accumulati... | @mriganks-amd | open | 2026-11-30 | 2026-12-29 |
+| [#208612](https://github.com/pytorch/pytorch/pull/208612) | [ROCm][CI] Remove DIND from the MI350 1-GPU benchmark and pe... | @amdfaa | draft | 2026-12-08 | 2026-12-29 |
+| [#211678](https://github.com/pytorch/pytorch/pull/211678) | [ATen] Vectorize strided CUDA elementwise ops along a contig... | @pdesupinski | open | 2026-12-29 | 2026-12-29 |
+| [#211675](https://github.com/pytorch/pytorch/pull/211675) | [Inductor] Treat non-positive autotune timings as invalid an... | @coryord15-ship-it | draft | 2026-12-29 | 2026-12-29 |
+| [#199916](https://github.com/pytorch/pytorch/pull/199916) | [ROCm] Rerun known-failure code skips in disabled-test mode | @amdfaa | draft | 2026-10-06 | 2026-12-29 |
+| [#209034](https://github.com/pytorch/pytorch/pull/209034) | [inductor] Enable scatter pre-aggregation on ROCm and remove... | @jataylo | open | 2026-12-10 | 2026-12-29 |
 | [#211222](https://github.com/pytorch/pytorch/pull/211222) | [CPU] Add AVX-512 NVFP4 support to scaled_mm and _scaled_mm | @dimitri91209 | open | 2026-12-26 | 2026-12-28 |
-| [#209932](https://github.com/pytorch/pytorch/pull/209932) | [Profiler][XPU] Link XPU kernels to CPU ops in on-demand tra... | @pponikox | open | 2026-12-16 | 2026-12-28 |
-| [#207809](https://github.com/pytorch/pytorch/pull/207809) | [CUDA] Build MSLK kernels with PyTorch's CUTLASS so they wor... | @cjolivier01 | open | 2026-12-03 | 2026-12-28 |
+| [#211572](https://github.com/pytorch/pytorch/pull/211572) | [ROCm] Allocate NCCLSymmetricMemory peer tables from the set... | @pablo-garay | draft | 2026-12-28 | 2026-12-28 |
+| [#201138](https://github.com/pytorch/pytorch/pull/201138) | [ROCm][CI] Remove unused amd-dpx runner-determinator experim... | @amdfaa | draft | 2026-10-16 | 2026-12-28 |
+| [#209355](https://github.com/pytorch/pytorch/pull/209355) | Use warp-shuffle scan in CUDA cummax/cummin innermost-dim ke... | @djsaunde | open | 2026-12-12 | 2026-12-28 |
+| [#198790](https://github.com/pytorch/pytorch/pull/198790) | [lintrunner] Add PUBLIC_API_CHECKS for scoped public API che... | @KaiOnCode | open | 2026-09-27 | 2026-12-28 |
+| [#202314](https://github.com/pytorch/pytorch/pull/202314) | [PyTorch][ROCm] Remove unreachable breaks after cuSPARSELt d... | @SeaTuKeMa | open | 2026-10-27 | 2026-12-28 |
+| [#202321](https://github.com/pytorch/pytorch/pull/202321) | [optim] Capture foreach Adam with device Tensor betas | @Lev7us | open | 2026-10-28 | 2026-12-28 |
+| [#208192](https://github.com/pytorch/pytorch/pull/208192) | [ROCm] Speed up cumsum/cumprod/logcumsumexp on a few long ro... | @anatoliylitv | open | 2026-12-04 | 2026-12-28 |
+| [#187778](https://github.com/pytorch/pytorch/pull/187778) | Flatten all_to_all_nd copy to fix narrow-row throughput | @kwen2501 | open | 2026-06-20 | 2026-12-28 |
+| [#204647](https://github.com/pytorch/pytorch/pull/204647) | [ROCm] Fall back to rocBLAS for _int_mm on archs without hip... | @anaathan | open | 2026-11-12 | 2026-12-28 |
 | [#208613](https://github.com/pytorch/pytorch/pull/208613) | [ROCm][CI] Run the ROCm manywheel test in the public builder... | @amdfaa | open | 2026-12-08 | 2026-12-28 |
-| [#208612](https://github.com/pytorch/pytorch/pull/208612) | [ROCm][CI] Remove DIND from the MI350 1-GPU benchmark and pe... | @amdfaa | draft | 2026-12-08 | 2026-12-28 |
-| [#199916](https://github.com/pytorch/pytorch/pull/199916) | [ROCm] Rerun known-failure code skips in disabled-test mode | @amdfaa | draft | 2026-10-06 | 2026-12-28 |
 | [#203782](https://github.com/pytorch/pytorch/pull/203782) | [inductor] Add Turin runner labels for nightly and periodic ... | @charan-ponnada | open | 2026-11-06 | 2026-12-28 |
-| [#207110](https://github.com/pytorch/pytorch/pull/207110) | [CPU] Add torch.backends.mkldnn.matmul.allow_fp16_accumulati... | @mriganks-amd | open | 2026-11-30 | 2026-12-28 |
 | [#210851](https://github.com/pytorch/pytorch/pull/210851) | [ROCm] Generate Ninja depfiles for HIP extensions | @CJstate | open | 2026-12-23 | 2026-12-28 |
 | [#209080](https://github.com/pytorch/pytorch/pull/209080) | [ROCm] Fix float64 softmax precision for long last dimension... | @LiRunGuo | open | 2026-12-10 | 2026-12-28 |
 | [#209302](https://github.com/pytorch/pytorch/pull/209302) | [ROCm] Raise the single-precision SVD recompute threshold | @demandal25 | open | 2026-12-12 | 2026-12-28 |
 | [#210821](https://github.com/pytorch/pytorch/pull/210821) | [ROCm][TunableOp] Dispatch ScaledGemmTunableOp on params.a_d... | @Krilliac | open | 2026-12-22 | 2026-12-28 |
 | [#211317](https://github.com/pytorch/pytorch/pull/211317) | [ROCm] Fall back to the default grouped GEMM when legacy CK ... | @jaewonchoiphd | draft | 2026-12-28 | 2026-12-28 |
-| [#211286](https://github.com/pytorch/pytorch/pull/211286) | [cuda] Re-search the allocator pool after release_cached_blo... | @jaewonchoiphd | draft | 2026-12-27 | 2026-12-27 |
 | [#200774](https://github.com/pytorch/pytorch/pull/200774) | [ROCm] Make expandable segment mapping failures retryable | @zihaomu | open | 2026-10-13 | 2026-12-27 |
-| [#210673](https://github.com/pytorch/pytorch/pull/210673) | [ROCM] Digamma speed up by using working type for negative-i... | @anatoliylitv | open | 2026-12-22 | 2026-12-27 |
-| [#206880](https://github.com/pytorch/pytorch/pull/206880) | Keep the DataLoader pin-memory thread's thread count local t... | @eilamc14 | open | 2026-11-27 | 2026-12-27 |
-| [#202304](https://github.com/pytorch/pytorch/pull/202304) | [prototype] torch.library.register_aot_impl: compile DSL ker... | @drisspg | draft | 2026-10-27 | 2026-12-27 |
-| [#211094](https://github.com/pytorch/pytorch/pull/211094) | [ROCm] Use rocBLAS for fp32 GEMM on gfx1100 when hipBLASLt i... | @sbmthakur | open | 2026-12-25 | 2026-12-26 |
-| [#195511](https://github.com/pytorch/pytorch/pull/195511) | [CUDA] Extract capture DAG reachability from caching allocat... | @eee4017 | draft | 2026-08-31 | 2026-12-26 |
-| [#209774](https://github.com/pytorch/pytorch/pull/209774) | [quantization] Match kernel rounding in fused observer fake-... | @fjankovi | open | 2026-12-15 | 2026-12-25 |
 | [#201197](https://github.com/pytorch/pytorch/pull/201197) | [Pipeline] Use microbatched reference in test_schedule_relea... | @pytorchbot | merged | 2026-10-16 | 2026-12-17 |
 | [#200896](https://github.com/pytorch/pytorch/pull/200896) | [c10d][nccl2] Fix nccl symmetric mempool registration for nc... | @pytorchbot | merged | 2026-10-14 | 2026-12-15 |
 | [#208483](https://github.com/pytorch/pytorch/pull/208483) | [ROCm] Loosen bf16 tolerance in CK SDPA head-dim gradient te... | @pytorchbot | merged | 2026-12-07 | 2026-12-14 |
@@ -108,7 +116,7 @@ Repo: `pytorch/pytorch` | Last collected: 2026-12-28T18:15:33Z
 | [#164163](https://github.com/pytorch/pytorch/pull/164163) | Skip test_conv3d_cudnn_broken on ROCM | @pytorchbot | merged | 2025-09-29 | 2025-10-30 |
 
 ## jax (Upstream Watch)
-Repo: `jax-ml/jax` | Last collected: 2026-12-28T18:15:41Z
+Repo: `jax-ml/jax` | Last collected: 2026-12-29T16:02:39Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
@@ -162,134 +170,139 @@ Repo: `jax-ml/jax` | Last collected: 2026-12-28T18:15:41Z
 | [#37085](https://github.com/jax-ml/jax/pull/37085) | Upgrade upstream ROCm CI from 7.2.0 to 7.2.2 | @Ruturaj4 | draft | 2026-04-22 | 2026-04-29 |
 
 ## vllm (Upstream Watch)
-Repo: `vllm-project/vllm` | Last collected: 2026-12-28T18:15:54Z
+Repo: `vllm-project/vllm` | Last collected: 2026-12-29T16:02:51Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#70739](https://github.com/vllm-project/vllm/pull/70739) | [Bugfix][Benchmark] Count generated tokens in Hugging Face t... | @anuj0206 | open | 2026-11-30 | 2026-12-28 |
-| [#73887](https://github.com/vllm-project/vllm/pull/73887) | [Kernel][Perf] Avoid per-tile FP32 conversion and fold per-t... | @12243906 | open | 2026-12-12 | 2026-12-28 |
-| [#78319](https://github.com/vllm-project/vllm/pull/78319) | [V1][Sampler] Add DRY sampling as a built-in MRV2 logits pro... | @Ajay702 | open | 2026-12-27 | 2026-12-28 |
-| [#59102](https://github.com/vllm-project/vllm/pull/59102) | [Bugfix][NIXL] Re-save the block that straddles a chunked-pr... | @sohom-cs | open | 2026-09-28 | 2026-12-28 |
-| [#78165](https://github.com/vllm-project/vllm/pull/78165) | [Bugfix][Build] Honor explicit non-ROCm wheel variants on RO... | @conboy | open | 2026-12-27 | 2026-12-28 |
-| [#77934](https://github.com/vllm-project/vllm/pull/77934) | [Bugfix][DSv4.1] Read mHC mixes after griddepcontrol.wait in... | @ShiboXing | open | 2026-12-25 | 2026-12-28 |
-| [#62418](https://github.com/vllm-project/vllm/pull/62418) | [Bugfix][Multimodal] Match mistral_common's EXIF handling fo... | @reda-maizate | open | 2026-10-19 | 2026-12-28 |
-| [#77456](https://github.com/vllm-project/vllm/pull/77456) | [KV Connector] Support range loads in the native CPU Offload... | @AmitEtelis | open | 2026-12-24 | 2026-12-28 |
-| [#61760](https://github.com/vllm-project/vllm/pull/61760) | [Kernel][Attention] Split-K for non-causal speculative rows;... | @zhentaocc | open | 2026-10-15 | 2026-12-28 |
-| [#78331](https://github.com/vllm-project/vllm/pull/78331) | [Spec Decode] Add calibrated DFlash-2 Tree-16 speculation wi... | @stuchapin909 | open | 2026-12-27 | 2026-12-28 |
-| [#69959](https://github.com/vllm-project/vllm/pull/69959) | [Core] kv-cache-host-pinned: allow bidirectional KV transfer... | @aijanai | open | 2026-11-25 | 2026-12-28 |
-| [#73874](https://github.com/vllm-project/vllm/pull/73874) | [Bugfix][Attention] Cast max_query_len to Python int and win... | @Banana889 | merged | 2026-12-12 | 2026-12-28 |
-| [#77211](https://github.com/vllm-project/vllm/pull/77211) | [Bugfix][KV Offload] Populate extra_keys on self-describing ... | @MRX1Asuka | open | 2026-12-23 | 2026-12-28 |
-| [#77709](https://github.com/vllm-project/vllm/pull/77709) | [Bugfix][ROCm] Count the DSA MoE output once under TP with D... | @chao-xu-spec | open | 2026-12-25 | 2026-12-28 |
-| [#68491](https://github.com/vllm-project/vllm/pull/68491) | [Model Loader] Enable the EP weight filter by default and sk... | @anish-shanbhag | open | 2026-11-18 | 2026-12-28 |
-| [#75789](https://github.com/vllm-project/vllm/pull/75789) | [Bugfix][KV Offload] Keep shared submitted promotions when a... | @yigitkucuk | open | 2026-12-19 | 2026-12-28 |
-| [#75980](https://github.com/vllm-project/vllm/pull/75980) | [ROCm][Perf][DSv4.1] Mono: faster decode steps of one to thr... | @amd-Wang-TianLe | open | 2026-12-20 | 2026-12-28 |
-| [#71834](https://github.com/vllm-project/vllm/pull/71834) | [ROCm][RDNA] Decide TRITON_ATTN split-KV decode in the metad... | @nemanjaudovic | draft | 2026-12-04 | 2026-12-28 |
-| [#74649](https://github.com/vllm-project/vllm/pull/74649) | [KV Connector] Declare per-layer KV hook use; refuse hook-de... | @mpashkovskii | open | 2026-12-15 | 2026-12-28 |
-| [#70612](https://github.com/vllm-project/vllm/pull/70612) | [CPU] Support custom logits processors in the non-Triton CPU... | @BachNg311 | open | 2026-11-29 | 2026-12-28 |
-| [#73228](https://github.com/vllm-project/vllm/pull/73228) | [CPU][Perf] Optimize AVX-512 fast_exp/softmax and fuse AMX/A... | @tianmu-li | open | 2026-12-10 | 2026-12-28 |
-| [#76800](https://github.com/vllm-project/vllm/pull/76800) | [ROCm][Perf][MiniMax-M3] --monokernel: FFN launch on MI300X ... | @Puyuan-Yang | open | 2026-12-22 | 2026-12-28 |
-| [#78537](https://github.com/vllm-project/vllm/pull/78537) | [Bugfix][Model] Lazily import vllm.platforms.rocm in Kimi-K3... | @its-amann | open | 2026-12-28 | 2026-12-28 |
-| [#73557](https://github.com/vllm-project/vllm/pull/73557) | [Compile] Allow @support_torch_compile to opt into per-insta... | @CarrotSwordsman | open | 2026-12-11 | 2026-12-28 |
-| [#77847](https://github.com/vllm-project/vllm/pull/77847) | [Bugfix][Tool Parser] ernie45: keep streaming tool calls who... | @njh1205 | draft | 2026-12-25 | 2026-12-28 |
-| [#74855](https://github.com/vllm-project/vllm/pull/74855) | [Bugfix][Parser] Flush deferred post-tool content in _single... | @njh1205 | open | 2026-12-16 | 2026-12-28 |
-| [#73301](https://github.com/vllm-project/vllm/pull/73301) | [MM] Support device-side image normalization for Kimi-VL | @MilkFeng | open | 2026-12-10 | 2026-12-28 |
-| [#75396](https://github.com/vllm-project/vllm/pull/75396) | [Bugfix][Core] Emit BlockRemoved only when a cache hash is f... | @Sifr-Dev | open | 2026-12-18 | 2026-12-28 |
-| [#76529](https://github.com/vllm-project/vllm/pull/76529) | [T2][DSv4.1] A `DecodeNumerics` adapter for the AMD mono FFN | @divakar-amd | open | 2026-12-21 | 2026-12-28 |
-| [#69957](https://github.com/vllm-project/vllm/pull/69957) | [Bugfix] Replace a FlashInfer autotune file saved under othe... | @dinhxuanvu | open | 2026-11-25 | 2026-12-28 |
-| [#77388](https://github.com/vllm-project/vllm/pull/77388) | [Perf][Warmup] Shard legacy FlashInfer autotune buckets acro... | @DillonnCN | open | 2026-12-24 | 2026-12-28 |
-| [#63083](https://github.com/vllm-project/vllm/pull/63083) | [Bugfix][Core] Set TRITON_CACHE_DIR at worker startup to sto... | @menglcai-amd | open | 2026-10-22 | 2026-12-28 |
-| [#76085](https://github.com/vllm-project/vllm/pull/76085) | [ROCm][Perf][Qwen4Exp] --monokernel: serve the split plan on... | @Puyuan-Yang | open | 2026-12-21 | 2026-12-28 |
-| [#72590](https://github.com/vllm-project/vllm/pull/72590) | [Metrics][SimpleCPU] Add warm occupancy and block lifetime m... | @esong-do | open | 2026-12-08 | 2026-12-28 |
-| [#77695](https://github.com/vllm-project/vllm/pull/77695) | [ROCm][Perf] HY4.1 Flash: run the IndexPool pool and query k... | @ZhengGong-amd | open | 2026-12-25 | 2026-12-28 |
-| [#76624](https://github.com/vllm-project/vllm/pull/76624) | [RL][MoE] Select a MoE backend that `sparse_nccl` can update... | @TDHSC | open | 2026-12-22 | 2026-12-28 |
-| [#75559](https://github.com/vllm-project/vllm/pull/75559) | [Bugfix][Benchmark] Fix padding for mixed-length Hugging Fac... | @bysdyc | merged | 2026-12-18 | 2026-12-28 |
-| [#70255](https://github.com/vllm-project/vllm/pull/70255) | [Spec Decode] Tensor parallelism for the context-aware spars... | @tanish-malekar | open | 2026-11-27 | 2026-12-28 |
-| [#70254](https://github.com/vllm-project/vllm/pull/70254) | [Core] Reject prefix match units off the Mamba checkpoint al... | @tanish-malekar | open | 2026-11-27 | 2026-12-28 |
-| [#78096](https://github.com/vllm-project/vllm/pull/78096) | [CI] Warn when an AMD specialized decode has no numerics tes... | @divakar-amd | draft | 2026-12-26 | 2026-12-28 |
-| [#76946](https://github.com/vllm-project/vllm/pull/76946) | [Kernel] Add LinearKernelOracle and init_linear_kernel for t... | @mgoin | open | 2026-12-22 | 2026-12-28 |
-| [#78359](https://github.com/vllm-project/vllm/pull/78359) | [Perf][Kernel] Adaptive M-bucket dispatch for SM120 CUTLASS ... | @Thedaiyyds | open | 2026-12-28 | 2026-12-28 |
-| [#78318](https://github.com/vllm-project/vllm/pull/78318) | [Perf][Mistral5] Reduce FP8 indexer padding for long prefill... | @alexbi29 | open | 2026-12-27 | 2026-12-28 |
-| [#75029](https://github.com/vllm-project/vllm/pull/75029) | [ROCm] Enable AITER packed FP8 sparse MLA on gfx1250-strict | @jamesETsmith | open | 2026-12-16 | 2026-12-28 |
-| [#73632](https://github.com/vllm-project/vllm/pull/73632) | [Kernel][Batch Invariance] Add FlashInfer batch-invariant bf... | @feih-nv | open | 2026-12-11 | 2026-12-28 |
-| [#78135](https://github.com/vllm-project/vllm/pull/78135) | [Mamba][ReplaySSM] Persistent grid for prefix materializatio... | @arpera | open | 2026-12-26 | 2026-12-28 |
-| [#70447](https://github.com/vllm-project/vllm/pull/70447) | [Bugfix][ROCm][DSv4.1] Guard AMD decoder replay on swa_cache... | @charlie12345 | open | 2026-11-27 | 2026-12-28 |
-| [#75400](https://github.com/vllm-project/vllm/pull/75400) | [Model][ROCm] Mistral5 nemochonk gfx950 | @jamesETsmith | open | 2026-12-18 | 2026-12-28 |
-| [#69962](https://github.com/vllm-project/vllm/pull/69962) | [ROCm][Perf][MLA] AITER Gluon MLA decode: split rebalance an... | @lucas-santos-amd | draft | 2026-11-25 | 2026-12-28 |
-| [#78197](https://github.com/vllm-project/vllm/pull/78197) | [DSv4.1][Spec Decode] Skip the SWA-replay-trimmed rows in th... | @whx-sjtu | open | 2026-12-27 | 2026-12-28 |
-| [#64520](https://github.com/vllm-project/vllm/pull/64520) | [Bugfix] Fix MLA accuracy drop under DCP with RoPE + KV-cach... | @samuelkim7 | merged | 2026-10-29 | 2026-12-28 |
-| [#77792](https://github.com/vllm-project/vllm/pull/77792) | [KV Offload] Share direct-FS files with the FS tier for seve... | @lucamotz | draft | 2026-12-25 | 2026-12-28 |
-| [#74123](https://github.com/vllm-project/vllm/pull/74123) | [ROCm][DSv4.1] Run the gfx942 decode top-512 and indexer hoo... | @LiuYinfeng01 | open | 2026-12-14 | 2026-12-28 |
-| [#75800](https://github.com/vllm-project/vllm/pull/75800) | [ROCm][Perf][DSv4.1] Mono: faster first token on gfx942 (MI3... | @amd-Wang-TianLe | merged | 2026-12-19 | 2026-12-28 |
-| [#77921](https://github.com/vllm-project/vllm/pull/77921) | [ROCm][Perf][Qwen4Exp] Specialized decode (--monokernel) for... | @ndegirme | open | 2026-12-25 | 2026-12-28 |
-| [#73006](https://github.com/vllm-project/vllm/pull/73006) | [Kernel][ROCm] MXFP6 W6A16 linear kernel for gfx950 | @Koyingtw | merged | 2026-12-09 | 2026-12-28 |
-| [#78477](https://github.com/vllm-project/vllm/pull/78477) | [Docs][Agents] Prefer Platform capability hooks over hardcod... | @freyfwt | merged | 2026-12-28 | 2026-12-28 |
-| [#77286](https://github.com/vllm-project/vllm/pull/77286) | [Refactor][Multimodal] Reuse the renderer's multi-modal proc... | @Godmook | merged | 2026-12-23 | 2026-12-28 |
-| [#75470](https://github.com/vllm-project/vllm/pull/75470) | [Bugfix][Multimodal] Match `--allowed-media-domains` case-in... | @Anurag-5ingh | merged | 2026-12-18 | 2026-12-28 |
-| [#77280](https://github.com/vllm-project/vllm/pull/77280) | [Bugfix][Model] Build Gemma 4 and EmbeddingGemma 2 audio tow... | @ys-wu | merged | 2026-12-23 | 2026-12-28 |
-| [#77886](https://github.com/vllm-project/vllm/pull/77886) | [Bugfix][EC] Apply back-pressure when filesystem stores keep... | @yctimlin | merged | 2026-12-25 | 2026-12-28 |
-| [#46676](https://github.com/vllm-project/vllm/pull/46676) | [KERNEL][ROCm]Native HIP MXFP4(Compressed+Quark) (dense + Mo... | @JartX | open | 2026-06-25 | 2026-12-28 |
-| [#77178](https://github.com/vllm-project/vllm/pull/77178) | [Recipe] Mark Rust frontend unsupported for Mistral 5 Flash | @Davide95 | merged | 2026-12-23 | 2026-12-28 |
-| [#75429](https://github.com/vllm-project/vllm/pull/75429) | [ROCm][Structured Output][BugFix] ROCm 10.2: fix the MI355 D... | @rasmith | open | 2026-12-18 | 2026-12-28 |
-| [#78475](https://github.com/vllm-project/vllm/pull/78475) | [Bugfix][Model] Keep newlines inside the MiniCPM-V 4.7 canva... | @stefankoncarevic | merged | 2026-12-28 | 2026-12-28 |
-| [#77134](https://github.com/vllm-project/vllm/pull/77134) | [ROCm][Perf][Qwen4-35B-A3B] Capture prefill HIP graphs up to... | @jin-amd | open | 2026-12-23 | 2026-12-28 |
-| [#77712](https://github.com/vllm-project/vllm/pull/77712) | [Perf][KV Offload] Batch independent CPU store submissions | @kurunomochi | draft | 2026-12-25 | 2026-12-28 |
-| [#74688](https://github.com/vllm-project/vllm/pull/74688) | [Spec Decode] Rejection sampler: draw from p when the residu... | @mawong-amd | merged | 2026-12-15 | 2026-12-28 |
-| [#77515](https://github.com/vllm-project/vllm/pull/77515) | [ROCm] Bump AITER to v0.1.33, installed from AMD's release w... | @bogdan-petkovic | open | 2026-12-24 | 2026-12-28 |
-| [#78458](https://github.com/vllm-project/vllm/pull/78458) | [ROCm] Lower the extensible KV cache margin floor to 1 GiB r... | @bogdan-petkovic | merged | 2026-12-28 | 2026-12-28 |
-| [#78443](https://github.com/vllm-project/vllm/pull/78443) | [CI][ROCm] Skip test_unused_parallel_group_fails on ROCm, no... | @stefankoncarevic | merged | 2026-12-28 | 2026-12-28 |
-| [#68903](https://github.com/vllm-project/vllm/pull/68903) | [Feature][EC] Support Mooncake Store SSD offloading | @Akine-Ko | merged | 2026-11-20 | 2026-12-28 |
-| [#78201](https://github.com/vllm-project/vllm/pull/78201) | [ROCm][DSv4.1] Engram HIP VMM host table: find the GPU's NUM... | @whx-sjtu | open | 2026-12-27 | 2026-12-28 |
-| [#78397](https://github.com/vllm-project/vllm/pull/78397) | [Bugfix][XPU] Update DeepSeek-V4 SP ShardQ for ShardQMetadat... | @xinyu-intel | merged | 2026-12-28 | 2026-12-28 |
-| [#63568](https://github.com/vllm-project/vllm/pull/63568) | [ROCm][Perf] Add AITER FlashKDA prefill backend for GLM KDA | @eppaneamd | open | 2026-10-25 | 2026-12-28 |
-| [#77939](https://github.com/vllm-project/vllm/pull/77939) | [ROCm][Bugfix][Kernel] Saturate FP8 KV cache writes instead ... | @mawong-amd | open | 2026-12-25 | 2026-12-28 |
-| [#78353](https://github.com/vllm-project/vllm/pull/78353) | [Bugfix][Core] Restore termination stack dumps when watchdog... | @fingermelody | merged | 2026-12-28 | 2026-12-28 |
-| [#73905](https://github.com/vllm-project/vllm/pull/73905) | [Bugfix][Model] Guard head and return IntermediateTensors on... | @Banana889 | merged | 2026-12-12 | 2026-12-28 |
-| [#78203](https://github.com/vllm-project/vllm/pull/78203) | [Recipe] Fix minimum vLLM version for PaddleOCR-VL recipes | @DuYves886 | merged | 2026-12-27 | 2026-12-28 |
-| [#68603](https://github.com/vllm-project/vllm/pull/68603) | [Bugfix] Exclude dropped streaming inputs from the returned ... | @bzsuni | merged | 2026-11-19 | 2026-12-28 |
-| [#78471](https://github.com/vllm-project/vllm/pull/78471) | [MoE] Allow platform plugins to opt in to non-gated MoE | @freyfwt | merged | 2026-12-28 | 2026-12-28 |
-| [#78384](https://github.com/vllm-project/vllm/pull/78384) | [WIP][ROCm][Kernel] Add FlyDSL FP8 W8A16 linear layers for g... | @big-yellow-duck | draft | 2026-12-28 | 2026-12-28 |
-| [#76912](https://github.com/vllm-project/vllm/pull/76912) | [ROCm] Add AITER FlyDSL MXFP4 W4A16 linear backend for gfx11... | @big-yellow-duck | draft | 2026-12-22 | 2026-12-28 |
-| [#75182](https://github.com/vllm-project/vllm/pull/75182) | [Bugfix][Model] Load Qwen3.5 pooling checkpoints saved by Tr... | @nimdrak | merged | 2026-12-17 | 2026-12-28 |
-| [#69250](https://github.com/vllm-project/vllm/pull/69250) | [XPU] Fix GDN fp16 long-context readout overflow | @jinyouzhi | open | 2026-11-22 | 2026-12-28 |
-| [#78441](https://github.com/vllm-project/vllm/pull/78441) | [ROCm][Bugfix][KV Connector] Send cancel to the prefill when... | @kliuae | open | 2026-12-28 | 2026-12-28 |
-| [#67507](https://github.com/vllm-project/vllm/pull/67507) | [ROCm][Bugfix][Kimi-K3.1] Let the DSpark draft start on gfx9... | @xaguilar-amd | open | 2026-11-13 | 2026-12-28 |
-| [#77694](https://github.com/vllm-project/vllm/pull/77694) | [ROCm][Perf] HY4.1 Flash: select the IndexPool groups in one... | @ZhengGong-amd | merged | 2026-12-25 | 2026-12-28 |
-| [#77432](https://github.com/vllm-project/vllm/pull/77432) | [ROCm][Perf] HY4.1 Flash: fuse M-RoPE and the Q/KV RMSNorms ... | @ZhengGong-amd | merged | 2026-12-24 | 2026-12-28 |
-| [#61848](https://github.com/vllm-project/vllm/pull/61848) | [ROCm][Distributed] Enable custom all-reduce on RDNA4 over P... | @umarkovi-amd | open | 2026-10-15 | 2026-12-28 |
+| [#69879](https://github.com/vllm-project/vllm/pull/69879) | [ROCm][Perf] gfx1100: use wvSplitK for decode GEMMs with 6-8... | @Shan2L | open | 2026-11-25 | 2026-12-29 |
+| [#78550](https://github.com/vllm-project/vllm/pull/78550) | [KV Offload] Let a cpu.retain lease cover chunks that are st... | @sohom-cs | open | 2026-12-28 | 2026-12-29 |
+| [#66569](https://github.com/vllm-project/vllm/pull/66569) | [Feature][KV Connector] Add a KV compatibility identity enfo... | @albertoperdomo2 | open | 2026-11-09 | 2026-12-29 |
+| [#78804](https://github.com/vllm-project/vllm/pull/78804) | [Refactor][Attention] Replace ShardQ flags with query shard ... | @LucasWilkinson | draft | 2026-12-29 | 2026-12-29 |
+| [#67060](https://github.com/vllm-project/vllm/pull/67060) | [Bugfix][Offload] Pin UVA-offloaded weights directly at thei... | @francesco-bertolotti | open | 2026-11-11 | 2026-12-29 |
+| [#78122](https://github.com/vllm-project/vllm/pull/78122) | [Bugfix][Frontend] Choose chat content format per message in... | @Apartman36 | open | 2026-12-26 | 2026-12-29 |
+| [#70640](https://github.com/vllm-project/vllm/pull/70640) | [Bugfix][Benchmark] Validate metric percentiles before sendi... | @f1052063 | open | 2026-11-29 | 2026-12-29 |
+| [#64157](https://github.com/vllm-project/vllm/pull/64157) | [Bugfix][CPU Offloading] Fix CPU offloading for GGUF models ... | @jeniag | open | 2026-10-27 | 2026-12-29 |
+| [#69825](https://github.com/vllm-project/vllm/pull/69825) | [ROCm][Build] Declare every file hipify writes as a byproduc... | @Shan2L | open | 2026-11-25 | 2026-12-29 |
+| [#70499](https://github.com/vllm-project/vllm/pull/70499) | [KV Offload] Act on prefetch hints instead of waiting for th... | @liteboy-bit | open | 2026-11-28 | 2026-12-29 |
+| [#73994](https://github.com/vllm-project/vllm/pull/73994) | [Bugfix] Keep UVA-offloaded weights offloaded when post-load... | @SuperHotDogCat | open | 2026-12-13 | 2026-12-29 |
+| [#73970](https://github.com/vllm-project/vllm/pull/73970) | [Bugfix][Determinism] Enforce IEEE FP32 precision in batch_i... | @Phil-Fan | open | 2026-12-13 | 2026-12-29 |
+| [#60909](https://github.com/vllm-project/vllm/pull/60909) | [Bugfix] Pin long-lived host buffers at their exact size | @lobo235 | open | 2026-10-09 | 2026-12-29 |
+| [#72371](https://github.com/vllm-project/vllm/pull/72371) | [Offloader] Skip online-quantized meta weights in the prefet... | @Kh4L | open | 2026-12-07 | 2026-12-29 |
+| [#77818](https://github.com/vllm-project/vllm/pull/77818) | [Perf][KV Offload] Reduce CPU overhead on scheduler store an... | @6Riemann9 | open | 2026-12-25 | 2026-12-29 |
+| [#75485](https://github.com/vllm-project/vllm/pull/75485) | [Bugfix][Offloader] Keep host-resident parameters on CPU dur... | @jianzs | merged | 2026-12-18 | 2026-12-29 |
+| [#73380](https://github.com/vllm-project/vllm/pull/73380) | [KV Offload] Report and survive copy failures on the offload... | @RobertLucian | open | 2026-12-10 | 2026-12-29 |
+| [#74729](https://github.com/vllm-project/vllm/pull/74729) | [Bugfix][Rust Frontend] Preprocess audio clips individually ... | @lucasbelvedere | open | 2026-12-15 | 2026-12-29 |
+| [#75961](https://github.com/vllm-project/vllm/pull/75961) | [Perf][Scheduler] Skip unnecessary encoder work during decod... | @CrazyHZM | open | 2026-12-20 | 2026-12-29 |
+| [#78799](https://github.com/vllm-project/vllm/pull/78799) | [Bugfix][Transformers] Preserve unpadded image layout after ... | @XiaJianbing150 | open | 2026-12-29 | 2026-12-29 |
+| [#78797](https://github.com/vllm-project/vllm/pull/78797) | [Bugfix][KV Offload] Protect pending stores from unordered M... | @1ucayu | open | 2026-12-29 | 2026-12-29 |
+| [#77590](https://github.com/vllm-project/vllm/pull/77590) | [Model] Add ViT full CUDA Graph support for Muse-Glimmer / M... | @GalaxyLu | open | 2026-12-24 | 2026-12-29 |
+| [#73217](https://github.com/vllm-project/vllm/pull/73217) | [KV Offload] Store TP-replicated KV groups once and size CPU... | @sungsooha | open | 2026-12-10 | 2026-12-29 |
+| [#78697](https://github.com/vllm-project/vllm/pull/78697) | [Bugfix][DeepSeek-V4.1] Retain full compressor ring tail und... | @Ankit847234 | merged | 2026-12-29 | 2026-12-29 |
+| [#77359](https://github.com/vllm-project/vllm/pull/77359) | [KV Offload] Validate remaining offload options at startup | @Heman10x-NGU | open | 2026-12-24 | 2026-12-29 |
+| [#78678](https://github.com/vllm-project/vllm/pull/78678) | [Bugfix][KV Offload] Measure direct FS transfer time at I/O ... | @waizuichougou | open | 2026-12-29 | 2026-12-29 |
+| [#77848](https://github.com/vllm-project/vllm/pull/77848) | [Spec Decode][ROCm][Muse Spark] DFlash: project only the con... | @mawong-amd | open | 2026-12-25 | 2026-12-29 |
+| [#75789](https://github.com/vllm-project/vllm/pull/75789) | [Bugfix][KV Offload] Keep shared submitted promotions when a... | @yigitkucuk | open | 2026-12-19 | 2026-12-29 |
+| [#78393](https://github.com/vllm-project/vllm/pull/78393) | [Bugfix][KV Offload] Move ARC ghost hits to T2 | @sohom-cs | merged | 2026-12-28 | 2026-12-29 |
+| [#74070](https://github.com/vllm-project/vllm/pull/74070) | [Kernel] Deterministic, index-ordered top_k_per_row without ... | @carmenlok | open | 2026-12-13 | 2026-12-29 |
+| [#73680](https://github.com/vllm-project/vllm/pull/73680) | [Determinism] Support batch-invariant FlashInfer sparse MLA ... | @ylwang0701 | open | 2026-12-11 | 2026-12-29 |
+| [#74063](https://github.com/vllm-project/vllm/pull/74063) | [Bugfix][Batch Invariance] Warm batch-invariant matmul speci... | @devanshi-code18 | open | 2026-12-13 | 2026-12-29 |
+| [#75840](https://github.com/vllm-project/vllm/pull/75840) | [Bugfix][Determinism] Keep fp32 accumulation in unfused addm... | @Thysrael | open | 2026-12-19 | 2026-12-29 |
+| [#72492](https://github.com/vllm-project/vllm/pull/72492) | [Bugfix][Determinism] Tile mean_kernel's launch grid over (M... | @vllmellm | open | 2026-12-07 | 2026-12-29 |
+| [#77736](https://github.com/vllm-project/vllm/pull/77736) | [KV Offload] Batch tier lookups for commit and claim | @JimmyWang6 | open | 2026-12-25 | 2026-12-29 |
+| [#77746](https://github.com/vllm-project/vllm/pull/77746) | [Model][DSv4.1] Remove dead Hopper and Ampere kernels introd... | @wtdcode | open | 2026-12-25 | 2026-12-29 |
+| [#78572](https://github.com/vllm-project/vllm/pull/78572) | [Bugfix][Batch Invariance][Benchmark] Enable benchmarking on... | @poytaytoy | open | 2026-12-28 | 2026-12-29 |
+| [#78515](https://github.com/vllm-project/vllm/pull/78515) | [Bugfix][ROCm] Do not treat gfx1201 as SM120 in get_paged_mq... | @vito-lin-dev | open | 2026-12-28 | 2026-12-29 |
+| [#78062](https://github.com/vllm-project/vllm/pull/78062) | [KV Offload][P2P] Pass the prefix caching hash algorithm to ... | @v9ai | open | 2026-12-26 | 2026-12-29 |
+| [#78183](https://github.com/vllm-project/vllm/pull/78183) | [Bugfix][KV Offload] Release the last async lookup batch bef... | @jaymedcx | merged | 2026-12-27 | 2026-12-29 |
+| [#74191](https://github.com/vllm-project/vllm/pull/74191) | [Tests][KV Offload] Add TP2/TP4 DCP2 canonical mapping byte ... | @Gwatermelon | merged | 2026-12-14 | 2026-12-29 |
+| [#77912](https://github.com/vllm-project/vllm/pull/77912) | [Bugfix][V1] Preserve attention logit soft-capping in FlashI... | @aSleepyTree | open | 2026-12-25 | 2026-12-29 |
+| [#71586](https://github.com/vllm-project/vllm/pull/71586) | [ROCm][Perf] Muse Spark: AITER MegaMoE for token-sharded pre... | @amd-mghanimi | draft | 2026-12-03 | 2026-12-29 |
+| [#76101](https://github.com/vllm-project/vllm/pull/76101) | [ROCm][Perf][DSv4.1] amd_kernels route wq_b_rope: wq_b with ... | @whx-sjtu | open | 2026-12-21 | 2026-12-29 |
+| [#69479](https://github.com/vllm-project/vllm/pull/69479) | [ROCm][Qwen4Exp] Support PLE disk offload on ROCm | @amd-satre | open | 2026-11-23 | 2026-12-29 |
+| [#70612](https://github.com/vllm-project/vllm/pull/70612) | [CPU] Support custom logits processors in the non-Triton CPU... | @BachNg311 | merged | 2026-11-29 | 2026-12-29 |
+| [#71502](https://github.com/vllm-project/vllm/pull/71502) | [Frontend][DeepSeek-V4.1] Use the prefix token cache in the ... | @whx-sjtu | open | 2026-12-03 | 2026-12-29 |
+| [#72740](https://github.com/vllm-project/vllm/pull/72740) | [ROCm][Perf] Muse Spark: AITER MegaMoE for token-sharded pre... | @mjkvaak-amd | draft | 2026-12-08 | 2026-12-29 |
+| [#78528](https://github.com/vllm-project/vllm/pull/78528) | [Bugfix][Model] Load Qwen3.5 MoE pooling checkpoints saved b... | @smasoudrezvani | open | 2026-12-28 | 2026-12-29 |
+| [#71377](https://github.com/vllm-project/vllm/pull/71377) | [Perf][Mamba2] Fuse grouped gated RMSNorm for rank-local ten... | @jeremylyn0001-sudo | open | 2026-12-02 | 2026-12-29 |
+| [#69160](https://github.com/vllm-project/vllm/pull/69160) | [Perf][Kernel] Defer GDN spec decode state stores in the fus... | @ZacharyZcR | open | 2026-11-21 | 2026-12-29 |
+| [#75980](https://github.com/vllm-project/vllm/pull/75980) | [ROCm][Perf][DSv4.1] Mono: faster decode steps of one to thr... | @amd-Wang-TianLe | open | 2026-12-20 | 2026-12-29 |
+| [#75199](https://github.com/vllm-project/vllm/pull/75199) | [ROCm][MiniMax-M3] Add MoRI MegaMoE experts (--moe-backend m... | @ChengYM5685 | draft | 2026-12-17 | 2026-12-29 |
+| [#64325](https://github.com/vllm-project/vllm/pull/64325) | [ROCm][Perf] Defer GDN spec decode state stores in the Trito... | @zhentaocc | open | 2026-10-28 | 2026-12-29 |
+| [#77218](https://github.com/vllm-project/vllm/pull/77218) | [ROCm][MiniMax-M3] Run the MoE layers on AITER MegaMoE (--mo... | @ChengYM5685 | draft | 2026-12-23 | 2026-12-29 |
+| [#61434](https://github.com/vllm-project/vllm/pull/61434) | [Perf][Spec Decode] Defer GDN spec decode state stores to th... | @zhentaocc | open | 2026-10-13 | 2026-12-29 |
+| [#78349](https://github.com/vllm-project/vllm/pull/78349) | [ROCm][Perf][DSv4.1] Prefill indexer top-512 on amd-kernels ... | @whx-sjtu | draft | 2026-12-28 | 2026-12-29 |
+| [#77320](https://github.com/vllm-project/vllm/pull/77320) | [ROCm][Bugfix] Re-shuffle AITER MegaMoE weights on weight re... | @Rohan138 | open | 2026-12-23 | 2026-12-29 |
+| [#77515](https://github.com/vllm-project/vllm/pull/77515) | [ROCm] Bump AITER to v0.1.33, installed from AMD's release w... | @bogdan-petkovic | open | 2026-12-24 | 2026-12-29 |
+| [#77955](https://github.com/vllm-project/vllm/pull/77955) | [Refactor][ReplaySSM] Share decode planning across Mamba2 an... | @wxsIcey | merged | 2026-12-26 | 2026-12-29 |
+| [#74869](https://github.com/vllm-project/vllm/pull/74869) | [ROCm][Perf][DSv4] MegaMoE: MXFP4 activations (A4W4) via --q... | @whx-sjtu | merged | 2026-12-16 | 2026-12-29 |
+| [#78586](https://github.com/vllm-project/vllm/pull/78586) | [ROCm][Bugfix][RL] Re-shuffle AITER MegaMoE weights in place... | @aoshen02 | merged | 2026-12-29 | 2026-12-29 |
+| [#78763](https://github.com/vllm-project/vllm/pull/78763) | [ROCm][Perf] Muse Glimmer: decode NVFP4 linears with one HIP... | @eppaneamd | draft | 2026-12-29 | 2026-12-29 |
+| [#78197](https://github.com/vllm-project/vllm/pull/78197) | [DSv4.1][Spec Decode] Skip the SWA-replay-trimmed rows in th... | @whx-sjtu | merged | 2026-12-27 | 2026-12-29 |
+| [#77510](https://github.com/vllm-project/vllm/pull/77510) | [KV Offload] Recommit a waiting load plan without rechecking... | @guan404ming | merged | 2026-12-24 | 2026-12-29 |
+| [#77921](https://github.com/vllm-project/vllm/pull/77921) | [ROCm][Perf][Qwen4Exp] Specialized decode (--monokernel) for... | @ndegirme | draft | 2026-12-25 | 2026-12-29 |
+| [#52233](https://github.com/vllm-project/vllm/pull/52233) | [Spec Decode] Cache adaptive verification profiles | @calvarado2004 | open | 2026-08-14 | 2026-12-29 |
+| [#78390](https://github.com/vllm-project/vllm/pull/78390) | [Bugfix][Rust Frontend] Match the Python frontend's /metrics... | @novaleolin | merged | 2026-12-28 | 2026-12-29 |
+| [#78739](https://github.com/vllm-project/vllm/pull/78739) | [CI][ROCm] Run the EC filesystem tiering tests on ROCm and m... | @stefankoncarevic | merged | 2026-12-29 | 2026-12-29 |
+| [#76765](https://github.com/vllm-project/vllm/pull/76765) | [Bugfix][Quantization] Allow a bare string for NVFP4 KV cach... | @jinhangchoi | merged | 2026-12-22 | 2026-12-29 |
+| [#71124](https://github.com/vllm-project/vllm/pull/71124) | [Bugfix][MRV2] Exclude vocabulary padding from sampled-token... | @HaoyangPing0324 | merged | 2026-12-01 | 2026-12-29 |
+| [#78601](https://github.com/vllm-project/vllm/pull/78601) | [Core][KV Cache] Decouple connectors and tests from KV cache... | @ZJY0516 | merged | 2026-12-29 | 2026-12-29 |
+| [#73143](https://github.com/vllm-project/vllm/pull/73143) | [ROCm][Perf][Muse Spark] Ulysses prefill exchanges on the co... | @mawong-amd | open | 2026-12-09 | 2026-12-29 |
+| [#68196](https://github.com/vllm-project/vllm/pull/68196) | [Spec Decode][Attention] Enable fused multi-step draft decod... | @TimRen01 | merged | 2026-11-17 | 2026-12-29 |
+| [#78751](https://github.com/vllm-project/vllm/pull/78751) | [CI][Test] Fix test_render multi-prompt hoist test after P/D... | @chaojun-zhang | merged | 2026-12-29 | 2026-12-29 |
+| [#78188](https://github.com/vllm-project/vllm/pull/78188) | [KV Connector][UMBP] Store a prefix hit only where the pool ... | @whx-sjtu | merged | 2026-12-27 | 2026-12-29 |
+| [#71981](https://github.com/vllm-project/vllm/pull/71981) | [Bugfix][KV Offload] Write direct-FS files in the CPU row la... | @lucamotz | merged | 2026-12-04 | 2026-12-29 |
+| [#78736](https://github.com/vllm-project/vllm/pull/78736) | [ROCm][MoE] Opt-in overlap of the DP FP8 combine with GEMM2 ... | @dorado269 | open | 2026-12-29 | 2026-12-29 |
+| [#78735](https://github.com/vllm-project/vllm/pull/78735) | [MoE] Opt-in FP8 combine for the all-gather/reduce-scatter a... | @dorado269 | open | 2026-12-29 | 2026-12-29 |
+| [#78734](https://github.com/vllm-project/vllm/pull/78734) | [ROCm] Optionally back UVA buffers with HIP VMM host memory ... | @dorado269 | open | 2026-12-29 | 2026-12-29 |
+| [#78733](https://github.com/vllm-project/vllm/pull/78733) | [ROCm][MoE] Split AG/RS overlap: any DP size, slice count, t... | @dorado269 | open | 2026-12-29 | 2026-12-29 |
+| [#78732](https://github.com/vllm-project/vllm/pull/78732) | [ROCm][MoE] MXFP4 naive DP dispatch for DeepSeek-V4.1's AITE... | @dorado269 | open | 2026-12-29 | 2026-12-29 |
+| [#71917](https://github.com/vllm-project/vllm/pull/71917) | [RL] Report the weight update state in /weight_info | @zhxchen17 | merged | 2026-12-04 | 2026-12-29 |
+| [#46676](https://github.com/vllm-project/vllm/pull/46676) | [KERNEL][ROCm]Native HIP MXFP4(Compressed+Quark) (dense + Mo... | @JartX | open | 2026-06-25 | 2026-12-29 |
+| [#78204](https://github.com/vllm-project/vllm/pull/78204) | [Bugfix][EPLB] Keep a speculative draft in its default place... | @whx-sjtu | merged | 2026-12-27 | 2026-12-29 |
+| [#77412](https://github.com/vllm-project/vllm/pull/77412) | [Bugfix][Kernel] Fix a shared-memory race in the mHC pre + R... | @LucasWilkinson | merged | 2026-12-24 | 2026-12-29 |
+| [#74558](https://github.com/vllm-project/vllm/pull/74558) | [KV Offload] Enable canonical layout portability for DCP | @Gwatermelon | merged | 2026-12-15 | 2026-12-29 |
+| [#77459](https://github.com/vllm-project/vllm/pull/77459) | [Bugfix][Renderer] Validate prompt token IDs in BaseRenderer... | @kabishou11 | merged | 2026-12-24 | 2026-12-29 |
+| [#77456](https://github.com/vllm-project/vllm/pull/77456) | [KV Connector] Support range loads in the native CPU Offload... | @AmitEtelis | merged | 2026-12-24 | 2026-12-29 |
+| [#78743](https://github.com/vllm-project/vllm/pull/78743) | [ROCm][Perf][Qwen4Exp] Specialized decode (--monokernel): MT... | @ndegirme | draft | 2026-12-29 | 2026-12-29 |
+| [#75054](https://github.com/vllm-project/vllm/pull/75054) | [Feature][Frontend] Mount checkpoint lifecycle endpoints for... | @njh1205 | merged | 2026-12-16 | 2026-12-29 |
+| [#75025](https://github.com/vllm-project/vllm/pull/75025) | [CI][ROCm] Add nightly Attention Kernels steps for Strix Hal... | @aarushjain29 | open | 2026-12-16 | 2026-12-29 |
+| [#73632](https://github.com/vllm-project/vllm/pull/73632) | [Kernel][Batch Invariance] Add FlashInfer batch-invariant bf... | @feih-nv | merged | 2026-12-11 | 2026-12-29 |
+| [#74895](https://github.com/vllm-project/vllm/pull/74895) | [ROCm][MoE] Opt-in overlap of the DP FP8 combine with GEMM2 ... | @llying-001 | draft | 2026-12-16 | 2026-12-29 |
+| [#72385](https://github.com/vllm-project/vllm/pull/72385) | [MoE] Opt-in FP8 combine for the all-gather/reduce-scatter a... | @llying-001 | draft | 2026-12-07 | 2026-12-29 |
+| [#72384](https://github.com/vllm-project/vllm/pull/72384) | [ROCm] Optionally back UVA buffers with HIP VMM host memory ... | @llying-001 | draft | 2026-12-07 | 2026-12-29 |
+| [#72394](https://github.com/vllm-project/vllm/pull/72394) | [ROCm][MoE] Split AG/RS overlap: any DP size, slice count, t... | @llying-001 | draft | 2026-12-07 | 2026-12-29 |
+| [#72388](https://github.com/vllm-project/vllm/pull/72388) | [ROCm][MoE] MXFP4 naive DP dispatch for DeepSeek-V4.1's AITE... | @llying-001 | draft | 2026-12-07 | 2026-12-29 |
+| [#74512](https://github.com/vllm-project/vllm/pull/74512) | [Feature][Frontend] Allow token-only generative scoring with... | @ygr9237 | merged | 2026-12-15 | 2026-12-29 |
+| [#72674](https://github.com/vllm-project/vllm/pull/72674) | [Bugfix][Frontend] Preserve single-chat input in embeddings | @Lei9Yang | merged | 2026-12-08 | 2026-12-29 |
+| [#73266](https://github.com/vllm-project/vllm/pull/73266) | [Bugfix][Multimodal] Fix narrow CHW tensor image sizing | @LiRunGuo | merged | 2026-12-10 | 2026-12-29 |
+| [#72700](https://github.com/vllm-project/vllm/pull/72700) | [XPU] Support the vmm_ipc weight cache backend | @yisustc | open | 2026-12-08 | 2026-12-29 |
+| [#78201](https://github.com/vllm-project/vllm/pull/78201) | [ROCm][DSv4.1] Engram HIP VMM host table: find the GPU's NUM... | @whx-sjtu | merged | 2026-12-27 | 2026-12-29 |
+| [#78579](https://github.com/vllm-project/vllm/pull/78579) | [Perf][MoE] Skip num_tokens_post_padded tensor with naive bl... | @xyang16 | merged | 2026-12-29 | 2026-12-29 |
+| [#74693](https://github.com/vllm-project/vllm/pull/74693) | [Perf][MM] Skip broadcasting inputs on encoder cache hits | @guan404ming | merged | 2026-12-15 | 2026-12-29 |
+| [#72566](https://github.com/vllm-project/vllm/pull/72566) | [Bugfix] Limit the KV-sizing spread step to max_num_active_s... | @indivats | open | 2026-12-07 | 2026-12-29 |
+| [#71879](https://github.com/vllm-project/vllm/pull/71879) | [Model] Qwen4: native Python tokenizer, no trust-remote-code | @lidoraz | merged | 2026-12-04 | 2026-12-29 |
+| [#78136](https://github.com/vllm-project/vllm/pull/78136) | [Perf][Mamba] Read the GDN output gate in place in fla_rms_n... | @arpera | merged | 2026-12-26 | 2026-12-29 |
+| [#64969](https://github.com/vllm-project/vllm/pull/64969) | [ROCm][Perf] Run fp8 DCP cprr MLA verify at 96 native heads ... | @whx-sjtu | merged | 2026-11-01 | 2026-12-29 |
+| [#78082](https://github.com/vllm-project/vllm/pull/78082) | [Platform][Sleep Mode] Expose sleep-mode allocator lookup on... | @floatlibai | merged | 2026-12-26 | 2026-12-29 |
+| [#77134](https://github.com/vllm-project/vllm/pull/77134) | [ROCm][Perf][Qwen4-35B-A3B] Capture prefill HIP graphs up to... | @jin-amd | open | 2026-12-23 | 2026-12-29 |
+| [#73653](https://github.com/vllm-project/vllm/pull/73653) | [MoE][Perf] Fill the route-major permuted index in place | @amd-mghanimi | open | 2026-12-11 | 2026-12-29 |
+| [#78614](https://github.com/vllm-project/vllm/pull/78614) | [XPU][CI] Fix test collection failures caused by AMD-specifi... | @zxd1997066 | merged | 2026-12-29 | 2026-12-29 |
+| [#65613](https://github.com/vllm-project/vllm/pull/65613) | [Feature][KV Connector][Mooncake] Add opt-in layerwise KV tr... | @yiz-liu | merged | 2026-11-04 | 2026-12-29 |
+| [#78651](https://github.com/vllm-project/vllm/pull/78651) | [CI/Build] Isolate dtype in K2 RoPE and AITER warmup tests | @jeejeelee | merged | 2026-12-29 | 2026-12-29 |
+| [#71902](https://github.com/vllm-project/vllm/pull/71902) | [RL] Let trainers retry start_weight_update and finish_weigh... | @zhxchen17 | merged | 2026-12-04 | 2026-12-29 |
+| [#62666](https://github.com/vllm-project/vllm/pull/62666) | [ROCm][Perf] Extend ROCM_SEGMENTED_ATTN to D=512 for Gemma 4 | @big-yellow-duck | merged | 2026-10-20 | 2026-12-29 |
+| [#60655](https://github.com/vllm-project/vllm/pull/60655) | [Bugfix][Parser] Fix where Kimi K3 reasoning ends with stop ... | @ai-jz | merged | 2026-10-08 | 2026-12-29 |
+| [#69501](https://github.com/vllm-project/vllm/pull/69501) | [Bugfix][ROCm] Pad K to 64 in the hipBLASLt per-token FP8 li... | @frida-andersson | merged | 2026-11-23 | 2026-12-29 |
+| [#76268](https://github.com/vllm-project/vllm/pull/76268) | [Bugfix][XPU] Respect packed zero-point layout in the Torch ... | @ttqiao1617 | merged | 2026-12-21 | 2026-12-29 |
+| [#67507](https://github.com/vllm-project/vllm/pull/67507) | [ROCm][Bugfix][Kimi-K3.1] Let the DSpark draft start on gfx9... | @xaguilar-amd | merged | 2026-11-13 | 2026-12-29 |
+| [#78584](https://github.com/vllm-project/vllm/pull/78584) | [KV Connector][MooncakeStore] Add opt-in canonical_kv for on... | @aoshen02 | merged | 2026-12-29 | 2026-12-29 |
+| [#78135](https://github.com/vllm-project/vllm/pull/78135) | [Mamba][ReplaySSM] Persistent grid for prefix materializatio... | @arpera | merged | 2026-12-26 | 2026-12-28 |
 | [#76965](https://github.com/vllm-project/vllm/pull/76965) | [ROCm][Model][Perf] Use AITER's custom all-reduce for Ergo o... | @jhu960213 | merged | 2026-12-22 | 2026-12-28 |
-| [#69501](https://github.com/vllm-project/vllm/pull/69501) | [Bugfix][ROCm] Pad K to 64 in the hipBLASLt per-token FP8 li... | @frida-andersson | open | 2026-11-23 | 2026-12-28 |
-| [#75757](https://github.com/vllm-project/vllm/pull/75757) | [Bugfix] Stop KV cache, Mamba checkpoint and DSA norm/RoPE k... | @AndreasKaratzas | open | 2026-12-19 | 2026-12-28 |
-| [#61985](https://github.com/vllm-project/vllm/pull/61985) | [ROCm][Perf] MXFP4 indexer K cache for GLM-5 / DeepSeek-V3.2... | @whx-sjtu | merged | 2026-10-16 | 2026-12-28 |
-| [#77829](https://github.com/vllm-project/vllm/pull/77829) | [Metrics][EC] Add native Prometheus and logging metrics for ... | @grYe99 | merged | 2026-12-25 | 2026-12-28 |
-| [#70999](https://github.com/vllm-project/vllm/pull/70999) | [ROCm][Perf][Kimi-K3] Tune the AttnRes Triton kernel on gfx9... | @chushic | merged | 2026-12-01 | 2026-12-28 |
-| [#72566](https://github.com/vllm-project/vllm/pull/72566) | [Bugfix] Limit the KV-sizing spread step to max_num_active_s... | @indivats | open | 2026-12-07 | 2026-12-28 |
-| [#77710](https://github.com/vllm-project/vllm/pull/77710) | [Bugfix][MM][CUDAGraph] Clean up EncoderCudaGraphManager on ... | @jiangkuaixue123 | merged | 2026-12-25 | 2026-12-28 |
-| [#62190](https://github.com/vllm-project/vllm/pull/62190) | [Bugfix][KV Connector][ROCm] MoRIIO hybrid READ: skip locall... | @whx-sjtu | merged | 2026-10-17 | 2026-12-28 |
-| [#72700](https://github.com/vllm-project/vllm/pull/72700) | [XPU] Support the vmm_ipc weight cache backend | @yisustc | open | 2026-12-08 | 2026-12-28 |
-| [#75247](https://github.com/vllm-project/vllm/pull/75247) | [ROCm][Perf][KV Connector] Keep each MiniMax-M3 NVFP4 index ... | @kliuae | open | 2026-12-17 | 2026-12-28 |
-| [#67049](https://github.com/vllm-project/vllm/pull/67049) | [Bugfix][Core] Publish connector KV events while idle | @sohom-cs | draft | 2026-11-11 | 2026-12-28 |
-| [#61941](https://github.com/vllm-project/vllm/pull/61941) | [ROCm][Perf] Default AITER fused shared experts on for GLM-5... | @whx-sjtu | merged | 2026-10-16 | 2026-12-28 |
-| [#73653](https://github.com/vllm-project/vllm/pull/73653) | [MoE][Perf] Fill the route-major permuted index in place | @amd-mghanimi | open | 2026-12-11 | 2026-12-28 |
-| [#72492](https://github.com/vllm-project/vllm/pull/72492) | [Bugfix][Determinism] Tile mean_kernel's launch grid over (M... | @vllmellm | open | 2026-12-07 | 2026-12-28 |
-| [#75548](https://github.com/vllm-project/vllm/pull/75548) | [Bugfix][ROCm] Free indexer prefill logits between chunks | @AMD-yanfeiwang | merged | 2026-12-18 | 2026-12-28 |
-| [#76789](https://github.com/vllm-project/vllm/pull/76789) | [ROCm][Attention] Support D128 Octave KV for full, sliding-w... | @big-yellow-duck | open | 2026-12-22 | 2026-12-28 |
-| [#75509](https://github.com/vllm-project/vllm/pull/75509) | [ROCm][Perf][MoE] Fuse MXFP4 decode and tile prefill for GPT... | @victrgao | open | 2026-12-18 | 2026-12-28 |
-| [#71789](https://github.com/vllm-project/vllm/pull/71789) | [ROCm][Muse Spark] Fused all-reduces, a fused qkv GEMM epilo... | @mawong-amd | open | 2026-12-04 | 2026-12-28 |
-| [#71466](https://github.com/vllm-project/vllm/pull/71466) | [Core] Add parallelism groups for per-layer TP, PCP and DCP ... | @LucasWilkinson | merged | 2026-12-03 | 2026-12-27 |
-| [#76094](https://github.com/vllm-project/vllm/pull/76094) | [Bugfix][Frontend] Keep resumed streaming prompts aligned wi... | @raghav103 | merged | 2026-12-21 | 2026-12-27 |
-| [#78146](https://github.com/vllm-project/vllm/pull/78146) | [Bugfix][Test] Isolate batch-invariant aux hidden export tes... | @njhill | merged | 2026-12-26 | 2026-12-27 |
-| [#75239](https://github.com/vllm-project/vllm/pull/75239) | [MoRIIO] WRITE from a pipeline-parallel TP1 prefill into a T... | @tjtanaa | merged | 2026-12-17 | 2026-12-27 |
-| [#76867](https://github.com/vllm-project/vllm/pull/76867) | [Bugfix][ROCm][MoE] Keep expert 0's output when a token also... | @kevinwang-gfx9 | merged | 2026-12-22 | 2026-12-26 |
+| [#75800](https://github.com/vllm-project/vllm/pull/75800) | [ROCm][Perf][DSv4.1] Mono: faster first token on gfx942 (MI3... | @amd-Wang-TianLe | merged | 2026-12-19 | 2026-12-28 |
 | [#72178](https://github.com/vllm-project/vllm/pull/72178) | [Bugfix][ROCm] Keep HIPBMM FP8 eligible with --linear-backen... | @gwokhou | merged | 2026-12-06 | 2026-12-26 |
-| [#77771](https://github.com/vllm-project/vllm/pull/77771) | [Feature] Export intermediate hidden states through auxiliar... | @vx120 | merged | 2026-12-25 | 2026-12-26 |
 | [#78001](https://github.com/vllm-project/vllm/pull/78001) | [Bugfix][RL][DSv4] Only record loaded_params when EP rank wr... | @aoshen02 | merged | 2026-12-26 | 2026-12-26 |
 | [#77968](https://github.com/vllm-project/vllm/pull/77968) | [Bugfix][RL][ROCm] Refill amd_kernels handles and derived te... | @aoshen02 | merged | 2026-12-26 | 2026-12-26 |
-| [#75261](https://github.com/vllm-project/vllm/pull/75261) | [ROCm][Ergo] moe_router without the expert sort; router and ... | @mawong-amd | merged | 2026-12-17 | 2026-12-26 |
-| [#75274](https://github.com/vllm-project/vllm/pull/75274) | [ROCm][Ergo] Pass the strided q to amd_kernels verify_fp8kv;... | @mawong-amd | merged | 2026-12-17 | 2026-12-26 |
 | [#64465](https://github.com/vllm-project/vllm/pull/64465) | [Bugfix][CuMem] Retry the host backup copy in wake_up | @fuhefei | merged | 2026-10-29 | 2026-12-26 |
-| [#77839](https://github.com/vllm-project/vllm/pull/77839) | [CI][ROCm] Run the ShardQ builder route test on ROCM_AITER_M... | @stefankoncarevic | merged | 2026-12-25 | 2026-12-25 |
-| [#76801](https://github.com/vllm-project/vllm/pull/76801) | [HYV4][Cleanup] Remove unreachable HPC iHC ops | @jeejeelee | merged | 2026-12-22 | 2026-12-25 |
-| [#77820](https://github.com/vllm-project/vllm/pull/77820) | [Bugfix][KV Offload] Drain remaining FS completions on faile... | @theBestCastle97 | merged | 2026-12-25 | 2026-12-25 |
 | [#71609](https://github.com/vllm-project/vllm/pull/71609) | [Bugfix] Fix get_device_attribute returning stale cached val... | @MRmast | merged | 2026-12-03 | 2026-12-25 |
 | [#62590](https://github.com/vllm-project/vllm/pull/62590) | [ROCm][Perf][Qwen4Exp] Tune sparse GQA prefill profile on gf... | @tc3oliver | merged | 2026-10-20 | 2026-12-25 |
 | [#64662](https://github.com/vllm-project/vllm/pull/64662) | [ROCm][Perf] Add MI325X TP4 FP8 fused MoE config for Qwen3.8... | @tc3oliver | merged | 2026-10-30 | 2026-12-25 |
@@ -310,105 +323,113 @@ Repo: `vllm-project/vllm` | Last collected: 2026-12-28T18:15:54Z
 | [#64634](https://github.com/vllm-project/vllm/pull/64634) | [MM][CG] Support ViT full CUDA graph for Intern-S1 | @Baiiiiiiiiii | merged | 2026-10-30 | 2026-12-20 |
 | [#75768](https://github.com/vllm-project/vllm/pull/75768) | [Refactor][Attention] Remove dead code in attention and comp... | @ZJY0516 | merged | 2026-12-19 | 2026-12-19 |
 | [#75285](https://github.com/vllm-project/vllm/pull/75285) | [Build] Refactor CUDA architecture selection and require CUD... | @Harry-Chen | merged | 2026-12-17 | 2026-12-18 |
-| [#65923](https://github.com/vllm-project/vllm/pull/65923) | [ROCm][MORI IO] Moriio hybrid load failure | @amd-weisun | merged | 2026-11-05 | 2026-12-18 |
-| [#69985](https://github.com/vllm-project/vllm/pull/69985) | [4/6][-1.7G/10.9G CI test image][CI/Build][Docker] Layer PyT... | @Thangnguyenvn98 | merged | 2026-11-25 | 2026-12-18 |
-| [#68509](https://github.com/vllm-project/vllm/pull/68509) | [ROCm][gfx1250] Mistral-Large-4-1T-A52B-Quark-MXFP4 enableme... | @danichan-mkm | merged | 2026-11-18 | 2026-12-17 |
-| [#69984](https://github.com/vllm-project/vllm/pull/69984) | [3/6][CI/Build][Docker] Restructure CUDA build stages around... | @Thangnguyenvn98 | merged | 2026-11-25 | 2026-12-17 |
-| [#74677](https://github.com/vllm-project/vllm/pull/74677) | [ROCm][Spec Decode] DFlash/DSpark draft fc column-parallel a... | @mawong-amd | merged | 2026-12-15 | 2026-12-17 |
-| [#59492](https://github.com/vllm-project/vllm/pull/59492) | [Feature][Kernel] Enable triton autotuning for config relian... | @giuseppegrossi | merged | 2026-09-30 | 2026-12-17 |
 
 ## sglang (Upstream Watch)
-Repo: `sgl-project/sglang` | Last collected: 2026-12-28T18:16:11Z
+Repo: `sgl-project/sglang` | Last collected: 2026-12-29T16:03:06Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#62588](https://github.com/sgl-project/sglang/pull/62588) | [Feat] metrics: Let a pipeline stage report the PD prefill e... | @metamergebot | open | 2026-12-28 | 2026-12-28 |
-| [#56762](https://github.com/sgl-project/sglang/pull/56762) | [Feat] rust-server: Accept multimodal routing labels over gR... | @krishung5 | open | 2026-12-09 | 2026-12-28 |
-| [#55896](https://github.com/sgl-project/sglang/pull/55896) | [Feat] hicache: Add int8 temporal state storage for MambaPoo... | @Kh4L | open | 2026-12-07 | 2026-12-28 |
-| [#50168](https://github.com/sgl-project/sglang/pull/50168) | [Fix] deps: Fix /v1/responses 500 on CPU/NPU/XPU images | @henrichter | open | 2026-11-12 | 2026-12-28 |
-| [#60997](https://github.com/sgl-project/sglang/pull/60997) | [Perf] [NVIDIA] kernels: Fuse Q/K RMSNorm + RoPE + BF16/FP8 ... | @lizhongliang1031 | open | 2026-12-23 | 2026-12-28 |
-| [#59220](https://github.com/sgl-project/sglang/pull/59220) | [Fix] diffusion: Replace pickle with MessagePack in Diffusio... | @mickqian | open | 2026-12-18 | 2026-12-28 |
-| [#62593](https://github.com/sgl-project/sglang/pull/62593) | [Fix] [AMD] rocm: Guard Blackwell compute capability checks ... | @e260174ntu | open | 2026-12-28 | 2026-12-28 |
-| [#62127](https://github.com/sgl-project/sglang/pull/62127) | [Fix] [NPU] attention: Refresh KV block tables across page b... | @wes-lyu | open | 2026-12-27 | 2026-12-28 |
-| [#61564](https://github.com/sgl-project/sglang/pull/61564) | [Refactor] dsa: Replace CuTe DSL fp8_paged_mqa_logits with F... | @b8zhong | open | 2026-12-25 | 2026-12-28 |
-| [#62592](https://github.com/sgl-project/sglang/pull/62592) | [Refactor] magi2: Wire Qwen3.5 TP into --encoder-parallel | @rwang5203 | open | 2026-12-28 | 2026-12-28 |
-| [#57810](https://github.com/sgl-project/sglang/pull/57810) | [Fix] spec: Fold pending GDN ReplaySSM history before mixed ... | @mani1106 | open | 2026-12-13 | 2026-12-28 |
-| [#60360](https://github.com/sgl-project/sglang/pull/60360) | [Perf] attention: Skip unused FlashInfer decode host indptr ... | @cognaiger9 | open | 2026-12-22 | 2026-12-28 |
-| [#59319](https://github.com/sgl-project/sglang/pull/59319) | [CI] diffusion: add a per-case disabled option to reduce CI ... | @ArturKasymov | open | 2026-12-18 | 2026-12-28 |
-| [#60094](https://github.com/sgl-project/sglang/pull/60094) | [Feat] [NVIDIA] moe: Extend FlashInfer batch-invariant MoE t... | @feih-nv | open | 2026-12-21 | 2026-12-28 |
-| [#62590](https://github.com/sgl-project/sglang/pull/62590) | [Perf] spec: Skip overwritten draft cache-loc gathers in cha... | @Ronnie-Rui | open | 2026-12-28 | 2026-12-28 |
-| [#57500](https://github.com/sgl-project/sglang/pull/57500) | [Feat] pd: Support parallel sampling (n > 1) with per-sample... | @JustinTong0323 | open | 2026-12-12 | 2026-12-28 |
-| [#59637](https://github.com/sgl-project/sglang/pull/59637) | [Fix] deepseek-v4.1: Apply grammars when the prompt already ... | @phphlio1 | open | 2026-12-19 | 2026-12-28 |
-| [#57120](https://github.com/sgl-project/sglang/pull/57120) | [Perf] [AMD] GLM5.3: Speed up FP8 MoE GEMMs on gfx950 | @Raiden-Makoto | open | 2026-12-10 | 2026-12-28 |
-| [#52998](https://github.com/sgl-project/sglang/pull/52998) | [Perf] model_loader: Stage checkpoint tensors on the GPU for... | @anish-shanbhag | draft | 2026-11-25 | 2026-12-28 |
-| [#62589](https://github.com/sgl-project/sglang/pull/62589) | [Perf] diffusion: Avoid copying the stacked LoRA delta befor... | @KaibingHu992 | open | 2026-12-28 | 2026-12-28 |
-| [#62587](https://github.com/sgl-project/sglang/pull/62587) | [Doc] quantization: Update the GPTQModel and LLM Compressor ... | @T-prog123 | open | 2026-12-28 | 2026-12-28 |
-| [#62552](https://github.com/sgl-project/sglang/pull/62552) | [Perf] moe: Reuse one pre-allocated trtllm-gen workspace acr... | @b8zhong | open | 2026-12-28 | 2026-12-28 |
-| [#58640](https://github.com/sgl-project/sglang/pull/58640) | [Feat] [AMD] pd: Support GLM-5.x DSA DCP decodes on ROCm Moo... | @EricKing626 | open | 2026-12-16 | 2026-12-28 |
-| [#61002](https://github.com/sgl-project/sglang/pull/61002) | [Fix] dp-controller: Account for pinned requests between loa... | @Rockyeast | open | 2026-12-23 | 2026-12-28 |
-| [#62586](https://github.com/sgl-project/sglang/pull/62586) | [Metrics] Split PD prefill engine wall time into forward, id... | @metamergebot | open | 2026-12-28 | 2026-12-28 |
-| [#50785](https://github.com/sgl-project/sglang/pull/50785) | [Feat] api.v1: Add opt-in administrative Shutdown RPC | @andrewzyxing | open | 2026-11-16 | 2026-12-28 |
-| [#51314](https://github.com/sgl-project/sglang/pull/51314) | [Perf] model_loader: Skip other ranks' expert tensors under ... | @anish-shanbhag | open | 2026-11-18 | 2026-12-28 |
-| [#62585](https://github.com/sgl-project/sglang/pull/62585) | [Perf] pd: Stop finished pipeline-parallel prefill micro-bat... | @YAMY1234 | draft | 2026-12-28 | 2026-12-28 |
-| [#62544](https://github.com/sgl-project/sglang/pull/62544) | [Fix] lora: Apply MoE LoRA router weight on gate_up when app... | @LinQi0777 | open | 2026-12-28 | 2026-12-28 |
-| [#58690](https://github.com/sgl-project/sglang/pull/58690) | [Fix] deepseek-v4.1: Preserve split Unicode characters befor... | @phphlio1 | open | 2026-12-16 | 2026-12-28 |
-| [#62565](https://github.com/sgl-project/sglang/pull/62565) | [Fix] pp: Fence the copy engine's flag writes | @YAMY1234 | merged | 2026-12-28 | 2026-12-28 |
-| [#62288](https://github.com/sgl-project/sglang/pull/62288) | [Fix] [AMD] kernels: Build two bit-exact kernels without FMA... | @bingxche | open | 2026-12-28 | 2026-12-28 |
-| [#62577](https://github.com/sgl-project/sglang/pull/62577) | [Fix] kv_canary: Repair the #25015 self-test broken by #4273... | @YAMY1234 | merged | 2026-12-28 | 2026-12-28 |
-| [#52822](https://github.com/sgl-project/sglang/pull/52822) | [Perf] [NVIDIA] attention: Add opt-in FlashTopK prefill inde... | @Ma1oneZhang | open | 2026-11-24 | 2026-12-28 |
-| [#58425](https://github.com/sgl-project/sglang/pull/58425) | [Feat] [AMD] minimax: PD with a pipeline-parallel prefill an... | @alexsun07 | open | 2026-12-15 | 2026-12-28 |
-| [#58426](https://github.com/sgl-project/sglang/pull/58426) | [Feat] [AMD] minimax: DSpark on a pipeline-parallel PD prefi... | @alexsun07 | open | 2026-12-15 | 2026-12-28 |
-| [#62575](https://github.com/sgl-project/sglang/pull/62575) | [Doc] cookbook: Add a single-GPU BF16 recipe for MAGI-2 | @niehen6174 | merged | 2026-12-28 | 2026-12-28 |
-| [#58655](https://github.com/sgl-project/sglang/pull/58655) | [Perf] [AMD] dsa: Free decode memory for GLM-5.x DCP under P... | @EricKing626 | open | 2026-12-16 | 2026-12-28 |
-| [#61563](https://github.com/sgl-project/sglang/pull/61563) | [Refactor] kernels: Remove native CUTLASS SM10x MoE, duplica... | @b8zhong | open | 2026-12-25 | 2026-12-28 |
-| [#55533](https://github.com/sgl-project/sglang/pull/55533) | [Perf] qsa/mtp: Skip unused draft-extend rows and avoid PLE/... | @vincentzed | open | 2026-12-05 | 2026-12-28 |
-| [#50350](https://github.com/sgl-project/sglang/pull/50350) | [Feat] scheduler: Allow priority preemption under unified me... | @tanish-malekar | open | 2026-11-13 | 2026-12-28 |
-| [#62569](https://github.com/sgl-project/sglang/pull/62569) | [Doc] cookbook: Add MAGI-2 deployment recipes | @niehen6174 | merged | 2026-12-28 | 2026-12-28 |
-| [#59430](https://github.com/sgl-project/sglang/pull/59430) | [CI] diffusion: Dump thread stacks when a unit-suite test ha... | @leejnau | merged | 2026-12-18 | 2026-12-28 |
-| [#56649](https://github.com/sgl-project/sglang/pull/56649) | [Perf] pp: Send PP tensor messages over copy engines instead... | @nvjullin | merged | 2026-12-09 | 2026-12-28 |
-| [#59425](https://github.com/sgl-project/sglang/pull/59425) | [Feat] [XPU] deepseek-v4.1: Enable DeepSeek-V4.1 XPU serving | @cyxlily | open | 2026-12-18 | 2026-12-28 |
-| [#62422](https://github.com/sgl-project/sglang/pull/62422) | [Fix] [AMD] attention: Run non-MLA models on AITER unified a... | @bingxche | open | 2026-12-28 | 2026-12-28 |
-| [#61111](https://github.com/sgl-project/sglang/pull/61111) | [Perf] [AMD] minimax: Reduce sparse page selection and singl... | @kevin-mii | open | 2026-12-24 | 2026-12-28 |
-| [#62281](https://github.com/sgl-project/sglang/pull/62281) | [Fix] pp: Make NCCL the default PP transport again | @YAMY1234 | merged | 2026-12-28 | 2026-12-28 |
-| [#62437](https://github.com/sgl-project/sglang/pull/62437) | [Fix] [Intel] deepseek_v4: Disable the FP8 wo_a GEMM on XPU | @arathi-hlab | merged | 2026-12-28 | 2026-12-28 |
-| [#51658](https://github.com/sgl-project/sglang/pull/51658) | [Perf] [AMD] qwen: Fuse GDN prefill FP8 quants and gating | @eppaneamd | draft | 2026-11-19 | 2026-12-28 |
-| [#58328](https://github.com/sgl-project/sglang/pull/58328) | [Feat] layers: Expose dispatch views and a BF16 GEMM provide... | @shyeh25 | open | 2026-12-15 | 2026-12-28 |
-| [#57844](https://github.com/sgl-project/sglang/pull/57844) | [Perf] [SM90] ergo: optimize 1.1T MXFP4 inference (Humming W... | @simonucl | merged | 2026-12-14 | 2026-12-28 |
-| [#62299](https://github.com/sgl-project/sglang/pull/62299) | [Fix] [AMD] attention: Decode DeepSeek-V4 with the Triton ke... | @bingxche | open | 2026-12-28 | 2026-12-28 |
-| [#52869](https://github.com/sgl-project/sglang/pull/52869) | [Perf] tbo: Overlap TP all-reduces with the other micro-batc... | @triple-mu | open | 2026-11-24 | 2026-12-28 |
-| [#62409](https://github.com/sgl-project/sglang/pull/62409) | [Refactor] cleanup: Fix ROCm arch-gate leaks, remove dead co... | @BBuf | open | 2026-12-28 | 2026-12-28 |
-| [#51202](https://github.com/sgl-project/sglang/pull/51202) | [Feat] [Intel] pp: Support long-context pipeline parallelism... | @siju-samuel | open | 2026-11-18 | 2026-12-28 |
-| [#61562](https://github.com/sgl-project/sglang/pull/61562) | [Fix] spec: Register CLOVER on CudaSRTPlatform and patch tes... | @b8zhong | merged | 2026-12-25 | 2026-12-28 |
-| [#60007](https://github.com/sgl-project/sglang/pull/60007) | [Feat] WeightCache: Migrate local Qwen3 VMM loading to Snaps... | @Shunkangz | open | 2026-12-21 | 2026-12-28 |
-| [#48340](https://github.com/sgl-project/sglang/pull/48340) | [Feat] hicache: Add a direct_kernel IO backend on page_row f... | @nvjullin | open | 2026-11-04 | 2026-12-28 |
-| [#41615](https://github.com/sgl-project/sglang/pull/41615) | [Perf] [AMD] GLM5: Use Triton sparse attention for GLM-5.3 o... | @Raiden-Makoto | open | 2026-09-29 | 2026-12-28 |
-| [#60068](https://github.com/sgl-project/sglang/pull/60068) | [Perf] [AMD] dsv4: Fused MegaMoE router front for DP-attenti... | @zhaoan12-prc | open | 2026-12-21 | 2026-12-28 |
-| [#45249](https://github.com/sgl-project/sglang/pull/45249) | [Feat] rust-server: grpc.health.v1 inference and liveness se... | @jain-ria | merged | 2026-10-19 | 2026-12-28 |
-| [#62230](https://github.com/sgl-project/sglang/pull/62230) | [Fix] [NVIDIA] dspark: Honor deterministic request seeds dur... | @dryu-nv | open | 2026-12-27 | 2026-12-28 |
-| [#61415](https://github.com/sgl-project/sglang/pull/61415) | [Perf] [AMD] GLM-5.x: One-launch MoE front and striped share... | @zhaoan12-prc | open | 2026-12-25 | 2026-12-28 |
-| [#54971](https://github.com/sgl-project/sglang/pull/54971) | [Feat] [Intel] attention: Long-context decode context parall... | @AnuSajikumar6264 | merged | 2026-12-03 | 2026-12-28 |
-| [#54761](https://github.com/sgl-project/sglang/pull/54761) | [Perf] [AMD] qsa: Reuse dynamic FP8 input across attention a... | @giovanniguastiamd | open | 2026-12-02 | 2026-12-28 |
-| [#60285](https://github.com/sgl-project/sglang/pull/60285) | [Feat] xpu: Consolidate simple XPU enablements | @airMeng | merged | 2026-12-21 | 2026-12-28 |
-| [#60283](https://github.com/sgl-project/sglang/pull/60283) | [Perf] [AMD] glm5: Speed up MXFP4 decode and bring up GLM-5.... | @EricKing626 | open | 2026-12-21 | 2026-12-28 |
-| [#62515](https://github.com/sgl-project/sglang/pull/62515) | [Doc] cookbook: Refresh SemiAnalysis AgentX launches (Infere... | @nvpohanh | merged | 2026-12-28 | 2026-12-28 |
-| [#51706](https://github.com/sgl-project/sglang/pull/51706) | [Perf] [CPU] optimize: Performance Optimization of Phi-4-mul... | @nzr-niu | merged | 2026-11-20 | 2026-12-28 |
-| [#62375](https://github.com/sgl-project/sglang/pull/62375) | [CI] [NPU] deepinfer: Install DeepInfer dependencies in Dock... | @huangxiaojun15 | merged | 2026-12-28 | 2026-12-28 |
-| [#60813](https://github.com/sgl-project/sglang/pull/60813) | [Feat] int_exact: Integer-exact inference with quantization=... | @aarnetalman | draft | 2026-12-23 | 2026-12-28 |
-| [#61823](https://github.com/sgl-project/sglang/pull/61823) | [Feat] WeightDaemon: final state validator | @Shunkangz | merged | 2026-12-26 | 2026-12-28 |
-| [#46850](https://github.com/sgl-project/sglang/pull/46850) | [Perf] [AMD] distributed: Use AITER FlyDSL INT4 QuickReduce ... | @amd-pedghazi | open | 2026-10-27 | 2026-12-28 |
-| [#60763](https://github.com/sgl-project/sglang/pull/60763) | [Perf] [NPU] dspark: Fold static verify acceptance and KV co... | @lihaoming45 | merged | 2026-12-23 | 2026-12-28 |
-| [#57362](https://github.com/sgl-project/sglang/pull/57362) | [Perf] [NVIDIA] muse-spark: Hoist independent loads and tune... | @wookjeHan | merged | 2026-12-11 | 2026-12-28 |
-| [#62486](https://github.com/sgl-project/sglang/pull/62486) | [Test] [NPU] glm5.3-flash: align the GPQA baseline and sampl... | @pllimax | merged | 2026-12-28 | 2026-12-28 |
+| [#62858](https://github.com/sgl-project/sglang/pull/62858) | [Fix] [Intel] distributed: Keep oneCCL's Arc all-reduce off ... | @arathi-hlab | open | 2026-12-29 | 2026-12-29 |
+| [#57500](https://github.com/sgl-project/sglang/pull/57500) | [Feat] pd: Support parallel sampling (n > 1) with per-sample... | @JustinTong0323 | open | 2026-12-12 | 2026-12-29 |
+| [#62769](https://github.com/sgl-project/sglang/pull/62769) | [Perf] disaggregation: Reduce decode preallocation overhead ... | @Rockyeast | open | 2026-12-29 | 2026-12-29 |
+| [#54061](https://github.com/sgl-project/sglang/pull/54061) | [Feat] [NPU] gigachat35: Enable the unfused Ascend gated-nor... | @wangzhao-11a | open | 2026-11-30 | 2026-12-29 |
+| [#62913](https://github.com/sgl-project/sglang/pull/62913) | [Fix] paged-experts: stub is_cuda_alike in test_precopy_inst... | @eatingDream | open | 2026-12-29 | 2026-12-29 |
+| [#50956](https://github.com/sgl-project/sglang/pull/50956) | [Feat] hicache: Add --hicache-mamba-size for the host Mamba-... | @YAMY1234 | open | 2026-11-17 | 2026-12-29 |
+| [#61586](https://github.com/sgl-project/sglang/pull/61586) | [Feat] [NPU] paged-experts: Add persistent gather, 2-hop pre... | @appleinsky | open | 2026-12-25 | 2026-12-29 |
+| [#62943](https://github.com/sgl-project/sglang/pull/62943) | [Perf] [AMD] mistral-large-4: Add tuned gfx942 GEMM rows for... | @tnguyeng | draft | 2026-12-29 | 2026-12-29 |
+| [#62942](https://github.com/sgl-project/sglang/pull/62942) | [Diffusion] Tune SM120 MAGI-2 GPTQ MoE and add opt-in expert... | @niehen6174 | draft | 2026-12-29 | 2026-12-29 |
+| [#62935](https://github.com/sgl-project/sglang/pull/62935) | [Fix] scheduler: Preserve weight versions for in-flight toke... | @adenzhou1350 | open | 2026-12-29 | 2026-12-29 |
+| [#62941](https://github.com/sgl-project/sglang/pull/62941) | [Fix] npu: Fix padded replay and CANN flash-attn handling | @ceshihao | open | 2026-12-29 | 2026-12-29 |
+| [#56721](https://github.com/sgl-project/sglang/pull/56721) | [Feat] Elastic EP: support prefill CUDA graphs | @zackyoray | draft | 2026-12-09 | 2026-12-29 |
+| [#62745](https://github.com/sgl-project/sglang/pull/62745) | [Feat] diffusion/magi2: Add cross-node Ring x Ulysses suppor... | @mickqian | open | 2026-12-29 | 2026-12-29 |
+| [#53406](https://github.com/sgl-project/sglang/pull/53406) | [Fix] hicache/mha: Rebuild MiniMax K-only host buffers and p... | @SeaAsters | draft | 2026-11-26 | 2026-12-29 |
+| [#62608](https://github.com/sgl-project/sglang/pull/62608) | [Perf] [AMD] dflash: Run the fused DFlash2 draft kernels on ... | @tnguyeng | open | 2026-12-28 | 2026-12-29 |
+| [#62940](https://github.com/sgl-project/sglang/pull/62940) | [Fix] muse-glimmer: Handle negative strides in predecoded vi... | @dryu-nv | open | 2026-12-29 | 2026-12-29 |
+| [#62718](https://github.com/sgl-project/sglang/pull/62718) | [Perf] scheduler: Avoid rebuilding request ID sets for uncha... | @Rockyeast | open | 2026-12-29 | 2026-12-29 |
+| [#62837](https://github.com/sgl-project/sglang/pull/62837) | [Feat] model_loader: Load weights from a layout declared in ... | @zx3xyy | draft | 2026-12-29 | 2026-12-29 |
+| [#53914](https://github.com/sgl-project/sglang/pull/53914) | [Feat] models: Serve DeBERTa-v2/v3 rerankers and sequence cl... | @AEGO-WRJ | open | 2026-11-29 | 2026-12-29 |
+| [#62804](https://github.com/sgl-project/sglang/pull/62804) | [Perf] [Intel] cpu-kernels: Optimize GDN/KDA prefill, decode... | @mingfeima | open | 2026-12-29 | 2026-12-29 |
+| [#62939](https://github.com/sgl-project/sglang/pull/62939) | [Fix] dspark: Keep the seeded blockwise accept test off the ... | @nvpohanh | open | 2026-12-29 | 2026-12-29 |
+| [#60413](https://github.com/sgl-project/sglang/pull/60413) | [Fix] [NVIDIA] spec: Allow min_p for CUDA EAGLE and EAGLE3 c... | @Kh4L | open | 2026-12-22 | 2026-12-29 |
+| [#59990](https://github.com/sgl-project/sglang/pull/59990) | [Fix] [AMD] sgl-kernel: Accept gfx1101, gfx1102 and gfx1200 ... | @Shan2L | open | 2026-12-21 | 2026-12-29 |
+| [#43828](https://github.com/sgl-project/sglang/pull/43828) | [Fix] VLM: Enable local SHM with skip_tokenizer_init | @ChangWeiming | open | 2026-10-12 | 2026-12-29 |
+| [#62772](https://github.com/sgl-project/sglang/pull/62772) | [Fix] cuda-graph: Restore original layer_model.forward durin... | @Ankit847234 | open | 2026-12-29 | 2026-12-29 |
+| [#53288](https://github.com/sgl-project/sglang/pull/53288) | [Perf] attention: Precompile both Kimi K3 Triton KDA prefill... | @MiaoJiawei97 | open | 2026-11-26 | 2026-12-29 |
+| [#55392](https://github.com/sgl-project/sglang/pull/55392) | [Fix] modelopt: Load MIXED_PRECISION checkpoints without NVF... | @pctablet505 | open | 2026-12-04 | 2026-12-29 |
+| [#56033](https://github.com/sgl-project/sglang/pull/56033) | [Fix] tool-call: Stream continued Qwen and Inkling arguments | @yingzhou-bjtu | merged | 2026-12-07 | 2026-12-29 |
+| [#62430](https://github.com/sgl-project/sglang/pull/62430) | [Feat] diffusion: Declarative HTTP media admission, localiza... | @mickqian | merged | 2026-12-28 | 2026-12-29 |
+| [#62885](https://github.com/sgl-project/sglang/pull/62885) | [Perf] scheduler: Avoid repeated KV demand scans during deco... | @Rockyeast | open | 2026-12-29 | 2026-12-29 |
+| [#51068](https://github.com/sgl-project/sglang/pull/51068) | [Perf] hicache: Raise the Mamba state copy's CTA quota on NV... | @YAMY1234 | open | 2026-11-17 | 2026-12-29 |
+| [#55297](https://github.com/sgl-project/sglang/pull/55297) | [Fix] hicache: Honor the file storage path on every backend ... | @phphlio1 | open | 2026-12-04 | 2026-12-29 |
+| [#62925](https://github.com/sgl-project/sglang/pull/62925) | [Perf] [NVIDIA] sampling: Prefer FlashInfer AIR top_p_renorm... | @yhyang201 | open | 2026-12-29 | 2026-12-29 |
+| [#62920](https://github.com/sgl-project/sglang/pull/62920) | [Fix] kimi_k3: Use linear projection for non-AITER MoonViT p... | @yhyang201 | open | 2026-12-29 | 2026-12-29 |
+| [#53959](https://github.com/sgl-project/sglang/pull/53959) | [Perf] [AMD] GLM5.3: Balance MTP-verify indexer logits over ... | @Raiden-Makoto | open | 2026-11-30 | 2026-12-29 |
+| [#58154](https://github.com/sgl-project/sglang/pull/58154) | [Perf] [NVIDIA] attention: Faster FP4 LiteTopK prefill index... | @DarkSharpness | merged | 2026-12-14 | 2026-12-29 |
+| [#62928](https://github.com/sgl-project/sglang/pull/62928) | [Perf] [AMD] GLM-5.3-Flash: Run each mHC layer boundary in o... | @chushic | draft | 2026-12-29 | 2026-12-29 |
+| [#62927](https://github.com/sgl-project/sglang/pull/62927) | [Perf] [AMD] moe: Run FP8 prefills through gfx950 gate/up an... | @chushic | draft | 2026-12-29 | 2026-12-29 |
+| [#61633](https://github.com/sgl-project/sglang/pull/61633) | [Fix] disaggregation: Gate DSA cache-layer-split KV routing ... | @David-mXu | merged | 2026-12-25 | 2026-12-29 |
+| [#60534](https://github.com/sgl-project/sglang/pull/60534) | [Perf] deepseek-v4.1: Enable --mm-enable-dp-encoder for data... | @David-mXu | merged | 2026-12-22 | 2026-12-29 |
+| [#62923](https://github.com/sgl-project/sglang/pull/62923) | [Perf] [AMD] dsa: Split the k-pool indexer's prefill rows ac... | @chushic | draft | 2026-12-29 | 2026-12-29 |
+| [#55533](https://github.com/sgl-project/sglang/pull/55533) | [Perf] qsa/mtp: Skip unused draft-extend rows and avoid PLE/... | @vincentzed | open | 2026-12-05 | 2026-12-29 |
+| [#55514](https://github.com/sgl-project/sglang/pull/55514) | [Fix] paged-experts: skip zero-order precopy on hyper-connec... | @eatingDream | merged | 2026-12-05 | 2026-12-29 |
+| [#62900](https://github.com/sgl-project/sglang/pull/62900) | [Perf] speculative: Fuse EAGLE retrieval initialization into... | @Julian-Zhu-Coder | open | 2026-12-29 | 2026-12-29 |
+| [#62901](https://github.com/sgl-project/sglang/pull/62901) | [Fix] [AMD] tests: Expect the RDNA W4A16 gate and gfx11 exte... | @nemanjaudovic | merged | 2026-12-29 | 2026-12-29 |
+| [#62202](https://github.com/sgl-project/sglang/pull/62202) | [Perf] [NVIDIA] attention: Faster FP32 LiteTopK prefill cand... | @DarkSharpness | merged | 2026-12-27 | 2026-12-29 |
+| [#62905](https://github.com/sgl-project/sglang/pull/62905) | [Fix] [NVIDIA] dsv4: Enable batch-invariant deterministic in... | @wenba0 | open | 2026-12-29 | 2026-12-29 |
+| [#62300](https://github.com/sgl-project/sglang/pull/62300) | [Test] [AMD] ci: Make the AMD suites run or skip correctly o... | @bingxche | open | 2026-12-28 | 2026-12-29 |
+| [#62288](https://github.com/sgl-project/sglang/pull/62288) | [Fix] [AMD] kernels: Build two bit-exact kernels without FMA... | @bingxche | open | 2026-12-28 | 2026-12-29 |
+| [#62844](https://github.com/sgl-project/sglang/pull/62844) | [Doc] cookbook: Add diffusion benchmark & quality comparison... | @mickqian | merged | 2026-12-29 | 2026-12-29 |
+| [#62852](https://github.com/sgl-project/sglang/pull/62852) | [Perf] [AMD] diffusion/attention: Fuse two-rank Ulysses exch... | @chuyeh | open | 2026-12-29 | 2026-12-29 |
+| [#62894](https://github.com/sgl-project/sglang/pull/62894) | [Perf][NPU] GLM-5.3-Flash: fuse shared expert, fold routed s... | @iwantknow1 | open | 2026-12-29 | 2026-12-29 |
+| [#58655](https://github.com/sgl-project/sglang/pull/58655) | [Perf] [AMD] dsa: Free decode memory for GLM-5.x DCP under P... | @EricKing626 | open | 2026-12-16 | 2026-12-29 |
+| [#53097](https://github.com/sgl-project/sglang/pull/53097) | [Perf] [AMD] deepseek-v4.1: Token-parallel prefill on gfx950 | @amd-pedghazi | open | 2026-11-25 | 2026-12-29 |
+| [#60105](https://github.com/sgl-project/sglang/pull/60105) | [Feat] [Intel] muse_glimmer: Enable Muse-Glimmer-1.5-30B (BF... | @team-ai-agent | open | 2026-12-21 | 2026-12-29 |
+| [#40538](https://github.com/sgl-project/sglang/pull/40538) | [Feat] [NVIDIA] moe: FlashInfer CUTLASS MoE for W4AFP8 on SM... | @cognaiger9 | merged | 2026-09-21 | 2026-12-29 |
+| [#60767](https://github.com/sgl-project/sglang/pull/60767) | [Fix] gguf: Serve the text model of a multimodal sidecar con... | @liu-shaojun | merged | 2026-12-23 | 2026-12-29 |
+| [#59622](https://github.com/sgl-project/sglang/pull/59622) | [Perf] [AMD] qwen3_5: Run GDN decode as AITER's fused kernel... | @eppaneamd | open | 2026-12-19 | 2026-12-29 |
+| [#61536](https://github.com/sgl-project/sglang/pull/61536) | [Perf] [AMD] glm54: fuse MXFP8 QK-Norm and SiLU producers vi... | @matthewygf | closed | 2026-12-25 | 2026-12-29 |
+| [#62850](https://github.com/sgl-project/sglang/pull/62850) | [CI] [NPU] nightly: fix empty matrix that breaks nightly and... | @shun8686 | merged | 2026-12-29 | 2026-12-29 |
+| [#62836](https://github.com/sgl-project/sglang/pull/62836) | [CI] [NPU] full-test: stage jobs to limit concurrency and im... | @shun8686 | merged | 2026-12-29 | 2026-12-29 |
+| [#62866](https://github.com/sgl-project/sglang/pull/62866) | [Doc] cookbook: Add MAGI-2 derivative checkpoints (INT4/NVFP... | @mickqian | merged | 2026-12-29 | 2026-12-29 |
+| [#61170](https://github.com/sgl-project/sglang/pull/61170) | [Perf] [NPU] kda: fuse strided Q/K L2-norm to avoid contiguo... | @zabr1314 | open | 2026-12-24 | 2026-12-29 |
+| [#62714](https://github.com/sgl-project/sglang/pull/62714) | [CI] [Intel] ci/xpu: Retry apt-get update without the oneAPI... | @arathi-hlab | merged | 2026-12-29 | 2026-12-29 |
+| [#59785](https://github.com/sgl-project/sglang/pull/59785) | [Perf] [AMD] GLM-5.3-Flash: Score the k-pool prefill indexer... | @amd-Wang-TianLe | open | 2026-12-20 | 2026-12-29 |
+| [#62758](https://github.com/sgl-project/sglang/pull/62758) | [Doc] cookbook: Add MAGI-2 Base tensor parallelism and 4-bit... | @niehen6174 | merged | 2026-12-29 | 2026-12-29 |
+| [#46850](https://github.com/sgl-project/sglang/pull/46850) | [Perf] [AMD] distributed: Use AITER FlyDSL INT4 QuickReduce ... | @amd-pedghazi | open | 2026-10-27 | 2026-12-29 |
+| [#62797](https://github.com/sgl-project/sglang/pull/62797) | [Perf] dsv4: Fuse FP4 index-K cache dequantization into a si... | @wjinxu | open | 2026-12-29 | 2026-12-29 |
+| [#59232](https://github.com/sgl-project/sglang/pull/59232) | [Fix] benchmark: Isolate LoRA sampling from dataset and timi... | @yihong-w | merged | 2026-12-18 | 2026-12-29 |
+| [#62847](https://github.com/sgl-project/sglang/pull/62847) | [Fix] [AMD] quick-reduce: Keep IPC buffers live across JIT t... | @zx3xyy | draft | 2026-12-29 | 2026-12-29 |
+| [#62322](https://github.com/sgl-project/sglang/pull/62322) | [CI] [NPU] test: Temporarily disable Kimi-K3 32P multi-node ... | @EdwardXuy | merged | 2026-12-28 | 2026-12-29 |
+| [#62843](https://github.com/sgl-project/sglang/pull/62843) | [Fix] kernels: Prevent int32 offset overflow in Gemma4 fused... | @Yuzuriha03 | open | 2026-12-29 | 2026-12-29 |
+| [#44272](https://github.com/sgl-project/sglang/pull/44272) | [Perf] [AMD] mimo-v2.6: Fuse RoPE and KV-cache insertion on ... | @pbkowalski | draft | 2026-10-14 | 2026-12-29 |
+| [#59053](https://github.com/sgl-project/sglang/pull/59053) | [Feat] [AMD] dsa: Enable gfx950 native MXFP4 KV-cache for GL... | @long10024070 | open | 2026-12-17 | 2026-12-29 |
+| [#60426](https://github.com/sgl-project/sglang/pull/60426) | [Feat] mem_cache: Support INT8 Mamba checkpoint pool with Hi... | @lizhongliang1031 | open | 2026-12-22 | 2026-12-29 |
+| [#58703](https://github.com/sgl-project/sglang/pull/58703) | [Perf] [AMD] dsa: Add a 64-head FP8 sparse MLA prefill kerne... | @EricKing626 | open | 2026-12-16 | 2026-12-29 |
+| [#62561](https://github.com/sgl-project/sglang/pull/62561) | [Feat] diffusion/model: support MAGI-2 | @niehen6174 | merged | 2026-12-28 | 2026-12-29 |
+| [#62489](https://github.com/sgl-project/sglang/pull/62489) | [Fix] [AMD] gemm: Fit Triton pipeline stages to LDS by the c... | @tnguyeng | draft | 2026-12-28 | 2026-12-29 |
+| [#62348](https://github.com/sgl-project/sglang/pull/62348) | [Perf] [AMD] dsa: Skip LDS staging in the bf16 Triton sparse... | @tnguyeng | draft | 2026-12-28 | 2026-12-29 |
+| [#62720](https://github.com/sgl-project/sglang/pull/62720) | [Feat] multimodal: Advertise has_video_understanding on /mod... | @ShangmingCai | merged | 2026-12-29 | 2026-12-29 |
+| [#58910](https://github.com/sgl-project/sglang/pull/58910) | [Fix] qwen4: Preserve exact integer tool arguments written a... | @phphlio1 | merged | 2026-12-17 | 2026-12-29 |
+| [#61563](https://github.com/sgl-project/sglang/pull/61563) | [Refactor] kernels: Remove native CUTLASS SM10x MoE, duplica... | @b8zhong | merged | 2026-12-25 | 2026-12-29 |
+| [#61564](https://github.com/sgl-project/sglang/pull/61564) | [Refactor] dsa: Replace CuTe DSL fp8_paged_mqa_logits with F... | @b8zhong | merged | 2026-12-25 | 2026-12-29 |
+| [#62551](https://github.com/sgl-project/sglang/pull/62551) | [Fix] dsv4: Pool padded query buffers, keep LPM past 128 wai... | @b8zhong | merged | 2026-12-28 | 2026-12-29 |
+| [#57006](https://github.com/sgl-project/sglang/pull/57006) | [Fix] mxfp4: Pad the CPU MoE buffer to the whole-block shard | @Smallfu666 | merged | 2026-12-10 | 2026-12-29 |
+| [#62744](https://github.com/sgl-project/sglang/pull/62744) | [CI] [NPU] nightly: Split the multi-node HiCache cases acros... | @pllimax | merged | 2026-12-29 | 2026-12-29 |
+| [#58818](https://github.com/sgl-project/sglang/pull/58818) | [Fix] cookbook: Share the Ascend Flash-1214 port between lau... | @phphlio1 | merged | 2026-12-16 | 2026-12-29 |
+| [#57589](https://github.com/sgl-project/sglang/pull/57589) | [Fix] quantization: Quantize NVFP4 KV in PyTorch on SM90 | @jlee5814 | merged | 2026-12-13 | 2026-12-29 |
+| [#61344](https://github.com/sgl-project/sglang/pull/61344) | [Perf] [NVIDIA] gemm: Add Blackwell SM10x small-M W8A8 UE8M0... | @lizhongliang1031 | merged | 2026-12-24 | 2026-12-29 |
+| [#50570](https://github.com/sgl-project/sglang/pull/50570) | [Perf] [NVIDIA] flash-attn: FA4 SM90 FP8 WGMMA for the head_... | @cognaiger9 | merged | 2026-11-15 | 2026-12-29 |
+| [#51202](https://github.com/sgl-project/sglang/pull/51202) | [Feat] [Intel] pp: Support long-context pipeline parallelism... | @siju-samuel | merged | 2026-11-18 | 2026-12-29 |
+| [#62230](https://github.com/sgl-project/sglang/pull/62230) | [Fix] [NVIDIA] dspark: Honor deterministic request seeds dur... | @dryu-nv | merged | 2026-12-27 | 2026-12-29 |
+| [#60007](https://github.com/sgl-project/sglang/pull/60007) | [Feat] WeightCache: Migrate local Qwen3 VMM loading to Weigh... | @Shunkangz | merged | 2026-12-21 | 2026-12-29 |
+| [#60068](https://github.com/sgl-project/sglang/pull/60068) | [Perf] [AMD] dsv4: Fused MegaMoE router front for DP-attenti... | @zhaoan12-prc | merged | 2026-12-21 | 2026-12-29 |
+| [#62539](https://github.com/sgl-project/sglang/pull/62539) | [Feat] WeightCache: Validate live storage once and streamlin... | @Shunkangz | merged | 2026-12-28 | 2026-12-29 |
+| [#62400](https://github.com/sgl-project/sglang/pull/62400) | [Feat] [Intel] GLM-5.3-Flash: [7/N] Add CPU sparse MLA and p... | @mingfeima | merged | 2026-12-28 | 2026-12-29 |
+| [#56948](https://github.com/sgl-project/sglang/pull/56948) | [Perf] [NVIDIA] dsv4: write fp8 q directly from the norm+RoP... | @cognaiger9 | merged | 2026-12-10 | 2026-12-29 |
+| [#55896](https://github.com/sgl-project/sglang/pull/55896) | [Feat] hicache: Add int8 temporal state storage for MambaPoo... | @Kh4L | merged | 2026-12-07 | 2026-12-29 |
+| [#60994](https://github.com/sgl-project/sglang/pull/60994) | [Perf] disaggregation: Pack aligned PD DCP KV rows in 8-byte... | @ChenYuHo | merged | 2026-12-23 | 2026-12-29 |
+| [#62249](https://github.com/sgl-project/sglang/pull/62249) | [Fix] [AMD] gdn: Use the fused Q/K/V prepare in captured pre... | @michaelzhang-ai | merged | 2026-12-27 | 2026-12-28 |
 | [#42739](https://github.com/sgl-project/sglang/pull/42739) | [Perf] speculative: Exchange only the greedy draft's top-1 o... | @YAMY1234 | merged | 2026-10-06 | 2026-12-28 |
-| [#54363](https://github.com/sgl-project/sglang/pull/54363) | [Fix] distributed: Migrate remaining SRT reduce-scatter call... | @AndyLi429 | merged | 2026-12-01 | 2026-12-28 |
-| [#61097](https://github.com/sgl-project/sglang/pull/61097) | [Perf] unlimited_ocr_v2: Pack attention projections, trim DA... | @yihao-liang | merged | 2026-12-24 | 2026-12-28 |
-| [#61019](https://github.com/sgl-project/sglang/pull/61019) | [Perf] deepseek_ocr: Replay the OCR-2 vision encoder from CU... | @yihao-liang | merged | 2026-12-24 | 2026-12-28 |
-| [#62021](https://github.com/sgl-project/sglang/pull/62021) | [Fix] multimodal: Reject unsupported videos in Step3VLImageP... | @dryu-nv | merged | 2026-12-27 | 2026-12-28 |
-| [#62131](https://github.com/sgl-project/sglang/pull/62131) | [Perf] kernels: Raise _verify_combine_stage2 num_warps from ... | @akhilg-nv | merged | 2026-12-27 | 2026-12-28 |
-| [#60618](https://github.com/sgl-project/sglang/pull/60618) | [Test] prefill: Raise URM reward score tolerance to 0.05 | @em-dreyer | merged | 2026-12-22 | 2026-12-28 |
-| [#60235](https://github.com/sgl-project/sglang/pull/60235) | [Fix] model-loader: Guard remote_instance NCCL loading via /... | @JustinTong0323 | merged | 2026-12-21 | 2026-12-28 |
-| [#53507](https://github.com/sgl-project/sglang/pull/53507) | [Fix] glm45: mask <|observation|> during strict thinking | @Cao-Xing-Yu | merged | 2026-11-27 | 2026-12-28 |
-| [#57622](https://github.com/sgl-project/sglang/pull/57622) | [Perf] [NVIDIA] inkling2: Persist CuTeDSL kernels in SGLANG_... | @dini-decagon | merged | 2026-12-13 | 2026-12-28 |
 | [#42502](https://github.com/sgl-project/sglang/pull/42502) | [Perf] [AMD] deepseek-v4.1: All-gather the owned Engram rows... | @amd-pedghazi | merged | 2026-10-04 | 2026-12-28 |
 | [#45484](https://github.com/sgl-project/sglang/pull/45484) | [Fix] [AMD] offloader: keep is_shuffled on device copies of ... | @dorado269 | merged | 2026-10-21 | 2026-12-28 |
 | [#61816](https://github.com/sgl-project/sglang/pull/61816) | [Chore] [AMD] monokernels: Pin sgl-amd-mono at 43151273 | @sglang-bot | merged | 2026-12-26 | 2026-12-28 |
@@ -426,30 +447,24 @@ Repo: `sgl-project/sglang` | Last collected: 2026-12-28T18:16:11Z
 | [#53086](https://github.com/sgl-project/sglang/pull/53086) | [Fix] glm5_next: fix compressed-tensors ignore mapping and s... | @Ma1oneZhang | merged | 2026-11-25 | 2026-12-27 |
 | [#58953](https://github.com/sgl-project/sglang/pull/58953) | [Perf] [AMD] inkling2: Balance long-KV verify attention on g... | @vorapolsiloai | merged | 2026-12-17 | 2026-12-27 |
 | [#55901](https://github.com/sgl-project/sglang/pull/55901) | [Perf] [AMD] inkling2: Run NVFP4 and MXFP8 experts on AITER'... | @sahirema | merged | 2026-12-07 | 2026-12-27 |
-| [#59786](https://github.com/sgl-project/sglang/pull/59786) | [Perf] [AMD] quantization/fp8: Fuse the fp8 quant into the b... | @amd-Wang-TianLe | merged | 2026-12-20 | 2026-12-27 |
-| [#62121](https://github.com/sgl-project/sglang/pull/62121) | [Perf] [CPU] gemm_int4: Optimize INT4 W4A8 Dense GEMM (int4_... | @mingfeima | merged | 2026-12-27 | 2026-12-27 |
-| [#62092](https://github.com/sgl-project/sglang/pull/62092) | [Perf] weight_cache: Honor the worker P2P check policy durin... | @zanes-ops | merged | 2026-12-27 | 2026-12-27 |
-| [#62111](https://github.com/sgl-project/sglang/pull/62111) | [Fix] dsv4: Import late-layer tail helpers directly to fix l... | @zcnrex | merged | 2026-12-27 | 2026-12-27 |
-| [#56346](https://github.com/sgl-project/sglang/pull/56346) | [Fix] qsa: Guard empty and all-masked tiles from NaN in Trit... | @taoyizhi68 | merged | 2026-12-08 | 2026-12-27 |
-| [#61595](https://github.com/sgl-project/sglang/pull/61595) | [Fix] [AMD] diffusion: Guard NVIDIA CUDA-only diffusion unit... | @mickqian | merged | 2026-12-25 | 2026-12-27 |
-| [#53729](https://github.com/sgl-project/sglang/pull/53729) | [Feat] weight_cache: Rebuild allowlisted NamedTuples and sha... | @zanes-ops | merged | 2026-11-28 | 2026-12-27 |
-| [#59596](https://github.com/sgl-project/sglang/pull/59596) | [Perf] [AMD] minimax: Speed up index scoring and capture the... | @amd-Wang-TianLe | merged | 2026-12-19 | 2026-12-27 |
-| [#38806](https://github.com/sgl-project/sglang/pull/38806) | [Perf] [AMD] gdn: Speed up Qwen3.8-Flash-Next GDN prefill ke... | @chuyeh | merged | 2026-09-10 | 2026-12-27 |
-| [#56348](https://github.com/sgl-project/sglang/pull/56348) | [Perf] [AMD] quark: Build the W4A16 MoE expert routing in on... | @tnguyeng | merged | 2026-12-08 | 2026-12-27 |
-| [#54126](https://github.com/sgl-project/sglang/pull/54126) | [Fix] [AMD] minimax: Enable plain TP8 for MiniMax-M3.1 Quark... | @amd-bishwoadhikari | merged | 2026-11-30 | 2026-12-27 |
-| [#47872](https://github.com/sgl-project/sglang/pull/47872) | [Perf] [AMD] dsa: Opt-in single-pass Triton top-k for long-c... | @dorado269 | merged | 2026-11-02 | 2026-12-27 |
 
 ## triton (Upstream Watch)
-Repo: `triton-lang/triton` | Last collected: 2026-12-28T18:16:19Z
+Repo: `triton-lang/triton` | Last collected: 2026-12-29T16:03:14Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#13183](https://github.com/triton-lang/triton/pull/13183) | [AMD] Scale CDNA3 software MXFP4 upcast in f32 before the si... | @tnguyeng | open | 2026-12-09 | 2026-12-28 |
-| [#13393](https://github.com/triton-lang/triton/pull/13393) | [AMD] Use transposing LDS loads for local_load -> trans with... | @mengfei-jiang | draft | 2026-12-22 | 2026-12-28 |
-| [#12802](https://github.com/triton-lang/triton/pull/12802) |  [AMD] Add warp_k_bases to the WMMA layout for per-warp K or... | @Dewei-Wang-sh | open | 2026-11-17 | 2026-12-28 |
+| [#13433](https://github.com/triton-lang/triton/pull/13433) | [AMD] Fix round-tripping of single-warp and batched WMMA lay... | @hxaxd | open | 2026-12-27 | 2026-12-29 |
+| [#13393](https://github.com/triton-lang/triton/pull/13393) | [AMD] Use transposing LDS loads for local_load -> trans with... | @mengfei-jiang | draft | 2026-12-22 | 2026-12-29 |
+| [#13403](https://github.com/triton-lang/triton/pull/13403) | [AMD][BACKEND] Fix AsyncCopyGlobalToLocal masking via LDS ad... | @AlexAUT | open | 2026-12-23 | 2026-12-29 |
+| [#13234](https://github.com/triton-lang/triton/pull/13234) | [AMD] [gfx1251] gfx1251 target basic enablement | @erizheng-amd | open | 2026-12-11 | 2026-12-29 |
+| [#13203](https://github.com/triton-lang/triton/pull/13203) | [AMD] Verify row-major shared layout for TDM load/store into... | @tnguyeng | open | 2026-12-10 | 2026-12-29 |
+| [#12809](https://github.com/triton-lang/triton/pull/12809) | [AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950 | @leonling-ll | open | 2026-11-17 | 2026-12-29 |
+| [#13183](https://github.com/triton-lang/triton/pull/13183) | [AMD] Scale CDNA3 software MXFP4 upcast in f32 before the si... | @tnguyeng | open | 2026-12-09 | 2026-12-29 |
+| [#12802](https://github.com/triton-lang/triton/pull/12802) | [AMD] Add warp_k_bases to the WMMA layout for per-warp K ord... | @Dewei-Wang-sh | open | 2026-11-17 | 2026-12-29 |
+| [#13233](https://github.com/triton-lang/triton/pull/13233) | [AMD] Propagate AxisInfo through amdg.buffer_load results | @haowu14 | open | 2026-12-11 | 2026-12-29 |
+| [#13340](https://github.com/triton-lang/triton/pull/13340) | [AMD] [gfx1251] Enable FP64 WMMA for tl.dot and Gluon | @bdevorem | open | 2026-12-19 | 2026-12-28 |
 | [#12645](https://github.com/triton-lang/triton/pull/12645) | [AMD][TritonGPU] Keep the partition when reshaping a partiti... | @Dewei-Wang-sh | open | 2026-11-06 | 2026-12-27 |
 | [#13434](https://github.com/triton-lang/triton/pull/13434) | [AMD][Gluon] Resolve automatic layouts for scaled FP4 and FP... | @Miiikuuu | open | 2026-12-27 | 2026-12-27 |
-| [#13433](https://github.com/triton-lang/triton/pull/13433) | [AMD] Fix round-tripping of single-warp and batched WMMA lay... | @hxaxd | open | 2026-12-27 | 2026-12-27 |
 | [#12604](https://github.com/triton-lang/triton/pull/12604) | [AMD][gfx1250] Keep whole-line epilogue stores for WMMA | @reger-men | open | 2026-11-03 | 2026-12-26 |
 | [#13295](https://github.com/triton-lang/triton/pull/13295) | [AMD] Allow TDM copies with block dimensions above 65535 | @Liang-jianhao97 | merged | 2026-12-17 | 2026-12-26 |
 | [#13409](https://github.com/triton-lang/triton/pull/13409) | [AMD] Use LLVM intrinsics in hip memrealtime and smid | @njriasan | open | 2026-12-23 | 2026-12-26 |
@@ -464,13 +479,8 @@ Repo: `triton-lang/triton` | Last collected: 2026-12-28T18:16:19Z
 | [#13372](https://github.com/triton-lang/triton/pull/13372) | [AMD] Preserve loop attributes in OptimizeBufferOpPtr | @sriharinmn | merged | 2026-12-21 | 2026-12-23 |
 | [#13380](https://github.com/triton-lang/triton/pull/13380) | [AMD] Hoist fences for multi-element non-relaxed global atom... | @haoyuz | merged | 2026-12-22 | 2026-12-23 |
 | [#13286](https://github.com/triton-lang/triton/pull/13286) | [AMD][GFX1250] Enable 8bit wide `AsyncCopyGlobalToLocal` | @AlexAUT | merged | 2026-12-16 | 2026-12-23 |
-| [#13403](https://github.com/triton-lang/triton/pull/13403) | [AMD][BACKEND] Fix AsyncCopyGlobalToLocal masking via LDS ad... | @AlexAUT | open | 2026-12-23 | 2026-12-23 |
-| [#13203](https://github.com/triton-lang/triton/pull/13203) | [AMD] Verify row-major shared layout for TDM load/store into... | @tnguyeng | open | 2026-12-10 | 2026-12-23 |
-| [#13234](https://github.com/triton-lang/triton/pull/13234) | [AMD] [gfx1251] gfx1251 target basic enablement | @erizheng-amd | open | 2026-12-11 | 2026-12-23 |
 | [#13400](https://github.com/triton-lang/triton/pull/13400) | [AMD] Account for partition padding in UpdateAsyncWaitCount | @nzaghen | merged | 2026-12-23 | 2026-12-23 |
 | [#13272](https://github.com/triton-lang/triton/pull/13272) | [AMD][CDNA4] Deduce the shared encoding for transposed dot o... | @yiqian1 | open | 2026-12-15 | 2026-12-23 |
-| [#13233](https://github.com/triton-lang/triton/pull/13233) | [AMD] Propagate AxisInfo through amdg.buffer_load results | @haowu14 | open | 2026-12-11 | 2026-12-23 |
-| [#13340](https://github.com/triton-lang/triton/pull/13340) | [AMD] [gfx1251] Enable FP64 WMMA for tl.dot and Gluon | @bdevorem | open | 2026-12-19 | 2026-12-22 |
 | [#13132](https://github.com/triton-lang/triton/pull/13132) | [AMD][GLUON] Count ds_read_tr* bank conflicts on the address... | @njriasan | open | 2026-12-05 | 2026-12-22 |
 | [#13330](https://github.com/triton-lang/triton/pull/13330) | [AMD][GSan] Support TDM copies, barriers, and clusters | @willghatch | open | 2026-12-18 | 2026-12-21 |
 | [#13376](https://github.com/triton-lang/triton/pull/13376) | [AMD][BACKEND] Remove alias information from AsyncCopyGlobal... | @AlexAUT | draft | 2026-12-21 | 2026-12-21 |
@@ -488,7 +498,6 @@ Repo: `triton-lang/triton` | Last collected: 2026-12-28T18:16:19Z
 | [#13284](https://github.com/triton-lang/triton/pull/13284) | [AMD] Add AMDGCN_ANALYZE_SMALL_TENSOR_RANGE to cache-invalid... | @Starchaser1024 | open | 2026-12-16 | 2026-12-16 |
 | [#12967](https://github.com/triton-lang/triton/pull/12967) | [AMD] Lower eviction_policy in tt.cache_policy to LLVM IR | @znwang-gpu | open | 2026-11-27 | 2026-12-16 |
 | [#12593](https://github.com/triton-lang/triton/pull/12593) | [AMD][CDNA5] Emulate descriptor reductions with global atomi... | @nzaghen | merged | 2026-11-02 | 2026-12-15 |
-| [#12759](https://github.com/triton-lang/triton/pull/12759) | [AMD][Gluon] Add CDNA5 cooperative atomic ops | @efric | open | 2026-11-14 | 2026-12-15 |
 | [#13193](https://github.com/triton-lang/triton/pull/13193) | [AMD] Enable intra-wave atomic reduction on gfx1250 | @umangyadav | merged | 2026-12-10 | 2026-12-14 |
 | [#13173](https://github.com/triton-lang/triton/pull/13173) | [AMD] Account for native MXFP4 accuracy in gfx1250 matmul te... | @erizheng-amd | merged | 2026-12-08 | 2026-12-11 |
 | [#12948](https://github.com/triton-lang/triton/pull/12948) | [AMD] Fix signed tl.atomic_max / tl.atomic_min in intra-wave... | @shotsan | merged | 2026-11-25 | 2026-12-10 |
@@ -506,27 +515,30 @@ Repo: `triton-lang/triton` | Last collected: 2026-12-28T18:16:19Z
 | [#13008](https://github.com/triton-lang/triton/pull/13008) | [AMD][Gluon] Add descriptor-based buffer atomic RMW/CAS Gluo... | @justinrosner | merged | 2026-11-30 | 2026-12-04 |
 
 ## migraphx (Active Development)
-Repo: `ROCm/AMDMIGraphX` | Last collected: 2026-12-28T18:16:23Z
+Repo: `ROCm/AMDMIGraphX` | Last collected: 2026-12-29T16:03:18Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#5753](https://github.com/ROCm/AMDMIGraphX/pull/5753) | Bump the github-actions group across 1 directory with 15 upd... | @dependabot[bot] | open | 2026-12-23 | 2026-12-28 |
+| [#5760](https://github.com/ROCm/AMDMIGraphX/pull/5760) | Fix typo that prevented the channels_last safety check | @kart747 | open | 2026-12-26 | 2026-12-29 |
+| [#5753](https://github.com/ROCm/AMDMIGraphX/pull/5753) | Bump the github-actions group across 1 directory with 15 upd... | @dependabot[bot] | open | 2026-12-23 | 2026-12-29 |
+| [#5764](https://github.com/ROCm/AMDMIGraphX/pull/5764) | Open a PR automatically when rocmlirTriton publishes a new r... | @apinapak-amd | open | 2026-12-29 | 2026-12-29 |
+| [#5744](https://github.com/ROCm/AMDMIGraphX/pull/5744) | Bound the channelwise_conv exhaustive tuning grid  | @SanjayAMD | open | 2026-12-21 | 2026-12-29 |
+| [#5754](https://github.com/ROCm/AMDMIGraphX/pull/5754) | Fix wrong MatMulInteger results from zero-point handling | @royzhang-amd | open | 2026-12-24 | 2026-12-29 |
+| [#5669](https://github.com/ROCm/AMDMIGraphX/pull/5669) | Fix MaskRCNN int8 QDQ with dynamic shapes on GPU | @urpetkov-amd | open | 2026-12-07 | 2026-12-29 |
+| [#5763](https://github.com/ROCm/AMDMIGraphX/pull/5763) | Leave large fp8 GEMMs to hipBLASLt again (ROCM-35692) | @anupsing-amd | open | 2026-12-29 | 2026-12-29 |
+| [#5749](https://github.com/ROCm/AMDMIGraphX/pull/5749) | Quantize only convolution and dot in quantize_fp8  | @anupsing-amd | open | 2026-12-23 | 2026-12-29 |
 | [#5758](https://github.com/ROCm/AMDMIGraphX/pull/5758) | [AIRADSW-1247] Limit FP32 Winograd on gfx1151 to convolution... | @ppetrovi-amd | open | 2026-12-25 | 2026-12-28 |
-| [#5749](https://github.com/ROCm/AMDMIGraphX/pull/5749) | Quantize only convolution and dot in quantize_fp8  | @anupsing-amd | open | 2026-12-23 | 2026-12-28 |
 | [#5762](https://github.com/ROCm/AMDMIGraphX/pull/5762) | Use cached loads for large packed FP32 layout copies on gfx1... | @klin-amd | draft | 2026-12-27 | 2026-12-28 |
 | [#5761](https://github.com/ROCm/AMDMIGraphX/pull/5761) | Vectorize packed FP16 concatenation along the fastest axis | @klin-amd | draft | 2026-12-27 | 2026-12-28 |
-| [#5760](https://github.com/ROCm/AMDMIGraphX/pull/5760) | Fix typo that prevented the channels_last safety check | @kart747 | open | 2026-12-26 | 2026-12-26 |
 | [#5759](https://github.com/ROCm/AMDMIGraphX/pull/5759) | Onnxruntime Weekly Sync 2026-12-25 | @github-actions[bot] | open | 2026-12-25 | 2026-12-25 |
 | [#5756](https://github.com/ROCm/AMDMIGraphX/pull/5756) | [AIRADSW-1247] Fold convolution input layout changes into co... | @ppetrovi-amd | open | 2026-12-25 | 2026-12-25 |
 | [#5757](https://github.com/ROCm/AMDMIGraphX/pull/5757) | Standardize GPU outputs after eliminate_contiguous | @urpetkov-amd | open | 2026-12-25 | 2026-12-25 |
 | [#5750](https://github.com/ROCm/AMDMIGraphX/pull/5750) | [AIRADSW-1247] Prefer contiguous groups when splitting multi... | @ppetrovi-amd | open | 2026-12-23 | 2026-12-25 |
 | [#5755](https://github.com/ROCm/AMDMIGraphX/pull/5755) | [AIRADSW-1247] Avoid materializing shared widening conversio... | @ppetrovi-amd | open | 2026-12-24 | 2026-12-25 |
-| [#5754](https://github.com/ROCm/AMDMIGraphX/pull/5754) | Apply MatMulInteger zero points in the quant_dot builder | @royzhang-amd | open | 2026-12-24 | 2026-12-25 |
 | [#5733](https://github.com/ROCm/AMDMIGraphX/pull/5733) | Prevent FP16 scale overflow in quantized add and concat | @drakestapleton | open | 2026-12-17 | 2026-12-24 |
 | [#5735](https://github.com/ROCm/AMDMIGraphX/pull/5735) | Require exact 1/-1 matching in unit op simplification | @drakestapleton | open | 2026-12-18 | 2026-12-24 |
 | [#5713](https://github.com/ROCm/AMDMIGraphX/pull/5713) | Calculate auto_pad pooling padding when parsing if only the ... | @menglcai-amd | open | 2026-12-12 | 2026-12-24 |
 | [#5751](https://github.com/ROCm/AMDMIGraphX/pull/5751) | Fix Concat parsing when an input is an empty ONNX constant | @urpetkov-amd | open | 2026-12-23 | 2026-12-24 |
-| [#5669](https://github.com/ROCm/AMDMIGraphX/pull/5669) | Fix MaskRCNN int8 QDQ with dynamic shapes on GPU | @urpetkov-amd | open | 2026-12-07 | 2026-12-24 |
 | [#5695](https://github.com/ROCm/AMDMIGraphX/pull/5695) | [AIRADSW-1247] Do not fuse concat inputs whose other users f... | @ppetrovi-amd | open | 2026-12-09 | 2026-12-24 |
 | [#5556](https://github.com/ROCm/AMDMIGraphX/pull/5556) | split_sym_dim: specialize attention over a variable KV cache | @klin-amd | open | 2026-11-17 | 2026-12-24 |
 | [#5562](https://github.com/ROCm/AMDMIGraphX/pull/5562) | split_sym_dim: specialize the branches of an If with a run-t... | @klin-amd | open | 2026-11-17 | 2026-12-24 |
@@ -535,7 +547,6 @@ Repo: `ROCm/AMDMIGraphX` | Last collected: 2026-12-28T18:16:23Z
 | [#5740](https://github.com/ROCm/AMDMIGraphX/pull/5740) | Fix GPU If argument binding and branches that return an oute... | @klin-amd | open | 2026-12-20 | 2026-12-24 |
 | [#5736](https://github.com/ROCm/AMDMIGraphX/pull/5736) | Fix split_sym_dim symbolic compile for values absorbed by mu... | @anilmartha | open | 2026-12-18 | 2026-12-24 |
 | [#5752](https://github.com/ROCm/AMDMIGraphX/pull/5752) | Fix two fused_concat fp8 compile failures that abort the dri... | @VishalX | open | 2026-12-23 | 2026-12-24 |
-| [#5744](https://github.com/ROCm/AMDMIGraphX/pull/5744) | Bound the channelwise_conv exhaustive tuning grid  | @SanjayAMD | open | 2026-12-21 | 2026-12-23 |
 | [#5745](https://github.com/ROCm/AMDMIGraphX/pull/5745) | Add mlir_fuse_conv_chains backend option for clustered convo... | @anilmartha | open | 2026-12-21 | 2026-12-22 |
 | [#5743](https://github.com/ROCm/AMDMIGraphX/pull/5743) | Make the Python shape constructor give a scalar shape for an... | @menglcai-amd | open | 2026-12-21 | 2026-12-22 |
 | [#5741](https://github.com/ROCm/AMDMIGraphX/pull/5741) | Cherry-pick #5644 to rocm-rel-10.3: use the channelwise conv... | @anilmartha | open | 2026-12-21 | 2026-12-22 |
@@ -768,98 +779,267 @@ Repo: `ROCm/AMDMIGraphX` | Last collected: 2026-12-28T18:16:23Z
 | [#5630](https://github.com/ROCm/AMDMIGraphX/pull/5630) | Changed recompile+external weights default behavior | @gkrivor | merged | 2026-12-02 | 2026-12-03 |
 
 ## aiter (Active Development)
-Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
+Repo: `ROCm/aiter` | Last collected: 2026-12-29T16:03:35Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#10318](https://github.com/ROCm/aiter/pull/10318) | [Triton/Gluon] [Bugfix] quant: fix row strides and int32 row... | @johnodin99 | open | 2026-12-27 | 2026-12-28 |
-| [#10220](https://github.com/ROCm/aiter/pull/10220) | [FlyDSL] [Bugfix] Keep one JIT kernel per GPU | @amd-yashagar | open | 2026-12-24 | 2026-12-28 |
-| [#9846](https://github.com/ROCm/aiter/pull/9846) | [Triton/Gluon] [gfx1250] Gluon A8W8 blockscale GEMM: tuning ... | @Boss2002n | open | 2026-12-17 | 2026-12-28 |
-| [#9380](https://github.com/ROCm/aiter/pull/9380) | [Triton/Gluon] [Perf] [gfx1250] Fuse decode histogram and st... | @akao-amd | open | 2026-12-07 | 2026-12-28 |
-| [#8698](https://github.com/ROCm/aiter/pull/8698) | [Triton/Gluon] Dynamic per-token FP8 outputs for the DiT Ada... | @Shan2L | open | 2026-11-25 | 2026-12-28 |
+| [#9735](https://github.com/ROCm/aiter/pull/9735) | [Triton/Gluon] [Feature] Add FP8-compressed all-reduce + res... | @amgddm | open | 2026-12-15 | 2026-12-29 |
+| [#10271](https://github.com/ROCm/aiter/pull/10271) | [FlyDSL] [Perf] [gfx1250] MegaMoE EP4: share scratch, suppor... | @XingerZhu | open | 2026-12-25 | 2026-12-29 |
+| [#9804](https://github.com/ROCm/aiter/pull/9804) | [HIP] [JIT] Wave32 fixes for four ops on Radeon (gfx1200/gfx... | @RichardChamberlain1 | open | 2026-12-16 | 2026-12-29 |
+| [#10411](https://github.com/ROCm/aiter/pull/10411) | [FlyDSL] [Kernel] Improve gfx1250 activation, TopK and paged... | @yanguahe | open | 2026-12-29 | 2026-12-29 |
+| [#10436](https://github.com/ROCm/aiter/pull/10436) | [Triton/Gluon] [Bugfix] sparse_mla_dsv4_train: fp32 dots in ... | @vgokhale | open | 2026-12-29 | 2026-12-29 |
+| [#9261](https://github.com/ROCm/aiter/pull/9261) | [HIP] [Bugfix] Restrict v_pk_mul_f32 inline asm guards to CD... | @curvedinf | open | 2026-12-04 | 2026-12-29 |
+| [#10422](https://github.com/ROCm/aiter/pull/10422) | [CI] [DO NOT MERGE] CI: select AITER standard tests by PR im... | @gyohuangxin | open | 2026-12-29 | 2026-12-29 |
+| [#8707](https://github.com/ROCm/aiter/pull/8707) | [HIP] [JIT] [Perf] Fuse MoE route sort and MXFP8 activation ... | @cpersson-amd | open | 2026-11-25 | 2026-12-29 |
+| [#9803](https://github.com/ROCm/aiter/pull/9803) | [HIP] Seven small fixes for Radeon (gfx1200/gfx1201) correct... | @RichardChamberlain1 | open | 2026-12-16 | 2026-12-29 |
+| [#10423](https://github.com/ROCm/aiter/pull/10423) | Yanboshao/m31 pd 1228 | @yanboshao | draft | 2026-12-29 | 2026-12-29 |
+| [#9928](https://github.com/ROCm/aiter/pull/9928) | [FlyDSL] [Perf] Enable gfx1250 512-thread dual-WG/CU radix t... | @JiaoliangYu | open | 2026-12-18 | 2026-12-29 |
+| [#9926](https://github.com/ROCm/aiter/pull/9926) | [Config] [Perf] Qwen3.8-Flash-Next FP8 gfx950: CK block_m 64... | @chao-xu-spec | open | 2026-12-18 | 2026-12-29 |
+| [#10389](https://github.com/ROCm/aiter/pull/10389) | [FlyDSL] [gfx1250] [MoE] [Feature] Read and write IOD-placed... | @JiaoliangYu | open | 2026-12-28 | 2026-12-29 |
+| [#9339](https://github.com/ROCm/aiter/pull/9339) | [FlyDSL] [CI] [Perf] gfx1250 grouped MoE with FP8 activation... | @xiaohuguo2023 | open | 2026-12-06 | 2026-12-29 |
+| [#10133](https://github.com/ROCm/aiter/pull/10133) | [FlyDSL] [Perf] gemm_a8w8_blockscale: read padded FP8 weight... | @kevinwang-gfx9 | open | 2026-12-23 | 2026-12-29 |
+| [#10418](https://github.com/ROCm/aiter/pull/10418) | [Triton/Gluon] MHA v4 Sol-Attn: pin the pooled means' layout... | @ksikiric | open | 2026-12-29 | 2026-12-29 |
+| [#10429](https://github.com/ROCm/aiter/pull/10429) | [FlyDSL] [Perf] Tune gfx1250 MX32 GEMM buffer selection and ... | @yadaish | open | 2026-12-29 | 2026-12-29 |
+| [#10384](https://github.com/ROCm/aiter/pull/10384) | [FlyDSL] [HIP] [gfx1250] MiniMax-M3.1 decode launch kernels ... | @nsusanto | draft | 2026-12-28 | 2026-12-29 |
+| [#9233](https://github.com/ROCm/aiter/pull/9233) | [FlyDSL] [gfx1250] DSv4.1 bmm mx32 rows: pick the pipelined ... | @yhl-amd | open | 2026-12-04 | 2026-12-29 |
+| [#8732](https://github.com/ROCm/aiter/pull/8732) | [FlyDSL] [Feature] Add gfx11 varlen attention and fused QKV ... | @klin-amd | open | 2026-11-26 | 2026-12-29 |
+| [#10404](https://github.com/ROCm/aiter/pull/10404) | [CI] [JIT] [DO NOT MERGE] Restore HIP sccache and add a gfx9... | @gyohuangxin | open | 2026-12-29 | 2026-12-29 |
+| [#8646](https://github.com/ROCm/aiter/pull/8646) | [HIP] [OPUS] [JIT] [Feature] MoE token permute/unpermute, fo... | @Fyzyukk | open | 2026-11-25 | 2026-12-29 |
+| [#10433](https://github.com/ROCm/aiter/pull/10433) | [Triton/Gluon] GDN decode tests: check the FP8 scales agains... | @eppaneamd | open | 2026-12-29 | 2026-12-29 |
+| [#10431](https://github.com/ROCm/aiter/pull/10431) | [Perf] Tune gfx1151 Flash Attention for strided QKV and sing... | @klin-amd | draft | 2026-12-29 | 2026-12-29 |
+| [#10316](https://github.com/ROCm/aiter/pull/10316) | [FlyDSL] [HIP] Split K in the A6W6 GEMM where the output is ... | @jcaraban | open | 2026-12-26 | 2026-12-29 |
+| [#9714](https://github.com/ROCm/aiter/pull/9714) | MHA v4: gfx942 constants for the causal kv_splits="auto" mod... | @jcaraban | open | 2026-12-14 | 2026-12-29 |
+| [#10409](https://github.com/ROCm/aiter/pull/10409) | [FlyDSL] [Kernel] Add gfx1250 RoPE and RMSNorm FlyDSL paths | @yanguahe | open | 2026-12-29 | 2026-12-29 |
+| [#10391](https://github.com/ROCm/aiter/pull/10391) | [moev2] PR 8: port the remaining gaps: gfx1201, per_1x32 rem... | @qli88 | open | 2026-12-28 | 2026-12-29 |
+| [#8959](https://github.com/ROCm/aiter/pull/8959) | [ASM] [Feature] MHA v4: low-rank pooled value tilt on the gf... | @nsakkine | open | 2026-11-30 | 2026-12-29 |
+| [#8336](https://github.com/ROCm/aiter/pull/8336) | [HIP] Use type aliases for the vector types of mha_v4_quant'... | @echen4096 | open | 2026-11-20 | 2026-12-29 |
+| [#10435](https://github.com/ROCm/aiter/pull/10435) | [FlyDSL][gfx1250] Tune EP16 MegaKernel for DSV4.1-Flash E=25... | @JiaoliangYu | draft | 2026-12-29 | 2026-12-29 |
+| [#10220](https://github.com/ROCm/aiter/pull/10220) | [FlyDSL] [Bugfix] Keep one JIT kernel per GPU | @amd-yashagar | open | 2026-12-24 | 2026-12-29 |
+| [#10202](https://github.com/ROCm/aiter/pull/10202) | [FlyDSL] fix(moe): refuse block_size_M in deterministic mode... | @amd-yashagar | open | 2026-12-24 | 2026-12-29 |
+| [#10176](https://github.com/ROCm/aiter/pull/10176) | [ASM] [Bugfix] Honor the strides of topk_ids, topk_weight an... | @amd-yashagar | open | 2026-12-23 | 2026-12-29 |
+| [#9509](https://github.com/ROCm/aiter/pull/9509) | [HIP] [gfx1250] comms: CU and SDMA all-to-all for the DP lm_... | @TennyWang1223 | open | 2026-12-09 | 2026-12-29 |
+| [#10368](https://github.com/ROCm/aiter/pull/10368) | [JIT] [Bugfix] Generate CK kernels for all GPU_ARCHS in any ... | @zhaoyuWORK-777 | open | 2026-12-28 | 2026-12-29 |
+| [#9374](https://github.com/ROCm/aiter/pull/9374) | [Triton/Gluon] [Bugfix] SmoothQuant/DynamicQuant RMSNorm and... | @yhna940 | open | 2026-12-07 | 2026-12-29 |
+| [#10410](https://github.com/ROCm/aiter/pull/10410) | [FlyDSL] [Feature] Add FlyDSL peer all-gather on gfx1250 | @yanguahe | open | 2026-12-29 | 2026-12-29 |
+| [#9486](https://github.com/ROCm/aiter/pull/9486) | [Triton/Gluon] [Bugfix] Honor row strides in GDN/KDA l2norm ... | @yhna940 | open | 2026-12-08 | 2026-12-29 |
+| [#9998](https://github.com/ROCm/aiter/pull/9998) | [ASM] [HIP] MHA v4: any GQA ratio on gfx950; hd128 BF16 and ... | @jcaraban | open | 2026-12-20 | 2026-12-29 |
+| [#10434](https://github.com/ROCm/aiter/pull/10434) | [Config] [gfx1250] DSv4.1-Flash grouped MoE: add IOD-tuned E... | @JiaoliangYu | draft | 2026-12-29 | 2026-12-29 |
+| [#10413](https://github.com/ROCm/aiter/pull/10413) | [ASM] [Bugfix] Fix gfx942 FMHA v3 backward batch offsets and... | @slippedJim | open | 2026-12-29 | 2026-12-29 |
+| [#10426](https://github.com/ROCm/aiter/pull/10426) | [HIP] [mHC] mhc_pre: Add a deterministic mode whose output d... | @aarnetalman | open | 2026-12-29 | 2026-12-29 |
+| [#8058](https://github.com/ROCm/aiter/pull/8058) | [FlyDSL] [gfx1250] mx32 GEMM: the _pl K loop also runs at ti... | @yhl-amd | open | 2026-11-16 | 2026-12-29 |
+| [#10432](https://github.com/ROCm/aiter/pull/10432) | [Triton/Gluon] [Bugfix] Respect independent gradient strides... | @slippedJim | open | 2026-12-29 | 2026-12-29 |
+| [#9773](https://github.com/ROCm/aiter/pull/9773) | [HIP] [Feature] Lamport one-shot all-reduce of fp16/bf16 inp... | @eppaneamd | open | 2026-12-15 | 2026-12-29 |
+| [#9336](https://github.com/ROCm/aiter/pull/9336) | [FlyDSL] [MoE] [Bugfix] Run SiLU a16w4 fused_moe on the FlyD... | @xiaohong42 | open | 2026-12-06 | 2026-12-29 |
+| [#10346](https://github.com/ROCm/aiter/pull/10346) | [ASM] [Bugfix] Wait for all LDS reads before the barrier in ... | @jgong5 | open | 2026-12-27 | 2026-12-29 |
+| [#7720](https://github.com/ROCm/aiter/pull/7720) | [JIT] [Bugfix] Config merge: catch live duplicates that diff... | @eppaneamd | open | 2026-11-10 | 2026-12-29 |
+| [#9691](https://github.com/ROCm/aiter/pull/9691) | [FlyDSL] FlyDSL unified attention for Qwen3.8 shapes on gfx9... | @johannes-graner | open | 2026-12-14 | 2026-12-29 |
+| [#10430](https://github.com/ROCm/aiter/pull/10430) | [FlyDSL] unified_attention: per-variant support checks and a... | @johannes-graner | draft | 2026-12-29 | 2026-12-29 |
+| [#7497](https://github.com/ROCm/aiter/pull/7497) | [FlyDSL] [CI] [MoE] Intra-node EP dispatch/combine without t... | @yhl-amd | open | 2026-11-05 | 2026-12-29 |
+| [#9956](https://github.com/ROCm/aiter/pull/9956) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-18 | 2026-12-29 |
+| [#8110](https://github.com/ROCm/aiter/pull/8110) | [Triton/Gluon] Add scale-only MXFP4 benchmarks and tune gfx9... | @leonling-ll | open | 2026-11-17 | 2026-12-29 |
+| [#7554](https://github.com/ROCm/aiter/pull/7554) | [Triton/Gluon] [Bugfix] gemm_afp4wfp4: mask K-tail scales wi... | @vorapolsiloai | open | 2026-11-06 | 2026-12-29 |
+| [#7256](https://github.com/ROCm/aiter/pull/7256) | [Triton/Gluon] [CI] [gfx1250] fused_rmsnorm_add: row kernel,... | @Boss2002n | open | 2026-10-31 | 2026-12-29 |
+| [#9315](https://github.com/ROCm/aiter/pull/9315) | [Triton/Gluon] [Feature] Add Mamba2 selective_state_update k... | @arcusbuilds | open | 2026-12-05 | 2026-12-29 |
+| [#10069](https://github.com/ROCm/aiter/pull/10069) | [Triton/Gluon] Fuse QKV GEMM, RoPE and FP8 KV-cache write | @samutamm | open | 2026-12-21 | 2026-12-29 |
+| [#9848](https://github.com/ROCm/aiter/pull/9848) | [Triton/Gluon] [gfx1250] Gluon A8W8 blockscale GEMM: tuning ... | @Boss2002n | open | 2026-12-17 | 2026-12-29 |
+| [#9706](https://github.com/ROCm/aiter/pull/9706) | [Triton/Gluon] [gfx1250] Gluon MXFP4 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-14 | 2026-12-29 |
+| [#8698](https://github.com/ROCm/aiter/pull/8698) | [Triton/Gluon] Dynamic per-token FP8 outputs for the DiT Ada... | @Shan2L | open | 2026-11-25 | 2026-12-29 |
+| [#9380](https://github.com/ROCm/aiter/pull/9380) | [Triton/Gluon] [Perf] [gfx1250] Fuse decode histogram and st... | @akao-amd | open | 2026-12-07 | 2026-12-29 |
+| [#9879](https://github.com/ROCm/aiter/pull/9879) | [Triton/Gluon] [Config] [Perf] Tune gfx950 unified attention... | @samutamm | open | 2026-12-17 | 2026-12-29 |
+| [#7118](https://github.com/ROCm/aiter/pull/7118) | [Triton/Gluon] gfx1250 fused Q/K Gemma RMSNorm + MRoPE for Q... | @Boss2002n | open | 2026-10-28 | 2026-12-29 |
+| [#10301](https://github.com/ROCm/aiter/pull/10301) | [Triton/Gluon] [Bugfix] Do not specialize the QSA scorers on... | @vorapolsiloai | open | 2026-12-26 | 2026-12-29 |
+| [#9466](https://github.com/ROCm/aiter/pull/9466) | [Triton/Gluon] [Config] [gfx1250] Tune Muse Spark's EP exper... | @amd-ruitang3 | open | 2026-12-08 | 2026-12-29 |
+| [#9743](https://github.com/ROCm/aiter/pull/9743) | [Triton/Gluon] [GDR] Optimize fused_rearrange_sigmoid_gdr de... | @victrgao | open | 2026-12-15 | 2026-12-29 |
+| [#7789](https://github.com/ROCm/aiter/pull/7789) | [Triton/Gluon] [CI] attn_res_gate: gfx1250 Gluon TDM and arc... | @yanxuer-999 | open | 2026-11-11 | 2026-12-29 |
+| [#9847](https://github.com/ROCm/aiter/pull/9847) | [Triton/Gluon] [gfx1250] Gluon A8W8 blockscale GEMM: tuning ... | @Boss2002n | open | 2026-12-17 | 2026-12-29 |
+| [#10379](https://github.com/ROCm/aiter/pull/10379) | [Feature] Support FP16 and BF16 normalized outputs with an F... | @klin-amd | draft | 2026-12-28 | 2026-12-29 |
+| [#10356](https://github.com/ROCm/aiter/pull/10356) | [Perf] Tune fused indexed gated residual normalization by M ... | @klin-amd | draft | 2026-12-28 | 2026-12-29 |
+| [#10344](https://github.com/ROCm/aiter/pull/10344) | [Feature] Support LayerScale with FP32 residuals in fused ga... | @klin-amd | draft | 2026-12-27 | 2026-12-29 |
+| [#10340](https://github.com/ROCm/aiter/pull/10340) | [Triton/Gluon] [Feature] Support RMSNorm in fused indexed ga... | @klin-amd | draft | 2026-12-27 | 2026-12-29 |
+| [#9977](https://github.com/ROCm/aiter/pull/9977) | [Triton/Gluon] FlashKDA: no NaN from fp16 overflow at a larg... | @whx-sjtu | open | 2026-12-19 | 2026-12-29 |
+| [#10318](https://github.com/ROCm/aiter/pull/10318) | [Triton/Gluon] [Bugfix] quant: fix row strides and int32 row... | @johnodin99 | open | 2026-12-27 | 2026-12-29 |
+| [#7821](https://github.com/ROCm/aiter/pull/7821) | [Triton/Gluon] [HIP] [OPUS] FP8 DMA deepseek prefill | @Chi-Chu319 | open | 2026-11-11 | 2026-12-29 |
+| [#9789](https://github.com/ROCm/aiter/pull/9789) | [Triton/Gluon] Extend gemm_a16w8_blockscale with bias, per-c... | @kxyk99 | open | 2026-12-16 | 2026-12-29 |
+| [#9299](https://github.com/ROCm/aiter/pull/9299) | [Triton/Gluon] [QSA] Select tokens without the HIP/FlyDSL to... | @Shan2L | open | 2026-12-05 | 2026-12-29 |
+| [#9297](https://github.com/ROCm/aiter/pull/9297) | [Triton/Gluon] [QSA] Fit the >256-row scorer's FP32 key tile... | @Shan2L | open | 2026-12-05 | 2026-12-29 |
+| [#8924](https://github.com/ROCm/aiter/pull/8924) | [Triton/Gluon] fused_indexed_gated_residual: make column blo... | @Shan2L | open | 2026-11-30 | 2026-12-29 |
+| [#8681](https://github.com/ROCm/aiter/pull/8681) | [Triton/Gluon] fused_indexed_gated_residual: reject overlapp... | @Shan2L | open | 2026-11-25 | 2026-12-29 |
+| [#9844](https://github.com/ROCm/aiter/pull/9844) | [Triton/Gluon] : Add rel_bias calculation to unified attenti... | @rahulbatra85 | open | 2026-12-17 | 2026-12-29 |
+| [#10183](https://github.com/ROCm/aiter/pull/10183) | [Triton/Gluon] [Bugfix] Mask out-of-bounds weight scales in ... | @klin-amd | open | 2026-12-24 | 2026-12-29 |
+| [#9534](https://github.com/ROCm/aiter/pull/9534) | [Config] [Perf] Add swiglu_limit=10 fused-MoE rows for GLM-5... | @phambinhfin | open | 2026-12-09 | 2026-12-29 |
+| [#10415](https://github.com/ROCm/aiter/pull/10415) | [FlyDSL] [Perf] Two-pass GDN prefill for FP32 and BF16 state... | @eppaneamd | draft | 2026-12-29 | 2026-12-29 |
+| [#9776](https://github.com/ROCm/aiter/pull/9776) | [CK] [MoE] [Bugfix] FP8 block-scale split-K stage 1: sum the... | @eppaneamd | open | 2026-12-15 | 2026-12-29 |
+| [#10380](https://github.com/ROCm/aiter/pull/10380) | [JIT] [Build] Build each module for the GPU_ARCHS it support... | @zhaoyuWORK-777 | open | 2026-12-28 | 2026-12-29 |
+| [#8301](https://github.com/ROCm/aiter/pull/8301) | [CK] [CI] [Tune] Split the FMoE tuner into aiter.tuning.moe | @a-canadasruiz | open | 2026-11-19 | 2026-12-29 |
+| [#10428](https://github.com/ROCm/aiter/pull/10428) | [Docs] Fix relative link to op_tests/opus in README | @agilealpha1 | open | 2026-12-29 | 2026-12-29 |
+| [#9105](https://github.com/ROCm/aiter/pull/9105) | [JIT] [Bugfix] Keep symlinks in executable_path so a symlink... | @Bye-legumes | open | 2026-12-03 | 2026-12-29 |
+| [#8714](https://github.com/ROCm/aiter/pull/8714) | [HIP] [JIT] [Build] [gfx1201] FP8 per-token GEMM with a pres... | @Shan2L | open | 2026-11-25 | 2026-12-29 |
+| [#9046](https://github.com/ROCm/aiter/pull/9046) | topk_select: enable gfx1100 | @Shan2L | open | 2026-12-02 | 2026-12-29 |
+| [#6390](https://github.com/ROCm/aiter/pull/6390) | [HIP] [JIT] [Build] gfx1201: SageAttention forward (INT8 QK,... | @Shan2L | open | 2026-10-10 | 2026-12-29 |
+| [#7543](https://github.com/ROCm/aiter/pull/7543) | [FlyDSL] [CI] perf(flydsl): fold the gfx1250 TP MoE route in... | @lirui927 | open | 2026-11-06 | 2026-12-29 |
+| [#10166](https://github.com/ROCm/aiter/pull/10166) | [ASM] MHA v4: hd128 FP8, INT8/FP8 and MXFP8 objects scale P ... | @jcaraban | open | 2026-12-23 | 2026-12-29 |
+| [#10206](https://github.com/ROCm/aiter/pull/10206) | [ASM] [Perf] Add batched_gemm_bf16_small_m: gfx942 grouped B... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10421](https://github.com/ROCm/aiter/pull/10421) | [ASM] [HIP] [Perf] Select gfx1250 PA head pairs per layer (3... | @fangche123 | open | 2026-12-29 | 2026-12-29 |
+| [#9836](https://github.com/ROCm/aiter/pull/9836) | [HIP] [Perf] Fuse Lamport 1 shot / 2 shot with residual add ... | @jhu960213 | open | 2026-12-16 | 2026-12-29 |
+| [#10383](https://github.com/ROCm/aiter/pull/10383) | [HIP] [PA] Survey gfx1250 KV page homes at setup (1/3) | @fangche123 | open | 2026-12-28 | 2026-12-29 |
+| [#8868](https://github.com/ROCm/aiter/pull/8868) | [FlyDSL] gfx11 paged attention (unified_attention form): pre... | @klin-amd | draft | 2026-11-27 | 2026-12-29 |
+| [#10265](https://github.com/ROCm/aiter/pull/10265) | [CK] [HIP] [JIT] Trim GEMM prebuilds for single-target gfx95... | @coderfeli | open | 2026-12-25 | 2026-12-29 |
+| [#7608](https://github.com/ROCm/aiter/pull/7608) | [FlyDSL] gfx1201 flash attention: head_dim % 8, GQA, packed ... | @klin-amd | open | 2026-11-07 | 2026-12-29 |
+| [#10329](https://github.com/ROCm/aiter/pull/10329) | [CI] [MoE] moev2 checks: compute the legacy reference live, ... | @coderfeli | open | 2026-12-27 | 2026-12-29 |
+| [#10425](https://github.com/ROCm/aiter/pull/10425) | [Config] [gfx1250] DSv4.1-Flash grouped MoE: reuse E24 tiles... | @JiaoliangYu | open | 2026-12-29 | 2026-12-29 |
+| [#10118](https://github.com/ROCm/aiter/pull/10118) | [Bugfix] Launch code objects through the HIP runtime torch u... | @kevinwang-gfx9 | open | 2026-12-22 | 2026-12-29 |
+| [#10405](https://github.com/ROCm/aiter/pull/10405) | [Config] [Perf] gfx950: DeepSeek-V4 attention wqkv_a FP8 blo... | @zhaoan12-prc | open | 2026-12-29 | 2026-12-29 |
+| [#7547](https://github.com/ROCm/aiter/pull/7547) | [FlyDSL] [CI] perf(flydsl): route the gfx1250 TP prefill MoE... | @lirui927 | open | 2026-11-06 | 2026-12-29 |
+| [#9823](https://github.com/ROCm/aiter/pull/9823) | [Triton/Gluon] Add gfx1250-strict packed FP8 sparse MLA fall... | @jamesETsmith | open | 2026-12-16 | 2026-12-29 |
+| [#10381](https://github.com/ROCm/aiter/pull/10381) | [FlyDSL] Opt-in A4W4 decode GEMM for M 1-64 on gfx950 | @eppaneamd | open | 2026-12-28 | 2026-12-29 |
+| [#7280](https://github.com/ROCm/aiter/pull/7280) | [Perf] mha: flash_attn_varlen_fp8_pertensor_func writes into... | @vorapolsiloai | open | 2026-11-01 | 2026-12-29 |
+| [#8193](https://github.com/ROCm/aiter/pull/8193) | [ASM] [Perf] MXFP4 MoE stage 2: opt-in gfx950 flat/dense ker... | @vorapolsiloai | open | 2026-11-18 | 2026-12-29 |
+| [#9199](https://github.com/ROCm/aiter/pull/9199) | [FlyDSL] gfx1250 grouped a8w4 MoE: return unweighted EP slot... | @amd-ruitang3 | open | 2026-12-04 | 2026-12-29 |
+| [#9465](https://github.com/ROCm/aiter/pull/9465) | [FlyDSL] Muse post-expert combine: read the slots from group... | @amd-ruitang3 | open | 2026-12-08 | 2026-12-29 |
+| [#10398](https://github.com/ROCm/aiter/pull/10398) | [FlyDSL] [Fix] MegaMoEV2: combine_wire="bf16" assertion on E... | @Yaowu-Xiong | open | 2026-12-29 | 2026-12-29 |
+| [#10399](https://github.com/ROCm/aiter/pull/10399) | [FlyDSL] [Bugfix] Count complete GPU calls and reuse warmed ... | @yzhou103 | open | 2026-12-29 | 2026-12-29 |
+| [#10417](https://github.com/ROCm/aiter/pull/10417) | [review-pr] Lead the card with code defects, and close the g... | @zufayu | open | 2026-12-29 | 2026-12-29 |
+| [#10339](https://github.com/ROCm/aiter/pull/10339) | [FlyDSL] [CI] [JIT] [Feature] Fuse local MXFP8 shared expert... | @yadaish | open | 2026-12-27 | 2026-12-29 |
+| [#8948](https://github.com/ROCm/aiter/pull/8948) | [CI] PR self-review: read check runs past the first page | @AndreasKaratzas | open | 2026-11-30 | 2026-12-29 |
+| [#10099](https://github.com/ROCm/aiter/pull/10099) | [FlyDSL] unified attention: 2-way KV split for long-KV prefi... | @johannes-graner | open | 2026-12-22 | 2026-12-29 |
+| [#10338](https://github.com/ROCm/aiter/pull/10338) | [FlyDSL] [CK] [Perf] Move gfx950 per-token FP8 MoE off CK fo... | @Bernard-Liu | open | 2026-12-27 | 2026-12-29 |
+| [#10074](https://github.com/ROCm/aiter/pull/10074) | [HIP] MHA v4 FP8: choose Q's scale so the folded QK factor i... | @jcaraban | open | 2026-12-21 | 2026-12-29 |
+| [#9127](https://github.com/ROCm/aiter/pull/9127) | [Triton/Gluon] Optimize gfx1250 MXFP8 MHA | @leonling-ll | open | 2026-12-03 | 2026-12-29 |
+| [#9215](https://github.com/ROCm/aiter/pull/9215) | [HIP] [Perf] Fuse split router logits into HIP biased groupe... | @junhaha666 | open | 2026-12-04 | 2026-12-29 |
+| [#9522](https://github.com/ROCm/aiter/pull/9522) | [FlyDSL] [CI] Lamport quick reduce-scatter and all-gather | @vpietila-amd | open | 2026-12-09 | 2026-12-29 |
+| [#9447](https://github.com/ROCm/aiter/pull/9447) | [FlyDSL] [Feature] Add a standalone gfx1201 Sage attention f... | @klin-amd | open | 2026-12-08 | 2026-12-29 |
+| [#9470](https://github.com/ROCm/aiter/pull/9470) | [CI] Run MI300 GPU jobs as container jobs | @amdfaa | open | 2026-12-08 | 2026-12-29 |
+| [#7849](https://github.com/ROCm/aiter/pull/7849) | [CI] Re-enable single-node multi-GPU MoE tests | @gyohuangxin | open | 2026-11-12 | 2026-12-29 |
+| [#7890](https://github.com/ROCm/aiter/pull/7890) | [FlyDSL] Remove padding copies from gfx1201 attention | @pds-amd | open | 2026-11-12 | 2026-12-29 |
+| [#10386](https://github.com/ROCm/aiter/pull/10386) | [HIP] [gfx950] [Bugfix] MLA RoPE: keep the sin products out ... | @yzhou103 | open | 2026-12-28 | 2026-12-29 |
+| [#7913](https://github.com/ROCm/aiter/pull/7913) | [FlyDSL] [HIP] [gfx1250] MLA PS1: take 32/64-head multi-toke... | @gbyu-amd | open | 2026-11-13 | 2026-12-29 |
+| [#10113](https://github.com/ROCm/aiter/pull/10113) | [Triton/Gluon] [Perf] Faster LM head GEMM for Qwen3.8-Flash-... | @ZLkanyo009 | open | 2026-12-22 | 2026-12-29 |
+| [#9828](https://github.com/ROCm/aiter/pull/9828) | [CI] [Test] Use ROCR_VISIBLE_DEVICES="" in CPU tests and fix... | @samremes | open | 2026-12-16 | 2026-12-29 |
+| [#10406](https://github.com/ROCm/aiter/pull/10406) | [Triton/Gluon] [Perf] gfx950 MHA: add 16x16 MFMAs variant to... | @leonling-ll | draft | 2026-12-29 | 2026-12-29 |
+| [#10390](https://github.com/ROCm/aiter/pull/10390) | [Feature] Add direct FP32 FlyDSL Conv3d for gfx1100, gfx1150... | @klin-amd | draft | 2026-12-28 | 2026-12-29 |
+| [#10207](https://github.com/ROCm/aiter/pull/10207) | [ASM] [Perf] Add gemm_bf16_small_m: gfx942 BF16 GEMM for up ... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10002](https://github.com/ROCm/aiter/pull/10002) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-29 |
+| [#10001](https://github.com/ROCm/aiter/pull/10001) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-29 |
+| [#9999](https://github.com/ROCm/aiter/pull/9999) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-29 |
+| [#10419](https://github.com/ROCm/aiter/pull/10419) | [HIP] [ASM] Route gfx1250 FP8 paged attention over paired KV... | @fangche123 | open | 2026-12-29 | 2026-12-29 |
+| [#9763](https://github.com/ROCm/aiter/pull/9763) | [FlyDSL] conv: repack inference-tensor weights instead of ca... | @jcaraban | open | 2026-12-15 | 2026-12-29 |
+| [#8392](https://github.com/ROCm/aiter/pull/8392) | [Misc] review-pr: Check new tuned workload input coverage | @samremes | open | 2026-11-20 | 2026-12-29 |
+| [#7326](https://github.com/ROCm/aiter/pull/7326) | [FlyDSL] QuickAllReduce INT4/INT5/INT6: fp32 divisor and pai... | @samremes | open | 2026-11-02 | 2026-12-29 |
+| [#9692](https://github.com/ROCm/aiter/pull/9692) | [ASM] gfx942 MHA v4: hd128 causal and block-causal rows | @jcaraban | open | 2026-12-14 | 2026-12-29 |
+| [#10365](https://github.com/ROCm/aiter/pull/10365) | [HIP] Fix H64 single-tile decode correctness and optimize MF... | @yzhou103 | open | 2026-12-28 | 2026-12-29 |
+| [#10194](https://github.com/ROCm/aiter/pull/10194) | [Triton/Gluon] QSA sparse paged GQA: gfx950 Gluon kernel | @mengfei-jiang | open | 2026-12-24 | 2026-12-29 |
+| [#10309](https://github.com/ROCm/aiter/pull/10309) | [ASM] [Perf] Add paged_attn_decode and paged_attn_decode_lon... | @kevinwang-gfx9 | open | 2026-12-26 | 2026-12-29 |
+| [#6356](https://github.com/ROCm/aiter/pull/6356) | [CK] [CI] [Bugfix] Fix gfx1250 grouped MoE tuning and re-tun... | @jhinpan | open | 2026-10-10 | 2026-12-29 |
+| [#6397](https://github.com/ROCm/aiter/pull/6397) | Use the FlyDSL BF16 GEMM by default for large untuned gfx125... | @jhinpan | open | 2026-10-11 | 2026-12-29 |
+| [#9126](https://github.com/ROCm/aiter/pull/9126) | [Config] [Perf] Tune Muse Spark Open BF16 GEMMs on gfx1250 | @amd-ruitang3 | open | 2026-12-03 | 2026-12-29 |
+| [#9445](https://github.com/ROCm/aiter/pull/9445) | [Config] Tune Qwen3.5 & Qwen3.8 FP8 PTPC GEMMs on MI308X | @sammysun0711 | open | 2026-12-08 | 2026-12-29 |
+| [#10152](https://github.com/ROCm/aiter/pull/10152) | [ASM] [Perf] kda_packed_decode: gfx942 kernel for the Kimi-K... | @kevinwang-gfx9 | open | 2026-12-23 | 2026-12-29 |
+| [#10151](https://github.com/ROCm/aiter/pull/10151) | [ASM] [Perf] mla_sparse_decode: gfx942 prebuilt kernels for ... | @kevinwang-gfx9 | open | 2026-12-23 | 2026-12-29 |
+| [#10108](https://github.com/ROCm/aiter/pull/10108) | [FlyDSL] Post-attention monokernel on the A4W4 host (MXFP4) | @ksikiric | draft | 2026-12-22 | 2026-12-29 |
+| [#10224](https://github.com/ROCm/aiter/pull/10224) | [ASM] Add gemm_a8w8_small_m: FP8 linear layers with 1 to 16 ... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10218](https://github.com/ROCm/aiter/pull/10218) | [ASM] [Perf] Add mla_query_bf16_small_m: gfx942 query side o... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10215](https://github.com/ROCm/aiter/pull/10215) | [ASM] [Perf] Add gemm_a16w16_decode: BF16 linear for 8 to 48... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10216](https://github.com/ROCm/aiter/pull/10216) | [ASM] Add gemm_a16w16_large_m: BF16 linear for 1024 to 65536... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10307](https://github.com/ROCm/aiter/pull/10307) | [ASM] [Perf] gemm_a16w16_decode: packed-weight kernels for 1... | @kevinwang-gfx9 | open | 2026-12-26 | 2026-12-29 |
+| [#10314](https://github.com/ROCm/aiter/pull/10314) | [ASM] [Perf] Add paged_mqa_topk: the decode index of sparse ... | @kevinwang-gfx9 | open | 2026-12-26 | 2026-12-29 |
+| [#10322](https://github.com/ROCm/aiter/pull/10322) | [ASM] [Perf] Add mla_decode_96h: decode of Kimi-K3's 96-head... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-29 |
+| [#10332](https://github.com/ROCm/aiter/pull/10332) | [ASM] [Perf] Add gemm_mid_m: linear layers with 5 to 64 rows... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-29 |
+| [#10321](https://github.com/ROCm/aiter/pull/10321) | [ASM] [Perf] Add gemm_a16w16_large_nk: BF16 linear layers wi... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-29 |
+| [#10066](https://github.com/ROCm/aiter/pull/10066) | [FlyDSL] A4W4 GEMM host for the pre-attention monokernel, bi... | @ksikiric | draft | 2026-12-21 | 2026-12-29 |
+| [#8208](https://github.com/ROCm/aiter/pull/8208) | [Test] Enforce lower-id tie-breaking in test_moeTopkSoftmax | @KHassanQazi | open | 2026-11-18 | 2026-12-29 |
+| [#5571](https://github.com/ROCm/aiter/pull/5571) | [CK] Yzhou/fmoe runcfg gatemode verify | @yzhou103 | open | 2026-09-16 | 2026-12-29 |
+| [#8880](https://github.com/ROCm/aiter/pull/8880) | [FlyDSL] [gfx1250] MegaMoE compact plan: flush LDS stores be... | @yhl-amd | open | 2026-11-28 | 2026-12-29 |
+| [#10385](https://github.com/ROCm/aiter/pull/10385) | [FlyDSL] [Feature] Prepare MXFP4 experts for FlyDSL W4A8 MoE... | @guoeho | open | 2026-12-28 | 2026-12-29 |
+| [#10192](https://github.com/ROCm/aiter/pull/10192) | [FlyDSL] Fused GDN verify on ReplaySSM records | @yicyang | open | 2026-12-24 | 2026-12-29 |
+| [#9214](https://github.com/ROCm/aiter/pull/9214) | [Triton/Gluon] [Perf] Fuse grouped RMSNorm and the attention... | @junhaha666 | open | 2026-12-04 | 2026-12-29 |
+| [#10230](https://github.com/ROCm/aiter/pull/10230) | [ASM] [Perf] mla_decode_fwd: opt-in fast gfx942 decode for b... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-29 |
+| [#10006](https://github.com/ROCm/aiter/pull/10006) | [ASM] [Perf] mla: gfx942 bf16-KV 16-head decode, prebuilt ke... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-29 |
+| [#10268](https://github.com/ROCm/aiter/pull/10268) | [ASM] [Perf] mla_decode_fwd: opt-in fast gfx942 decode for b... | @kevinwang-gfx9 | open | 2026-12-25 | 2026-12-29 |
+| [#8763](https://github.com/ROCm/aiter/pull/8763) | [CI] Kimi-K3.1: MoE prefill tuned-row tier per shape, row-st... | @whx-sjtu | open | 2026-11-26 | 2026-12-29 |
+| [#8011](https://github.com/ROCm/aiter/pull/8011) | [HIP] [FlyDSL] [Perf] fused_qknorm_idxrqknorm: faster on gfx... | @lirui927 | open | 2026-11-16 | 2026-12-29 |
+| [#9994](https://github.com/ROCm/aiter/pull/9994) | [HIP] gemm_a16w16: write out at its row stride (out may be a... | @whx-sjtu | open | 2026-12-20 | 2026-12-29 |
+| [#7681](https://github.com/ROCm/aiter/pull/7681) | [Triton/Gluon] mla_sparse_prefill: triton backend on gfx950,... | @eppaneamd | open | 2026-11-09 | 2026-12-29 |
+| [#7629](https://github.com/ROCm/aiter/pull/7629) | [Triton/Gluon] fused_clamp_act_mul: Do not recompile per row... | @eppaneamd | open | 2026-11-08 | 2026-12-29 |
+| [#7680](https://github.com/ROCm/aiter/pull/7680) | [Triton/Gluon] [Perf] mla_gluon: single-pass prefill regime ... | @eppaneamd | open | 2026-11-09 | 2026-12-29 |
+| [#7996](https://github.com/ROCm/aiter/pull/7996) | [FlyDSL] Causal conv1d prefill: accept strided one-element i... | @eppaneamd | open | 2026-11-15 | 2026-12-29 |
+| [#10111](https://github.com/ROCm/aiter/pull/10111) | [FlyDSL] [CI] [Bugfix] Collectives: fix hangs when ranks' op... | @eppaneamd | open | 2026-12-22 | 2026-12-29 |
+| [#10334](https://github.com/ROCm/aiter/pull/10334) | [CI] [JIT] [Bugfix] MLA sparse prefill: attn_sink=None gave ... | @eppaneamd | open | 2026-12-27 | 2026-12-29 |
+| [#10337](https://github.com/ROCm/aiter/pull/10337) | [ASM] [HIP] [Bugfix] Launch the gfx942 emsort fmoe kernel on... | @eppaneamd | open | 2026-12-27 | 2026-12-29 |
+| [#9383](https://github.com/ROCm/aiter/pull/9383) | perf(moe): skip gfx942 block-scale stage-1 split-K above one... | @tc3oliver | open | 2026-12-07 | 2026-12-29 |
+| [#10408](https://github.com/ROCm/aiter/pull/10408) | [Feature] Track declared tuning files in FlyDSL call replay | @klin-amd | draft | 2026-12-29 | 2026-12-29 |
+| [#10139](https://github.com/ROCm/aiter/pull/10139) | [FlyDSL] [Bugfix] Use CU counts for FlyDSL call warm-up on R... | @klin-amd | open | 2026-12-23 | 2026-12-29 |
+| [#10277](https://github.com/ROCm/aiter/pull/10277) | [HIP] [Bugfix] paged_attention: reject head sizes the kernel... | @blackdragoon26 | open | 2026-12-25 | 2026-12-29 |
+| [#9730](https://github.com/ROCm/aiter/pull/9730) | [FlyDSL] [CI] [QSA] Gate the FlyDSL scorer on the kernel's o... | @zovonoir | open | 2026-12-15 | 2026-12-29 |
+| [#10330](https://github.com/ROCm/aiter/pull/10330) | [ASM] [Perf] Add gfx942 MoE kernels for DeepSeek-V4.1-Flash:... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-29 |
+| [#10119](https://github.com/ROCm/aiter/pull/10119) | [ASM] [Perf] moe_w4a16: gfx942 prebuilt kernels for DeepSeek... | @kevinwang-gfx9 | open | 2026-12-22 | 2026-12-29 |
+| [#10255](https://github.com/ROCm/aiter/pull/10255) | [HIP] [Bugfix] concat_and_cache_mla: copy all of k_pe for sm... | @francois141 | open | 2026-12-25 | 2026-12-29 |
+| [#6022](https://github.com/ROCm/aiter/pull/6022) | [CK] [bug fix] Fix wrong cktile 2stages `moe_gemm1_heuristic... | @fxmarty-amd | open | 2026-09-30 | 2026-12-29 |
+| [#9992](https://github.com/ROCm/aiter/pull/9992) | [ASM] [Bugfix] gfx942 fmoe: end the scalar load clause befor... | @jgong5 | open | 2026-12-20 | 2026-12-29 |
+| [#10254](https://github.com/ROCm/aiter/pull/10254) | [HIP] [Bugfix] MLA per-head decode: write every RoPE channel... | @francois141 | open | 2026-12-25 | 2026-12-29 |
+| [#10109](https://github.com/ROCm/aiter/pull/10109) | [Config] [Perf] Add gfx942 a8w8_bpreshuffle CK/CKTile/FlyDSL... | @akii96 | draft | 2026-12-22 | 2026-12-29 |
+| [#10252](https://github.com/ROCm/aiter/pull/10252) | [HIP] [Bugfix] MLA prefill cache: size the kv_c buffer from ... | @francois141 | open | 2026-12-25 | 2026-12-29 |
+| [#10376](https://github.com/ROCm/aiter/pull/10376) | [Config] [Perf] Add gfx942 BF16 GEMM rows for Qwen4-35B-A3B ... | @jin-amd | open | 2026-12-28 | 2026-12-29 |
+| [#9452](https://github.com/ROCm/aiter/pull/9452) | [FlyDSL] [Perf] Tune MegaMoE S1F shared-expert prefill on gf... | @yanguahe | draft | 2026-12-08 | 2026-12-29 |
+| [#9455](https://github.com/ROCm/aiter/pull/9455) | [FlyDSL] [Perf] Add resident compact STREAM MegaMoE for gfx1... | @yanguahe | draft | 2026-12-08 | 2026-12-29 |
+| [#9461](https://github.com/ROCm/aiter/pull/9461) | [FlyDSL] [gfx1250] Add four-stage MegaMoE for EP4 prefill (T... | @yanguahe | draft | 2026-12-08 | 2026-12-29 |
+| [#9846](https://github.com/ROCm/aiter/pull/9846) | [Triton/Gluon] [gfx1250] Gluon A8W8 blockscale GEMM: tuning ... | @Boss2002n | open | 2026-12-17 | 2026-12-29 |
+| [#7355](https://github.com/ROCm/aiter/pull/7355) | [FlyDSL] [CI] [Bugfix] MoE sorting: allocate the multiphase ... | @yelkhamra | open | 2026-11-02 | 2026-12-29 |
+| [#7413](https://github.com/ROCm/aiter/pull/7413) | [Triton/Gluon] [Feature] FlashKDA: store the recurrent state... | @davzhuAMD | open | 2026-11-03 | 2026-12-29 |
+| [#7417](https://github.com/ROCm/aiter/pull/7417) | [Triton/Gluon] fixed a moe bug related to swiglu on gfx1250 | @scxiao | open | 2026-11-03 | 2026-12-29 |
+| [#7594](https://github.com/ROCm/aiter/pull/7594) | [Triton/Gluon] mha variant for varlen | @omuhamma | open | 2026-11-06 | 2026-12-29 |
+| [#7697](https://github.com/ROCm/aiter/pull/7697) | [Triton/Gluon] [gfx1250] gemm_a16w16: add compute_bound_clus... | @ahmed-bsod | open | 2026-11-10 | 2026-12-29 |
+| [#7768](https://github.com/ROCm/aiter/pull/7768) | [Triton/Gluon] [gfx1250] gemm_a16w16: workgroup clusters on ... | @azaidy | open | 2026-11-10 | 2026-12-29 |
+| [#7910](https://github.com/ROCm/aiter/pull/7910) | [Triton] [Bugfix] gemm_afp4wfp4: run short K loops with a ma... | @xiaobochen-amd | open | 2026-11-13 | 2026-12-29 |
+| [#7916](https://github.com/ROCm/aiter/pull/7916) | [Triton/Gluon] Optimize gfx1250 KDA decode with cached launc... | @Liang-jianhao97 | open | 2026-11-13 | 2026-12-29 |
+| [#7966](https://github.com/ROCm/aiter/pull/7966) | [Triton/Gluon] gfx942 a16w4: optional STRIP16 weight layout ... | @ishara0925 | open | 2026-11-14 | 2026-12-29 |
+| [#7997](https://github.com/ROCm/aiter/pull/7997) | [Triton/Gluon] [Perf] sparse_mla_fwd: optional fused Q RoPE ... | @Fangzhou-Ai | open | 2026-11-15 | 2026-12-29 |
+| [#9211](https://github.com/ROCm/aiter/pull/9211) | [Config] Muse Spark Open gfx950 FlyDSL tuned rows: EP prefil... | @mawong-amd | open | 2026-12-04 | 2026-12-29 |
+| [#9875](https://github.com/ROCm/aiter/pull/9875) | [Triton/Gluon] [Config] [gfx1250] Gluon BF16 GEMM: tuning ke... | @Boss2002n | open | 2026-12-17 | 2026-12-29 |
+| [#8111](https://github.com/ROCm/aiter/pull/8111) | [Triton/Gluon] [gfx1250] Gluon a4w4 DP MoE: fused EP sort, o... | @Boss2002n | open | 2026-11-17 | 2026-12-29 |
+| [#9783](https://github.com/ROCm/aiter/pull/9783) | [Triton/Gluon] [gfx1250] Gluon MXFP8 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-15 | 2026-12-29 |
+| [#7041](https://github.com/ROCm/aiter/pull/7041) | [Triton/Gluon] tuning_on_benchmarks | @Boss2002n | open | 2026-10-27 | 2026-12-29 |
+| [#6810](https://github.com/ROCm/aiter/pull/6810) | [FlyDSL] FlyDSL FCA | @Boss2002n | open | 2026-10-21 | 2026-12-29 |
+| [#9707](https://github.com/ROCm/aiter/pull/9707) | [Triton/Gluon] [Config] [gfx1250] Gluon MXFP4 preshuffle GEM... | @Boss2002n | open | 2026-12-14 | 2026-12-29 |
+| [#9044](https://github.com/ROCm/aiter/pull/9044) | [Triton/Gluon] Reduce the tuning search space | @Boss2002n | open | 2026-12-02 | 2026-12-29 |
+| [#9874](https://github.com/ROCm/aiter/pull/9874) | [Triton/Gluon] [gfx1250] Gluon BF16 GEMM: tuning keys (kerne... | @Boss2002n | open | 2026-12-17 | 2026-12-29 |
+| [#9781](https://github.com/ROCm/aiter/pull/9781) | [Triton/Gluon] [Config] [gfx1250] Gluon MXFP8 preshuffle GEM... | @Boss2002n | open | 2026-12-15 | 2026-12-29 |
+| [#8124](https://github.com/ROCm/aiter/pull/8124) | [Triton/Gluon] [gfx1250] Gluon a8w4 MoE: warp layouts, TDM s... | @Boss2002n | open | 2026-11-17 | 2026-12-29 |
+| [#9708](https://github.com/ROCm/aiter/pull/9708) | [Triton/Gluon] [gfx1250] Gluon MXFP4 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-14 | 2026-12-29 |
+| [#9876](https://github.com/ROCm/aiter/pull/9876) | [Triton/Gluon] [gfx1250] Gluon BF16 GEMM: tuning keys (tuner... | @Boss2002n | open | 2026-12-17 | 2026-12-29 |
+| [#9782](https://github.com/ROCm/aiter/pull/9782) | [Triton/Gluon] [gfx1250] Gluon MXFP8 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-15 | 2026-12-29 |
+| [#10345](https://github.com/ROCm/aiter/pull/10345) | [ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen1 ps: barriers be... | @jgong5 | open | 2026-12-27 | 2026-12-29 |
+| [#10347](https://github.com/ROCm/aiter/pull/10347) | [ASM] [Bugfix] Add the missing amax barrier in ten gfx950 bf... | @jgong5 | open | 2026-12-27 | 2026-12-29 |
+| [#10348](https://github.com/ROCm/aiter/pull/10348) | [Triton/Gluon] [Config] Add gfx1201 gemm_a8w8_per_token_scal... | @haojin2 | open | 2026-12-27 | 2026-12-29 |
+| [#10349](https://github.com/ROCm/aiter/pull/10349) | [Triton/Gluon] [Config] Add gfx1201 batched_gemm_a8w8 config | @haojin2 | open | 2026-12-28 | 2026-12-29 |
+| [#10351](https://github.com/ROCm/aiter/pull/10351) | [FlyDSL] [QSA] Expose sparse-prefill head-shape capability q... | @zovonoir | open | 2026-12-28 | 2026-12-29 |
+| [#10363](https://github.com/ROCm/aiter/pull/10363) | [FlyDSL] [gfx942] GDN prefill front: contiguous 8-head workg... | @yicyang | open | 2026-12-28 | 2026-12-29 |
+| [#10370](https://github.com/ROCm/aiter/pull/10370) | [OPUS] [Bugfix] Fix wrong GEMM output from a store data haza... | @WhatGhost | open | 2026-12-28 | 2026-12-29 |
+| [#10372](https://github.com/ROCm/aiter/pull/10372) | [CI] pr-self-review: read every page of check runs; a skippe... | @zufayu | open | 2026-12-28 | 2026-12-29 |
+| [#10373](https://github.com/ROCm/aiter/pull/10373) | [Config] [Perf] Add gfx942 decode rows for the Qwen3.5/3.6/4... | @jin-amd | open | 2026-12-28 | 2026-12-29 |
+| [#10387](https://github.com/ROCm/aiter/pull/10387) | [MoE] [Bugfix] Keep calls with another block_size_M off FlyD... | @amd-bishwoadhikari | open | 2026-12-28 | 2026-12-29 |
+| [#10388](https://github.com/ROCm/aiter/pull/10388) | [Config] [Perf] Qwen3.8-27B FP8 block-scale GEMMs on MI308X ... | @itikhono | open | 2026-12-28 | 2026-12-29 |
+| [#10024](https://github.com/ROCm/aiter/pull/10024) | [ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen4 msk0_ps: comple... | @jgong5 | open | 2026-12-21 | 2026-12-29 |
+| [#9770](https://github.com/ROCm/aiter/pull/9770) | [ASM] [Bugfix] gfx950 MLA a8w8 qh8 qseqlen1 v3: complete the... | @jgong5 | open | 2026-12-15 | 2026-12-29 |
+| [#9654](https://github.com/ROCm/aiter/pull/9654) | [ASM] MHA v4: causal and block-causal BF16 hd256 on BSHD (gf... | @jcaraban | open | 2026-12-13 | 2026-12-29 |
+| [#7721](https://github.com/ROCm/aiter/pull/7721) | [CK] [Bugfix] MoE tuner: skip v2 stage-1 k_wave splits that ... | @eppaneamd | open | 2026-11-10 | 2026-12-29 |
+| [#10326](https://github.com/ROCm/aiter/pull/10326) | [Triton/Gluon] dd rel_bias calculation to unified attention ... | @rahulbatra85 | draft | 2026-12-27 | 2026-12-28 |
+| [#9806](https://github.com/ROCm/aiter/pull/9806) | [CK] [MoE] [Bugfix] CK-Tile MXFP4 MoE stage 1: sum split-K p... | @eppaneamd | open | 2026-12-16 | 2026-12-28 |
+| [#9810](https://github.com/ROCm/aiter/pull/9810) | [FlyDSL] [MoE] [Perf] Interleaved split-K activations read t... | @eppaneamd | open | 2026-12-16 | 2026-12-28 |
+| [#6920](https://github.com/ROCm/aiter/pull/6920) | [HIP] [Bugfix] Fix LDS races in HIP chunk_gated_delta_rule_f... | @eppaneamd | open | 2026-10-25 | 2026-12-28 |
+| [#5868](https://github.com/ROCm/aiter/pull/5868) | [Triton/Gluon] unified_attention 2D: optional block skipping... | @amd-sonsingh | open | 2026-09-26 | 2026-12-28 |
 | [#9643](https://github.com/ROCm/aiter/pull/9643) | [Triton/Gluon] [Bugfix] Keep the raw E8M0 254 scale from flu... | @DaiXindi-AMD | open | 2026-12-13 | 2026-12-28 |
 | [#5897](https://github.com/ROCm/aiter/pull/5897) | [Triton/Gluon] gfx950 a16w16: compute-bound Gluon kernel sch... | @zhanglx13 | open | 2026-09-28 | 2026-12-28 |
-| [#7345](https://github.com/ROCm/aiter/pull/7345) | [FlyDSL] perf(mega_moe): gfx1250 decode & prefill megakernel... | @GwilliamHu | open | 2026-11-02 | 2026-12-28 |
-| [#10292](https://github.com/ROCm/aiter/pull/10292) | [Triton/Gluon] [FlyDSL] [Build] [gfx1250-strict] Route A0 ar... | @JiaoliangYu | open | 2026-12-25 | 2026-12-28 |
-| [#8111](https://github.com/ROCm/aiter/pull/8111) | [Triton/Gluon] [gfx1250] Gluon a4w4 DP MoE: fused EP sort, o... | @Boss2002n | open | 2026-11-17 | 2026-12-28 |
-| [#7088](https://github.com/ROCm/aiter/pull/7088) | [Triton/Gluon] [Perf] unified_attention: split KV by actual ... | @yuychang | open | 2026-10-28 | 2026-12-28 |
 | [#7244](https://github.com/ROCm/aiter/pull/7244) | [Triton/Gluon] [Feature] unified_attention: support causal=F... | @yuychang | open | 2026-10-31 | 2026-12-28 |
-| [#9879](https://github.com/ROCm/aiter/pull/9879) | [Triton/Gluon] [Perf] Tune gfx950 unified attention for head... | @samutamm | open | 2026-12-17 | 2026-12-28 |
-| [#9848](https://github.com/ROCm/aiter/pull/9848) | [Triton/Gluon] [gfx1250] Gluon A8W8 blockscale GEMM: tuning ... | @Boss2002n | open | 2026-12-17 | 2026-12-28 |
-| [#9847](https://github.com/ROCm/aiter/pull/9847) | [Triton/Gluon] [gfx1250] Gluon A8W8 blockscale GEMM: tuning ... | @Boss2002n | open | 2026-12-17 | 2026-12-28 |
-| [#10194](https://github.com/ROCm/aiter/pull/10194) | [Triton/Gluon] QSA sparse paged GQA: gfx950 Gluon kernel | @mengfei-jiang | open | 2026-12-24 | 2026-12-28 |
 | [#10336](https://github.com/ROCm/aiter/pull/10336) | [Triton/Gluon] [Bugfix] fused_qk_norm_rope_cached: read all ... | @johnodin99 | open | 2026-12-27 | 2026-12-28 |
 | [#10324](https://github.com/ROCm/aiter/pull/10324) | [Triton/Gluon] [Perf] moe_gemm_a16w4: disable XCD swizzle wi... | @Nickeymaths | open | 2026-12-27 | 2026-12-28 |
-| [#9977](https://github.com/ROCm/aiter/pull/9977) | [Triton/Gluon] FlashKDA: no NaN from fp16 overflow at a larg... | @whx-sjtu | open | 2026-12-19 | 2026-12-28 |
-| [#9972](https://github.com/ROCm/aiter/pull/9972) | [Triton/Gluon] [Perf] Stop GDN and KDA l2norm row-count reco... | @eppaneamd | open | 2026-12-19 | 2026-12-28 |
-| [#9975](https://github.com/ROCm/aiter/pull/9975) | [Triton/Gluon] [Feature] GDN decode: sigmoid gate, zeroed pa... | @eppaneamd | open | 2026-12-19 | 2026-12-28 |
 | [#10294](https://github.com/ROCm/aiter/pull/10294) | [Triton/Gluon] [Perf] Avoid clearing the dense Dao-AI FA2 ou... | @klin-amd | open | 2026-12-25 | 2026-12-28 |
 | [#10229](https://github.com/ROCm/aiter/pull/10229) | [Triton/Gluon] FA dao_ai: gfx1150 head-dim-aware backward ti... | @davidglogan | open | 2026-12-24 | 2026-12-28 |
-| [#9706](https://github.com/ROCm/aiter/pull/9706) | [Triton/Gluon] [gfx1250] Gluon MXFP4 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-14 | 2026-12-28 |
-| [#9044](https://github.com/ROCm/aiter/pull/9044) | [Triton/Gluon] Reduce the tuning search space | @Boss2002n | open | 2026-12-02 | 2026-12-28 |
-| [#7118](https://github.com/ROCm/aiter/pull/7118) | [Triton/Gluon] gfx1250 fused Q/K Gemma RMSNorm + MRoPE for Q... | @Boss2002n | open | 2026-10-28 | 2026-12-28 |
-| [#7256](https://github.com/ROCm/aiter/pull/7256) | [Triton/Gluon] [CI] [gfx1250] fused_rmsnorm_add: row kernel,... | @Boss2002n | open | 2026-10-31 | 2026-12-28 |
-| [#10069](https://github.com/ROCm/aiter/pull/10069) | [Triton/Gluon] Fuse QKV GEMM, RoPE and FP8 KV-cache write | @samutamm | open | 2026-12-21 | 2026-12-28 |
-| [#10183](https://github.com/ROCm/aiter/pull/10183) | [Triton/Gluon] [Bugfix] Mask out-of-bounds weight scales in ... | @klin-amd | open | 2026-12-24 | 2026-12-28 |
-| [#10202](https://github.com/ROCm/aiter/pull/10202) | [FlyDSL] fix(moe): refuse block_size_M in deterministic mode... | @amd-yashagar | open | 2026-12-24 | 2026-12-28 |
-| [#7041](https://github.com/ROCm/aiter/pull/7041) | [Triton/Gluon] tuning_on_benchmarks | @Boss2002n | open | 2026-10-27 | 2026-12-28 |
-| [#9789](https://github.com/ROCm/aiter/pull/9789) | [Triton/Gluon] Extend gemm_a16w8_blockscale with bias, per-c... | @kxyk99 | open | 2026-12-16 | 2026-12-28 |
-| [#8124](https://github.com/ROCm/aiter/pull/8124) | [Triton/Gluon] [gfx1250] Gluon a8w4 MoE: warp layouts, TDM s... | @Boss2002n | open | 2026-11-17 | 2026-12-28 |
-| [#10390](https://github.com/ROCm/aiter/pull/10390) | [Feature] Add direct FP32 FlyDSL Conv3d for gfx1151 | @klin-amd | draft | 2026-12-28 | 2026-12-28 |
-| [#9781](https://github.com/ROCm/aiter/pull/9781) | [Triton/Gluon] [Config] [gfx1250] Gluon MXFP8 preshuffle GEM... | @Boss2002n | open | 2026-12-15 | 2026-12-28 |
-| [#9876](https://github.com/ROCm/aiter/pull/9876) | [Triton/Gluon] [gfx1250] Gluon BF16 GEMM: tuning keys (tuner... | @Boss2002n | open | 2026-12-17 | 2026-12-28 |
-| [#9708](https://github.com/ROCm/aiter/pull/9708) | [Triton/Gluon] [gfx1250] Gluon MXFP4 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-14 | 2026-12-28 |
-| [#9782](https://github.com/ROCm/aiter/pull/9782) | [Triton/Gluon] [gfx1250] Gluon MXFP8 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-15 | 2026-12-28 |
-| [#6810](https://github.com/ROCm/aiter/pull/6810) | [FlyDSL] FlyDSL FCA | @Boss2002n | open | 2026-10-21 | 2026-12-28 |
-| [#9874](https://github.com/ROCm/aiter/pull/9874) | [Triton/Gluon] [gfx1250] Gluon BF16 GEMM: tuning keys (kerne... | @Boss2002n | open | 2026-12-17 | 2026-12-28 |
-| [#9783](https://github.com/ROCm/aiter/pull/9783) | [Triton/Gluon] [gfx1250] Gluon MXFP8 preshuffle GEMM: tuning... | @Boss2002n | open | 2026-12-15 | 2026-12-28 |
-| [#9997](https://github.com/ROCm/aiter/pull/9997) | [ASM] MHA v4: hd128 objects with 64-bit batch and head offse... | @jcaraban | open | 2026-12-20 | 2026-12-28 |
-| [#9875](https://github.com/ROCm/aiter/pull/9875) | [Triton/Gluon] [Config] [gfx1250] Gluon BF16 GEMM: tuning ke... | @Boss2002n | open | 2026-12-17 | 2026-12-28 |
-| [#9707](https://github.com/ROCm/aiter/pull/9707) | [Triton/Gluon] [Config] [gfx1250] Gluon MXFP4 preshuffle GEM... | @Boss2002n | open | 2026-12-14 | 2026-12-28 |
-| [#9714](https://github.com/ROCm/aiter/pull/9714) | MHA v4: gfx942 constants for the causal kv_splits="auto" mod... | @jcaraban | open | 2026-12-14 | 2026-12-28 |
-| [#10339](https://github.com/ROCm/aiter/pull/10339) | [FlyDSL] [CI] [JIT] [Feature] Fuse local MXFP8 shared expert... | @yadaish | open | 2026-12-27 | 2026-12-28 |
-| [#7355](https://github.com/ROCm/aiter/pull/7355) | [FlyDSL] [CI] [Bugfix] MoE sorting: allocate the multiphase ... | @yelkhamra | open | 2026-11-02 | 2026-12-28 |
-| [#10109](https://github.com/ROCm/aiter/pull/10109) | [Config] [Perf] Add gfx942 a8w8_bpreshuffle CK/CKTile tuning... | @akii96 | draft | 2026-12-22 | 2026-12-28 |
-| [#7681](https://github.com/ROCm/aiter/pull/7681) | [Triton/Gluon] mla_sparse_prefill: triton backend on gfx950,... | @eppaneamd | open | 2026-11-09 | 2026-12-28 |
 | [#10055](https://github.com/ROCm/aiter/pull/10055) | [FlyDSL] [CI] MegaMoE Gfx942 Fp8: EP 2 / 4 / 8 Qwen3 / Qwen3... | @IzacharyI | open | 2026-12-21 | 2026-12-28 |
-| [#9445](https://github.com/ROCm/aiter/pull/9445) | [Config] Tune Qwen3.5 & Qwen3.8 FP8 PTPC GEMMs on MI308X | @sammysun0711 | open | 2026-12-08 | 2026-12-28 |
-| [#10276](https://github.com/ROCm/aiter/pull/10276) | [CI] [JIT] ci: use sccache for HIP prebuild compiles | @gyohuangxin | open | 2026-12-25 | 2026-12-28 |
-| [#10385](https://github.com/ROCm/aiter/pull/10385) | [FlyDSL] [Feature] Prepare MXFP4 experts for FlyDSL W4A8 MoE... | @guoeho | open | 2026-12-28 | 2026-12-28 |
-| [#10389](https://github.com/ROCm/aiter/pull/10389) | [FlyDSL] [gfx1250] [MoE] [Feature] Read and write IOD-placed... | @JiaoliangYu | open | 2026-12-28 | 2026-12-28 |
-| [#10383](https://github.com/ROCm/aiter/pull/10383) | [HIP] [ASM] [Perf] Add opt-in KV locality for gfx1250 FP8 pa... | @fangche123 | open | 2026-12-28 | 2026-12-28 |
-| [#9470](https://github.com/ROCm/aiter/pull/9470) | [CI] Run MI300 GPU jobs as container jobs | @amdfaa | open | 2026-12-08 | 2026-12-28 |
-| [#10387](https://github.com/ROCm/aiter/pull/10387) | [MoE] [Bugfix] Keep calls with another block_size_M off FlyD... | @amd-bishwoadhikari | open | 2026-12-28 | 2026-12-28 |
-| [#10388](https://github.com/ROCm/aiter/pull/10388) | [Config] [Perf] Qwen3.8-27B FP8 block-scale GEMMs on MI308X ... | @itikhono | open | 2026-12-28 | 2026-12-28 |
-| [#9930](https://github.com/ROCm/aiter/pull/9930) | [Config] [Perf] Add gfx950 MXFP4 prefill fMoE rows for Qwen4... | @amd-bishwoadhikari | open | 2026-12-18 | 2026-12-28 |
-| [#10176](https://github.com/ROCm/aiter/pull/10176) | [ASM] [Bugfix] Honor the strides of topk_ids, topk_weight an... | @amd-yashagar | open | 2026-12-23 | 2026-12-28 |
-| [#10386](https://github.com/ROCm/aiter/pull/10386) | [HIP] [gfx950] [Bugfix] MLA prefill RoPE: keep the sin produ... | @yzhou103 | open | 2026-12-28 | 2026-12-28 |
 | [#10199](https://github.com/ROCm/aiter/pull/10199) | [FlyDSL] [HIP] [ASM] [gfx1250] DeepSeek-V4.1 TP4/DEP4 persis... | @Wanzizhu | open | 2026-12-24 | 2026-12-28 |
-| [#8411](https://github.com/ROCm/aiter/pull/8411) | [FlyDSL] [JIT] [MoE] [Perf] gfx942: skip a padded BF16 inter... | @frida-andersson | open | 2026-11-20 | 2026-12-28 |
-| [#10384](https://github.com/ROCm/aiter/pull/10384) | [FlyDSL] [HIP] [gfx1250] MiniMax-M3.1 decode launch kernels ... | @nsusanto | draft | 2026-12-28 | 2026-12-28 |
 | [#9712](https://github.com/ROCm/aiter/pull/9712) | FlyDSL unified attention: FP8 extend kernel for Muse prefill... | @johannes-graner | draft | 2026-12-14 | 2026-12-28 |
-| [#9717](https://github.com/ROCm/aiter/pull/9717) | [Config] [Perf] Add gfx950 128-CU MXFP4 fused-MoE rows for G... | @frida-andersson | open | 2026-12-14 | 2026-12-28 |
-| [#9711](https://github.com/ROCm/aiter/pull/9711) | [Perf] Add swiglu_limit=10 fused-MoE rows for DeepSeek-V4.1-... | @frida-andersson | open | 2026-12-14 | 2026-12-28 |
 | [#10313](https://github.com/ROCm/aiter/pull/10313) | [HIP] [Bugfix] Fix RMSNorm for strided and size-1-axis views | @johnodin99 | open | 2026-12-26 | 2026-12-28 |
-| [#9654](https://github.com/ROCm/aiter/pull/9654) | [ASM] MHA v4: causal and block-causal BF16 hd256 on BSHD (gf... | @jcaraban | open | 2026-12-13 | 2026-12-28 |
-| [#9532](https://github.com/ROCm/aiter/pull/9532) | [Triton/Gluon] [Config] [Perf] gfx1250 Gluon a4w4 MoE: tuned... | @nsusanto | open | 2026-12-09 | 2026-12-28 |
-| [#10166](https://github.com/ROCm/aiter/pull/10166) | [ASM] MHA v4: hd128 FP8, INT8/FP8 and MXFP8 objects scale P ... | @jcaraban | open | 2026-12-23 | 2026-12-28 |
-| [#7658](https://github.com/ROCm/aiter/pull/7658) | [FlyDSL] [Bugfix] Reject gate/up-interleaved w1 on the a16w4... | @amd-mvarjoka | open | 2026-11-09 | 2026-12-28 |
-| [#9735](https://github.com/ROCm/aiter/pull/9735) | [Triton/Gluon] [Feature] Add FP8-compressed all-reduce + res... | @amgddm | open | 2026-12-15 | 2026-12-28 |
-| [#10381](https://github.com/ROCm/aiter/pull/10381) | [FlyDSL] Opt-in A4W4 decode GEMM for M 1-64 on gfx950 | @eppaneamd | draft | 2026-12-28 | 2026-12-28 |
-| [#10363](https://github.com/ROCm/aiter/pull/10363) | [FlyDSL] [gfx942] GDN prefill front: contiguous 8-head workg... | @yicyang | open | 2026-12-28 | 2026-12-28 |
-| [#6912](https://github.com/ROCm/aiter/pull/6912) | [Triton/Gluon] [Bugfix] KDA: keep empty sequences in the chu... | @eppaneamd | open | 2026-10-25 | 2026-12-28 |
 | [#10004](https://github.com/ROCm/aiter/pull/10004) | [ASM] [Bugfix] Order LDS reuse and pending loads in the gfx9... | @jgong5 | open | 2026-12-20 | 2026-12-28 |
-| [#10323](https://github.com/ROCm/aiter/pull/10323) | [Build] [CI] Pin FlyDSL to 0.6.1 | @coderfeli | open | 2026-12-27 | 2026-12-28 |
 | [#10377](https://github.com/ROCm/aiter/pull/10377) | [ASM] [Bugfix] gfx950 MLA a16w16 qh64 qseqlen1: barrier befo... | @jgong5 | open | 2026-12-28 | 2026-12-28 |
-| [#7556](https://github.com/ROCm/aiter/pull/7556) | [FlyDSL] [CI] [QSA] Sparse prefill attention on gfx950: unio... | @eppaneamd | open | 2026-11-06 | 2026-12-28 |
-| [#9284](https://github.com/ROCm/aiter/pull/9284) | [ASM] [Bugfix] Wait for the LDS reads before the dq stores i... | @jgong5 | open | 2026-12-05 | 2026-12-28 |
-| [#10380](https://github.com/ROCm/aiter/pull/10380) | [JIT] [Build] Build each module for the GPU_ARCHS it support... | @zhaoyuWORK-777 | draft | 2026-12-28 | 2026-12-28 |
-| [#10379](https://github.com/ROCm/aiter/pull/10379) | [Feature] Support FP16 and BF16 normalized outputs with an F... | @klin-amd | draft | 2026-12-28 | 2026-12-28 |
-| [#10356](https://github.com/ROCm/aiter/pull/10356) | [Perf] Tune fused indexed gated residual normalization by M ... | @klin-amd | draft | 2026-12-28 | 2026-12-28 |
-| [#7680](https://github.com/ROCm/aiter/pull/7680) | [Triton/Gluon] [Perf] mla_gluon: single-pass prefill regime ... | @eppaneamd | open | 2026-11-09 | 2026-12-28 |
-| [#7721](https://github.com/ROCm/aiter/pull/7721) | [CK] [Bugfix] MoE tuner: skip v2 stage-1 k_wave splits that ... | @eppaneamd | open | 2026-11-10 | 2026-12-28 |
-| [#10334](https://github.com/ROCm/aiter/pull/10334) | [CI] [JIT] [Bugfix] MLA sparse prefill: attn_sink=None gave ... | @eppaneamd | open | 2026-12-27 | 2026-12-28 |
-| [#10368](https://github.com/ROCm/aiter/pull/10368) | [JIT] [Bugfix] Pass all GPU_ARCHS to the CK FMHA generator | @zhaoyuWORK-777 | draft | 2026-12-28 | 2026-12-28 |
 | [#10264](https://github.com/ROCm/aiter/pull/10264) | MLA stage2: guard -inf LSE splits against NaN in stage2_asm ... | @zabr1314 | open | 2026-12-25 | 2026-12-28 |
 | [#10299](https://github.com/ROCm/aiter/pull/10299) | [HIP] [Bugfix] Wait for emulated LDS stores in s_wait_all_lo... | @johnodin99 | open | 2026-12-26 | 2026-12-28 |
 | [#10114](https://github.com/ROCm/aiter/pull/10114) | [CK] Enable deterministic FP8 blockscale split-K reduction o... | @Chi-Chu319 | draft | 2026-12-22 | 2026-12-28 |
@@ -868,133 +1048,55 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10378](https://github.com/ROCm/aiter/pull/10378) | [FlyDSL] gfx1250 MegaMoE stage 1: decode knobs and early row... | @qichu-yun | draft | 2026-12-28 | 2026-12-28 |
 | [#10328](https://github.com/ROCm/aiter/pull/10328) | [Bugfix] Reject FP8 output on GPUs without hardware FP8 conv... | @johnodin99 | open | 2026-12-27 | 2026-12-28 |
 | [#9477](https://github.com/ROCm/aiter/pull/9477) | [ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen1 msk0, msk0_ps a... | @jgong5 | open | 2026-12-08 | 2026-12-28 |
-| [#10374](https://github.com/ROCm/aiter/pull/10374) | [CI] Limit standard test iterations outside nightly | @gyohuangxin | open | 2026-12-28 | 2026-12-28 |
-| [#10376](https://github.com/ROCm/aiter/pull/10376) | [Config] [Perf] Add gfx942 BF16 GEMM rows for Qwen4-35B-A3B ... | @jin-amd | open | 2026-12-28 | 2026-12-28 |
 | [#7471](https://github.com/ROCm/aiter/pull/7471) | [Triton/Gluon] fp8_mqa_logits: add a deterministic option | @aarnetalman | open | 2026-11-04 | 2026-12-28 |
-| [#8501](https://github.com/ROCm/aiter/pull/8501) | [OPUS] [HIP] Add gfx950 bf16 grouped gemm (m_grouped / k_gro... | @Fyzyukk | open | 2026-11-23 | 2026-12-28 |
-| [#9730](https://github.com/ROCm/aiter/pull/9730) | [FlyDSL] [CI] [QSA] Gate the FlyDSL scorer on the kernel's o... | @zovonoir | open | 2026-12-15 | 2026-12-28 |
-| [#10078](https://github.com/ROCm/aiter/pull/10078) | [HIP] [Bugfix] Clamp the GroupNorm one-pass variance so cons... | @zufayu | open | 2026-12-22 | 2026-12-28 |
 | [#10298](https://github.com/ROCm/aiter/pull/10298) | [OPUS] [Bugfix] Fix gfx11/gfx120x s_waitcnt bit layout in op... | @johnodin99 | open | 2026-12-26 | 2026-12-28 |
 | [#10231](https://github.com/ROCm/aiter/pull/10231) | [OPUS] [Bugfix] Detect gfx11 without the CK headers in buffe... | @johnodin99 | open | 2026-12-24 | 2026-12-28 |
 | [#9390](https://github.com/ROCm/aiter/pull/9390) | [FlyDSL] [CI] [Perf] Kimi MXMOE stage 1: 1-rcp SiTUv2 and op... | @yuychang | open | 2026-12-07 | 2026-12-28 |
 | [#9939](https://github.com/ROCm/aiter/pull/9939) | [FlyDSL] [gfx1250] Introduce single-copy IOD-aware weight pl... | @Zzz9990 | open | 2026-12-18 | 2026-12-28 |
-| [#9339](https://github.com/ROCm/aiter/pull/9339) | [FlyDSL] [CI] [Perf] gfx1250 grouped MoE with FP8 activation... | @xiaohuguo2023 | open | 2026-12-06 | 2026-12-28 |
 | [#10016](https://github.com/ROCm/aiter/pull/10016) | [FlyDSL] [CI] [Test] Run standard operator correctness once ... | @fsx950223 | open | 2026-12-21 | 2026-12-28 |
 | [#10063](https://github.com/ROCm/aiter/pull/10063) | [FlyDSL] [Feature] Enable band-stream HGEMM for merged Kimi-... | @yuychang | open | 2026-12-21 | 2026-12-28 |
 | [#9597](https://github.com/ROCm/aiter/pull/9597) | [HIP] [JIT] [Perf] Two-rank quantized reduce-scatter with an... | @radwivedula | open | 2026-12-11 | 2026-12-28 |
-| [#10366](https://github.com/ROCm/aiter/pull/10366) | [FlyDSL] [Perf] MegaMoEV2: tune EP8 Kimi-K3.1 on gfx950 | @Yaowu-Xiong | open | 2026-12-28 | 2026-12-28 |
-| [#10373](https://github.com/ROCm/aiter/pull/10373) | [Config] [Perf] Add gfx942 decode rows for the Qwen3.5/3.6/4... | @jin-amd | open | 2026-12-28 | 2026-12-28 |
-| [#10372](https://github.com/ROCm/aiter/pull/10372) | [CI] pr-self-review: read every page of check runs; a skippe... | @zufayu | open | 2026-12-28 | 2026-12-28 |
 | [#8424](https://github.com/ROCm/aiter/pull/8424) | [Triton] [Bugfix] unified_attention: avoid dividing by zero ... | @yuychang | draft | 2026-11-21 | 2026-12-28 |
-| [#8058](https://github.com/ROCm/aiter/pull/8058) | [FlyDSL] [gfx1250] mx32 GEMM: the _pl K loop also runs at ti... | @yhl-amd | open | 2026-11-16 | 2026-12-28 |
 | [#8950](https://github.com/ROCm/aiter/pull/8950) | [HIP] [OPUS] [Kernels] Fix clang<20 BF16 value conversions a... | @vpremseth23 | open | 2026-11-30 | 2026-12-28 |
 | [#10367](https://github.com/ROCm/aiter/pull/10367) | [Triton/Gluon] [Perf] Speed up gfx1151 gemm_a16w16_gated wit... | @klin-amd | draft | 2026-12-28 | 2026-12-28 |
-| [#9397](https://github.com/ROCm/aiter/pull/9397) | [Triton/Gluon] MHA v4 Sol-Attn: route and pool pre-quantized... | @ksikiric | open | 2026-12-07 | 2026-12-28 |
-| [#8732](https://github.com/ROCm/aiter/pull/8732) | [FlyDSL] [Feature] Add gfx11 varlen attention and fused QKV ... | @klin-amd | open | 2026-11-26 | 2026-12-28 |
-| [#10337](https://github.com/ROCm/aiter/pull/10337) | [ASM] [HIP] [Bugfix] Launch the gfx942 emsort fmoe kernel on... | @eppaneamd | open | 2026-12-27 | 2026-12-28 |
-| [#9823](https://github.com/ROCm/aiter/pull/9823) | [Triton/Gluon] Add gfx1250-strict packed FP8 sparse MLA fall... | @jamesETsmith | open | 2026-12-16 | 2026-12-28 |
 | [#9929](https://github.com/ROCm/aiter/pull/9929) | [FlyDSL] [Perf] gfx1250: fuse a gelu_tanh epilogue into the ... | @yichiche | open | 2026-12-18 | 2026-12-28 |
-| [#10192](https://github.com/ROCm/aiter/pull/10192) | [FlyDSL] Fused GDN verify on ReplaySSM records | @yicyang | open | 2026-12-24 | 2026-12-28 |
-| [#10365](https://github.com/ROCm/aiter/pull/10365) | [HIP] Fix H64 single-tile decode correctness and optimize MF... | @yzhou103 | open | 2026-12-28 | 2026-12-28 |
-| [#10370](https://github.com/ROCm/aiter/pull/10370) | [OPUS] [Bugfix] Fix wrong GEMM output from a store data haza... | @WhatGhost | open | 2026-12-28 | 2026-12-28 |
-| [#9773](https://github.com/ROCm/aiter/pull/9773) | [HIP] [Feature] Lamport one-shot all-reduce of fp16/bf16 inp... | @eppaneamd | open | 2026-12-15 | 2026-12-28 |
-| [#9383](https://github.com/ROCm/aiter/pull/9383) | perf(moe): skip gfx942 block-scale stage-1 split-K above one... | @tc3oliver | open | 2026-12-07 | 2026-12-28 |
-| [#9447](https://github.com/ROCm/aiter/pull/9447) | [FlyDSL] [Feature] Add a standalone gfx1201 Sage attention f... | @klin-amd | open | 2026-12-08 | 2026-12-28 |
 | [#10179](https://github.com/ROCm/aiter/pull/10179) | [Bugfix] [MoE] fused_moe: refuse a block_size_M the a8w4 Fly... | @Arist12 | open | 2026-12-23 | 2026-12-28 |
 | [#8953](https://github.com/ROCm/aiter/pull/8953) | [Config] [Perf] [AMD] Add Gemma 4 26B padded BF16 CK MoE tun... | @vpremseth23 | open | 2026-11-30 | 2026-12-28 |
 | [#6016](https://github.com/ROCm/aiter/pull/6016) | [CK] [CI] [Bugfix] Align FMoE tuning token buckets with runt... | @yuzhouo7 | open | 2026-09-30 | 2026-12-28 |
-| [#7821](https://github.com/ROCm/aiter/pull/7821) | [Triton/Gluon] [HIP] [OPUS] FP8 DMA deepseek prefill | @Chi-Chu319 | open | 2026-11-11 | 2026-12-28 |
-| [#10360](https://github.com/ROCm/aiter/pull/10360) | Complete the gfx950 tuned GEMM device fixture | @zufayu | open | 2026-12-28 | 2026-12-28 |
 | [#10304](https://github.com/ROCm/aiter/pull/10304) | [Triton/Gluon] Add fused_gemm_lowrank_add for LoRA deltas | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
-| [#9947](https://github.com/ROCm/aiter/pull/9947) | [FlyDSL] [Perf] [gfx1250] Add 192x256 compute profiles, GL2 ... | @aoli26 | open | 2026-12-18 | 2026-12-28 |
 | [#10361](https://github.com/ROCm/aiter/pull/10361) | [FlyDSL] [Perf] gfx942 a8w4 gemm1: decode MXFP4 through a ne... | @MHYangAMD | open | 2026-12-28 | 2026-12-28 |
-| [#7743](https://github.com/ROCm/aiter/pull/7743) | [Triton/Gluon] [Config] [Perf] [gfx1250] unified attention 3... | @akao-amd | open | 2026-11-10 | 2026-12-28 |
 | [#8883](https://github.com/ROCm/aiter/pull/8883) | [Triton/Gluon] [Perf] [gfx1250] unified attention: two-KV-he... | @akao-amd | open | 2026-11-28 | 2026-12-28 |
 | [#7024](https://github.com/ROCm/aiter/pull/7024) | [FlyDSL] [Feature] mega_moe_tp: Make the cross-rank wait tim... | @eppaneamd | open | 2026-10-27 | 2026-12-28 |
-| [#9776](https://github.com/ROCm/aiter/pull/9776) | [CK] [MoE] [Bugfix] FP8 block-scale split-K stage 1: sum the... | @eppaneamd | open | 2026-12-15 | 2026-12-28 |
-| [#7720](https://github.com/ROCm/aiter/pull/7720) | [JIT] [Bugfix] Config merge: catch live duplicates that diff... | @eppaneamd | open | 2026-11-10 | 2026-12-28 |
-| [#6920](https://github.com/ROCm/aiter/pull/6920) | [HIP] [Bugfix] Fix LDS races in HIP chunk_gated_delta_rule_f... | @eppaneamd | open | 2026-10-25 | 2026-12-28 |
-| [#10271](https://github.com/ROCm/aiter/pull/10271) | [Perf] gfx1250 MegaMoE EP4: batch hot-expert slots, share sc... | @XingerZhu | draft | 2026-12-25 | 2026-12-28 |
 | [#10358](https://github.com/ROCm/aiter/pull/10358) | [HIP] chunk_gated_delta_rule_fwd_h: Repeatability test at 48... | @yueliu14 | open | 2026-12-28 | 2026-12-28 |
 | [#7148](https://github.com/ROCm/aiter/pull/7148) | [JIT] fix(jit): treat a zombie lock holder as dead in FileBa... | @Woody-Hu | open | 2026-10-29 | 2026-12-28 |
 | [#8835](https://github.com/ROCm/aiter/pull/8835) | [FlyDSL] [Kernel] Add gfx1151 FlyDSL dense MXFP4 W4A16 GEMM | @big-yellow-duck | open | 2026-11-27 | 2026-12-28 |
-| [#10326](https://github.com/ROCm/aiter/pull/10326) | [Triton/Gluon] dd rel_bias calculation to unified attention ... | @rahulbatra85 | draft | 2026-12-27 | 2026-12-28 |
 | [#8120](https://github.com/ROCm/aiter/pull/8120) | [Triton/Gluon] [Perf] GDN prefill: Do not specialize kernels... | @eppaneamd | draft | 2026-11-17 | 2026-12-28 |
-| [#8959](https://github.com/ROCm/aiter/pull/8959) | [ASM] [Feature] MHA v4: low-rank pooled value tilt on the gf... | @nsakkine | open | 2026-11-30 | 2026-12-28 |
 | [#5268](https://github.com/ROCm/aiter/pull/5268) | feat(tune): record untuned shapes for every GEMM family, not... | @ThomasNing | open | 2026-09-03 | 2026-12-28 |
-| [#7668](https://github.com/ROCm/aiter/pull/7668) | [FlyDSL] [gfx1250] mx32 GEMM: software-pipelined K loop, sel... | @yhl-amd | open | 2026-11-09 | 2026-12-28 |
-| [#10160](https://github.com/ROCm/aiter/pull/10160) | [ASM] [HIP] Optimize gfx1250 MLA v4.1 A8W4 with split-specif... | @tingchen988 | open | 2026-12-23 | 2026-12-28 |
-| [#9844](https://github.com/ROCm/aiter/pull/9844) | [Triton/Gluon] : Add rel_bias calculation to unified attenti... | @rahulbatra85 | open | 2026-12-17 | 2026-12-28 |
-| [#9509](https://github.com/ROCm/aiter/pull/9509) | [HIP] [gfx1250] comms: CU and SDMA all-to-all for the DP lm_... | @TennyWang1223 | open | 2026-12-09 | 2026-12-28 |
-| [#10348](https://github.com/ROCm/aiter/pull/10348) | [Triton/Gluon] [Config] Add gfx1201 gemm_a8w8_per_token_scal... | @haojin2 | open | 2026-12-27 | 2026-12-28 |
-| [#10341](https://github.com/ROCm/aiter/pull/10341) | Add gfx1201 defaults for fused indexed gated residual AdaLN | @klin-amd | open | 2026-12-27 | 2026-12-28 |
-| [#10349](https://github.com/ROCm/aiter/pull/10349) | [Triton/Gluon] [Config] Add gfx1201 batched_gemm_a8w8 config | @haojin2 | open | 2026-12-28 | 2026-12-28 |
-| [#10279](https://github.com/ROCm/aiter/pull/10279) | [Triton/Gluon] [gfx950] FlashKDA copier-wave walk: pair ever... | @whx-sjtu | open | 2026-12-25 | 2026-12-28 |
-| [#10303](https://github.com/ROCm/aiter/pull/10303) | [Triton/Gluon] mhc_pre_dsv4, mhc_post_dsv4: add backward ker... | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
 | [#10193](https://github.com/ROCm/aiter/pull/10193) | [FlyDSL] gfx942 a16w4: decode MXFP4 weights through bf16 byt... | @MHYangAMD | open | 2026-12-24 | 2026-12-28 |
-| [#9213](https://github.com/ROCm/aiter/pull/9213) | [HIP] [Perf] Tune the HIP BF16 prefill RMSNorm on gfx1250 | @junhaha666 | open | 2026-12-04 | 2026-12-28 |
 | [#10325](https://github.com/ROCm/aiter/pull/10325) | [Triton/Gluon] [Test] unified_attention: pass num_queries_pe... | @akao-amd | open | 2026-12-27 | 2026-12-28 |
-| [#10309](https://github.com/ROCm/aiter/pull/10309) | [ASM] [Perf] Add paged_attn_decode and paged_attn_decode_lon... | @kevinwang-gfx9 | open | 2026-12-26 | 2026-12-28 |
-| [#10351](https://github.com/ROCm/aiter/pull/10351) | [FlyDSL] [QSA] Expose sparse-prefill head-shape capability q... | @zovonoir | open | 2026-12-28 | 2026-12-28 |
 | [#7736](https://github.com/ROCm/aiter/pull/7736) | [JIT] [Bugfix] Exclude FP8 kernels from BF16 varlen attentio... | @lauri9 | open | 2026-11-10 | 2026-12-28 |
 | [#7876](https://github.com/ROCm/aiter/pull/7876) | [HIP] [Perf] Wave-per-head MLA reduce for wave32 (gfx1250) d... | @gbyu-amd | open | 2026-11-12 | 2026-12-28 |
 | [#8756](https://github.com/ROCm/aiter/pull/8756) | [FlyDSL] Block-FP8 MoE ping-pong kernels as a fused_moe back... | @hellozhuo-amd | open | 2026-11-26 | 2026-12-28 |
 | [#9141](https://github.com/ROCm/aiter/pull/9141) | [FlyDSL] [CI] [Bugfix] MoE stage 1: fix wrong output for hid... | @msaffari-amd | open | 2026-12-03 | 2026-12-28 |
 | [#9562](https://github.com/ROCm/aiter/pull/9562) | [Config] Kimi-K3.1 gfx950: FlyDSL BF16 GEMM rows for decode ... | @whx-sjtu | open | 2026-12-10 | 2026-12-28 |
 | [#9570](https://github.com/ROCm/aiter/pull/9570) | [Triton/Gluon] unified_attention: use the 3D split-KV kernel... | @azaidy | open | 2026-12-10 | 2026-12-28 |
-| [#7996](https://github.com/ROCm/aiter/pull/7996) | [FlyDSL] Causal conv1d prefill: accept strided one-element i... | @eppaneamd | open | 2026-11-15 | 2026-12-28 |
-| [#10111](https://github.com/ROCm/aiter/pull/10111) | [FlyDSL] [CI] [Bugfix] Collectives: fix hangs when ranks' op... | @eppaneamd | open | 2026-12-22 | 2026-12-28 |
 | [#10115](https://github.com/ROCm/aiter/pull/10115) | [FlyDSL] [Bugfix] KFD readers: skip the files a container ca... | @eppaneamd | open | 2026-12-22 | 2026-12-28 |
-| [#10321](https://github.com/ROCm/aiter/pull/10321) | [ASM] [Perf] Add gemm_a16w16_large_nk: BF16 linear layers wi... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-28 |
-| [#10322](https://github.com/ROCm/aiter/pull/10322) | [ASM] [Perf] Add mla_decode_96h: decode of Kimi-K3's 96-head... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-28 |
-| [#10329](https://github.com/ROCm/aiter/pull/10329) | [CI] [MoE] moev2 checks: compute the legacy reference live, ... | @coderfeli | open | 2026-12-27 | 2026-12-28 |
-| [#10330](https://github.com/ROCm/aiter/pull/10330) | [ASM] [Perf] Add gfx942 MoE kernels for DeepSeek-V4.1-Flash:... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-28 |
-| [#10332](https://github.com/ROCm/aiter/pull/10332) | [ASM] [Perf] Add gemm_mid_m: linear layers with 5 to 64 rows... | @kevinwang-gfx9 | open | 2026-12-27 | 2026-12-28 |
-| [#10338](https://github.com/ROCm/aiter/pull/10338) | [FlyDSL] [CK] [Perf] Move gfx950 per-token FP8 MoE off CK fo... | @Bernard-Liu | open | 2026-12-27 | 2026-12-28 |
 | [#10173](https://github.com/ROCm/aiter/pull/10173) | [Triton/Gluon] chunk_kda: prefill checkpoint in the gfx1250 ... | @lucas-santos-amd | open | 2026-12-23 | 2026-12-28 |
 | [#10291](https://github.com/ROCm/aiter/pull/10291) | [FlyDSL] [Feature] Add pre_act_hook to flydsl_moe_stage1 and... | @xysheng-AMD | open | 2026-12-25 | 2026-12-28 |
 | [#10300](https://github.com/ROCm/aiter/pull/10300) | [CI] [Bugfix] MLA decode: merge only the splits gfx950 fp8 g... | @jgong5 | open | 2026-12-26 | 2026-12-28 |
-| [#10302](https://github.com/ROCm/aiter/pull/10302) | [Triton/Gluon] sparse_mla_dsv4_train: run the backward in qu... | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
-| [#10305](https://github.com/ROCm/aiter/pull/10305) | [Triton/Gluon] Add moe_lora_expand and moe_lora_shrink for r... | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
-| [#10307](https://github.com/ROCm/aiter/pull/10307) | [ASM] [Perf] gemm_a16w16_decode: packed-weight kernels for 1... | @kevinwang-gfx9 | open | 2026-12-26 | 2026-12-28 |
-| [#10314](https://github.com/ROCm/aiter/pull/10314) | [ASM] [Perf] Add paged_mqa_topk: the decode index of sparse ... | @kevinwang-gfx9 | open | 2026-12-26 | 2026-12-28 |
-| [#10316](https://github.com/ROCm/aiter/pull/10316) | [FlyDSL] [HIP] Split K in the A6W6 GEMM where the output is ... | @jcaraban | open | 2026-12-26 | 2026-12-28 |
 | [#10222](https://github.com/ROCm/aiter/pull/10222) | [ASM] Add fused_gdn_decode: one-launch Gated DeltaNet decode... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-28 |
-| [#10224](https://github.com/ROCm/aiter/pull/10224) | [ASM] Add gemm_a8w8_small_m: FP8 linear layers with 1 to 16 ... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-28 |
-| [#10340](https://github.com/ROCm/aiter/pull/10340) | [Triton/Gluon] [Feature] Support RMSNorm in fused indexed ga... | @klin-amd | draft | 2026-12-27 | 2026-12-28 |
-| [#10347](https://github.com/ROCm/aiter/pull/10347) | [ASM] [Bugfix] Add the missing amax barrier in ten gfx950 bf... | @jgong5 | open | 2026-12-27 | 2026-12-27 |
-| [#10346](https://github.com/ROCm/aiter/pull/10346) | [ASM] [Bugfix] Wait for all LDS reads before the barrier in ... | @jgong5 | open | 2026-12-27 | 2026-12-27 |
-| [#10345](https://github.com/ROCm/aiter/pull/10345) | [ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen1 ps: barriers be... | @jgong5 | open | 2026-12-27 | 2026-12-27 |
-| [#10074](https://github.com/ROCm/aiter/pull/10074) | [HIP] MHA v4 FP8: choose Q's scale so the folded QK factor i... | @jcaraban | open | 2026-12-21 | 2026-12-27 |
-| [#5868](https://github.com/ROCm/aiter/pull/5868) | [Triton/Gluon] unified_attention 2D: optional block skipping... | @amd-sonsingh | open | 2026-09-26 | 2026-12-27 |
-| [#10344](https://github.com/ROCm/aiter/pull/10344) | [Feature] Support LayerScale with FP32 residuals in fused ga... | @klin-amd | draft | 2026-12-27 | 2026-12-27 |
 | [#10343](https://github.com/ROCm/aiter/pull/10343) | [Perf] gfx942 a16w4 MoE: MI325X table rows for N=4096,K=8192... | @phambinhfin | draft | 2026-12-27 | 2026-12-27 |
 | [#10266](https://github.com/ROCm/aiter/pull/10266) | [Triton/Gluon] FlashKDA: factor identity out of A_seg in Tri... | @zabr1314 | open | 2026-12-25 | 2026-12-27 |
-| [#9994](https://github.com/ROCm/aiter/pull/9994) | [HIP] gemm_a16w16: write out at its row stride (out may be a... | @whx-sjtu | open | 2026-12-20 | 2026-12-27 |
-| [#8763](https://github.com/ROCm/aiter/pull/8763) | [CI] Kimi-K3.1: MoE prefill tuned-row tier per shape, row-st... | @whx-sjtu | open | 2026-11-26 | 2026-12-27 |
 | [#8408](https://github.com/ROCm/aiter/pull/8408) | [CK] [Bugfix] gemm_moe_tune: give FLAT asm candidates fused_... | @eppaneamd | draft | 2026-11-20 | 2026-12-27 |
 | [#9979](https://github.com/ROCm/aiter/pull/9979) | [Config] [Perf] Qwen3.8-Flash-Next gfx950: 7 FlyDSL BF16 GEM... | @eppaneamd | draft | 2026-12-19 | 2026-12-27 |
 | [#10237](https://github.com/ROCm/aiter/pull/10237) | [HIP] [Bugfix] moe_fused_gate: wrap the shared expert round-... | @francois141 | open | 2026-12-24 | 2026-12-27 |
-| [#10216](https://github.com/ROCm/aiter/pull/10216) | [ASM] Add gemm_a16w16_large_m: BF16 linear for 1024 to 65536... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
-| [#9810](https://github.com/ROCm/aiter/pull/9810) | [FlyDSL] [MoE] [Perf] Interleaved split-K activations read t... | @eppaneamd | open | 2026-12-16 | 2026-12-27 |
-| [#9806](https://github.com/ROCm/aiter/pull/9806) | [CK] [MoE] [Bugfix] CK-Tile MXFP4 MoE stage 1: sum split-K p... | @eppaneamd | open | 2026-12-16 | 2026-12-27 |
-| [#9381](https://github.com/ROCm/aiter/pull/9381) | [Triton/Gluon] [gfx1250] gemm_a16w16: gpt-oss MoE router (N=... | @akao-amd | open | 2026-12-07 | 2026-12-27 |
 | [#10240](https://github.com/ROCm/aiter/pull/10240) | [HIP] [Bugfix] mhc_pre_big_fuse_rmsnorm: keep the row sums o... | @francois141 | open | 2026-12-25 | 2026-12-27 |
-| [#10151](https://github.com/ROCm/aiter/pull/10151) | [ASM] [Perf] mla_sparse_decode: gfx942 prebuilt kernels for ... | @kevinwang-gfx9 | open | 2026-12-23 | 2026-12-27 |
 | [#10293](https://github.com/ROCm/aiter/pull/10293) | [Triton/Gluon] [Perf] Tune dense Dao-AI FA3 FP8 forward on g... | @klin-amd | draft | 2026-12-25 | 2026-12-27 |
 | [#9864](https://github.com/ROCm/aiter/pull/9864) | [HIP] [Perf] skinny_gemm: GLM-5.3-Flash in_proj, lm_head and... | @kevinwang-gfx9 | open | 2026-12-17 | 2026-12-27 |
 | [#9932](https://github.com/ROCm/aiter/pull/9932) | [HIP] [JIT] [Perf] mla: gfx942 HIP stage 1 at every batch si... | @kevinwang-gfx9 | open | 2026-12-18 | 2026-12-27 |
 | [#9889](https://github.com/ROCm/aiter/pull/9889) | [HIP] [JIT] [Perf] mla: gfx942 bf16/fp8 16-head decode stage... | @kevinwang-gfx9 | open | 2026-12-18 | 2026-12-27 |
-| [#10006](https://github.com/ROCm/aiter/pull/10006) | [ASM] [Perf] mla: gfx942 bf16-KV 16-head decode, prebuilt ke... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-27 |
-| [#10215](https://github.com/ROCm/aiter/pull/10215) | [ASM] [Perf] Add gemm_a16w16_decode: BF16 linear for 8 to 48... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
-| [#10218](https://github.com/ROCm/aiter/pull/10218) | [ASM] [Perf] Add mla_query_bf16_small_m: gfx942 query side o... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
 | [#10208](https://github.com/ROCm/aiter/pull/10208) | [ASM] [Perf] Add paged_mqa_scores: gfx942 paged FP8 MQA scor... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
-| [#10207](https://github.com/ROCm/aiter/pull/10207) | [ASM] [Perf] Add gemm_bf16_small_m: gfx942 BF16 GEMM for up ... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
-| [#10206](https://github.com/ROCm/aiter/pull/10206) | [ASM] [Perf] Add batched_gemm_bf16_small_m: gfx942 grouped B... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
-| [#10230](https://github.com/ROCm/aiter/pull/10230) | [ASM] [Perf] mla_decode_fwd: opt-in fast gfx942 decode for b... | @kevinwang-gfx9 | open | 2026-12-24 | 2026-12-27 |
 | [#10157](https://github.com/ROCm/aiter/pull/10157) | [Triton/Gluon] MoE a16w4 configs for Qwen3.5-397B on gfx942 | @kevinwang-gfx9 | open | 2026-12-23 | 2026-12-27 |
-| [#10268](https://github.com/ROCm/aiter/pull/10268) | [ASM] [Perf] mla_decode_fwd: opt-in fast gfx942 decode for b... | @kevinwang-gfx9 | open | 2026-12-25 | 2026-12-27 |
-| [#10119](https://github.com/ROCm/aiter/pull/10119) | [ASM] [Perf] moe_w4a16: gfx942 prebuilt kernels for DeepSeek... | @kevinwang-gfx9 | open | 2026-12-22 | 2026-12-27 |
 | [#9991](https://github.com/ROCm/aiter/pull/9991) | [Feature] Add gfx1201 MHA v4 forward with FlyDSL | @klin-amd | draft | 2026-12-20 | 2026-12-27 |
 | [#9990](https://github.com/ROCm/aiter/pull/9990) | [Triton/Gluon] [Feature] Add gfx1201 MHA v4 forward with Tri... | @klin-amd | draft | 2026-12-20 | 2026-12-27 |
 | [#10315](https://github.com/ROCm/aiter/pull/10315) | [Triton/Gluon] [Config] Tune gfx1201 fused_gemm_a16w16_mul_a... | @klin-amd | draft | 2026-12-26 | 2026-12-27 |
@@ -1006,7 +1108,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7122](https://github.com/ROCm/aiter/pull/7122) | [Triton/Gluon] Add a gfx1250 Gluon gemm_a16w16 + all-reduce ... | @Boss2002n | open | 2026-10-29 | 2026-12-27 |
 | [#10170](https://github.com/ROCm/aiter/pull/10170) | [HIP] MHA v4: quantize per-tensor FP8/INT8 and per-channel F... | @jcaraban | open | 2026-12-23 | 2026-12-27 |
 | [#10285](https://github.com/ROCm/aiter/pull/10285) | [Perf] mha_v4_packed: split per-tensor keys with kv_splits | @jcaraban | open | 2026-12-25 | 2026-12-27 |
-| [#10301](https://github.com/ROCm/aiter/pull/10301) | [Bugfix] Do not specialize the QSA scorers on batch shape | @vorapolsiloai | draft | 2026-12-26 | 2026-12-27 |
 | [#10319](https://github.com/ROCm/aiter/pull/10319) | [HIP] [CI] [Perf] cpp_itfs compile_lib: include the headers ... | @AndreasKaratzas | draft | 2026-12-27 | 2026-12-27 |
 | [#8483](https://github.com/ROCm/aiter/pull/8483) | [FlyDSL] MegaMoE gfx1250 S1F: fix the stage-1 plan's LDS ove... | @zejunchen-zejun | open | 2026-11-23 | 2026-12-27 |
 | [#8726](https://github.com/ROCm/aiter/pull/8726) | [FlyDSL] [MI350X] causal conv1d backward support for Kimi-K3 | @huizzhan | open | 2026-11-26 | 2026-12-27 |
@@ -1022,10 +1123,8 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9963](https://github.com/ROCm/aiter/pull/9963) | [ASM] [Perf] mla_decode_fwd: gfx942 prebuilt bf16 decode sta... | @kevinwang-gfx9 | draft | 2026-12-18 | 2026-12-26 |
 | [#10103](https://github.com/ROCm/aiter/pull/10103) | [ASM] [Perf] gemm_a16w16: gfx942 prebuilt kernels for bf16 s... | @kevinwang-gfx9 | draft | 2026-12-22 | 2026-12-26 |
 | [#10117](https://github.com/ROCm/aiter/pull/10117) | [ASM] Add gfx942 prebuilt mla_reduce_v1 kernel for single-ro... | @kevinwang-gfx9 | draft | 2026-12-22 | 2026-12-26 |
-| [#10118](https://github.com/ROCm/aiter/pull/10118) | [Bugfix] Launch code objects through the HIP runtime torch u... | @kevinwang-gfx9 | draft | 2026-12-22 | 2026-12-26 |
 | [#10120](https://github.com/ROCm/aiter/pull/10120) | [ASM] [Perf] MI300X: kernels for 128x128 block-scaled FP8 GE... | @kevinwang-gfx9 | draft | 2026-12-22 | 2026-12-26 |
 | [#10125](https://github.com/ROCm/aiter/pull/10125) | [ASM] Add gemm_a16w4_mxfp4: MXFP4 (W4A4) linear for gfx942 | @kevinwang-gfx9 | draft | 2026-12-23 | 2026-12-26 |
-| [#10133](https://github.com/ROCm/aiter/pull/10133) | [FlyDSL] [Perf] gemm_a8w8_blockscale: read padded FP8 weight... | @kevinwang-gfx9 | draft | 2026-12-23 | 2026-12-26 |
 | [#10153](https://github.com/ROCm/aiter/pull/10153) | [ASM] [Perf] gemm_a16w16: gfx942 kernels for the Kimi-K3 KDA... | @kevinwang-gfx9 | draft | 2026-12-23 | 2026-12-26 |
 | [#10156](https://github.com/ROCm/aiter/pull/10156) | [ASM] Add gemm_a16w8_blockscale: FP8 block-scale linear for ... | @kevinwang-gfx9 | draft | 2026-12-23 | 2026-12-26 |
 | [#10223](https://github.com/ROCm/aiter/pull/10223) | [ASM] Add gemm_a16w8_blockscale_large_m: MI300X FP8 block-sc... | @kevinwang-gfx9 | draft | 2026-12-24 | 2026-12-26 |
@@ -1033,11 +1132,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9834](https://github.com/ROCm/aiter/pull/9834) | [Config] MiniMax-M3.1 TP4 gfx1250: 34 retuned mxscale bpresh... | @nsusanto | draft | 2026-12-16 | 2026-12-26 |
 | [#10007](https://github.com/ROCm/aiter/pull/10007) | [ASM] MHA v4: hd256 MX causal objects skip fully masked diag... | @jcaraban | open | 2026-12-20 | 2026-12-26 |
 | [#10005](https://github.com/ROCm/aiter/pull/10005) | [ASM] MHA v4: newer hd256 BF16 dense and causal objects (gfx... | @jcaraban | open | 2026-12-20 | 2026-12-26 |
-| [#9334](https://github.com/ROCm/aiter/pull/9334) | [Triton/Gluon] [Bugfix] dynamic_mxfp4_quant: honour scaling_... | @xiaohong42 | open | 2026-12-06 | 2026-12-26 |
-| [#10252](https://github.com/ROCm/aiter/pull/10252) | [HIP] [Bugfix] MLA prefill cache: size the kv_c buffer from ... | @francois141 | open | 2026-12-25 | 2026-12-26 |
-| [#8924](https://github.com/ROCm/aiter/pull/8924) | [Triton/Gluon] fused_indexed_gated_residual: make column blo... | @Shan2L | open | 2026-11-30 | 2026-12-26 |
-| [#9297](https://github.com/ROCm/aiter/pull/9297) | [Triton/Gluon] [QSA] Fit the >256-row scorer's FP32 key tile... | @Shan2L | open | 2026-12-05 | 2026-12-26 |
-| [#9299](https://github.com/ROCm/aiter/pull/9299) | [Triton/Gluon] [QSA] Select tokens without the HIP/FlyDSL to... | @Shan2L | open | 2026-12-05 | 2026-12-26 |
 | [#6855](https://github.com/ROCm/aiter/pull/6855) | [HIP] fused_qk_norm_rope_group_quant: multi-row TDM kernel f... | @Boss2002n | open | 2026-10-23 | 2026-12-26 |
 | [#10181](https://github.com/ROCm/aiter/pull/10181) | [HIP] Leave execution headroom for gfx1250 Lamport all-reduc... | @akao-amd | open | 2026-12-24 | 2026-12-26 |
 | [#6755](https://github.com/ROCm/aiter/pull/6755) | [Triton/Gluon] gfx950 Gluon unified attention: skip stale V ... | @WhatGhost | open | 2026-10-21 | 2026-12-26 |
@@ -1050,13 +1144,9 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9624](https://github.com/ROCm/aiter/pull/9624) | [Triton/Gluon] [Config] [Perf] gfx950 GEMM rows: Ergo prefil... | @mawong-amd | open | 2026-12-11 | 2026-12-26 |
 | [#9642](https://github.com/ROCm/aiter/pull/9642) | [Triton/Gluon] Tune gfx1100 fused feed-forward configs separ... | @klin-amd | open | 2026-12-13 | 2026-12-26 |
 | [#8122](https://github.com/ROCm/aiter/pull/8122) | [Triton/Gluon] Mask OOB e8m0 scales on the ragged-K path of ... | @Ragua1 | open | 2026-11-17 | 2026-12-26 |
-| [#8502](https://github.com/ROCm/aiter/pull/8502) | [OPUS] [HIP] Add gfx950 blockscale grouped gemm (m_grouped /... | @Fyzyukk | open | 2026-11-23 | 2026-12-26 |
 | [#10236](https://github.com/ROCm/aiter/pull/10236) | [HIP] [Bugfix] block_quant_shuffle: process a last token tha... | @francois141 | open | 2026-12-24 | 2026-12-26 |
 | [#10251](https://github.com/ROCm/aiter/pull/10251) | [HIP] [Bugfix] cache_pts_quant_shuffle: read the right strid... | @francois141 | open | 2026-12-25 | 2026-12-26 |
-| [#10254](https://github.com/ROCm/aiter/pull/10254) | [HIP] [Bugfix] MLA per-head decode: write every RoPE channel... | @francois141 | open | 2026-12-25 | 2026-12-26 |
-| [#10255](https://github.com/ROCm/aiter/pull/10255) | [HIP] [Bugfix] concat_and_cache_mla: copy all of k_pe for sm... | @francois141 | open | 2026-12-25 | 2026-12-26 |
 | [#10256](https://github.com/ROCm/aiter/pull/10256) | [HIP] [Bugfix] fused_split_gdr_update: skip value columns pa... | @francois141 | open | 2026-12-25 | 2026-12-26 |
-| [#10277](https://github.com/ROCm/aiter/pull/10277) | [HIP] [Bugfix] paged_attention: reject head sizes the kernel... | @blackdragoon26 | open | 2026-12-25 | 2026-12-26 |
 | [#10235](https://github.com/ROCm/aiter/pull/10235) | [HIP] [Bugfix] silu_and_mul_quant: fix the group scales for ... | @francois141 | open | 2026-12-24 | 2026-12-26 |
 | [#10238](https://github.com/ROCm/aiter/pull/10238) | [HIP] [Bugfix] moe_fused_gate: reject group counts that are ... | @francois141 | open | 2026-12-25 | 2026-12-26 |
 | [#10239](https://github.com/ROCm/aiter/pull/10239) | [HIP] [Bugfix] causal_conv1d_fwd_split_qkv: handle tiles acr... | @francois141 | open | 2026-12-25 | 2026-12-26 |
@@ -1066,67 +1156,48 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10257](https://github.com/ROCm/aiter/pull/10257) | [HIP] [Bugfix] LLMM1: use a power-of-two number of waves and... | @francois141 | open | 2026-12-25 | 2026-12-26 |
 | [#10258](https://github.com/ROCm/aiter/pull/10258) | [HIP] [Bugfix] sytrd: add the missing LDS barrier between bl... | @francois141 | open | 2026-12-25 | 2026-12-26 |
 | [#10261](https://github.com/ROCm/aiter/pull/10261) | [ASM] [CI] [Bugfix] Scale softmax P before the FP8 cast in t... | @yuzhouo7 | open | 2026-12-25 | 2026-12-26 |
-| [#10265](https://github.com/ROCm/aiter/pull/10265) | [CK] [HIP] [JIT] Trim GEMM prebuilds for single-target gfx95... | @coderfeli | open | 2026-12-25 | 2026-12-26 |
-| [#9998](https://github.com/ROCm/aiter/pull/9998) | [ASM] [HIP] MHA v4: any GQA ratio on gfx950; hd128 BF16 and ... | @jcaraban | open | 2026-12-20 | 2026-12-26 |
 | [#8886](https://github.com/ROCm/aiter/pull/8886) | [OPUS] [JIT] [Feature] Add fp8-folded A8W8 GEMM for gfx1201 | @shaoycuhao | draft | 2026-11-28 | 2026-12-26 |
 | [#10031](https://github.com/ROCm/aiter/pull/10031) | [Config] [MoE] Add Kimi-K2 MXFP4 grouped MoE tuning configs ... | @mqhc2020 | draft | 2026-12-21 | 2026-12-26 |
-| [#10113](https://github.com/ROCm/aiter/pull/10113) | [Triton/Gluon] [Perf] Faster LM head GEMM for Qwen3.8-Flash-... | @ZLkanyo009 | open | 2026-12-22 | 2026-12-26 |
-| [#9922](https://github.com/ROCm/aiter/pull/9922) | [Config] [Perf] Add DS-V4.1 gfx1250 tuned BF16 GEMM configs | @JiaoliangYu | open | 2026-12-18 | 2026-12-26 |
 | [#10162](https://github.com/ROCm/aiter/pull/10162) | [HIP] [MLA] mla_sparse_prefill_v41: faster mxfp8 kernel for ... | @yzhou103 | open | 2026-12-23 | 2026-12-26 |
 | [#7589](https://github.com/ROCm/aiter/pull/7589) | [CK] [JIT] [CI] [Bugfix] Give every GPU_ARCHS arch its own c... | @aarushjain29 | open | 2026-11-06 | 2026-12-26 |
 | [#10085](https://github.com/ROCm/aiter/pull/10085) | [FlyDSL] [Perf] Fold M128 expert blocks and honor compact Mo... | @lalala-sh | open | 2026-12-22 | 2026-12-26 |
-| [#9982](https://github.com/ROCm/aiter/pull/9982) | [ASM] [Perf] fused_moe: gfx942 decode MoE sorting with exper... | @kevinwang-gfx9 | open | 2026-12-19 | 2026-12-26 |
-| [#9956](https://github.com/ROCm/aiter/pull/9956) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-18 | 2026-12-26 |
 | [#8225](https://github.com/ROCm/aiter/pull/8225) | [FlyDSL] [HIP] [JIT] Add the partition rule for tuned CU cou... | @AndreasKaratzas | open | 2026-11-18 | 2026-12-26 |
 | [#6932](https://github.com/ROCm/aiter/pull/6932) | [Config] [Perf] Add DSV4 EP8 MXFP4 (a4w4) fused-MoE rows for... | @jbelofamd | open | 2026-10-26 | 2026-12-26 |
 | [#8037](https://github.com/ROCm/aiter/pull/8037) | [FlyDSL] Add finite_only and compact modes to one-workgroup ... | @SamiAario-AMD | open | 2026-11-16 | 2026-12-26 |
 | [#8268](https://github.com/ROCm/aiter/pull/8268) | [Bugfix] top-k-first sampling: pass deterministic to the top... | @PerryZhang01 | open | 2026-11-19 | 2026-12-26 |
 | [#9367](https://github.com/ROCm/aiter/pull/9367) | [Config] [MoE] Add gfx1250 Muse Spark tuning for non-EP and ... | @yadaish | open | 2026-12-07 | 2026-12-26 |
 | [#9571](https://github.com/ROCm/aiter/pull/9571) | [FlyDSL] [MoE] Top-1 reduce stage 2: write out directly, ski... | @azaidy | open | 2026-12-10 | 2026-12-26 |
-| [#10002](https://github.com/ROCm/aiter/pull/10002) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-26 |
-| [#10001](https://github.com/ROCm/aiter/pull/10001) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-26 |
-| [#9999](https://github.com/ROCm/aiter/pull/9999) | [ASM] [Perf] fused_moe: gfx942 MoE sorting + fp8 quant in on... | @kevinwang-gfx9 | open | 2026-12-20 | 2026-12-26 |
 | [#9894](https://github.com/ROCm/aiter/pull/9894) | [FlyDSL] [Perf] QSA sparse decode: fp8 K/V attention kernel | @Arist12 | open | 2026-12-18 | 2026-12-26 |
 | [#7053](https://github.com/ROCm/aiter/pull/7053) | [FlyDSL] [Bugfix] gfx950 A16W16: reduce split-K and slice-K ... | @AndreasKaratzas | open | 2026-10-28 | 2026-12-25 |
-| [#8948](https://github.com/ROCm/aiter/pull/8948) | [CI] PR self-review: read check runs past the first page | @AndreasKaratzas | open | 2026-11-30 | 2026-12-25 |
 | [#8152](https://github.com/ROCm/aiter/pull/8152) | [OPUS] [Bugfix] Run OPUS GEMM on compute partitions and othe... | @AndreasKaratzas | open | 2026-11-18 | 2026-12-25 |
 | [#7959](https://github.com/ROCm/aiter/pull/7959) | [MLA] mla_decode_fwd: size persistent split buffers by the p... | @AndreasKaratzas | open | 2026-11-14 | 2026-12-25 |
 | [#7621](https://github.com/ROCm/aiter/pull/7621) | [MLA] [Test] Check the gfx950 FP8 QH16 qseqlen2 MLA decode f... | @AndreasKaratzas | open | 2026-11-08 | 2026-12-25 |
 | [#8224](https://github.com/ROCm/aiter/pull/8224) | [HIP] [JIT] [CI] Read the compute partition count of the nod... | @AndreasKaratzas | open | 2026-11-18 | 2026-12-25 |
 | [#8100](https://github.com/ROCm/aiter/pull/8100) | [Triton/Gluon] Probe the arch from KFD sysfs so import aiter... | @AndreasKaratzas | open | 2026-11-17 | 2026-12-25 |
-| [#9261](https://github.com/ROCm/aiter/pull/9261) | [HIP] [Bugfix] Restrict v_pk_mul_f32 inline asm guards to CD... | @curvedinf | open | 2026-12-04 | 2026-12-25 |
 | [#9264](https://github.com/ROCm/aiter/pull/9264) | [HIP] [Hardware] Allow gfx908 in cpp_itfs JIT arch validatio... | @curvedinf | open | 2026-12-04 | 2026-12-25 |
 | [#10289](https://github.com/ROCm/aiter/pull/10289) | [Triton/Gluon] [Perf] Tune dense Dao-AI FA2 and FA3 forward ... | @klin-amd | draft | 2026-12-25 | 2026-12-25 |
 | [#10288](https://github.com/ROCm/aiter/pull/10288) | [Triton/Gluon] [Perf] Tune dense Dao-AI FA2 and FA3 forward ... | @klin-amd | draft | 2026-12-25 | 2026-12-25 |
 | [#10284](https://github.com/ROCm/aiter/pull/10284) | [Triton/Gluon] [Perf] Tune dense Dao-AI FA2 and FA3 forward ... | @klin-amd | draft | 2026-12-25 | 2026-12-25 |
 | [#10290](https://github.com/ROCm/aiter/pull/10290) | [Triton/Gluon] [Perf] Tune dense Dao-AI FA2 and FA3 forward ... | @klin-amd | draft | 2026-12-25 | 2026-12-25 |
-| [#10226](https://github.com/ROCm/aiter/pull/10226) | [HIP] mxfp8_group32_store, silu_and_mul_mxfp8: opt-in 1e-30 ... | @matthewygf | open | 2026-12-24 | 2026-12-25 |
 | [#10287](https://github.com/ROCm/aiter/pull/10287) | [ROCm] Tune FP8 block-scaled GEMM for gfx1151 projection sha... | @keneoneth | draft | 2026-12-25 | 2026-12-25 |
-| [#10227](https://github.com/ROCm/aiter/pull/10227) | [HIP] add_rmsnorm_quant: opt-in dual BF16 output and BF16-ro... | @matthewygf | draft | 2026-12-24 | 2026-12-25 |
 | [#8727](https://github.com/ROCm/aiter/pull/8727) | [Triton/Gluon] [Bugfix] Fix zero outputs of RMSNorm forward ... | @menglcai-amd | open | 2026-11-26 | 2026-12-25 |
 | [#10275](https://github.com/ROCm/aiter/pull/10275) | [Triton/Gluon] [Hardware] Add gfx1100 defaults for batched a... | @klin-amd | draft | 2026-12-25 | 2026-12-25 |
-| [#9046](https://github.com/ROCm/aiter/pull/9046) | topk_select: enable gfx1100 | @Shan2L | open | 2026-12-02 | 2026-12-25 |
 | [#9619](https://github.com/ROCm/aiter/pull/9619) | [FlyDSL] [Fix] gfx1250 NVFP4 index kernels: ROCDL attributes... | @nsusanto | open | 2026-12-11 | 2026-12-25 |
 | [#9433](https://github.com/ROCm/aiter/pull/9433) | Fix padded queries and output contracts in gfx1250 FP8 split... | @ZLkanyo009 | open | 2026-12-08 | 2026-12-25 |
 | [#7735](https://github.com/ROCm/aiter/pull/7735) | [CI] [Build] Prebuild opus fwd and four more mha_varlen_fwd ... | @stefankoncarevic | open | 2026-11-10 | 2026-12-25 |
 | [#10050](https://github.com/ROCm/aiter/pull/10050) | [FlyDSL] [gfx1250] Keep IOD persistent GEMM2 resident when c... | @yhl-amd | open | 2026-12-21 | 2026-12-25 |
 | [#10048](https://github.com/ROCm/aiter/pull/10048) | [FlyDSL] [gfx1250] Support 32-row gate/up interleave in fuse... | @yhl-amd | open | 2026-12-21 | 2026-12-25 |
-| [#9047](https://github.com/ROCm/aiter/pull/9047) | [FlyDSL] [CI] [JIT] Add FP8 shared experts to gfx1250 MegaMo... | @yadaish | open | 2026-12-02 | 2026-12-25 |
 | [#8634](https://github.com/ROCm/aiter/pull/8634) | [Config] [gfx1250] Kimi-K3 TP1 decode: BF16 router, latent a... | @zejunchen-zejun | open | 2026-11-25 | 2026-12-25 |
-| [#9212](https://github.com/ROCm/aiter/pull/9212) | [FlyDSL] [Perf] Fuse Muse residual gating and expert combine... | @junhaha666 | open | 2026-12-04 | 2026-12-25 |
 | [#9950](https://github.com/ROCm/aiter/pull/9950) | [HIP] [Feature] Fused custom all-reduce + short convolution ... | @eppaneamd | draft | 2026-12-18 | 2026-12-25 |
 | [#10270](https://github.com/ROCm/aiter/pull/10270) | [Triton/Gluon] [Hardware] Add gfx1100 defaults for Triton ge... | @klin-amd | draft | 2026-12-25 | 2026-12-25 |
 | [#8882](https://github.com/ROCm/aiter/pull/8882) | [Triton/Gluon] Enable unshuffled MXFP4 GEMM on gfx1100 | @klin-amd | open | 2026-11-28 | 2026-12-25 |
 | [#10190](https://github.com/ROCm/aiter/pull/10190) | [FlyDSL] [MI300X] MegaMoeTPGfx942: TP A8W4 MoE for Deepseek ... | @luocheng25 | draft | 2026-12-24 | 2026-12-25 |
 | [#9852](https://github.com/ROCm/aiter/pull/9852) | [FlyDSL] [Perf] radix top-k: larger candidate buffer on gfx9... | @yuzhouo7 | open | 2026-12-17 | 2026-12-25 |
 | [#7830](https://github.com/ROCm/aiter/pull/7830) | [Triton/Gluon] Enable unshuffled MXFP4 GEMM on gfx1201 | @klin-amd | open | 2026-11-11 | 2026-12-25 |
-| [#9233](https://github.com/ROCm/aiter/pull/9233) | [FlyDSL] [gfx1250] DSv4.1 bmm mx32 rows: pick the pipelined ... | @yhl-amd | open | 2026-12-04 | 2026-12-25 |
 | [#8861](https://github.com/ROCm/aiter/pull/8861) | [Triton/Gluon] [Config] Add gfx1100 SonicMoE (sonicmoe_bf16)... | @klin-amd | open | 2026-11-27 | 2026-12-25 |
-| [#10152](https://github.com/ROCm/aiter/pull/10152) | [ASM] [Perf] kda_packed_decode: gfx942 kernel for the Kimi-K... | @kevinwang-gfx9 | open | 2026-12-23 | 2026-12-25 |
 | [#10213](https://github.com/ROCm/aiter/pull/10213) | [Hardware] Enable gfx1151 Triton A16W16 MoE GEMMs and top-k ... | @klin-amd | draft | 2026-12-24 | 2026-12-25 |
 | [#4689](https://github.com/ROCm/aiter/pull/4689) | [Triton/Gluon] [gemm] gemm_a16wfp4: mask the b_scales load w... | @lijinpei-amd | open | 2026-08-11 | 2026-12-25 |
 | [#9755](https://github.com/ROCm/aiter/pull/9755) | [HIP] [FlyDSL] [JIT] [Perf] gfx942: 2-16 token MoE for DeepS... | @LiuYinfeng01 | open | 2026-12-15 | 2026-12-25 |
-| [#10024](https://github.com/ROCm/aiter/pull/10024) | [ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen4 msk0_ps: wait f... | @jgong5 | open | 2026-12-21 | 2026-12-25 |
 | [#8608](https://github.com/ROCm/aiter/pull/8608) | [FlyDSL] [JIT] fused_moe: gfx1151 backend for W4A16 (int4 we... | @mgehre-amd | open | 2026-11-24 | 2026-12-25 |
 | [#10185](https://github.com/ROCm/aiter/pull/10185) | [ASM] [HIP] [JIT] [Feature] Add gfx1250 paged_block_attentio... | @fangche123 | open | 2026-12-24 | 2026-12-25 |
 | [#10219](https://github.com/ROCm/aiter/pull/10219) | [FlyDSL] [Kernel] Add persistent gfx1250 TP4 MoE decode with... | @binding7012 | draft | 2026-12-24 | 2026-12-25 |
@@ -1145,7 +1216,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10196](https://github.com/ROCm/aiter/pull/10196) | [Config] [Perf] Add gfx950 MXFP8 (1x32 e8m0) GEMM rows for G... | @chao-xu-spec | open | 2026-12-24 | 2026-12-25 |
 | [#10211](https://github.com/ROCm/aiter/pull/10211) | [ASM] [Bugfix] gfx950 fmoe flat: finish zeroing the output b... | @jgong5 | open | 2026-12-24 | 2026-12-25 |
 | [#9969](https://github.com/ROCm/aiter/pull/9969) | [op_tests] Share MiniMax M3 prefill test helpers | @fsx950223 | draft | 2026-12-19 | 2026-12-25 |
-| [#10228](https://github.com/ROCm/aiter/pull/10228) | [HIP] fused_qk_rmsnorm_group_quant: opt-in 1e-30 floor for M... | @matthewygf | draft | 2026-12-24 | 2026-12-24 |
 | [#9473](https://github.com/ROCm/aiter/pull/9473) | [FlyDSL] FusedGatherAttention 3/3: Attention2D with the K/V ... | @nsakkine | draft | 2026-12-08 | 2026-12-24 |
 | [#9463](https://github.com/ROCm/aiter/pull/9463) | [Triton/Gluon] FusedGatherAttention 1/3: copy_heads, K smoot... | @nsakkine | draft | 2026-12-08 | 2026-12-24 |
 | [#9700](https://github.com/ROCm/aiter/pull/9700) | [Triton/Gluon] Sol^3 3/3: op_benchmarks: time the mha_v4 Sol... | @nsakkine | draft | 2026-12-14 | 2026-12-24 |
@@ -1153,7 +1223,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9698](https://github.com/ROCm/aiter/pull/9698) | [Triton/Gluon] Sol^3 1/3: routing (sol3_prepare) for MHA v4 ... | @nsakkine | draft | 2026-12-14 | 2026-12-24 |
 | [#9239](https://github.com/ROCm/aiter/pull/9239) | [Triton/Gluon] [MLA] Add masked keys to the gfx950 FP8 spars... | @juuso-oskari | open | 2026-12-04 | 2026-12-24 |
 | [#10159](https://github.com/ROCm/aiter/pull/10159) | [Triton/Gluon] [Perf] Reuse row-strided gradients in tiled R... | @Lzeray | open | 2026-12-23 | 2026-12-24 |
-| [#9374](https://github.com/ROCm/aiter/pull/9374) | [Triton/Gluon] [Bugfix] SmoothQuant/DynamicQuant RMSNorm and... | @yhna940 | open | 2026-12-07 | 2026-12-24 |
 | [#9337](https://github.com/ROCm/aiter/pull/9337) | [Triton/Gluon] : Add rep field for RotatingBuffer bench func... | @rahulbatra85 | open | 2026-12-06 | 2026-12-24 |
 | [#7470](https://github.com/ROCm/aiter/pull/7470) | [Triton/Gluon] [Perf] Add optional gfx942 small-M MoE sorter | @LiuYinfeng01 | open | 2026-11-04 | 2026-12-24 |
 | [#10147](https://github.com/ROCm/aiter/pull/10147) | [Triton/Gluon] [Perf] Optimize BF16 QSA sparse GQA and index... | @tangzzycc | open | 2026-12-23 | 2026-12-24 |
@@ -1161,9 +1230,7 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10168](https://github.com/ROCm/aiter/pull/10168) | [ASM] gfx942 MHA v4 hd128 INT8/FP8 and FP8/FP8: cheaper over... | @jcaraban | open | 2026-12-23 | 2026-12-24 |
 | [#10165](https://github.com/ROCm/aiter/pull/10165) | [ASM] gfx942 MHA v4 hd128 BF16/FP8: faster dense and causal ... | @jcaraban | open | 2026-12-23 | 2026-12-24 |
 | [#10072](https://github.com/ROCm/aiter/pull/10072) | [ASM] gfx942 MHA v4 hd128: BF16/FP8 row-local rollback; FP8 ... | @jcaraban | open | 2026-12-21 | 2026-12-24 |
-| [#9692](https://github.com/ROCm/aiter/pull/9692) | [ASM] gfx942 MHA v4: hd128 causal and block-causal rows | @jcaraban | open | 2026-12-14 | 2026-12-24 |
 | [#9538](https://github.com/ROCm/aiter/pull/9538) | [ASM] [Bugfix] gfx942 mla_a8w8 qh16 qseqlen4 ps: wait for th... | @jgong5 | open | 2026-12-10 | 2026-12-24 |
-| [#9992](https://github.com/ROCm/aiter/pull/9992) | [ASM] [Bugfix] gfx942 fmoe: end the scalar load clause befor... | @jgong5 | open | 2026-12-20 | 2026-12-24 |
 | [#9288](https://github.com/ROCm/aiter/pull/9288) | [ASM] [Bugfix] Add s_nop before gfx942 flatmm f16f8 MFMA res... | @jgong5 | open | 2026-12-05 | 2026-12-24 |
 | [#9298](https://github.com/ROCm/aiter/pull/9298) | [Triton/Gluon] [QSA] gfx1201 tiles; let an arch config omit ... | @Shan2L | open | 2026-12-05 | 2026-12-24 |
 | [#7069](https://github.com/ROCm/aiter/pull/7069) | [Triton/Gluon] GDR decode: optional deferred spec-decode sta... | @zhentaocc | open | 2026-10-28 | 2026-12-24 |
@@ -1177,10 +1244,7 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7179](https://github.com/ROCm/aiter/pull/7179) | [HIP] [Bugfix] Raise a clear error when hipconfig is missing... | @zoroyihan7 | open | 2026-10-29 | 2026-12-24 |
 | [#8322](https://github.com/ROCm/aiter/pull/8322) | [Config] [Tuning] Qwen3-VL MXFP4: scatter stage-2 at block_m... | @sahirema | open | 2026-11-19 | 2026-12-24 |
 | [#9688](https://github.com/ROCm/aiter/pull/9688) | [HIP] [FlyDSL] [JIT] [Perf] gfx942: deterministic one-token ... | @LiuYinfeng01 | open | 2026-12-14 | 2026-12-24 |
-| [#8338](https://github.com/ROCm/aiter/pull/8338) | [HIP] Let several ctypes modules be linked into one library ... | @echen4096 | open | 2026-11-20 | 2026-12-24 |
-| [#5571](https://github.com/ROCm/aiter/pull/5571) | [CK] Yzhou/fmoe runcfg gatemode verify | @yzhou103 | open | 2026-09-16 | 2026-12-24 |
 | [#10175](https://github.com/ROCm/aiter/pull/10175) | [FlyDSL] [Perf] Split small 4-wave MXFP8 grids into 128x256 ... | @Arist12 | open | 2026-12-23 | 2026-12-24 |
-| [#7608](https://github.com/ROCm/aiter/pull/7608) | [FlyDSL] gfx1201 flash attention: head_dim % 8, GQA, packed ... | @klin-amd | open | 2026-11-07 | 2026-12-24 |
 | [#8166](https://github.com/ROCm/aiter/pull/8166) | [hipBLASLt] [Bugfix] Skip tuned BF16 rows whose solution ind... | @AndreasKaratzas | open | 2026-11-18 | 2026-12-24 |
 | [#7222](https://github.com/ROCm/aiter/pull/7222) | [FlyDSL] [Fix] Guard dropped expert IDs in fused MoE route a... | @xytpai | open | 2026-10-30 | 2026-12-24 |
 | [#7262](https://github.com/ROCm/aiter/pull/7262) | [FlyDSL] [Perf] Avoid allocating an unread MoE quantizer pla... | @xytpai | open | 2026-11-01 | 2026-12-24 |
@@ -1191,16 +1255,11 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7526](https://github.com/ROCm/aiter/pull/7526) | [OPUS] [Build] Extract C++ code in generators to jinja templ... | @jbelloncastro | open | 2026-11-05 | 2026-12-24 |
 | [#7558](https://github.com/ROCm/aiter/pull/7558) | [fused_moe] Keep Swiglu MXFP4 A4W4 off a numerically-broken ... | @sahirema | open | 2026-11-06 | 2026-12-24 |
 | [#7580](https://github.com/ROCm/aiter/pull/7580) | [HIP] [Tune] GLM-5 MQA logits: retune with clean_logits=Fals... | @amd-sriram | open | 2026-11-06 | 2026-12-24 |
-| [#7890](https://github.com/ROCm/aiter/pull/7890) | [FlyDSL] Remove padding copies from gfx1201 attention | @pds-amd | open | 2026-11-12 | 2026-12-24 |
 | [#8544](https://github.com/ROCm/aiter/pull/8544) | mega_moe bench: fix mixed DPX/SPX weights, bf16 ref cache | @yanboshao | open | 2026-11-24 | 2026-12-24 |
-| [#8646](https://github.com/ROCm/aiter/pull/8646) | [HIP] [OPUS] [JIT] [Feature] MoE token permute/unpermute, fo... | @Fyzyukk | open | 2026-11-25 | 2026-12-24 |
 | [#8659](https://github.com/ROCm/aiter/pull/8659) | [Triton/Gluon] [Bugfix] MHA: treat window_size=(0, -1) as a ... | @merrittttt | open | 2026-11-25 | 2026-12-24 |
-| [#8707](https://github.com/ROCm/aiter/pull/8707) | [HIP] [JIT] [Perf] Fuse MoE route sort and MXFP8 activation ... | @cpersson-amd | open | 2026-11-25 | 2026-12-24 |
 | [#8823](https://github.com/ROCm/aiter/pull/8823) | [HIP] [CI] [JIT] [Bugfix] gemm_a16w16: select the ASM kernel... | @demonsan | open | 2026-11-27 | 2026-12-24 |
-| [#8880](https://github.com/ROCm/aiter/pull/8880) | [FlyDSL] [gfx1250] MegaMoE compact plan: flush LDS stores be... | @yhl-amd | open | 2026-11-28 | 2026-12-24 |
 | [#8968](https://github.com/ROCm/aiter/pull/8968) | [HIP] QuickReduce reduce-scatter: support 8 ranks and ragged... | @peizhang56 | open | 2026-11-30 | 2026-12-24 |
 | [#9121](https://github.com/ROCm/aiter/pull/9121) | [ASM] [Bugfix] Add the missing barrier before the P write in... | @maeehart | open | 2026-12-03 | 2026-12-24 |
-| [#9315](https://github.com/ROCm/aiter/pull/9315) | [Triton/Gluon] [Feature] Add Mamba2 selective_state_update k... | @arcusbuilds | open | 2026-12-05 | 2026-12-24 |
 | [#9319](https://github.com/ROCm/aiter/pull/9319) | [Config] [MoE] Tuned FlyDSL MXFP4 fused-MoE rows for Muse Sp... | @yhl-amd | open | 2026-12-06 | 2026-12-24 |
 | [#9358](https://github.com/ROCm/aiter/pull/9358) | [FlyDSL] MegaMoE: large-input schedule for V4.1-Flash with r... | @GwilliamHu | open | 2026-12-07 | 2026-12-24 |
 | [#9362](https://github.com/ROCm/aiter/pull/9362) | [FlyDSL] Unroll the nt0 accumulator split with range_constex... | @sjfeng1999 | open | 2026-12-07 | 2026-12-24 |
@@ -1208,7 +1267,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7269](https://github.com/ROCm/aiter/pull/7269) | [FlyDSL] Generalize gfx1250 BF16 wave query tiles | @zhiding512 | open | 2026-11-01 | 2026-12-24 |
 | [#9577](https://github.com/ROCm/aiter/pull/9577) | [MoE] Kimi K3 A4W4: FP8 route output per row | @nehmathe2 | open | 2026-12-10 | 2026-12-24 |
 | [#9855](https://github.com/ROCm/aiter/pull/9855) | [FlyDSL] MegaMoEInternode: SwiGLU-OAI GEMM1 activation | @MengqingCao | open | 2026-12-17 | 2026-12-24 |
-| [#10139](https://github.com/ROCm/aiter/pull/10139) | [FlyDSL] [Bugfix] Use CU counts for FlyDSL call warm-up on R... | @klin-amd | open | 2026-12-23 | 2026-12-24 |
 | [#10145](https://github.com/ROCm/aiter/pull/10145) | [Config] [Perf] dsv41 fmoe: Use the tile-64 kernels for the ... | @lixiufei-leo | open | 2026-12-23 | 2026-12-24 |
 | [#10146](https://github.com/ROCm/aiter/pull/10146) | [Triton/Gluon] Add split-KV paged_block_attention for DFlash... | @fangche123 | open | 2026-12-23 | 2026-12-24 |
 | [#10149](https://github.com/ROCm/aiter/pull/10149) | [FlyDSL] pa_decode: page size 1 on gfx950 (FP8 KV, head dim ... | @fsx950223 | open | 2026-12-23 | 2026-12-24 |
@@ -1222,7 +1280,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#6891](https://github.com/ROCm/aiter/pull/6891) | [HIP] [FlyDSL] [MLA] Fix dropped and misplaced KV ranges in ... | @m8than | open | 2026-10-23 | 2026-12-23 |
 | [#10167](https://github.com/ROCm/aiter/pull/10167) | [FlyDSL] MegaMoEV2: Muse Spark tune and AOT profiles with ex... | @amd-mghanimi | draft | 2026-12-23 | 2026-12-23 |
 | [#6712](https://github.com/ROCm/aiter/pull/6712) | [Test] Check that an A16W16 AOT replay cache serves a RUN_ON... | @yuychang | open | 2026-10-20 | 2026-12-23 |
-| [#9636](https://github.com/ROCm/aiter/pull/9636) | [ASM] gfx942 MHA v4 BF16 sparse: the dense BF16 softmax sche... | @jcaraban | open | 2026-12-12 | 2026-12-23 |
 | [#8810](https://github.com/ROCm/aiter/pull/8810) | [HIP] [Bugfix] mrope cache-quant: stop GPT-J cos/sin loads r... | @menglcai-amd | open | 2026-11-27 | 2026-12-23 |
 | [#8833](https://github.com/ROCm/aiter/pull/8833) | [HIP] [Bugfix] gated RMSNorm FP8 per-token quant: reduce the... | @menglcai-amd | open | 2026-11-27 | 2026-12-23 |
 | [#7587](https://github.com/ROCm/aiter/pull/7587) | [Triton/Gluon] [GFX12] Optimize mxfp8 gfx1250 gluon | @k50112113 | open | 2026-11-06 | 2026-12-23 |
@@ -1255,7 +1312,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#4698](https://github.com/ROCm/aiter/pull/4698) | [Triton/Gluon] [GDN] Accept token-major w/u/g in opt-VK pref... | @JohnQin-llm | open | 2026-08-12 | 2026-12-23 |
 | [#3355](https://github.com/ROCm/aiter/pull/3355) | [gluon gemm_afp4wfp4] Fix data access pattern to remove redu... | @Arech8 | open | 2026-05-26 | 2026-12-23 |
 | [#9995](https://github.com/ROCm/aiter/pull/9995) | [Triton/Gluon] Fuse grouped BF16 GEMV and row-wise FP8 quant... | @TianHao65 | open | 2026-12-20 | 2026-12-23 |
-| [#9486](https://github.com/ROCm/aiter/pull/9486) | [Triton/Gluon] [Bugfix] Pack strided GDN/KDA l2norm inputs a... | @yhna940 | open | 2026-12-08 | 2026-12-23 |
 | [#9111](https://github.com/ROCm/aiter/pull/9111) | [Triton/Gluon] [Bugfix] ep_sort_routing: keep padding and ou... | @ajassani | open | 2026-12-03 | 2026-12-23 |
 | [#9048](https://github.com/ROCm/aiter/pull/9048) | [Triton/Gluon] MoE: Gluon kernels for 1- and 2-token DeepSee... | @rbrugaro-amd | open | 2026-12-02 | 2026-12-23 |
 | [#8239](https://github.com/ROCm/aiter/pull/8239) | [Triton/Gluon] Tune gfx1151 MHA forward configs and add opti... | @klin-amd | open | 2026-11-18 | 2026-12-23 |
@@ -1270,7 +1326,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10086](https://github.com/ROCm/aiter/pull/10086) | [HIP] [JIT] [MLA] Add gfx942 FP8-KV split partials for DSv4.... | @bobofang11235 | open | 2026-12-22 | 2026-12-23 |
 | [#9867](https://github.com/ROCm/aiter/pull/9867) | [Test] [Perf] [MLA] Speed up test_mla_persistent CI 3.7x (~1... | @samremes | open | 2026-12-17 | 2026-12-23 |
 | [#8290](https://github.com/ROCm/aiter/pull/8290) | [HIP] fused_qknorm_idxrqknorm: write NVFP4 K/V and the index... | @lirui927 | open | 2026-11-19 | 2026-12-23 |
-| [#7444](https://github.com/ROCm/aiter/pull/7444) | [FlyDSL] FlyQuickAllReduce: reduce-scatter and all-gather mo... | @eppaneamd | open | 2026-11-04 | 2026-12-23 |
 | [#10080](https://github.com/ROCm/aiter/pull/10080) | [FlyDSL] [Perf] pa_decode: gfx950 K/V streaming, MTP query s... | @fsx950223 | open | 2026-12-22 | 2026-12-23 |
 | [#8811](https://github.com/ROCm/aiter/pull/8811) | [Triton/Gluon] MHA v4: quantize strided BSHD views in the Tr... | @nsakkine | open | 2026-11-27 | 2026-12-23 |
 | [#8683](https://github.com/ROCm/aiter/pull/8683) | [Triton/Gluon] Sol-Attn: hd256 pooled K/V packing, value til... | @nsakkine | open | 2026-11-25 | 2026-12-23 |
@@ -1287,29 +1342,23 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8246](https://github.com/ROCm/aiter/pull/8246) | [FlyDSL] [HIP] [CK] [gfx1250] Fused split-K for the generic ... | @aoli26 | open | 2026-11-19 | 2026-12-23 |
 | [#10087](https://github.com/ROCm/aiter/pull/10087) | [HIP] [Bugfix] topk sampled: drop __restrict__ from the shar... | @AMD-yanfeiwang | open | 2026-12-22 | 2026-12-23 |
 | [#10095](https://github.com/ROCm/aiter/pull/10095) | [FlyDSL] [Perf] MegaMoEInternode: fuse the DeepSeek-V4.1-Fla... | @ningding01 | open | 2026-12-22 | 2026-12-23 |
-| [#10099](https://github.com/ROCm/aiter/pull/10099) | [FlyDSL] unified attention: 2-way KV split for long-KV prefi... | @johannes-graner | open | 2026-12-22 | 2026-12-23 |
 | [#8454](https://github.com/ROCm/aiter/pull/8454) | [Triton/Gluon] [Amnaro][AMD][MI300X][DS V4.1 Flash] moe_gemm... | @Qam2ng | open | 2026-11-22 | 2026-12-23 |
 | [#9394](https://github.com/ROCm/aiter/pull/9394) | [FlyDSL] [CI] [Perf] MegaMoEV2 staged route: faster DeepSeek... | @chao-xu-spec | draft | 2026-12-07 | 2026-12-22 |
 | [#8222](https://github.com/ROCm/aiter/pull/8222) | [Triton/Gluon] [Feature] Fused DSA indexer prepare for block... | @rbrugaro-amd | open | 2026-11-18 | 2026-12-22 |
 | [#8815](https://github.com/ROCm/aiter/pull/8815) | [HIP] MHA v4: read strided BSHD rows in the HIP quantizers a... | @nsakkine | open | 2026-11-27 | 2026-12-22 |
 | [#8863](https://github.com/ROCm/aiter/pull/8863) | [Triton/Gluon] [GFX12] Add a gfx1250 Gluon AttnRes path | @omuhamma | open | 2026-11-27 | 2026-12-22 |
 | [#8684](https://github.com/ROCm/aiter/pull/8684) | [HIP] [ASM] MHA v4: hd256 block-sparse and Sol-Attn on gfx95... | @nsakkine | open | 2026-11-25 | 2026-12-22 |
-| [#9763](https://github.com/ROCm/aiter/pull/9763) | [FlyDSL] conv: repack inference-tensor weights instead of ca... | @jcaraban | open | 2026-12-15 | 2026-12-22 |
 | [#9726](https://github.com/ROCm/aiter/pull/9726) | [HIP] [Perf] skinny_gemm: bf16 small-M GEMM for GLM-5.3-Flas... | @kevinwang-gfx9 | open | 2026-12-14 | 2026-12-22 |
 | [#7420](https://github.com/ROCm/aiter/pull/7420) | [Triton/Gluon] [Config] [gfx1250] Qwen3.5-35B-A3B DP: retune... | @Boss2002n | open | 2026-11-03 | 2026-12-22 |
 | [#10068](https://github.com/ROCm/aiter/pull/10068) | [HIP] [Bugfix] top_k_per_row: charge only the stable instant... | @Bye-legumes | open | 2026-12-21 | 2026-12-22 |
 | [#9594](https://github.com/ROCm/aiter/pull/9594) | [FlyDSL] [CK] [MoE] Gate-only ReLU² experts (a16w4, a8w4) wi... | @cpersson-amd | open | 2026-12-11 | 2026-12-22 |
 | [#10073](https://github.com/ROCm/aiter/pull/10073) | [JIT] Don't pass compiler default include dirs with -isystem | @Bye-legumes | draft | 2026-12-21 | 2026-12-22 |
 | [#9186](https://github.com/ROCm/aiter/pull/9186) | [Triton/Gluon] [Bugfix] normalization: Cap the rmsnorm block... | @Bye-legumes | open | 2026-12-03 | 2026-12-22 |
-| [#9105](https://github.com/ROCm/aiter/pull/9105) | [JIT] [Bugfix] Keep symlinks in executable_path so a symlink... | @Bye-legumes | open | 2026-12-03 | 2026-12-22 |
 | [#9883](https://github.com/ROCm/aiter/pull/9883) | [Triton/Gluon] sparse_mla_fwd: gfx1250 Gluon kernel for the ... | @eky-amd | draft | 2026-12-17 | 2026-12-22 |
-| [#9522](https://github.com/ROCm/aiter/pull/9522) | [FlyDSL] [CI] Lamport quick reduce-scatter and all-gather | @vpietila-amd | open | 2026-12-09 | 2026-12-22 |
 | [#9955](https://github.com/ROCm/aiter/pull/9955) | [FlyDSL] [CI] MegaMoeTP BigM: occupancy-2 asymmetric D-band ... | @samremes | open | 2026-12-18 | 2026-12-22 |
 | [#6164](https://github.com/ROCm/aiter/pull/6164) | [FlyDSL] fp8_mqa_logits gfx942: add LDS-staged variant, use ... | @akii96 | open | 2026-10-06 | 2026-12-22 |
 | [#7436](https://github.com/ROCm/aiter/pull/7436) | [FlyDSL] [CK] [HIP] SwiGLU-step activation and exact FP8 blo... | @akii96 | open | 2026-11-04 | 2026-12-22 |
 | [#8471](https://github.com/ROCm/aiter/pull/8471) | [Triton/Gluon] [Bugfix] gfx1250 moe_gemm_a8w4: size GFX1250_... | @YingZhang-ML | open | 2026-11-23 | 2026-12-22 |
-| [#10108](https://github.com/ROCm/aiter/pull/10108) | [FlyDSL] Post-attention monokernel on the A4W4 host (MXFP4) | @ksikiric | draft | 2026-12-22 | 2026-12-22 |
-| [#10066](https://github.com/ROCm/aiter/pull/10066) | [FlyDSL] A4W4 GEMM host for the pre-attention monokernel, bi... | @ksikiric | draft | 2026-12-21 | 2026-12-22 |
 | [#9949](https://github.com/ROCm/aiter/pull/9949) | [Triton/Gluon] [Bugfix] Scale b_A and b_ds in FP32 before FP... | @TsingZYY | open | 2026-12-18 | 2026-12-22 |
 | [#9799](https://github.com/ROCm/aiter/pull/9799) | [Triton/Gluon] Extend cached QK norm RoPE fusion | @leiwan-amdeng | open | 2026-12-16 | 2026-12-22 |
 | [#9793](https://github.com/ROCm/aiter/pull/9793) | [Triton/Gluon] Add fused RMSNorm indexed gated residual | @leiwan-amdeng | open | 2026-12-16 | 2026-12-22 |
@@ -1319,7 +1368,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9663](https://github.com/ROCm/aiter/pull/9663) | [Triton/Gluon] [Bugfix] Stop the pre-routed MoE token-count ... | @DaiXindi-AMD | open | 2026-12-13 | 2026-12-22 |
 | [#9606](https://github.com/ROCm/aiter/pull/9606) | [Triton/Gluon] [Perf] Optimize Qwen4 BF16 sparse paged GQA o... | @apinge | open | 2026-12-11 | 2026-12-22 |
 | [#9481](https://github.com/ROCm/aiter/pull/9481) | [Triton/Gluon] Add non-causal support to unified attention | @hyjuunn | open | 2026-12-08 | 2026-12-22 |
-| [#9127](https://github.com/ROCm/aiter/pull/9127) | [Triton/Gluon] Optimize gfx1250 MXFP8 MHA | @leonling-ll | open | 2026-12-03 | 2026-12-22 |
 | [#9007](https://github.com/ROCm/aiter/pull/9007) | [Triton/Gluon] [Bugfix] Mask padded heads in the RoPE 2c equ... | @thanhnx12 | open | 2026-12-01 | 2026-12-22 |
 | [#8654](https://github.com/ROCm/aiter/pull/8654) | [Triton/Gluon] Enable moe_gemm_a16w4 on software-emulated FP... | @tangzzycc | open | 2026-11-25 | 2026-12-22 |
 | [#8570](https://github.com/ROCm/aiter/pull/8570) | [FlyDSL] [Triton/Gluon] [CI] Add gfx942 QSA prefill and deco... | @apinge | open | 2026-11-24 | 2026-12-22 |
@@ -1331,8 +1379,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10102](https://github.com/ROCm/aiter/pull/10102) | [FlyDSL] [Perf] Add gfx950 paged MXFP4 MQA logits kernel (pa... | @amd-bartgips | draft | 2026-12-22 | 2026-12-22 |
 | [#10098](https://github.com/ROCm/aiter/pull/10098) | [FlyDSL] [Perf] Add gfx950 sparse MLA fp8_ds_mla kernel (pa_... | @amd-bartgips | draft | 2026-12-22 | 2026-12-22 |
 | [#10100](https://github.com/ROCm/aiter/pull/10100) | [FlyDSL] Mesh quick-allreduce: low-latency knobs for small L... | @cpersson-amd | draft | 2026-12-22 | 2026-12-22 |
-| [#8301](https://github.com/ROCm/aiter/pull/8301) | [CK] [CI] [Tune] Split the FMoE tuner into aiter.tuning.moe | @a-canadasruiz | open | 2026-11-19 | 2026-12-22 |
-| [#8104](https://github.com/ROCm/aiter/pull/8104) | [Config] [MoE] [gfx950] MiMo-V2.6-Pro MXFP4: FlyDSL fused-Mo... | @tkarttunen | open | 2026-11-17 | 2026-12-22 |
 | [#9756](https://github.com/ROCm/aiter/pull/9756) | [HIP] [Feature] Add the model-sensitive (T5) RMSNorm roundin... | @stefankoncarevic | open | 2026-12-15 | 2026-12-22 |
 | [#9771](https://github.com/ROCm/aiter/pull/9771) | [FlyDSL] MegaMoEV2: Ergo gate-only ReLU², BF16 combine rows ... | @mjkvaak-amd | open | 2026-12-15 | 2026-12-22 |
 | [#7703](https://github.com/ROCm/aiter/pull/7703) | [Triton/Gluon] [Config] Add gfx1151 gemm_a16w16_persistent c... | @klin-amd | open | 2026-11-10 | 2026-12-22 |
@@ -1341,7 +1387,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7978](https://github.com/ROCm/aiter/pull/7978) | [Triton/Gluon] [Config] Add gfx1150 gemm_a16w16_persistent c... | @klin-amd | open | 2026-11-15 | 2026-12-22 |
 | [#8198](https://github.com/ROCm/aiter/pull/8198) | [Triton/Gluon] [Config] gfx1150 SonicMoE: measured forward g... | @klin-amd | open | 2026-11-18 | 2026-12-22 |
 | [#8872](https://github.com/ROCm/aiter/pull/8872) | [Triton/Gluon] [Config] Add gfx1100 mla_decode_rope DEFAULT.... | @klin-amd | open | 2026-11-27 | 2026-12-22 |
-| [#9336](https://github.com/ROCm/aiter/pull/9336) | [FlyDSL] [MoE] [Bugfix] Run SiLU a16w4 fused_moe on the FlyD... | @xiaohong42 | open | 2026-12-06 | 2026-12-22 |
 | [#8977](https://github.com/ROCm/aiter/pull/8977) | [Triton/Gluon] [Config] Re-select the gfx1100 fav3_sage tabl... | @klin-amd | open | 2026-12-01 | 2026-12-22 |
 | [#9842](https://github.com/ROCm/aiter/pull/9842) | [HIP] mxfp4_moe_sort: gfx950 112-byte scale rows always take... | @whx-sjtu | open | 2026-12-17 | 2026-12-22 |
 | [#8845](https://github.com/ROCm/aiter/pull/8845) | [Triton/Gluon] [Config] Add gfx1100 batched_gemm_a8w8 prequa... | @klin-amd | open | 2026-11-27 | 2026-12-22 |
@@ -1350,14 +1395,11 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10023](https://github.com/ROCm/aiter/pull/10023) | [ASM] [Bugfix] Add a barrier before the round-2 amax write i... | @jgong5 | open | 2026-12-21 | 2026-12-22 |
 | [#8828](https://github.com/ROCm/aiter/pull/8828) | [Triton/Gluon] [Config] Add gfx1100 fused_sigmoid_mul DEFAUL... | @klin-amd | open | 2026-11-27 | 2026-12-22 |
 | [#8935](https://github.com/ROCm/aiter/pull/8935) | [Triton/Gluon] [Config] Add gfx1100 gemm_a16w16_atomic confi... | @klin-amd | open | 2026-11-30 | 2026-12-22 |
-| [#6022](https://github.com/ROCm/aiter/pull/6022) | [CK] [bug fix] Fix wrong cktile 2stages `moe_gemm1_heuristic... | @fxmarty-amd | open | 2026-09-30 | 2026-12-22 |
 | [#8770](https://github.com/ROCm/aiter/pull/8770) | [Triton/Gluon] [Feature] [Perf] unified_attention: support s... | @omoisis-dn | open | 2026-11-26 | 2026-12-22 |
 | [#8688](https://github.com/ROCm/aiter/pull/8688) | [JIT] [Bugfix] Exclude native builds from mp_tuner execution... | @yzhou103 | open | 2026-11-25 | 2026-12-22 |
-| [#7497](https://github.com/ROCm/aiter/pull/7497) | [FlyDSL] [CI] [MoE] Intra-node EP dispatch/combine without t... | @yhl-amd | open | 2026-11-05 | 2026-12-22 |
 | [#10047](https://github.com/ROCm/aiter/pull/10047) | [Config] [gfx1250] Add DeepSeek-V4.1-Flash E128 grouped MoE ... | @yhl-amd | open | 2026-12-21 | 2026-12-22 |
 | [#9884](https://github.com/ROCm/aiter/pull/9884) | [HIP] [Perf] topk: top_k_per_row_prefill takes min_row_len a... | @rbrugaro-amd | open | 2026-12-17 | 2026-12-22 |
 | [#9985](https://github.com/ROCm/aiter/pull/9985) | [FlyDSL] MegaMoEV2: shared_in picks its own K split, synced ... | @GwilliamHu | draft | 2026-12-19 | 2026-12-22 |
-| [#7789](https://github.com/ROCm/aiter/pull/7789) | [Triton/Gluon] [CI] attn_res_gate: gfx1250 Gluon TDM and arc... | @yanxuer-999 | open | 2026-11-11 | 2026-12-22 |
 | [#6766](https://github.com/ROCm/aiter/pull/6766) | Add a routing-independence test for persistent fused_moe | @siliangchen-amd | open | 2026-10-21 | 2026-12-22 |
 | [#6100](https://github.com/ROCm/aiter/pull/6100) | [ASM] [HIP] [JIT] Fuse the router GEMM and top-k softmax int... | @maeehart | open | 2026-10-02 | 2026-12-22 |
 | [#9244](https://github.com/ROCm/aiter/pull/9244) | [Bugfix] fused_moe MXFP8: raise a clear error for gate_mode=... | @msaffari-amd | draft | 2026-12-04 | 2026-12-22 |
@@ -1389,7 +1431,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8980](https://github.com/ROCm/aiter/pull/8980) | [Triton/Gluon] AdaLN: add a LayerNorm mode and a backward to... | @huizzhan | draft | 2026-12-01 | 2026-12-21 |
 | [#9001](https://github.com/ROCm/aiter/pull/9001) | [Triton/Gluon] RoPE cached sbhd forward: share cos and sin o... | @huizzhan | draft | 2026-12-01 | 2026-12-21 |
 | [#9371](https://github.com/ROCm/aiter/pull/9371) | [Triton/Gluon] MXFP8 convert: Transformer Engine scale mode ... | @huizzhan | draft | 2026-12-07 | 2026-12-21 |
-| [#6397](https://github.com/ROCm/aiter/pull/6397) | Use the FlyDSL BF16 GEMM by default for large untuned gfx125... | @jhinpan | open | 2026-10-11 | 2026-12-21 |
 | [#9485](https://github.com/ROCm/aiter/pull/9485) | [Perf] mHC: tuned fused post+pre for 304-CU gfx942 at hidden... | @phambinhfin | open | 2026-12-08 | 2026-12-21 |
 | [#10077](https://github.com/ROCm/aiter/pull/10077) | [Gluon] Optimize small-M cluster split-K GEMM with direct re... | @erizheng-amd | draft | 2026-12-21 | 2026-12-21 |
 | [#9388](https://github.com/ROCm/aiter/pull/9388) | [Triton/Gluon] [Tune] gfx1250: DeepSeek-V4.1-Flash gemm_a16w... | @Boss2002n | draft | 2026-12-07 | 2026-12-21 |
@@ -1399,7 +1440,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7268](https://github.com/ROCm/aiter/pull/7268) | [Triton] ep_sort_routing: grid size at run time, no compile ... | @Boss2002n | draft | 2026-11-01 | 2026-12-21 |
 | [#7266](https://github.com/ROCm/aiter/pull/7266) | [Triton] ep_sort_routing: barrier before the last-CTA ticket... | @Boss2002n | draft | 2026-11-01 | 2026-12-21 |
 | [#10076](https://github.com/ROCm/aiter/pull/10076) | [Gluon] Optimize cluster split-K GEMM with configurable buff... | @erizheng-amd | draft | 2026-12-21 | 2026-12-21 |
-| [#9928](https://github.com/ROCm/aiter/pull/9928) | [FlyDSL] [Perf] Enable gfx1250 512-thread dual-WG/CU radix t... | @JiaoliangYu | open | 2026-12-18 | 2026-12-21 |
 | [#9936](https://github.com/ROCm/aiter/pull/9936) | [HIP] [Perf] Enable silu_and_mul_mxfp8 on gfx1250 | @JiaoliangYu | open | 2026-12-18 | 2026-12-21 |
 | [#9246](https://github.com/ROCm/aiter/pull/9246) | [Triton/Gluon] [Bugfix] gather_kv_b_proj: Use one stage on g... | @Bye-legumes | open | 2026-12-04 | 2026-12-21 |
 | [#9967](https://github.com/ROCm/aiter/pull/9967) | [FlyDSL] [Perf] 8-wave a8w8 GEMM: SwiGLU epilogue | @eppaneamd | draft | 2026-12-19 | 2026-12-21 |
@@ -1437,7 +1477,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#10039](https://github.com/ROCm/aiter/pull/10039) | ci: build ROCm 10.3 wheels from the GA SDK (hold until 10.3 ... | @zufayu | draft | 2026-12-21 | 2026-12-21 |
 | [#6743](https://github.com/ROCm/aiter/pull/6743) | [HIP] [JIT] [Kernel] Add HipKittens H32 sparse MLA for gfx95... | @willhu-jpg | open | 2026-10-20 | 2026-12-21 |
 | [#8010](https://github.com/ROCm/aiter/pull/8010) | [HIP] [JIT] Fuse gfx950 FP8 MQA prefill logits and exact top... | @sumin-hong | open | 2026-11-16 | 2026-12-21 |
-| [#6390](https://github.com/ROCm/aiter/pull/6390) | [HIP] [JIT] [Build] gfx1201: SageAttention forward (INT8 QK,... | @Shan2L | open | 2026-10-10 | 2026-12-21 |
 | [#9043](https://github.com/ROCm/aiter/pull/9043) | [HIP] gfx1201 Sage attention: hand-scheduled core kernel in ... | @Shan2L | draft | 2026-12-02 | 2026-12-21 |
 | [#10036](https://github.com/ROCm/aiter/pull/10036) | [ASM] gfx1201: Sol sparse attention code object | @Shan2L | draft | 2026-12-21 | 2026-12-21 |
 | [#10035](https://github.com/ROCm/aiter/pull/10035) | [HIP] gfx1201: Sol sparse attention | @Shan2L | draft | 2026-12-21 | 2026-12-21 |
@@ -1457,7 +1496,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9370](https://github.com/ROCm/aiter/pull/9370) | [Triton/Gluon] [Bugfix] pa_decode: 64-bit KV page offsets to... | @klin-amd | open | 2026-12-07 | 2026-12-21 |
 | [#8609](https://github.com/ROCm/aiter/pull/8609) | [CK] [Perf] Deterministic slice-K a8w8 blockscale kernels fo... | @AndreasKaratzas | open | 2026-11-24 | 2026-12-21 |
 | [#9983](https://github.com/ROCm/aiter/pull/9983) | [Triton/Gluon] [Feature] moe_gemm_a8w4: fused clamped square... | @shailensobhee | open | 2026-12-19 | 2026-12-21 |
-| [#9214](https://github.com/ROCm/aiter/pull/9214) | [Triton/Gluon] [Perf] Fuse grouped RMSNorm and the attention... | @junhaha666 | open | 2026-12-04 | 2026-12-21 |
 | [#9278](https://github.com/ROCm/aiter/pull/9278) | [Triton/Gluon] [Kernel] gfx950: fused all-reduce + RMSNorm +... | @amd-jrosas | open | 2026-12-04 | 2026-12-21 |
 | [#9016](https://github.com/ROCm/aiter/pull/9016) | [Triton/Gluon] [gfx1201] Add D_LEQ_256 decode buckets and tu... | @Zhu-Jingwen | open | 2026-12-01 | 2026-12-21 |
 | [#9687](https://github.com/ROCm/aiter/pull/9687) | [Triton/Gluon] [Perf] unified_attention: don't specialize nu... | @amd-mghanimi | open | 2026-12-14 | 2026-12-21 |
@@ -1470,7 +1508,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9822](https://github.com/ROCm/aiter/pull/9822) | [Triton/Gluon] [Config] Add more tuning configs for 96cu KIM... | @erizheng-amd | open | 2026-12-16 | 2026-12-21 |
 | [#9632](https://github.com/ROCm/aiter/pull/9632) | [Triton/Gluon] [Config] Add gfx1151 fused_gemm_a16w16_mul_ad... | @klin-amd | open | 2026-12-12 | 2026-12-21 |
 | [#9709](https://github.com/ROCm/aiter/pull/9709) | [Triton/Gluon] Tune Muse Spark Router GEMM | @farlukas | open | 2026-12-14 | 2026-12-21 |
-| [#9743](https://github.com/ROCm/aiter/pull/9743) | [Triton/Gluon] [GDR] Optimize fused_rearrange_sigmoid_gdr de... | @victrgao | open | 2026-12-15 | 2026-12-21 |
 | [#9628](https://github.com/ROCm/aiter/pull/9628) | [Triton/Gluon] [Config] [Perf] Tune gfx1250 Gluon a4w4 MoE f... | @amd-jrosas | open | 2026-12-12 | 2026-12-21 |
 | [#9535](https://github.com/ROCm/aiter/pull/9535) | [Triton/Gluon] Add gfx1250 Gluon LDS/TDM forward kernel for ... | @NimitPtl | open | 2026-12-10 | 2026-12-21 |
 | [#8235](https://github.com/ROCm/aiter/pull/8235) | [FlyDSL] [JIT] [CI] Use the full-chip tuned tiles for conv3d... | @AndreasKaratzas | open | 2026-11-18 | 2026-12-21 |
@@ -1518,15 +1555,12 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#6236](https://github.com/ROCm/aiter/pull/6236) | [FlyDSL] TP2 quick all-reduce through a passive xGMI relay | @samremes | open | 2026-10-07 | 2026-12-21 |
 | [#6295](https://github.com/ROCm/aiter/pull/6295) | fix(fused_moe): rank get_block_size_M candidates by useful w... | @jiaweche | open | 2026-10-09 | 2026-12-21 |
 | [#6509](https://github.com/ROCm/aiter/pull/6509) | [Config] Add gfx950 bf16 GEMM tunings for Qwen3 480B shapes | @jbelloncastro | open | 2026-10-14 | 2026-12-21 |
-| [#9691](https://github.com/ROCm/aiter/pull/9691) | [FlyDSL] FlyDSL unified attention for Qwen3.8 shapes on gfx9... | @johannes-graner | open | 2026-12-14 | 2026-12-21 |
 | [#9981](https://github.com/ROCm/aiter/pull/9981) | [FlyDSL] [Feature] Add a MoE decode routing + expert sort op... | @radwivedula | open | 2026-12-19 | 2026-12-21 |
 | [#9984](https://github.com/ROCm/aiter/pull/9984) | [FlyDSL] [Feature] Paged FP8-KV prefill attention with bf16 ... | @radwivedula | open | 2026-12-19 | 2026-12-21 |
 | [#9987](https://github.com/ROCm/aiter/pull/9987) | [FlyDSL] [Feature] Fused expert-parallel ReLU² MoE with per-... | @radwivedula | open | 2026-12-19 | 2026-12-21 |
-| [#9926](https://github.com/ROCm/aiter/pull/9926) | [Config] [Perf] Qwen3.8-Flash-Next FP8 gfx950: CK block_m 64... | @chao-xu-spec | open | 2026-12-18 | 2026-12-21 |
 | [#7364](https://github.com/ROCm/aiter/pull/7364) | [Triton/Gluon] [gfx1250] Add WG cluster stream-k GEMM `gemm_... | @xiaohuguo2023 | open | 2026-11-02 | 2026-12-20 |
 | [#8972](https://github.com/ROCm/aiter/pull/8972) | [Triton/Gluon] [Perf] Tune gfx1100 PA decode dispatch for MH... | @klin-amd | open | 2026-12-01 | 2026-12-20 |
 | [#9872](https://github.com/ROCm/aiter/pull/9872) | [HIP] [ASM] [gfx1250] TAP-optimized MXFP8 and MXFP4 persiste... | @Wanzizhu | open | 2026-12-17 | 2026-12-20 |
-| [#9126](https://github.com/ROCm/aiter/pull/9126) | [Config] [Perf] Tune Muse Spark Open BF16 GEMMs on gfx1250 | @amd-ruitang3 | open | 2026-12-03 | 2026-12-20 |
 | [#6919](https://github.com/ROCm/aiter/pull/6919) | [FlyDSL] [JIT] Add Mamba-2 SSD chunked scan for RDNA3 and RD... | @kashif | open | 2026-10-25 | 2026-12-20 |
 | [#7691](https://github.com/ROCm/aiter/pull/7691) | [Config] [MoE] [gfx950] MXFP4 TP1 rows for Qwen3.5-397B and ... | @ZhengGong-amd | open | 2026-11-10 | 2026-12-20 |
 | [#8108](https://github.com/ROCm/aiter/pull/8108) | [Triton/Gluon] [Config] [Perf] Replace seeded gfx1151 gemm_a... | @Woody-Hu | open | 2026-11-17 | 2026-12-20 |
@@ -1544,13 +1578,11 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8505](https://github.com/ROCm/aiter/pull/8505) | [Triton/Gluon] [gfx1250] Batched mxfp8 GEMM: fused fp8 outpu... | @ahmed-bsod | open | 2026-11-23 | 2026-12-20 |
 | [#8873](https://github.com/ROCm/aiter/pull/8873) | [Triton/Gluon] Optimize GFX1250 A4W4 MoE | @farlukas | open | 2026-11-27 | 2026-12-20 |
 | [#8768](https://github.com/ROCm/aiter/pull/8768) | [Triton/Gluon] Fix a16wfp4 GEMM NaN flake: mask the b_scales... | @ganyi1996ppo | open | 2026-11-26 | 2026-12-20 |
-| [#8110](https://github.com/ROCm/aiter/pull/8110) | [Triton/Gluon] Add scale-only MXFP4 benchmarks and tune gfx9... | @leonling-ll | open | 2026-11-17 | 2026-12-20 |
 | [#8009](https://github.com/ROCm/aiter/pull/8009) | [Triton/Gluon] KDA packed decode: fold gate projections on g... | @sumin-hong | open | 2026-11-16 | 2026-12-20 |
 | [#8619](https://github.com/ROCm/aiter/pull/8619) | [Triton/Gluon] Implementing depthwise conv on Triton conv2d | @saeid-rostami | open | 2026-11-24 | 2026-12-20 |
 | [#8513](https://github.com/ROCm/aiter/pull/8513) | [Triton/Gluon] Optimize GFX1250 MLA Decode | @farlukas | open | 2026-11-23 | 2026-12-20 |
 | [#8128](https://github.com/ROCm/aiter/pull/8128) | [Triton/Gluon] Migrate Conv2D/Conv3D benchmarks to rotating ... | @saeid-rostami | open | 2026-11-17 | 2026-12-20 |
 | [#8070](https://github.com/ROCm/aiter/pull/8070) | [Triton/Gluon] [gfx1250] fp8_mqa_logits: row-group kernel an... | @omuhamma | open | 2026-11-17 | 2026-12-20 |
-| [#8681](https://github.com/ROCm/aiter/pull/8681) | [Triton/Gluon] fused_indexed_gated_residual: reject overlapp... | @Shan2L | open | 2026-11-25 | 2026-12-20 |
 | [#8077](https://github.com/ROCm/aiter/pull/8077) | [Triton/Gluon] [Config] Tune the gfx1150 conv2d configs | @klin-amd | open | 2026-11-17 | 2026-12-20 |
 | [#8269](https://github.com/ROCm/aiter/pull/8269) | [Triton/Gluon] PA decode: start PS splits on 256-token parti... | @PerryZhang01 | open | 2026-11-19 | 2026-12-20 |
 | [#8069](https://github.com/ROCm/aiter/pull/8069) | [Triton/Gluon] [gfx1250] DSA indexer prefill top-k (k=2048) | @omuhamma | open | 2026-11-17 | 2026-12-20 |
@@ -1559,7 +1591,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8798](https://github.com/ROCm/aiter/pull/8798) | [Triton/Gluon] [Config] Add gfx1100 gemm_a8w8 DEFAULT.json | @klin-amd | open | 2026-11-27 | 2026-12-20 |
 | [#8888](https://github.com/ROCm/aiter/pull/8888) | [Triton/Gluon] Add gfx1100 fused_gemm_a16w16_mul_add config ... | @klin-amd | open | 2026-11-29 | 2026-12-20 |
 | [#8199](https://github.com/ROCm/aiter/pull/8199) | [Triton/Gluon] [Config] gfx1150 Conv3D: prepack and Winograd... | @klin-amd | open | 2026-11-18 | 2026-12-20 |
-| [#7629](https://github.com/ROCm/aiter/pull/7629) | [Triton/Gluon] fused_clamp_act_mul: Do not recompile per row... | @eppaneamd | open | 2026-11-08 | 2026-12-20 |
 | [#7994](https://github.com/ROCm/aiter/pull/7994) | [Triton/Gluon] Tune gfx1150 MHA forward configs and add opti... | @klin-amd | open | 2026-11-15 | 2026-12-19 |
 | [#7564](https://github.com/ROCm/aiter/pull/7564) | [Triton/Gluon] gfx950: add opt-in ping-pong Gluon kernel for... | @nidal567 | open | 2026-11-06 | 2026-12-19 |
 | [#8447](https://github.com/ROCm/aiter/pull/8447) | [Triton/Gluon] [Perf] Do not specialize the MHA forward on b... | @phambinhfin | open | 2026-11-22 | 2026-12-19 |
@@ -1570,7 +1601,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9968](https://github.com/ROCm/aiter/pull/9968) | [FlyDSL] [gfx950] Fuse a gate-up SwiGLU epilogue into the ha... | @eppaneamd | draft | 2026-12-19 | 2026-12-19 |
 | [#9268](https://github.com/ROCm/aiter/pull/9268) | [CK] [Hardware] Skip FP8 instances when building ck_gemm_a8w... | @curvedinf | open | 2026-12-04 | 2026-12-19 |
 | [#9275](https://github.com/ROCm/aiter/pull/9275) | [gfx908] Add tuned gfx908 INT8 rows to a8w8_tuned_gemm.csv | @curvedinf | open | 2026-12-04 | 2026-12-19 |
-| [#9461](https://github.com/ROCm/aiter/pull/9461) | [FlyDSL] [gfx1250] Add four-stage MegaMoE for EP4 prefill (T... | @yanguahe | open | 2026-12-08 | 2026-12-19 |
 | [#9827](https://github.com/ROCm/aiter/pull/9827) | [Perf] Fuse gfx1201 Sage quantization and route eligible Tri... | @klin-amd | draft | 2026-12-16 | 2026-12-19 |
 | [#9449](https://github.com/ROCm/aiter/pull/9449) | [FlyDSL] [HIP] [JIT] gemm_a8w4_mxfp8 and gemm_a4w8_mxfp8 on ... | @huizzhan | open | 2026-12-08 | 2026-12-19 |
 | [#9970](https://github.com/ROCm/aiter/pull/9970) | [HIP] [Perf] MHA v4: MXFP6 hd128 quantize chain in two launc... | @eppaneamd | draft | 2026-12-19 | 2026-12-19 |
@@ -1587,7 +1617,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9385](https://github.com/ROCm/aiter/pull/9385) | [FlyDSL] MXFP6 MoE tuner, tuned config and AOT prebuild for ... | @msaffari-amd | draft | 2026-12-07 | 2026-12-18 |
 | [#7011](https://github.com/ROCm/aiter/pull/7011) | [FlyDSL] [JIT] GEMM bf16 gfx942 | @damien-lejeune | open | 2026-10-27 | 2026-12-18 |
 | [#9948](https://github.com/ROCm/aiter/pull/9948) | [HIP] [JIT] Tianxing/ballot indexer topk only | @Chi-Chu319 | draft | 2026-12-18 | 2026-12-18 |
-| [#7819](https://github.com/ROCm/aiter/pull/7819) | [FlyDSL] route sequence-parallel reduce-scatter / all-gather... | @eppaneamd | open | 2026-11-11 | 2026-12-18 |
 | [#9622](https://github.com/ROCm/aiter/pull/9622) | [FlyDSL] [Perf] pa_decode_plan: single-warp DPP minimax, ful... | @samremes | draft | 2026-12-11 | 2026-12-18 |
 | [#8273](https://github.com/ROCm/aiter/pull/8273) | [FlyDSL] [HIP] [gfx1250] Optimize native MXFP8 GEMM across M... | @XiaobingSuper | open | 2026-11-19 | 2026-12-18 |
 | [#9942](https://github.com/ROCm/aiter/pull/9942) | [Tune] Score close fmoe candidates on three routings and dro... | @a-canadasruiz | draft | 2026-12-18 | 2026-12-18 |
@@ -1598,7 +1627,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9786](https://github.com/ROCm/aiter/pull/9786) | [Triton/Gluon] [gfx950] Ergo BF16-Q/FP8-KV & non-causal SW u... | @vgokhale | open | 2026-12-16 | 2026-12-18 |
 | [#6123](https://github.com/ROCm/aiter/pull/6123) | [FlyDSL] fp8 unified attention for gfx942 | @waqahmed-amd-fi | open | 2026-10-03 | 2026-12-18 |
 | [#9550](https://github.com/ROCm/aiter/pull/9550) | [FlyDSL] [Kernel] [MLA] Sparse MLA prefill on the fp8_ds_mla... | @xaguilar-amd | open | 2026-12-10 | 2026-12-18 |
-| [#9804](https://github.com/ROCm/aiter/pull/9804) | [HIP] [JIT] Wave32 fixes for four ops on Radeon (gfx1200/gfx... | @RichardChamberlain1 | open | 2026-12-16 | 2026-12-18 |
 | [#8769](https://github.com/ROCm/aiter/pull/8769) | [FlyDSL] [HIP] [MLA] Add gfx942 FlyDSL decode kernel for low... | @amd-meskelin | open | 2026-11-26 | 2026-12-18 |
 | [#9920](https://github.com/ROCm/aiter/pull/9920) | [RFC] [MLA] [gfx1250] Native FP8xFP4 Sparse MLA prototype (2... | @JiaoliangYu | draft | 2026-12-18 | 2026-12-18 |
 | [#9219](https://github.com/ROCm/aiter/pull/9219) | Add gfx1250 paged attention decode kernel and optimizations | @mengfei-jiang | draft | 2026-12-04 | 2026-12-18 |
@@ -1612,12 +1640,10 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8874](https://github.com/ROCm/aiter/pull/8874) | [JIT] Specify target arch to CK blob generator | @ipanfilo | open | 2026-11-27 | 2026-12-18 |
 | [#9222](https://github.com/ROCm/aiter/pull/9222) | [FlyDSL] [gfx1250] MegaMoE compact plan: decode keeps its ro... | @XiaobingSuper | open | 2026-12-04 | 2026-12-18 |
 | [#9866](https://github.com/ROCm/aiter/pull/9866) | [HIP] [Bugfix] [MLA] Guard gfx950 bf16/bf16 persistent decod... | @samremes | open | 2026-12-17 | 2026-12-18 |
-| [#8011](https://github.com/ROCm/aiter/pull/8011) | [HIP] [FlyDSL] [Perf] fused_qknorm_idxrqknorm: faster on gfx... | @lirui927 | open | 2026-11-16 | 2026-12-17 |
 | [#6714](https://github.com/ROCm/aiter/pull/6714) | [Triton/Gluon] Avoid attn_fwd recompiles for new varlen max ... | @umarkovi-amd | draft | 2026-10-20 | 2026-12-17 |
 | [#9825](https://github.com/ROCm/aiter/pull/9825) | [Config] Add Kimi K2 Router FlyDSL config for gfx1250 96cu v... | @erizheng-amd | open | 2026-12-16 | 2026-12-17 |
 | [#8219](https://github.com/ROCm/aiter/pull/8219) | [CK] [Feature] ck2stages MoE: NK-padded bf16/fp16 instances ... | @Concurrensee | open | 2026-11-18 | 2026-12-17 |
 | [#7189](https://github.com/ROCm/aiter/pull/7189) | [Triton/Gluon] [Config] [gfx1250] Kimi-K3/K3.1 tuning: a16w1... | @omuhamma | draft | 2026-10-30 | 2026-12-17 |
-| [#9199](https://github.com/ROCm/aiter/pull/9199) | [FlyDSL] gfx1250 grouped a8w4 MoE: return unweighted EP slot... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
 | [#9869](https://github.com/ROCm/aiter/pull/9869) | [FlyDSL][gfx950] Add fused 4-tap short convolution kernel fo... | @samremes | draft | 2026-12-17 | 2026-12-17 |
 | [#9774](https://github.com/ROCm/aiter/pull/9774) | [FlyDSL] Adding FP8 KV cache to Flydsl Unified Attention | @damien-lejeune | draft | 2026-12-15 | 2026-12-17 |
 | [#9566](https://github.com/ROCm/aiter/pull/9566) | [HIP] [Bugfix] MoE MX quant + sort: fix the abort for hidden... | @msaffari-amd | draft | 2026-12-10 | 2026-12-17 |
@@ -1632,17 +1658,13 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7467](https://github.com/ROCm/aiter/pull/7467) | [Triton/Gluon] [Config] gfx1151 batched_gemm_a16w16: B-speci... | @klin-amd | open | 2026-11-04 | 2026-12-17 |
 | [#9440](https://github.com/ROCm/aiter/pull/9440) | [FlyDSL] [Perf] Pull AR + Gemma RMSNorm: MXFP8 output in the... | @ganyi1996ppo | open | 2026-12-08 | 2026-12-17 |
 | [#9586](https://github.com/ROCm/aiter/pull/9586) | [HIP] perf(moe): use the shifted E384 top-six router on MI30... | @ZhiweiYan-96 | open | 2026-12-11 | 2026-12-17 |
-| [#6356](https://github.com/ROCm/aiter/pull/6356) | [CK] [CI] [Bugfix] Fix gfx1250 grouped MoE tuning and re-tun... | @jhinpan | open | 2026-10-10 | 2026-12-17 |
 | [#9427](https://github.com/ROCm/aiter/pull/9427) | [CK] [Bugfix] Time the selected GEMM1 epilogue in explicit M... | @yuychang | open | 2026-12-08 | 2026-12-17 |
-| [#8868](https://github.com/ROCm/aiter/pull/8868) | [FlyDSL] gfx11 paged attention (unified_attention form): pre... | @klin-amd | draft | 2026-11-27 | 2026-12-17 |
 | [#9752](https://github.com/ROCm/aiter/pull/9752) | [MoE] NVFP4 fused_moe backend: write the caller's output buf... | @sshlyapn | open | 2026-12-15 | 2026-12-17 |
 | [#9666](https://github.com/ROCm/aiter/pull/9666) | [FlyDSL] [Perf] Fuse the DSv4.1 wq_b query RoPE and MXFP8 qu... | @radwivedula | open | 2026-12-13 | 2026-12-17 |
 | [#9572](https://github.com/ROCm/aiter/pull/9572) | Catch subtle FP8 GEMM defects on gfx942: derived per-element... | @KHassanQazi | open | 2026-12-10 | 2026-12-17 |
 | [#6237](https://github.com/ROCm/aiter/pull/6237) | [CK] Catch MoE accuracy failures that CI currently logs and ... | @KHassanQazi | open | 2026-10-07 | 2026-12-17 |
 | [#9183](https://github.com/ROCm/aiter/pull/9183) | [FlyDSL] W4A16 RDNA MoE: enable gfx1152 and gfx1153 | @mgehre-amd | draft | 2026-12-03 | 2026-12-17 |
-| [#9215](https://github.com/ROCm/aiter/pull/9215) | [HIP] [Perf] Fuse split router logits into HIP biased groupe... | @junhaha666 | open | 2026-12-04 | 2026-12-17 |
 | [#5455](https://github.com/ROCm/aiter/pull/5455) | .agent_loop: orchestration layer driving review-pr and valid... | @demonsan | draft | 2026-09-11 | 2026-12-17 |
-| [#9836](https://github.com/ROCm/aiter/pull/9836) | [HIP] [Perf] Fuse Lamport 1 shot / 2 shot with residual add ... | @jhu960213 | open | 2026-12-16 | 2026-12-17 |
 | [#9777](https://github.com/ROCm/aiter/pull/9777) | [Triton] Add gfx90a MHA forward and backward configs for FP1... | @klin-amd | draft | 2026-12-15 | 2026-12-17 |
 | [#9794](https://github.com/ROCm/aiter/pull/9794) | [HIP] [JIT] [Feature] gradlib: add hipb_heuristic_sol and ti... | @KKyang | open | 2026-12-16 | 2026-12-17 |
 | [#5513](https://github.com/ROCm/aiter/pull/5513) | [CI] Add Some vLLM lm_eval Nightly Tests | @micah-wil | open | 2026-09-14 | 2026-12-17 |
@@ -1657,14 +1679,10 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8865](https://github.com/ROCm/aiter/pull/8865) | [Test] Seed test_grouped_topk inputs in test_moeTopkSoftmax | @samremes | open | 2026-11-27 | 2026-12-17 |
 | [#9025](https://github.com/ROCm/aiter/pull/9025) | [ASM] [HIP] [Perf] Fuse output inverse RoPE + MXFP8 quant in... | @ahmed-bsod | open | 2026-12-01 | 2026-12-17 |
 | [#8207](https://github.com/ROCm/aiter/pull/8207) | [FlyDSL] [Test] Quantize the compress-attn fp8 group referen... | @KHassanQazi | open | 2026-11-18 | 2026-12-17 |
-| [#8208](https://github.com/ROCm/aiter/pull/8208) | [Test] Enforce lower-id tie-breaking in test_moeTopkSoftmax | @KHassanQazi | open | 2026-11-18 | 2026-12-17 |
 | [#8209](https://github.com/ROCm/aiter/pull/8209) | [HIP] Reject the 2-way per-head fp8 quant off gfx942 | @KHassanQazi | open | 2026-11-18 | 2026-12-17 |
 | [#8210](https://github.com/ROCm/aiter/pull/8210) | [FlyDSL] [Test] Compute the qk_norm_rope e8m0 reference scal... | @KHassanQazi | open | 2026-11-18 | 2026-12-17 |
-| [#9534](https://github.com/ROCm/aiter/pull/9534) | [Config] [Perf] Add swiglu_limit=10 fused-MoE rows for GLM-5... | @phambinhfin | open | 2026-12-09 | 2026-12-17 |
 | [#7071](https://github.com/ROCm/aiter/pull/7071) | [Triton/Gluon] [Config] Add gfx1150 fused_sigmoid_mul config | @klin-amd | open | 2026-10-28 | 2026-12-17 |
 | [#9802](https://github.com/ROCm/aiter/pull/9802) | [HIP] [OPUS] [Perf] Fuse EP shared expert localization into ... | @wangyukai321 | open | 2026-12-16 | 2026-12-17 |
-| [#9803](https://github.com/ROCm/aiter/pull/9803) | [HIP] Seven small fixes for Radeon (gfx1200/gfx1201) correct... | @RichardChamberlain1 | open | 2026-12-16 | 2026-12-17 |
-| [#9828](https://github.com/ROCm/aiter/pull/9828) | [CI] [Test] Use ROCR_VISIBLE_DEVICES="" in CPU tests and fix... | @samremes | open | 2026-12-16 | 2026-12-17 |
 | [#9837](https://github.com/ROCm/aiter/pull/9837) | [Config] [Perf] Qwen3.6-27B FP8 gfx950: tuned a8w8 block-sca... | @bichowdh | draft | 2026-12-17 | 2026-12-17 |
 | [#9623](https://github.com/ROCm/aiter/pull/9623) | [Triton/Gluon] [Config] gfx950 gemm_afp4wfp4: eliminate VGPR... | @AviralGoelAMD | open | 2026-12-11 | 2026-12-16 |
 | [#7998](https://github.com/ROCm/aiter/pull/7998) | [Triton/Gluon] [Config] Tune gfx1150 unified_attention confi... | @klin-amd | open | 2026-11-15 | 2026-12-16 |
@@ -1688,7 +1706,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#6124](https://github.com/ROCm/aiter/pull/6124) | [Triton/Gluon] [Bugfix] Guard SiLU backward on unsupported a... | @DaiXindi-AMD | open | 2026-10-03 | 2026-12-16 |
 | [#8858](https://github.com/ROCm/aiter/pull/8858) | [Triton/Gluon] gfx1250 KDA decode updates | @omuhamma | draft | 2026-11-27 | 2026-12-16 |
 | [#7836](https://github.com/ROCm/aiter/pull/7836) | [Triton/Gluon] [gfx1250] unified_attention: bound 2D gathere... | @ahmed-bsod | open | 2026-11-11 | 2026-12-16 |
-| [#7554](https://github.com/ROCm/aiter/pull/7554) | [Triton/Gluon] [Bugfix] gemm_afp4wfp4: mask K-tail scales wi... | @vorapolsiloai | open | 2026-11-06 | 2026-12-16 |
 | [#7360](https://github.com/ROCm/aiter/pull/7360) | [Triton/Gluon] [Perf] [KDA] Optimize the gfx950 FlashKDA pre... | @waqahmed-amd-fi | open | 2026-11-02 | 2026-12-16 |
 | [#6814](https://github.com/ROCm/aiter/pull/6814) | [Triton/Gluon] : Benchmarks model config changes | @rahulbatra85 | open | 2026-10-22 | 2026-12-16 |
 | [#9333](https://github.com/ROCm/aiter/pull/9333) | [HIP] perf(mha_native): replace padded V LDS layout with Gra... | @djsaunde | open | 2026-12-06 | 2026-12-16 |
@@ -1718,21 +1735,16 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#3706](https://github.com/ROCm/aiter/pull/3706) | [fix](pa): add prebuild for pa_ps | @PerryZhang01 | open | 2026-06-13 | 2026-12-16 |
 | [#4535](https://github.com/ROCm/aiter/pull/4535) | [Bugfix][Kernel][Hardware][AMD] Add gfx1201 RDNA4 architectu... | @lowbob84 | open | 2026-08-03 | 2026-12-16 |
 | [#7870](https://github.com/ROCm/aiter/pull/7870) | [HIP] Add Muse Spark one-launch mega attention kernel (TP4, ... | @IzacharyI | open | 2026-11-12 | 2026-12-16 |
-| [#9770](https://github.com/ROCm/aiter/pull/9770) | [ASM] [Bugfix] gfx950 MLA a8w8 qh8 qseqlen1 v3: barriers for... | @jgong5 | open | 2026-12-15 | 2026-12-16 |
 | [#9764](https://github.com/ROCm/aiter/pull/9764) | [ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen2 ps_page: barrie... | @jgong5 | open | 2026-12-15 | 2026-12-16 |
 | [#9703](https://github.com/ROCm/aiter/pull/9703) | [CI] Carry run-ci approval across update branch | @gyohuangxin | draft | 2026-12-14 | 2026-12-16 |
 | [#9478](https://github.com/ROCm/aiter/pull/9478) | [ASM] [Bugfix] gfx950 MLA a16w16 qh16: wait for the KV page-... | @jgong5 | open | 2026-12-08 | 2026-12-16 |
 | [#9372](https://github.com/ROCm/aiter/pull/9372) | [ASM] [Bugfix] Wait for the page-index load before the first... | @jgong5 | open | 2026-12-07 | 2026-12-16 |
 | [#9340](https://github.com/ROCm/aiter/pull/9340) | [ASM] [Bugfix] Barrier before the KV loads in each stage of ... | @jgong5 | open | 2026-12-07 | 2026-12-16 |
 | [#9022](https://github.com/ROCm/aiter/pull/9022) | [HIP] Add check for has_sink when decide V3 FWD attn eligibi... | @ipanfilo | open | 2026-12-01 | 2026-12-16 |
-| [#8336](https://github.com/ROCm/aiter/pull/8336) | [HIP] Use type aliases for the vector types of mha_v4_quant'... | @echen4096 | open | 2026-11-20 | 2026-12-16 |
 | [#7840](https://github.com/ROCm/aiter/pull/7840) | fix: set _layout_ = "ms" on packed ctypes structs in mla_dec... | @anish-01 | open | 2026-11-11 | 2026-12-16 |
-| [#7547](https://github.com/ROCm/aiter/pull/7547) | [FlyDSL] [CI] perf(flydsl): route the gfx1250 TP prefill MoE... | @lirui927 | open | 2026-11-06 | 2026-12-16 |
-| [#7543](https://github.com/ROCm/aiter/pull/7543) | [FlyDSL] [CI] perf(flydsl): fold the gfx1250 TP MoE route in... | @lirui927 | open | 2026-11-06 | 2026-12-16 |
 | [#7207](https://github.com/ROCm/aiter/pull/7207) | [Build] [Misc] Add create-pr skill for review-ready aiter PR... | @fsx950223 | open | 2026-10-30 | 2026-12-16 |
 | [#7216](https://github.com/ROCm/aiter/pull/7216) | [Docs] Persist FlyDSL kernel caches across containers | @xytpai | open | 2026-10-30 | 2026-12-16 |
 | [#8910](https://github.com/ROCm/aiter/pull/8910) | [FlyDSL] [Bugfix] pa_decode: order the first tile's V page-i... | @fsx950223 | open | 2026-11-30 | 2026-12-16 |
-| [#7913](https://github.com/ROCm/aiter/pull/7913) | [HIP] [FlyDSL] [gfx1250] MLA PS1: take 32/64-head multi-toke... | @gbyu-amd | open | 2026-11-13 | 2026-12-16 |
 | [#6883](https://github.com/ROCm/aiter/pull/6883) | [Test] Stop test_kvcache from counting uninitialized cache b... | @KHassanQazi | open | 2026-10-23 | 2026-12-16 |
 | [#4962](https://github.com/ROCm/aiter/pull/4962) | [CI] ci: add Kimi and MiniMax to ATOM DI matrix | @JiaoliangYu | draft | 2026-08-24 | 2026-12-15 |
 | [#6268](https://github.com/ROCm/aiter/pull/6268) | [FlyDSL] [CI] [MoonEP] Balance MegaMoE v2 prefill with MoonE... | @JiaoliangYu | draft | 2026-10-08 | 2026-12-15 |
@@ -1750,8 +1762,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9545](https://github.com/ROCm/aiter/pull/9545) | [FlyDSL] Add greedy grouped MoE tuner and optimize gfx1250 F... | @yadaish | open | 2026-12-10 | 2026-12-15 |
 | [#9356](https://github.com/ROCm/aiter/pull/9356) | [CK] [FlyDSL] gfx950: tuned CK GEMM and MoE rows move to Fly... | @zhiding512 | draft | 2026-12-07 | 2026-12-15 |
 | [#9751](https://github.com/ROCm/aiter/pull/9751) | [MLA] Add get_mla_decode_num_heads (port of #8181 to k3.1-45... | @gbyu-amd | draft | 2026-12-15 | 2026-12-15 |
-| [#7326](https://github.com/ROCm/aiter/pull/7326) | [FlyDSL] QuickAllReduce INT4/INT5/INT6: fp32 divisor and pai... | @samremes | open | 2026-11-02 | 2026-12-15 |
-| [#8392](https://github.com/ROCm/aiter/pull/8392) | [Misc] review-pr: Check new tuned workload input coverage | @samremes | open | 2026-11-20 | 2026-12-15 |
 | [#9345](https://github.com/ROCm/aiter/pull/9345) | [ASM] [Bugfix] gfx950 hd192 MHA v3 forward: barrier before t... | @jgong5 | open | 2026-12-07 | 2026-12-15 |
 | [#8364](https://github.com/ROCm/aiter/pull/8364) | [FlyDSL] gfx1250 MoE A1 quant: emit the shared expert's MXFP... | @lirui927 | open | 2026-11-20 | 2026-12-15 |
 | [#7412](https://github.com/ROCm/aiter/pull/7412) | [FlyDSL] FP8 MQA logits improvements for gfx950 | @vpietila-amd | open | 2026-11-03 | 2026-12-15 |
@@ -1781,45 +1791,36 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9576](https://github.com/ROCm/aiter/pull/9576) | [MoE tuner] Replay captured routes and validate E2E winners ... | @ZhiweiYan-96 | draft | 2026-12-10 | 2026-12-14 |
 | [#9588](https://github.com/ROCm/aiter/pull/9588) | [A16W16] Preserve strided inputs and padded output views in ... | @ZhiweiYan-96 | draft | 2026-12-11 | 2026-12-14 |
 | [#9665](https://github.com/ROCm/aiter/pull/9665) | [Bugfix] Pack INT4 values along the last dimension | @Zhuoxi2000 | open | 2026-12-13 | 2026-12-14 |
-| [#8714](https://github.com/ROCm/aiter/pull/8714) | [HIP] [JIT] [Build] [gfx1201] FP8 per-token GEMM with a pres... | @Shan2L | open | 2026-11-25 | 2026-12-14 |
 | [#7000](https://github.com/ROCm/aiter/pull/7000) | [HIP] [Perf] OPUS sparse MLA v4 prefill: warp-specialized fp... | @chushic | open | 2026-10-27 | 2026-12-14 |
 | [#6904](https://github.com/ROCm/aiter/pull/6904) | [HIP] Add gfx1101 to allowed_archs in csrc/cpp_itfs/utils.py | @Ragua1 | open | 2026-10-24 | 2026-12-14 |
 | [#9286](https://github.com/ROCm/aiter/pull/9286) | [ASM] [Bugfix] Set the query-length mask registers before th... | @jgong5 | open | 2026-12-05 | 2026-12-14 |
 | [#8780](https://github.com/ROCm/aiter/pull/8780) | [Python] Use get_gfx_runtime() for the fp8_mqa_logits arch g... | @amd-ruitang3 | open | 2026-11-26 | 2026-12-14 |
-| [#9675](https://github.com/ROCm/aiter/pull/9675) | [k3-455-dev] Rebase k3-455-dev onto main 3eb610b45 (2026-12-... | @zejunchen-zejun | draft | 2026-12-14 | 2026-12-14 |
 | [#7248](https://github.com/ROCm/aiter/pull/7248) | [FlyDSL] [Perf] Avoid empty Tensor construction for omitted ... | @xytpai | open | 2026-10-31 | 2026-12-14 |
 | [#9039](https://github.com/ROCm/aiter/pull/9039) | [CI] Add a ROCm hipCCL compile smoke test | @zufayu | draft | 2026-12-02 | 2026-12-14 |
 | [#8907](https://github.com/ROCm/aiter/pull/8907) | [FlyDSL] [gfx1250] gather_kv_b_proj: A-resident head-loop ke... | @gbyu-amd | open | 2026-11-30 | 2026-12-14 |
 | [#8906](https://github.com/ROCm/aiter/pull/8906) | [FlyDSL] [gfx1250] FP8 prefill FMHA: carry_state, persistent... | @gbyu-amd | open | 2026-11-30 | 2026-12-14 |
 | [#6753](https://github.com/ROCm/aiter/pull/6753) | [Triton/Gluon] [Config] [gfx950] unified_attention: num_stag... | @azaidy | open | 2026-10-21 | 2026-12-14 |
 | [#6967](https://github.com/ROCm/aiter/pull/6967) | [Triton/Gluon] Add fused MoE routing kernel | @azaidy | open | 2026-10-26 | 2026-12-14 |
-| [#7916](https://github.com/ROCm/aiter/pull/7916) | [Triton/Gluon] Optimize gfx1250 KDA decode with cached launc... | @Liang-jianhao97 | open | 2026-11-13 | 2026-12-14 |
 | [#9668](https://github.com/ROCm/aiter/pull/9668) | [Bugfix] sparse_mla_pp: 64-bit KV row addresses for pools ov... | @phambinhfin | draft | 2026-12-13 | 2026-12-13 |
 | [#9664](https://github.com/ROCm/aiter/pull/9664) | [ROCm][Perf] Integrate iter-71-small-kernel-fusion-bundle in... | @mpashkovskii | draft | 2026-12-13 | 2026-12-13 |
 | [#9084](https://github.com/ROCm/aiter/pull/9084) | [Triton/Gluon] [Kernel] Pack dual-orientation MXFP4 expert w... | @DaiXindi-AMD | draft | 2026-12-02 | 2026-12-13 |
-| [#7997](https://github.com/ROCm/aiter/pull/7997) | [Triton/Gluon] [Perf] sparse_mla_fwd: optional fused Q RoPE ... | @Fangzhou-Ai | open | 2026-11-15 | 2026-12-13 |
 | [#6830](https://github.com/ROCm/aiter/pull/6830) | [Triton/Gluon] [Kernel] Add an eight-row FP8 MQA logits path... | @iraj465 | open | 2026-10-22 | 2026-12-13 |
-| [#7910](https://github.com/ROCm/aiter/pull/7910) | [Triton] [Bugfix] gemm_afp4wfp4: run short K loops with a ma... | @xiaobochen-amd | open | 2026-11-13 | 2026-12-13 |
 | [#7090](https://github.com/ROCm/aiter/pull/7090) | [Triton/Gluon] Cache gfx1250 GEMM layout metadata on the hos... | @xytpai | open | 2026-10-28 | 2026-12-13 |
 | [#7033](https://github.com/ROCm/aiter/pull/7033) | [Triton/Gluon] Fix GLM-5.3 FP8 GEMM batch consistency | @Qubitium | open | 2026-10-27 | 2026-12-13 |
 | [#7031](https://github.com/ROCm/aiter/pull/7031) | [Triton/Gluon] [HIP] [OPUS] [GEMM] Keep GLM-5.3 BF16 project... | @Qubitium | open | 2026-10-27 | 2026-12-13 |
-| [#7594](https://github.com/ROCm/aiter/pull/7594) | [Triton/Gluon] mha variant for varlen | @omuhamma | open | 2026-11-06 | 2026-12-13 |
 | [#6868](https://github.com/ROCm/aiter/pull/6868) | [Triton/Gluon] Support non-causal right sliding window in Tr... | @Abdennacer-Badaoui | open | 2026-10-23 | 2026-12-13 |
 | [#6867](https://github.com/ROCm/aiter/pull/6867) | [Triton/Gluon] Allow a right window with causal sliding-wind... | @Abdennacer-Badaoui | open | 2026-10-23 | 2026-12-13 |
 | [#6851](https://github.com/ROCm/aiter/pull/6851) | [Triton/Gluon] perf(triton): tune gfx950 one-kernel MHA back... | @sunxxuns | open | 2026-10-22 | 2026-12-13 |
 | [#6475](https://github.com/ROCm/aiter/pull/6475) | [Triton/Gluon] [Bugfix] unified_attention: mask the V page t... | @aaab8b | open | 2026-10-13 | 2026-12-13 |
 | [#7065](https://github.com/ROCm/aiter/pull/7065) | [Triton/Gluon] [MoE] One-launch decode sort that also zeroes... | @micah-wil | open | 2026-10-28 | 2026-12-13 |
 | [#6816](https://github.com/ROCm/aiter/pull/6816) | [Triton/Gluon] [GFX1250] Add bench MOE EP with no-mega suppo... | @k50112113 | open | 2026-10-22 | 2026-12-13 |
-| [#7413](https://github.com/ROCm/aiter/pull/7413) | [Triton/Gluon] [Feature] FlashKDA: store the recurrent state... | @davzhuAMD | open | 2026-11-03 | 2026-12-13 |
 | [#7614](https://github.com/ROCm/aiter/pull/7614) | [Triton/Gluon] [Config] [Perf] Tune gfx950 FP8 blockscale se... | @XinyuJiangCMU | open | 2026-11-07 | 2026-12-13 |
 | [#6848](https://github.com/ROCm/aiter/pull/6848) | [Triton/Gluon] feat(triton): add M-FALCON candidate attentio... | @sunxxuns | open | 2026-10-22 | 2026-12-13 |
-| [#7966](https://github.com/ROCm/aiter/pull/7966) | [Triton/Gluon] gfx942 a16w4: optional STRIP16 weight layout ... | @ishara0925 | open | 2026-11-14 | 2026-12-13 |
 | [#7965](https://github.com/ROCm/aiter/pull/7965) | [Triton/Gluon] gfx942 a16w4: tuned prefill launch configs (b... | @ishara0925 | open | 2026-11-14 | 2026-12-13 |
 | [#7964](https://github.com/ROCm/aiter/pull/7964) | [Triton/Gluon] gfx942 a16w4: fp16 B operand with the e8m0 sc... | @ishara0925 | open | 2026-11-14 | 2026-12-13 |
 | [#6908](https://github.com/ROCm/aiter/pull/6908) | [Triton/Gluon] gfx942: A16W4 (bf16 x MXFP4) MoE GEMM with v_... | @ishara0925 | open | 2026-10-25 | 2026-12-13 |
 | [#7902](https://github.com/ROCm/aiter/pull/7902) | [Triton/Gluon] Tune gfx1250 Gluon A4W4 MoE prefill GEMM1 BLO... | @Liang-jianhao97 | open | 2026-11-13 | 2026-12-13 |
 | [#7632](https://github.com/ROCm/aiter/pull/7632) | [Triton/Gluon] [Bugfix] gfx1250 a4w4 MoE decode: store the o... | @hubertlu-tw | open | 2026-11-08 | 2026-12-13 |
-| [#7417](https://github.com/ROCm/aiter/pull/7417) | [Triton/Gluon] fixed a moe bug related to swiglu on gfx1250 | @scxiao | open | 2026-11-03 | 2026-12-13 |
 | [#7975](https://github.com/ROCm/aiter/pull/7975) | [Triton/Gluon] Feat/gfx1250 replayssm kda verify | @Liang-jianhao97 | open | 2026-11-15 | 2026-12-13 |
 | [#7107](https://github.com/ROCm/aiter/pull/7107) | [Triton/Gluon] [gfx1250] Fused GDN speculative-verify step o... | @ahmed-bsod | open | 2026-10-28 | 2026-12-13 |
 | [#6905](https://github.com/ROCm/aiter/pull/6905) | [Triton/Gluon] [gfx1250] Fused GDN decode for Qwen3.5/3.8 on... | @ahmed-bsod | open | 2026-10-24 | 2026-12-13 |
@@ -1827,18 +1828,12 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#6241](https://github.com/ROCm/aiter/pull/6241) | [Triton/Gluon] Add improved fused kv cache kernel for DSR1 | @azaidy | open | 2026-10-08 | 2026-12-13 |
 | [#6081](https://github.com/ROCm/aiter/pull/6081) | [Triton/Gluon] Fix: gfx1250 unified attention faults and NaN... | @mqhc2020 | open | 2026-10-02 | 2026-12-13 |
 | [#5010](https://github.com/ROCm/aiter/pull/5010) | [Triton/Gluon] Support caller-defined padding cache slot in ... | @tanth47 | open | 2026-08-26 | 2026-12-13 |
-| [#7768](https://github.com/ROCm/aiter/pull/7768) | [Triton/Gluon] [gfx1250] gemm_a16w16: workgroup clusters on ... | @azaidy | open | 2026-11-10 | 2026-12-13 |
-| [#7697](https://github.com/ROCm/aiter/pull/7697) | [Triton/Gluon] [gfx1250] gemm_a16w16: add compute_bound_clus... | @ahmed-bsod | open | 2026-11-10 | 2026-12-13 |
 | [#6043](https://github.com/ROCm/aiter/pull/6043) | [Triton/Gluon] Tune bf16 a16w16 GEMM for Qwen3.5-397B on gfx... | @mqhc2020 | open | 2026-10-01 | 2026-12-13 |
 | [#6372](https://github.com/ROCm/aiter/pull/6372) | [Triton/Gluon] Add gfx1201 Triton support for per-channel FP... | @jyohukuchan | open | 2026-10-10 | 2026-12-13 |
 | [#8512](https://github.com/ROCm/aiter/pull/8512) | [FlyDSL] Count tile2_pad in the stage-1 XCD remap grid | @peymanr | open | 2026-11-23 | 2026-12-13 |
 | [#8475](https://github.com/ROCm/aiter/pull/8475) | [Fix] skinny_gemm: make strided input contiguous before skin... | @peymanr | open | 2026-11-23 | 2026-12-13 |
 | [#8059](https://github.com/ROCm/aiter/pull/8059) | [HIP] [Fix] Keep mha_bwd's deterministic split clamp compili... | @Ruturaj4 | open | 2026-11-16 | 2026-12-13 |
-| [#7849](https://github.com/ROCm/aiter/pull/7849) | [CI] Re-enable single-node multi-GPU MoE tests | @gyohuangxin | open | 2026-11-12 | 2026-12-13 |
 | [#7001](https://github.com/ROCm/aiter/pull/7001) | [FlyDSL] [Perf] MegaMoE: faster compact Stage1 producer and ... | @chushic | open | 2026-10-27 | 2026-12-13 |
-| [#9455](https://github.com/ROCm/aiter/pull/9455) | [FlyDSL] [Perf] Add resident compact STREAM MegaMoE for gfx1... | @yanguahe | open | 2026-12-08 | 2026-12-13 |
-| [#9452](https://github.com/ROCm/aiter/pull/9452) | [FlyDSL] [Perf] Tune MegaMoE S1F shared-expert prefill on gf... | @yanguahe | open | 2026-12-08 | 2026-12-13 |
-| [#9211](https://github.com/ROCm/aiter/pull/9211) | [Config] Muse Spark Open gfx950 FlyDSL tuned rows: EP prefil... | @mawong-amd | open | 2026-12-04 | 2026-12-13 |
 | [#7261](https://github.com/ROCm/aiter/pull/7261) | [FlyDSL] [Perf] Cache immutable grouped MoE integer config p... | @xytpai | open | 2026-11-01 | 2026-12-13 |
 | [#9308](https://github.com/ROCm/aiter/pull/9308) | [ROCm][Perf] Integrate iter-09-prefill-full-attn into the pl... | @mpashkovskii | draft | 2026-12-05 | 2026-12-12 |
 | [#9638](https://github.com/ROCm/aiter/pull/9638) | [ROCm][Perf] Integrate iter-62-verify-gemm-hip-m66-192-step-... | @mpashkovskii | draft | 2026-12-12 | 2026-12-12 |
@@ -1887,12 +1882,9 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7264](https://github.com/ROCm/aiter/pull/7264) | [FlyDSL] [JIT] optimize mega moe tp for small token | @binding7012 | open | 2026-11-01 | 2026-12-09 |
 | [#8358](https://github.com/ROCm/aiter/pull/8358) | [FlyDSL] MegaMoE small-M: DeepSeek-V4.1-Flash, any experts p... | @zovonoir | open | 2026-11-20 | 2026-12-09 |
 | [#8360](https://github.com/ROCm/aiter/pull/8360) | [FlyDSL] [Perf] MegaMoE small-M: pipelined GEMM2, lower per-... | @zovonoir | open | 2026-11-20 | 2026-12-09 |
-| [#8396](https://github.com/ROCm/aiter/pull/8396) | [FlyDSL] perf(mega_moe): gfx1250 megakernel with s1f | @XingerZhu | open | 2026-11-20 | 2026-12-09 |
 | [#8422](https://github.com/ROCm/aiter/pull/8422) | [FlyDSL] fp8_mqa_logits: caller-owned output | @reger-men | open | 2026-11-21 | 2026-12-09 |
 | [#7188](https://github.com/ROCm/aiter/pull/7188) | Tune gfx1250 A4W4 MoE prefill TDM GEMM, retune E96 and add E... | @yanguahe | draft | 2026-10-30 | 2026-12-09 |
 | [#5454](https://github.com/ROCm/aiter/pull/5454) | [Perf][gfx1250] Add combined benchmark driver | @JiaoliangYu | draft | 2026-09-11 | 2026-12-08 |
-| [#9466](https://github.com/ROCm/aiter/pull/9466) | [gfx1250] Tune Muse Spark's EP experts: grouped a4w4 rows an... | @amd-ruitang3 | draft | 2026-12-08 | 2026-12-08 |
-| [#9465](https://github.com/ROCm/aiter/pull/9465) | [FlyDSL] Muse post-expert combine: read the slots from group... | @amd-ruitang3 | draft | 2026-12-08 | 2026-12-08 |
 | [#6837](https://github.com/ROCm/aiter/pull/6837) | [FlyDSL] Select a16w4 stage2 reduce for fp4 | @zjin-lcf | open | 2026-10-22 | 2026-12-08 |
 | [#9419](https://github.com/ROCm/aiter/pull/9419) | [FlyDSL] [QSA] Add a 304-CU MI300X entry to the sparse prefi... | @tc3oliver | draft | 2026-12-08 | 2026-12-08 |
 | [#9384](https://github.com/ROCm/aiter/pull/9384) | [FlyDSL] QSA sparse prefill: head-major packed K/V for HK>1 ... | @tc3oliver | draft | 2026-12-07 | 2026-12-08 |
@@ -1954,12 +1946,10 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8643](https://github.com/ROCm/aiter/pull/8643) | [HIP] [JIT] [Perf] [MoE] MiniMax-M3.1 TP1: one-launch MoE so... | @Jasen2201 | draft | 2026-11-25 | 2026-12-02 |
 | [#8593](https://github.com/ROCm/aiter/pull/8593) | [HIP] [JIT] [Perf] [MoE] MiniMax-M3.1 TP1: ragged-tile MXFP4... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#8641](https://github.com/ROCm/aiter/pull/8641) | [FlyDSL] [MoE] [Config] MXMOE GEMM1 _ks2_ad1_ps for MiniMax-... | @Jasen2201 | draft | 2026-11-25 | 2026-12-02 |
-| [#8590](https://github.com/ROCm/aiter/pull/8590) | [Config] MiniMax-M3 / M3.1 TP1: MXFP4 MoE prefill rows (128 ... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#9056](https://github.com/ROCm/aiter/pull/9056) | [ROCm][Perf] Global hd512 decode attention on gfx942: XCD-aw... | @mpashkovskii | draft | 2026-12-02 | 2026-12-02 |
 | [#9053](https://github.com/ROCm/aiter/pull/9053) | [FlyDSL] [gfx1250] 1x32 full-M: 3-rank K split; MiniMax-M3 D... | @XiaobingSuper | draft | 2026-12-02 | 2026-12-02 |
 | [#8462](https://github.com/ROCm/aiter/pull/8462) | [FlyDSL] [Perf] gfx1250 NVFP4 sparse decode: plan-free launc... | @XiaobingSuper | draft | 2026-11-23 | 2026-12-02 |
 | [#8592](https://github.com/ROCm/aiter/pull/8592) | [HIP] [JIT] [Perf] MiniMax-M3.1 TP1: add+RMSNorm with MXFP8/... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
-| [#8602](https://github.com/ROCm/aiter/pull/8602) | [Config] MiniMax-M3.1 TP1: MXFP8 linear rows (8-wave, mxpsh ... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#9038](https://github.com/ROCm/aiter/pull/9038) | kimi-k31 pd megamoe ep | @billishyahao | draft | 2026-12-02 | 2026-12-02 |
 | [#9036](https://github.com/ROCm/aiter/pull/9036) | [ROCm][Perf] Integrate iter-05-mi350p-fmoe-tuned-rows into t... | @mpashkovskii | draft | 2026-12-02 | 2026-12-02 |
 | [#7210](https://github.com/ROCm/aiter/pull/7210) | [Perf] Reduce fused MoE dispatcher keyword matching overhead | @xytpai | open | 2026-10-30 | 2026-12-02 |
@@ -2016,7 +2006,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7839](https://github.com/ROCm/aiter/pull/7839) | [FlyDSL] [Fix] Preserve inverse route map for gfx1250 TP A-p... | @xytpai | open | 2026-11-11 | 2026-11-27 |
 | [#4539](https://github.com/ROCm/aiter/pull/4539) | [HIP] Cache the paged_attention_v1 launch plan to fix batch=... | @zjin-lcf | open | 2026-08-03 | 2026-11-26 |
 | [#7605](https://github.com/ROCm/aiter/pull/7605) | [FlyDSL] [Bugfix] gfx1250 grouped MoE GEMM: store the output... | @hubertlu-tw | open | 2026-11-07 | 2026-11-26 |
-| [#8589](https://github.com/ROCm/aiter/pull/8589) | [HIP] [FlyDSL] [CI] [MoE] MXMOE GEMM1 _bf16q: round to bf16 ... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#8591](https://github.com/ROCm/aiter/pull/8591) | [HIP] [JIT] MiniMax-M3.1 TP1: qknorm_v3, the q/k/index norm,... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
 | [#8594](https://github.com/ROCm/aiter/pull/8594) | [HIP] [JIT] MiniMax-M3 TP1: token-tiled FP8 sparse prefill a... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
 | [#8595](https://github.com/ROCm/aiter/pull/8595) | [HIP] [JIT] MiniMax-M3 TP1: fused FP8 index block scorer wit... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
@@ -2028,16 +2017,11 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#8645](https://github.com/ROCm/aiter/pull/8645) | [Config] MiniMax-M3 router GEMM: fp32-accumulating 4096 and ... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
 | [#8644](https://github.com/ROCm/aiter/pull/8644) | [HIP] [JIT] [Perf] MiniMax-M3 TP1 token-tiled sparse prefill... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
 | [#8640](https://github.com/ROCm/aiter/pull/8640) | [HIP] [JIT] [Perf] [MoE] MiniMax-M3.1 TP1: 8-wave ragged-til... | @Jasen2201 | draft | 2026-11-25 | 2026-12-02 |
-| [#8586](https://github.com/ROCm/aiter/pull/8586) | [FlyDSL] [gfx1250] Kimi-K3 TP1 decode: mxfp8_128 rows for ev... | @zejunchen-zejun | draft | 2026-11-24 | 2026-11-25 |
 | [#8415](https://github.com/ROCm/aiter/pull/8415) | [HIP] Fix pa_v1 workspace region offsets for MTP | @fsx950223 | draft | 2026-11-21 | 2026-11-25 |
-| [#8601](https://github.com/ROCm/aiter/pull/8601) | [Config] [gfx1250] Kimi-K3 TP1 prefill: mxfp8_128 rows at M ... | @zejunchen-zejun | draft | 2026-11-24 | 2026-11-24 |
-| [#8579](https://github.com/ROCm/aiter/pull/8579) | [Config] [FlyDSL] [gfx1250] Kimi-K3 TP1 decode mx128 rows (o... | @zejunchen-zejun | draft | 2026-11-24 | 2026-11-24 |
 | [#6623](https://github.com/ROCm/aiter/pull/6623) | [Config][GEMM][gfx950] Qwen3.8-27B ViT BF16 GEMM shapes (tun... | @vorapolsiloai | draft | 2026-10-16 | 2026-11-24 |
 | [#7117](https://github.com/ROCm/aiter/pull/7117) | [Triton/Gluon] [Config] a4w4: dispatch triton_preshuffle tun... | @vorapolsiloai | draft | 2026-10-28 | 2026-11-24 |
-| [#7280](https://github.com/ROCm/aiter/pull/7280) | [Perf] mha: flash_attn_varlen_fp8_pertensor_func writes into... | @vorapolsiloai | draft | 2026-11-01 | 2026-11-24 |
 | [#8191](https://github.com/ROCm/aiter/pull/8191) | [Config] [Perf] MiniMax-M3.1 TP2 MXFP8 GEMM: qkv_proj rows a... | @vorapolsiloai | draft | 2026-11-18 | 2026-11-24 |
 | [#8192](https://github.com/ROCm/aiter/pull/8192) | [Config] [Perf] MiniMax-M3.1 TP2 MXFP4 MoE (E=128): use the ... | @vorapolsiloai | draft | 2026-11-18 | 2026-11-24 |
-| [#8193](https://github.com/ROCm/aiter/pull/8193) | [ASM] [Perf] MXFP4 MoE stage 2: opt-in gfx950 flat/dense ker... | @vorapolsiloai | draft | 2026-11-18 | 2026-11-24 |
 | [#8542](https://github.com/ROCm/aiter/pull/8542) | [FlyDSL] gfx1250 mha bwd: hdim 128 FlyDSL backward (opt-in) | @slippedJim | draft | 2026-11-24 | 2026-11-24 |
 | [#8543](https://github.com/ROCm/aiter/pull/8543) | [Triton/Gluon] [gfx1250] ReplaySSM KDA: take an FP16 or BF16... | @gbyu-amd | draft | 2026-11-24 | 2026-11-24 |
 | [#8536](https://github.com/ROCm/aiter/pull/8536) | [FlyDSL] [gfx1250-strict] Fix grouped FP4 MoE WMMA on A0 | @JiaoliangYu | draft | 2026-11-24 | 2026-11-24 |
@@ -2137,7 +2121,6 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#7285](https://github.com/ROCm/aiter/pull/7285) | Validate the timed output in ordinary MXMOE coupled search | @Bernard-Liu | draft | 2026-11-02 | 2026-11-02 |
 | [#7284](https://github.com/ROCm/aiter/pull/7284) | [FlyDSL] [MoE] Support expert parallel for MXMOE a4w4 GEMM1 ... | @Bernard-Liu | draft | 2026-11-02 | 2026-11-02 |
 | [#4872](https://github.com/ROCm/aiter/pull/4872) | [HIP] fix(mla): fold fp8 qlen 2 onto the qseqlen-4 kernel on... | @JohnQin-llm | open | 2026-08-20 | 2026-11-02 |
-| [#5297](https://github.com/ROCm/aiter/pull/5297) | [HIP] [Bugfix] asm_mla: route ctypes entrypoint failures thr... | @wjabbour | open | 2026-09-06 | 2026-11-02 |
 | [#7275](https://github.com/ROCm/aiter/pull/7275) | [FlyDSL] [Perf] Use wave32 ballots for small persistent expe... | @xytpai | draft | 2026-11-01 | 2026-11-01 |
 | [#4072](https://github.com/ROCm/aiter/pull/4072) | [FlyDSL] [Bugfix] Grouped MoE build should respect GPU_ARCHS | @simondanielsson | open | 2026-07-03 | 2026-11-01 |
 | [#4219](https://github.com/ROCm/aiter/pull/4219) | support test csv | @yadaish | open | 2026-07-13 | 2026-11-01 |
@@ -2259,6 +2242,60 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#5117](https://github.com/ROCm/aiter/pull/5117) | [Kernel] [Perf] MXFP6 non-temporal-store GEMM variants and F... | @jasainio | draft | 2026-08-30 | 2026-08-30 |
 | [#4992](https://github.com/ROCm/aiter/pull/4992) | [FlyDSL] gfx950 hd=72 varlen FMHA for Qwen3-VL prefill | @msaffari-amd | draft | 2026-08-25 | 2026-08-27 |
 | [#4981](https://github.com/ROCm/aiter/pull/4981) | [FlyDSL] mega all gather merge stage1 | @Bernard-Liu | draft | 2026-08-25 | 2026-08-25 |
+| [#9636](https://github.com/ROCm/aiter/pull/9636) | [ASM] gfx942 MHA v4 BF16 sparse: the dense BF16 softmax sche... | @jcaraban | merged | 2026-12-12 | 2026-12-29 |
+| [#8104](https://github.com/ROCm/aiter/pull/8104) | [Config] [MoE] [gfx950] MiMo-V2.6-Pro MXFP4: FlyDSL fused-Mo... | @tkarttunen | merged | 2026-11-17 | 2026-12-29 |
+| [#10412](https://github.com/ROCm/aiter/pull/10412) | [FlyDSL] AOT: list the JIT helpers' ROCM_HOME, HIP_PATH and ... | @junhaha666 | merged | 2026-12-29 | 2026-12-29 |
+| [#7668](https://github.com/ROCm/aiter/pull/7668) | [FlyDSL] [gfx1250] mx32 GEMM: software-pipelined K loop, sel... | @yhl-amd | merged | 2026-11-09 | 2026-12-29 |
+| [#7088](https://github.com/ROCm/aiter/pull/7088) | [Triton/Gluon] [Perf] unified_attention: split KV by actual ... | @yuychang | merged | 2026-10-28 | 2026-12-29 |
+| [#9975](https://github.com/ROCm/aiter/pull/9975) | [Triton/Gluon] [Feature] GDN decode: sigmoid gate, zeroed pa... | @eppaneamd | merged | 2026-12-19 | 2026-12-29 |
+| [#9972](https://github.com/ROCm/aiter/pull/9972) | [Triton/Gluon] [Perf] Stop GDN and KDA l2norm row-count reco... | @eppaneamd | merged | 2026-12-19 | 2026-12-29 |
+| [#10341](https://github.com/ROCm/aiter/pull/10341) | [Triton/Gluon] [Config] Add gfx1201 defaults for fused index... | @klin-amd | merged | 2026-12-27 | 2026-12-29 |
+| [#9532](https://github.com/ROCm/aiter/pull/9532) | [Triton/Gluon] [Config] [Perf] gfx1250 Gluon a4w4 MoE: tuned... | @nsusanto | merged | 2026-12-09 | 2026-12-29 |
+| [#9982](https://github.com/ROCm/aiter/pull/9982) | [ASM] [Perf] fused_moe: gfx942 decode MoE sorting with exper... | @kevinwang-gfx9 | merged | 2026-12-19 | 2026-12-29 |
+| [#9212](https://github.com/ROCm/aiter/pull/9212) | [FlyDSL] [Perf] Fuse Muse residual gating and expert combine... | @junhaha666 | merged | 2026-12-04 | 2026-12-29 |
+| [#9997](https://github.com/ROCm/aiter/pull/9997) | [ASM] MHA v4: hd128 objects with 64-bit batch and head offse... | @jcaraban | merged | 2026-12-20 | 2026-12-29 |
+| [#8502](https://github.com/ROCm/aiter/pull/8502) | [OPUS] [HIP] Add gfx950 blockscale grouped gemm (m_grouped /... | @Fyzyukk | merged | 2026-11-23 | 2026-12-29 |
+| [#9213](https://github.com/ROCm/aiter/pull/9213) | [HIP] [Perf] Tune the HIP BF16 prefill RMSNorm on gfx1250 | @junhaha666 | merged | 2026-12-04 | 2026-12-29 |
+| [#10160](https://github.com/ROCm/aiter/pull/10160) | [ASM] [HIP] Optimize gfx1250 MLA v4.1 A8W4 with split-specif... | @tingchen988 | merged | 2026-12-23 | 2026-12-29 |
+| [#7658](https://github.com/ROCm/aiter/pull/7658) | [FlyDSL] [Bugfix] Reject gate/up-interleaved w1 on the a16w4... | @amd-mvarjoka | merged | 2026-11-09 | 2026-12-29 |
+| [#7556](https://github.com/ROCm/aiter/pull/7556) | [FlyDSL] [CI] [QSA] Sparse prefill attention on gfx950: unio... | @eppaneamd | merged | 2026-11-06 | 2026-12-29 |
+| [#10323](https://github.com/ROCm/aiter/pull/10323) | [Build] [CI] Pin FlyDSL to 0.6.1 | @coderfeli | merged | 2026-12-27 | 2026-12-29 |
+| [#9397](https://github.com/ROCm/aiter/pull/9397) | [Triton/Gluon] MHA v4 Sol-Attn: route and pool pre-quantized... | @ksikiric | merged | 2026-12-07 | 2026-12-29 |
+| [#8411](https://github.com/ROCm/aiter/pull/8411) | [FlyDSL] [JIT] [MoE] [Perf] gfx942: skip a padded BF16 inter... | @frida-andersson | merged | 2026-11-20 | 2026-12-29 |
+| [#9717](https://github.com/ROCm/aiter/pull/9717) | [Config] [Perf] Add gfx950 128-CU MXFP4 fused-MoE rows for G... | @frida-andersson | merged | 2026-12-14 | 2026-12-29 |
+| [#9711](https://github.com/ROCm/aiter/pull/9711) | [Perf] Add swiglu_limit=10 fused-MoE rows for DeepSeek-V4.1-... | @frida-andersson | merged | 2026-12-14 | 2026-12-29 |
+| [#10360](https://github.com/ROCm/aiter/pull/10360) | Complete the gfx950 tuned GEMM device fixture | @zufayu | merged | 2026-12-28 | 2026-12-29 |
+| [#8338](https://github.com/ROCm/aiter/pull/8338) | [HIP] Let several ctypes modules be linked into one library ... | @echen4096 | merged | 2026-11-20 | 2026-12-29 |
+| [#10392](https://github.com/ROCm/aiter/pull/10392) | [review-pr] Fewer process findings: K4 needs a named failure... | @zufayu | merged | 2026-12-29 | 2026-12-29 |
+| [#9947](https://github.com/ROCm/aiter/pull/9947) | [FlyDSL] [Perf] [gfx1250] Add 192x256 compute profiles, GL2 ... | @aoli26 | merged | 2026-12-18 | 2026-12-29 |
+| [#9930](https://github.com/ROCm/aiter/pull/9930) | [Config] [Perf] Add gfx950 MXFP4 prefill fMoE rows for Qwen4... | @amd-bishwoadhikari | merged | 2026-12-18 | 2026-12-29 |
+| [#10407](https://github.com/ROCm/aiter/pull/10407) | [gfx1250] dense MXFP8 GEMM: the 256x384 tile out of scratch,... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#7345](https://github.com/ROCm/aiter/pull/7345) | [FlyDSL] perf(mega_moe): gfx1250 decode & prefill megakernel... | @GwilliamHu | merged | 2026-11-02 | 2026-12-29 |
+| [#10403](https://github.com/ROCm/aiter/pull/10403) | [gfx1250] grouped MoE: a caller may hand over the MXFP4 rows... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#10402](https://github.com/ROCm/aiter/pull/10402) | [gfx1250] MiniMax-M3 prefill index scorer: six waves a SIMD,... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#9284](https://github.com/ROCm/aiter/pull/9284) | [ASM] [Bugfix] Wait for the LDS reads before the dq stores i... | @jgong5 | merged | 2026-12-05 | 2026-12-29 |
+| [#10400](https://github.com/ROCm/aiter/pull/10400) | [CI] [JIT] revert sccache prebuild changes | @gyohuangxin | merged | 2026-12-29 | 2026-12-29 |
+| [#10397](https://github.com/ROCm/aiter/pull/10397) | [gfx1250] MiniMax-M3 prefill index scorer: five waves a SIMD... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#10396](https://github.com/ROCm/aiter/pull/10396) | [gfx1250] dense MXFP8 GEMM: MiniMax-M3's SwiGLU and its MXFP... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#10395](https://github.com/ROCm/aiter/pull/10395) | [gfx1250] MiniMax-M3.1 TP1 dense MXFP8 GEMMs: rows tuned at ... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#10393](https://github.com/ROCm/aiter/pull/10393) | [CI] Fix run-ci approval after update branch | @gyohuangxin | merged | 2026-12-29 | 2026-12-29 |
+| [#9922](https://github.com/ROCm/aiter/pull/9922) | [Config] [Perf] Add DS-V4.1 gfx1250 tuned BF16 GEMM configs | @JiaoliangYu | merged | 2026-12-18 | 2026-12-29 |
+| [#10374](https://github.com/ROCm/aiter/pull/10374) | [CI] Limit standard test iterations outside nightly | @gyohuangxin | merged | 2026-12-28 | 2026-12-29 |
+| [#10394](https://github.com/ROCm/aiter/pull/10394) | [CI] avoid sccache config-only workspace writes | @gyohuangxin | merged | 2026-12-29 | 2026-12-29 |
+| [#10054](https://github.com/ROCm/aiter/pull/10054) | [FlyDSL] [CK] gfx950: replace CK/CKTile with FlyDSL in FP8 g... | @solinzby1 | merged | 2026-12-21 | 2026-12-29 |
+| [#10366](https://github.com/ROCm/aiter/pull/10366) | [FlyDSL] [Perf] MegaMoEV2: tune EP8 Kimi-K3.1 on gfx950 | @Yaowu-Xiong | merged | 2026-12-28 | 2026-12-29 |
+| [#10276](https://github.com/ROCm/aiter/pull/10276) | [CI] [JIT] ci: use sccache for HIP prebuild compiles | @gyohuangxin | merged | 2026-12-25 | 2026-12-29 |
+| [#8501](https://github.com/ROCm/aiter/pull/8501) | [OPUS] [HIP] Add gfx950 bf16 grouped gemm (m_grouped / k_gro... | @Fyzyukk | merged | 2026-11-23 | 2026-12-28 |
+| [#10292](https://github.com/ROCm/aiter/pull/10292) | [Triton/Gluon] [FlyDSL] [Build] [gfx1250-strict] Route A0 ar... | @JiaoliangYu | merged | 2026-12-25 | 2026-12-28 |
+| [#9334](https://github.com/ROCm/aiter/pull/9334) | [Triton/Gluon] [Bugfix] dynamic_mxfp4_quant: honour scaling_... | @xiaohong42 | merged | 2026-12-06 | 2026-12-28 |
+| [#10302](https://github.com/ROCm/aiter/pull/10302) | [Triton/Gluon] sparse_mla_dsv4_train: run the backward in qu... | @xysheng-AMD | merged | 2026-12-26 | 2026-12-28 |
+| [#10303](https://github.com/ROCm/aiter/pull/10303) | [Triton/Gluon] mhc_pre_dsv4, mhc_post_dsv4: add backward ker... | @xysheng-AMD | merged | 2026-12-26 | 2026-12-28 |
+| [#10305](https://github.com/ROCm/aiter/pull/10305) | [Triton/Gluon] Add moe_lora_expand and moe_lora_shrink for r... | @xysheng-AMD | merged | 2026-12-26 | 2026-12-28 |
+| [#10279](https://github.com/ROCm/aiter/pull/10279) | [Triton/Gluon] [gfx950] FlashKDA copier-wave walk: pair ever... | @whx-sjtu | merged | 2026-12-25 | 2026-12-28 |
+| [#6912](https://github.com/ROCm/aiter/pull/6912) | [Triton/Gluon] [Bugfix] KDA: keep empty sequences in the chu... | @eppaneamd | merged | 2026-10-25 | 2026-12-28 |
+| [#7743](https://github.com/ROCm/aiter/pull/7743) | [Triton/Gluon] [Config] [Perf] [gfx1250] unified attention 3... | @akao-amd | merged | 2026-11-10 | 2026-12-28 |
+| [#9381](https://github.com/ROCm/aiter/pull/9381) | [Triton/Gluon] [gfx1250] gemm_a16w16: gpt-oss MoE router (N=... | @akao-amd | merged | 2026-12-07 | 2026-12-28 |
+| [#10078](https://github.com/ROCm/aiter/pull/10078) | [HIP] [Bugfix] Clamp the GroupNorm one-pass variance so cons... | @zufayu | merged | 2026-12-22 | 2026-12-28 |
 | [#8180](https://github.com/ROCm/aiter/pull/8180) | [Triton/Gluon] gfx1250 bf16 MHA forward: subtiled, warp-pipe... | @nsusanto | merged | 2026-11-18 | 2026-12-28 |
 | [#10203](https://github.com/ROCm/aiter/pull/10203) | [Triton/Gluon] [Bugfix] gemm_a8w8_blockscale: compute the x ... | @XiaobingSuper | merged | 2026-12-24 | 2026-12-28 |
 | [#10359](https://github.com/ROCm/aiter/pull/10359) | [FlyDSL] [gfx1250] gate_up GEMM with fused SwiGLU + MXFP8 qu... | @yhl-amd | merged | 2026-12-28 | 2026-12-28 |
@@ -2284,163 +2321,160 @@ Repo: `ROCm/aiter` | Last collected: 2026-12-28T18:16:42Z
 | [#9010](https://github.com/ROCm/aiter/pull/9010) | [gfx1250][MegaMoE] Add effective overlap ratios, stage timin... | @yanboshao | merged | 2026-12-01 | 2026-12-28 |
 | [#10352](https://github.com/ROCm/aiter/pull/10352) | [CI] Move tuning tests out of standard shard | @gyohuangxin | merged | 2026-12-28 | 2026-12-28 |
 | [#10201](https://github.com/ROCm/aiter/pull/10201) | [Bugfix] Drop the old MoE stage 2 scratch reference before a... | @Arist12 | merged | 2026-12-24 | 2026-12-28 |
-| [#10342](https://github.com/ROCm/aiter/pull/10342) | [CI] Build the cp310 release wheels again | @eppaneamd | merged | 2026-12-27 | 2026-12-28 |
-| [#9927](https://github.com/ROCm/aiter/pull/9927) | [Perf] Cache Mega-MHC workspace plans and device CU count | @JiaoliangYu | merged | 2026-12-18 | 2026-12-28 |
-| [#9769](https://github.com/ROCm/aiter/pull/9769) | [FlyDSL] [gfx1250] [MoE] IOD-local MoE weights: contiguous a... | @liyjiang | merged | 2026-12-15 | 2026-12-28 |
-| [#9454](https://github.com/ROCm/aiter/pull/9454) | [HIP] [JIT] fea: gfx1250 two-shot AR + RMSNorm for large inp... | @TennyWang1223 | merged | 2026-12-08 | 2026-12-28 |
-| [#10022](https://github.com/ROCm/aiter/pull/10022) | [ASM] [Bugfix] Prevent out-of-bounds LSE reads in gfx942 sli... | @slippedJim | merged | 2026-12-21 | 2026-12-27 |
-| [#9435](https://github.com/ROCm/aiter/pull/9435) | [FlyDSL] [CK] [HIP] [Perf] Move 49 gfx950 FP4 MoE configurat... | @Bernard-Liu | merged | 2026-12-08 | 2026-12-27 |
-| [#10273](https://github.com/ROCm/aiter/pull/10273) | [CK] [HIP] [FlyDSL] Retire CK LayerNorm and tune wide rows o... | @coderfeli | merged | 2026-12-25 | 2026-12-27 |
-| [#10310](https://github.com/ROCm/aiter/pull/10310) | [FlyDSL][MoE] Move the remaining gfx950 256-CU CK MoE rows t... | @coderfeli | merged | 2026-12-26 | 2026-12-27 |
-| [#10200](https://github.com/ROCm/aiter/pull/10200) | [Triton/Gluon] sparse_mla: run the gfx950 fp8 kernel on cach... | @chao-xu-spec | merged | 2026-12-24 | 2026-12-27 |
-| [#10064](https://github.com/ROCm/aiter/pull/10064) | [Triton/Gluon] [Config] Tune gfx1250 Gluon A8W8 blockscale G... | @lucas-santos-amd | merged | 2026-12-21 | 2026-12-27 |
-| [#10172](https://github.com/ROCm/aiter/pull/10172) | [Triton/Gluon] chunk_kda: bf16 recurrent state on gfx1250 | @lucas-santos-amd | merged | 2026-12-23 | 2026-12-26 |
-| [#10214](https://github.com/ROCm/aiter/pull/10214) | [Triton/Gluon] [Config] Add gfx1201 defaults and tune gemm_a... | @klin-amd | merged | 2026-12-24 | 2026-12-26 |
-| [#8957](https://github.com/ROCm/aiter/pull/8957) | [Triton/Gluon] [Feature] Sol tilt: build the e4m3 planes in ... | @nsakkine | merged | 2026-11-30 | 2026-12-26 |
-| [#10126](https://github.com/ROCm/aiter/pull/10126) | [Triton/Gluon] [Bugfix] Triton MHA kvcache FP8: apply softma... | @LiuYinfeng01 | merged | 2026-12-23 | 2026-12-26 |
-| [#10112](https://github.com/ROCm/aiter/pull/10112) | [Triton/Gluon] [Bugfix] Triton MHA v3 FP8: keep small probab... | @LiuYinfeng01 | merged | 2026-12-22 | 2026-12-26 |
-| [#10058](https://github.com/ROCm/aiter/pull/10058) | [Triton/Gluon] [Config] [Perf] Tune preshuffled FP8 blocksca... | @klin-amd | merged | 2026-12-21 | 2026-12-26 |
-| [#10057](https://github.com/ROCm/aiter/pull/10057) | [Triton/Gluon] [Config] [Perf] Tune FP8 blockscale GEMM for ... | @klin-amd | merged | 2026-12-21 | 2026-12-26 |
-| [#10056](https://github.com/ROCm/aiter/pull/10056) | [Triton/Gluon] [Config] [Perf] Tune BF16 GEMM for M=17-32 on... | @klin-amd | merged | 2026-12-21 | 2026-12-26 |
-| [#9868](https://github.com/ROCm/aiter/pull/9868) | [Triton/Gluon] [Config] [Perf] Tune gfx1250 Gluon a4w4 MoE f... | @lucas-santos-amd | merged | 2026-12-17 | 2026-12-26 |
-| [#9785](https://github.com/ROCm/aiter/pull/9785) | [Triton/Gluon] [Perf] Skip unused output clears and log-sum-... | @klin-amd | merged | 2026-12-16 | 2026-12-26 |
-| [#9034](https://github.com/ROCm/aiter/pull/9034) | [Triton/Gluon] [Config] Retune the gfx1100 gemm_a16w4 per-sh... | @klin-amd | merged | 2026-12-02 | 2026-12-26 |
-| [#8987](https://github.com/ROCm/aiter/pull/8987) | [Triton/Gluon] [Config] Tune gfx1100 unified_attention confi... | @klin-amd | merged | 2026-12-01 | 2026-12-26 |
-| [#8446](https://github.com/ROCm/aiter/pull/8446) | [Triton/Gluon] Add fused_indexed_gated_residual_layernorm_ad... | @klin-amd | merged | 2026-11-22 | 2026-12-26 |
-| [#8426](https://github.com/ROCm/aiter/pull/8426) | [Triton/Gluon] [Config] Tune gfx1151 gemm_afp4wfp4 defaults ... | @klin-amd | merged | 2026-11-21 | 2026-12-26 |
-| [#8183](https://github.com/ROCm/aiter/pull/8183) | [Triton/Gluon] [Config] Tune gfx1150 gemm_afp4wfp4 defaults ... | @klin-amd | merged | 2026-11-18 | 2026-12-26 |
-| [#7843](https://github.com/ROCm/aiter/pull/7843) | [Triton/Gluon] [Config] Add gfx1201 ff_a16w16_fused configs | @klin-amd | merged | 2026-11-12 | 2026-12-26 |
-| [#7307](https://github.com/ROCm/aiter/pull/7307) | [Triton/Gluon] Add channel_rmsnorm: RMS norm over dim 1 + ac... | @klin-amd | merged | 2026-11-02 | 2026-12-26 |
-| [#8114](https://github.com/ROCm/aiter/pull/8114) | [Triton/Gluon] [gfx950] unified_attention: keep head-192 spe... | @tkarttunen | merged | 2026-11-17 | 2026-12-26 |
-| [#10286](https://github.com/ROCm/aiter/pull/10286) | [Triton/Gluon] [FlyDSL] [OPUS] [Bugfix] Read arch and CU cou... | @valarLip | merged | 2026-12-25 | 2026-12-26 |
-| [#9605](https://github.com/ROCm/aiter/pull/9605) | MHA v4: causal kv_splits="auto" models the launch's work-gro... | @jcaraban | merged | 2026-12-11 | 2026-12-26 |
-| [#10209](https://github.com/ROCm/aiter/pull/10209) | [FlyDSL] [Perf] Optimize V4.1-Flash EP8 A4W4 decode on gfx95... | @binding7012 | merged | 2026-12-24 | 2026-12-26 |
-| [#9854](https://github.com/ROCm/aiter/pull/9854) | [GEMM] gfx1250-strict: route the fp32-scale block-scale bpre... | @JiaoliangYu | merged | 2026-12-17 | 2026-12-26 |
-| [#8026](https://github.com/ROCm/aiter/pull/8026) | [OPUS] [HIP] Add opus gfx950 a8w8 mxfp8 1x32 gemm bpreshuffl... | @Fyzyukk | merged | 2026-11-16 | 2026-12-26 |
-| [#10065](https://github.com/ROCm/aiter/pull/10065) | [HIP] [JIT] [gfx942] mega_mhc: add the prefill rows path for... | @bobofang11235 | merged | 2026-12-21 | 2026-12-25 |
-| [#9344](https://github.com/ROCm/aiter/pull/9344) | [ASM] [Bugfix] Add barriers before LDS reuse in gfx950 fmoe ... | @jgong5 | merged | 2026-12-07 | 2026-12-25 |
-| [#10274](https://github.com/ROCm/aiter/pull/10274) | [CI] ci: fallback to prior main wheel record for reuse | @gyohuangxin | merged | 2026-12-25 | 2026-12-25 |
-| [#10197](https://github.com/ROCm/aiter/pull/10197) | [FlyDSL] [Perf] Add AOT caching and worker warmup for FMHA f... | @charlieguo1106 | merged | 2026-12-24 | 2026-12-25 |
-| [#9739](https://github.com/ROCm/aiter/pull/9739) | [ASM] [HIP] [CI] [gfx1250] pa_decode_bf16: fix head_major me... | @fangche123 | merged | 2026-12-15 | 2026-12-25 |
-| [#10198](https://github.com/ROCm/aiter/pull/10198) | [Triton/Gluon] [gfx1250] unified_attention: gate the 2D gluo... | @zhaoyuWORK-777 | merged | 2026-12-24 | 2026-12-25 |
-| [#10070](https://github.com/ROCm/aiter/pull/10070) | [ASM] [Bugfix] gfx950 fmha_v3 fwd hd256 bf16 group: end the ... | @alexioslyrakis-amd | merged | 2026-12-21 | 2026-12-25 |
-| [#7667](https://github.com/ROCm/aiter/pull/7667) | [FlyDSL] [gfx1250] Batched mxfp8 GEMM fused-quant epilogue: ... | @yhl-amd | merged | 2026-11-09 | 2026-12-25 |
-| [#6692](https://github.com/ROCm/aiter/pull/6692) | [CK] [Bugfix] FMoE tuner: use all sources for shapes FlyDSL ... | @tc3oliver | merged | 2026-10-20 | 2026-12-25 |
-| [#6693](https://github.com/ROCm/aiter/pull/6693) | [Config] Qwen3.8-Flash-Next FP8 fused-MoE tuned configs for ... | @tc3oliver | merged | 2026-10-20 | 2026-12-25 |
-| [#6445](https://github.com/ROCm/aiter/pull/6445) | [Triton/Gluon] Gluon PA decode: ragged (varlen) query suppor... | @andrei-kochin | merged | 2026-10-12 | 2026-12-24 |
-| [#10020](https://github.com/ROCm/aiter/pull/10020) | [OPUS] fix(bf16): fix fp32_to_bf16 rm=1 shift precedence and... | @djsaunde | merged | 2026-12-21 | 2026-12-24 |
-| [#10062](https://github.com/ROCm/aiter/pull/10062) | [CK] deterministic gemm ck cohere | @Chi-Chu319 | merged | 2026-12-21 | 2026-12-24 |
-| [#9931](https://github.com/ROCm/aiter/pull/9931) | [Triton/Gluon] [Bugfix] Support non-power-of-two head dimens... | @klin-amd | merged | 2026-12-18 | 2026-12-24 |
-| [#8717](https://github.com/ROCm/aiter/pull/8717) | [Triton/Gluon] bench_fused_indexed_gated_residual: time the ... | @Shan2L | merged | 2026-11-26 | 2026-12-24 |
-| [#8362](https://github.com/ROCm/aiter/pull/8362) | [Triton/Gluon] Opt gptoss120b long context attention | @Emmanuel0612 | merged | 2026-11-20 | 2026-12-24 |
-| [#7628](https://github.com/ROCm/aiter/pull/7628) | [Triton/Gluon] [Config] Tune gfx1151 gemm_a16w16 for 18 N/K ... | @klin-amd | merged | 2026-11-08 | 2026-12-24 |
-| [#10105](https://github.com/ROCm/aiter/pull/10105) | [Triton/Gluon] [Bugfix] Launch _quant_fused_add_rmsnorm_kern... | @jgong5 | merged | 2026-12-22 | 2026-12-24 |
-| [#7627](https://github.com/ROCm/aiter/pull/7627) | [Triton/Gluon] [Config] Add gfx1150 batched_gemm_a16w16 conf... | @klin-amd | merged | 2026-11-08 | 2026-12-24 |
-| [#9582](https://github.com/ROCm/aiter/pull/9582) | [HIP] [ASM] feat(mha): paged KV and sliding window for the g... | @fangche123 | merged | 2026-12-11 | 2026-12-24 |
-| [#10015](https://github.com/ROCm/aiter/pull/10015) | [ASM] [Bugfix] Use RTNE for gfx942 FP16 FMHA v3 backward | @slippedJim | merged | 2026-12-21 | 2026-12-24 |
-| [#8217](https://github.com/ROCm/aiter/pull/8217) | [HIP] [JIT] develop=True ops launch on their tensors' device... | @jcaraban | merged | 2026-11-18 | 2026-12-24 |
-| [#10210](https://github.com/ROCm/aiter/pull/10210) | [FlyDSL] Revert #8057 –[gfx1250] Fused SwiGLU and MXFP8 gate... | @yadaish | merged | 2026-12-24 | 2026-12-24 |
-| [#7979](https://github.com/ROCm/aiter/pull/7979) | [OPUS] [CK] [HIP] Add opus mxfp4 bpreshuffle nt gemm | @Fyzyukk | merged | 2026-11-15 | 2026-12-24 |
-| [#10094](https://github.com/ROCm/aiter/pull/10094) | [HIP] [Triton/Gluon] [Feature] Round biased grouped Top-K we... | @yzhou103 | merged | 2026-12-22 | 2026-12-24 |
-| [#10116](https://github.com/ROCm/aiter/pull/10116) | [Config] [Perf] Tuned MoE gate and small-M LM head GEMM rows... | @ZLkanyo009 | merged | 2026-12-22 | 2026-12-24 |
 
 ## atom (Active Development)
-Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
+Repo: `ROCm/ATOM` | Last collected: 2026-12-29T16:04:00Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#4705](https://github.com/ROCm/ATOM/pull/4705) | [Mono] AOT-preload the mono runners' kernels (V4.1, Kimi-K3,... | @coderfeli | open | 2026-12-21 | 2026-12-28 |
-| [#4852](https://github.com/ROCm/ATOM/pull/4852) | [Mooncake Store] Drop superseded state images once the Store... | @yitingw1 | open | 2026-12-26 | 2026-12-28 |
-| [#4848](https://github.com/ROCm/ATOM/pull/4848) | [rl] DeepSeek-V4.1: LoRA adapters on the attention and the s... | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
-| [#4900](https://github.com/ROCm/ATOM/pull/4900) | perf(pp): ATOM_PP_HEAD_STEP_LAUNCH=1, the PP head launches o... | @whx-sjtu | open | 2026-12-28 | 2026-12-28 |
-| [#4898](https://github.com/ROCm/ATOM/pull/4898) | perf(pp): ATOM_PP_IPC_SLOTS sets the IPC ring's slot count (... | @whx-sjtu | open | 2026-12-28 | 2026-12-28 |
-| [#4903](https://github.com/ROCm/ATOM/pull/4903) | [sched] ATOM_PREFILL_SHORTEST_FIRST_MAX_WAIT_S: a bound on t... | @whx-sjtu | open | 2026-12-28 | 2026-12-28 |
-| [#3446](https://github.com/ROCm/ATOM/pull/3446) | perf(dsv4): run the shared expert's SwiGLU and MXFP8 quant i... | @yhl-amd | open | 2026-11-16 | 2026-12-28 |
-| [#4883](https://github.com/ROCm/ATOM/pull/4883) | Graph capture: do not wait on nccl2's watchdog (torch >= 2.1... | @yitingw1 | open | 2026-12-28 | 2026-12-28 |
-| [#4901](https://github.com/ROCm/ATOM/pull/4901) | [CI] Collect GPU traces and input shapes for DeepSeek and Qw... | @mengfei-jiang | open | 2026-12-28 | 2026-12-28 |
-| [#4704](https://github.com/ROCm/ATOM/pull/4704) | [Offload] Retire a session's superseded CPU state images (LM... | @ZhangLirong-amd | open | 2026-12-21 | 2026-12-28 |
-| [#4405](https://github.com/ROCm/ATOM/pull/4405) | fix(pd): a Mooncake producer reclaims a finished request dec... | @ZhangLirong-amd | open | 2026-12-10 | 2026-12-28 |
-| [#4835](https://github.com/ROCm/ATOM/pull/4835) | [CI] Collect GPU traces and input shapes for DeepSeek accura... | @Liang-jianhao97 | open | 2026-12-25 | 2026-12-28 |
-| [#4902](https://github.com/ROCm/ATOM/pull/4902) | [dist] Keep userptr memory in workers whose RCCL collectives... | @xysheng-AMD | open | 2026-12-28 | 2026-12-28 |
-| [#4642](https://github.com/ROCm/ATOM/pull/4642) | perf(postprocess): carry sampled ids and logprobs on D2HQueu... | @JiaoliangYu | open | 2026-12-18 | 2026-12-28 |
+| [#4984](https://github.com/ROCm/ATOM/pull/4984) | fix(sglang): a new DeepSeek-V4 request no longer zeroes a KV... | @yitingw1 | open | 2026-12-29 | 2026-12-29 |
+| [#4914](https://github.com/ROCm/ATOM/pull/4914) | MegaMoE: run SiTUv2 experts (Kimi-K3) on --moe-backend mega | @yitingw1 | open | 2026-12-29 | 2026-12-29 |
+| [#4966](https://github.com/ROCm/ATOM/pull/4966) | fix(pd): give back a prefill's source with pipeline stages a... | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4925](https://github.com/ROCm/ATOM/pull/4925) | pp: prefill token graphs on a pipeline stage (ATOM_PP_PREFIL... | @whx-sjtu | open | 2026-12-29 | 2026-12-29 |
+| [#4976](https://github.com/ROCm/ATOM/pull/4976) | KV offload: the engine can start and stop its own LMCache MP... | @ZhangLirong-amd | open | 2026-12-29 | 2026-12-29 |
+| [#4960](https://github.com/ROCm/ATOM/pull/4960) | fix(offload): a Store load leaves whole and, after a wait, r... | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4937](https://github.com/ROCm/ATOM/pull/4937) | fix(pd): give an old request no KV after a prefill restart | @Jasen2201 | draft | 2026-12-29 | 2026-12-29 |
+| [#4987](https://github.com/ROCm/ATOM/pull/4987) | [Offload] Keep a Store save over TCP from waiting for slots ... | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4954](https://github.com/ROCm/ATOM/pull/4954) | [Mooncake Store] Quarantine a buffer whose transfer is not k... | @Jasen2201 | draft | 2026-12-29 | 2026-12-29 |
+| [#4705](https://github.com/ROCm/ATOM/pull/4705) | [Mono] AOT-preload the mono runners' kernels (V4.1, Kimi-K3,... | @coderfeli | open | 2026-12-21 | 2026-12-29 |
+| [#3572](https://github.com/ROCm/ATOM/pull/3572) | feat(moriio): push only the blocks past the prefix the decod... | @Jasen2201 | open | 2026-11-19 | 2026-12-29 |
+| [#4902](https://github.com/ROCm/ATOM/pull/4902) | [dist] Keep userptr memory in workers whose RCCL collectives... | @xysheng-AMD | open | 2026-12-28 | 2026-12-29 |
+| [#4929](https://github.com/ROCm/ATOM/pull/4929) | [Offload] A transfer whose submit raised never runs later | @yitingw1 | open | 2026-12-29 | 2026-12-29 |
+| [#4704](https://github.com/ROCm/ATOM/pull/4704) | [Offload] Demote a session's superseded CPU state images (LM... | @ZhangLirong-amd | open | 2026-12-21 | 2026-12-29 |
+| [#4700](https://github.com/ROCm/ATOM/pull/4700) | [gfx1250] MXFP4 MoE: IOD-placed FlyDSL experts with EPLB | @yhl-amd | open | 2026-12-21 | 2026-12-29 |
+| [#4405](https://github.com/ROCm/ATOM/pull/4405) | fix(pd): a Mooncake producer reclaims a finished request dec... | @ZhangLirong-amd | open | 2026-12-10 | 2026-12-29 |
+| [#4785](https://github.com/ROCm/ATOM/pull/4785) | feat(dp): --dp-share-cache-lockstep also applies to a UMBP s... | @ChengYM5685 | open | 2026-12-24 | 2026-12-29 |
+| [#4928](https://github.com/ROCm/ATOM/pull/4928) | [MTP] Sample the drafts of sampled requests, verify them by ... | @yitingw1 | open | 2026-12-29 | 2026-12-29 |
+| [#4927](https://github.com/ROCm/ATOM/pull/4927) | fix(v4): padding requests write nothing through state slot 0... | @yitingw1 | open | 2026-12-29 | 2026-12-29 |
+| [#4725](https://github.com/ROCm/ATOM/pull/4725) | [Offload] Publish prompt blocks only and cap state images pe... | @ZhangLirong-amd | open | 2026-12-22 | 2026-12-29 |
+| [#3551](https://github.com/ROCm/ATOM/pull/3551) | feat(moriio): move ReplaySSM records and cursor with the lin... | @Jasen2201 | open | 2026-11-19 | 2026-12-29 |
+| [#4953](https://github.com/ROCm/ATOM/pull/4953) | [Benchmarks] Add paired multimodal and agent evaluations | @jiayyu | open | 2026-12-29 | 2026-12-29 |
+| [#4835](https://github.com/ROCm/ATOM/pull/4835) | [CI] Collect GPU traces and input shapes for DeepSeek accura... | @Liang-jianhao97 | open | 2026-12-25 | 2026-12-29 |
+| [#4816](https://github.com/ROCm/ATOM/pull/4816) | feat(memory): measured KV memory plan and PP stage memory ad... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4125](https://github.com/ROCm/ATOM/pull/4125) | [Model] Add multi-family DFlash2 speculative decoding | @ZhangDanyang-AMD | open | 2026-12-03 | 2026-12-29 |
+| [#4979](https://github.com/ROCm/ATOM/pull/4979) | [AtomRL] Add BF16 delta weight sync and initial update verif... | @MeiFei-May | draft | 2026-12-29 | 2026-12-29 |
+| [#4930](https://github.com/ROCm/ATOM/pull/4930) | Mooncake Store: store KV when HBM is about to evict it (ATOM... | @yitingw1 | open | 2026-12-29 | 2026-12-29 |
+| [#4793](https://github.com/ROCm/ATOM/pull/4793) | EAGLE/MTP draft, LM head TP pick: fewer launches around the ... | @ZhiweiYan-96 | open | 2026-12-24 | 2026-12-29 |
+| [#3725](https://github.com/ROCm/ATOM/pull/3725) | fix(pd): raise the RLIMIT_MEMLOCK soft limit to the hard lim... | @Jasen2201 | open | 2026-11-23 | 2026-12-29 |
+| [#4973](https://github.com/ROCm/ATOM/pull/4973) | Metrics: P/D send phases and engine GC pauses | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4809](https://github.com/ROCm/ATOM/pull/4809) | feat(pd): a [PD-SEND] line per Mooncake producer rank every ... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#3479](https://github.com/ROCm/ATOM/pull/3479) | fix(pd): apply the decode reserve to every P/D receive | @Jasen2201 | open | 2026-11-17 | 2026-12-29 |
+| [#4822](https://github.com/ROCm/ATOM/pull/4822) | feat(pd): ATOM_PD_SLOT_WRITE_READY orders a slot write after... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4216](https://github.com/ROCm/ATOM/pull/4216) | feat(mesh): a store vLLM engines share is declared to the ro... | @wanzhenchn | open | 2026-12-04 | 2026-12-29 |
+| [#4817](https://github.com/ROCm/ATOM/pull/4817) | feat(scheduler): free a finished P/D source's unread prefix ... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4968](https://github.com/ROCm/ATOM/pull/4968) | region graph: a replayed region may write the next segment's... | @ZLkanyo009 | open | 2026-12-29 | 2026-12-29 |
+| [#4814](https://github.com/ROCm/ATOM/pull/4814) | feat(dp): least_kv DP routing by request slots and KV pool f... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4812](https://github.com/ROCm/ATOM/pull/4812) | feat(engine): send a finished step's stream outputs before f... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4573](https://github.com/ROCm/ATOM/pull/4573) | perf(replayssm): enable mm verify route on MI308X cache-32 p... | @zovonoir | open | 2026-12-17 | 2026-12-29 |
+| [#4971](https://github.com/ROCm/ATOM/pull/4971) | MiniMax-M3: the TP 1 norm in front of an MXFP8 linear on a F... | @ZLkanyo009 | open | 2026-12-29 | 2026-12-29 |
+| [#4967](https://github.com/ROCm/ATOM/pull/4967) | MiniMax-M3: the gfx1250 prefill's block selection, one wave ... | @ZLkanyo009 | open | 2026-12-29 | 2026-12-29 |
+| [#4821](https://github.com/ROCm/ATOM/pull/4821) | feat(pp): opt-in runner-side last-stage reports and stage KV... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4820](https://github.com/ROCm/ATOM/pull/4820) | feat(pp): opt-in lean PP head loop (lagged forward reply, on... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4850](https://github.com/ROCm/ATOM/pull/4850) | [atomrl] GRPOPerf: Qwen3-32B and Qwen3-235B-A22B cases, two ... | @xysheng-AMD | open | 2026-12-26 | 2026-12-29 |
+| [#4819](https://github.com/ROCm/ATOM/pull/4819) | feat(runtime): host waits on GPU events that can sleep inste... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4818](https://github.com/ROCm/ATOM/pull/4818) | feat(offload): lmcache_mp switches to keep event work off th... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#3990](https://github.com/ROCm/ATOM/pull/3990) | fix(pd): MoRIIO transfers wait for the forwards that write t... | @Yuechguo | draft | 2026-11-30 | 2026-12-29 |
+| [#4978](https://github.com/ROCm/ATOM/pull/4978) | Send the deferred step output before launching the next draf... | @ZhiweiYan-96 | open | 2026-12-29 | 2026-12-29 |
+| [#4572](https://github.com/ROCm/ATOM/pull/4572) | perf(qsa): tune MI308X 80-CU decode kv_splits and allow L1 K... | @zovonoir | open | 2026-12-17 | 2026-12-29 |
+| [#4810](https://github.com/ROCm/ATOM/pull/4810) | fix(pp): number block-table deltas and send them over the PP... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4807](https://github.com/ROCm/ATOM/pull/4807) | feat(pd): send process notifier thread, 1 ms switch interval... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4824](https://github.com/ROCm/ATOM/pull/4824) | feat(offload): PP head sends Store loads ahead to later stag... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4761](https://github.com/ROCm/ATOM/pull/4761) | [API server] Keep prompt ids out of the GC | @ganyi1996ppo | open | 2026-12-23 | 2026-12-29 |
+| [#4815](https://github.com/ROCm/ATOM/pull/4815) | feat(scheduler): soft seat cap for new admissions (ATOM_MNS_... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4933](https://github.com/ROCm/ATOM/pull/4933) | scheduler: log a preemption | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4823](https://github.com/ROCm/ATOM/pull/4823) | feat(offload): OFFLOAD_KEEP_UNALIGNED_HIT keeps a tier hit b... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4813](https://github.com/ROCm/ATOM/pull/4813) | feat(metrics): count graph-replayed and eager forwards | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#4936](https://github.com/ROCm/ATOM/pull/4936) | metrics: one log line per target forward (ATOM_FORWARD_LAUNC... | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4811](https://github.com/ROCm/ATOM/pull/4811) | fix(prefill-delayer): do not repeat a DP group prefill tick ... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#3992](https://github.com/ROCm/ATOM/pull/3992) | feat(kimi-k3.1): land a PP stage's MLA token rows on a DCP d... | @MengqingCao | open | 2026-11-30 | 2026-12-29 |
+| [#3196](https://github.com/ROCm/ATOM/pull/3196) | fix(scheduler): a DP prefill rank whose cost sets the step's... | @PerryZhang01 | open | 2026-11-11 | 2026-12-29 |
+| [#4278](https://github.com/ROCm/ATOM/pull/4278) | fix(qwen4_exp): gate QSA FlyDSL dispatch on AITER's public s... | @zovonoir | open | 2026-12-07 | 2026-12-29 |
+| [#4981](https://github.com/ROCm/ATOM/pull/4981) | perf(lm_head): DP all2all logits exchange through aiter's al... | @TennyWang1223 | open | 2026-12-29 | 2026-12-29 |
+| [#4363](https://github.com/ROCm/ATOM/pull/4363) | feat(mesh): agentic prices a load from the store and caps a ... | @wanzhenchn | open | 2026-12-09 | 2026-12-29 |
+| [#4362](https://github.com/ROCm/ATOM/pull/4362) | feat(mesh): a worker's KV event sources can be declared to t... | @wanzhenchn | open | 2026-12-09 | 2026-12-29 |
+| [#4217](https://github.com/ROCm/ATOM/pull/4217) | feat(mesh): a declared store's key rule is held to its reade... | @wanzhenchn | open | 2026-12-04 | 2026-12-29 |
+| [#4956](https://github.com/ROCm/ATOM/pull/4956) | [Mooncake Store] Opt-in HTTP metrics of every worker's Store... | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4974](https://github.com/ROCm/ATOM/pull/4974) | fix(utils): the AITER JIT check skips a stand-in config itse... | @whx-sjtu | open | 2026-12-29 | 2026-12-29 |
+| [#4972](https://github.com/ROCm/ATOM/pull/4972) | fix(dspark): one-dimensional draft positions pass through as... | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4955](https://github.com/ROCm/ATOM/pull/4955) | [P/D] pd_admission on a MoRIIO decode | @Jasen2201 | open | 2026-12-29 | 2026-12-29 |
+| [#4579](https://github.com/ROCm/ATOM/pull/4579) | Kimi-K3.1: the remaining ATOM perf changes from the optimiza... | @whx-sjtu | open | 2026-12-17 | 2026-12-29 |
+| [#4690](https://github.com/ROCm/ATOM/pull/4690) | docs(weight_cache): document weight sharing and checkpoint c... | @HaonanWang98 | open | 2026-12-21 | 2026-12-29 |
+| [#4790](https://github.com/ROCm/ATOM/pull/4790) | [Offload] DSV4: do not refuse SLOT loads while earlier loads... | @yitingw1 | open | 2026-12-24 | 2026-12-29 |
+| [#4348](https://github.com/ROCm/ATOM/pull/4348) | Engine tracepoints: P/D, PP and offload notes an external pr... | @Jasen2201 | open | 2026-12-09 | 2026-12-29 |
+| [#4872](https://github.com/ROCm/ATOM/pull/4872) | [atomrl] Keep userptr memory in ATOM replicas and teachers t... | @xysheng-AMD | open | 2026-12-27 | 2026-12-29 |
+| [#4866](https://github.com/ROCm/ATOM/pull/4866) | loader: unloaded_param_names names a packed parameter's miss... | @ZhangDanyang-AMD | draft | 2026-12-27 | 2026-12-29 |
+| [#4865](https://github.com/ROCm/ATOM/pull/4865) | [DFlash2] One layer-stride check for the multi-layer context... | @ZhangDanyang-AMD | draft | 2026-12-27 | 2026-12-29 |
+| [#4864](https://github.com/ROCm/ATOM/pull/4864) | [DFlash2] Reuse the DSpark base's block_backbone and prepare... | @ZhangDanyang-AMD | draft | 2026-12-27 | 2026-12-29 |
+| [#4630](https://github.com/ROCm/ATOM/pull/4630) | fix(pd): enable early handoff with multi-worker API servers ... | @JiaoliangYu | open | 2026-12-18 | 2026-12-29 |
+| [#4946](https://github.com/ROCm/ATOM/pull/4946) | [Muse Spark] gfx1250: DFlash2 window attention in Triton, se... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4959](https://github.com/ROCm/ATOM/pull/4959) | perf(logprobs): avoid gathering the whole vocabulary for ide... | @Lzeray | open | 2026-12-29 | 2026-12-29 |
+| [#4945](https://github.com/ROCm/ATOM/pull/4945) | [Muse Spark] DFlash2: sample the draft in the candidate walk | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4932](https://github.com/ROCm/ATOM/pull/4932) | api server: end a streamed request when its client leaves | @Jasen2201 | draft | 2026-12-29 | 2026-12-29 |
+| [#4977](https://github.com/ROCm/ATOM/pull/4977) | feat(glm5.4): KV offload to host memory (lmcache_offload, lm... | @carlushuang | draft | 2026-12-29 | 2026-12-29 |
+| [#4860](https://github.com/ROCm/ATOM/pull/4860) | feat(glm5.4): GLM-5.4 (GlmLoopForConditionalGeneration), tex... | @carlushuang | draft | 2026-12-27 | 2026-12-29 |
+| [#4907](https://github.com/ROCm/ATOM/pull/4907) | fix(qwen3_5_vl): keep vision attention within one frame | @jgong5 | open | 2026-12-29 | 2026-12-29 |
+| [#4908](https://github.com/ROCm/ATOM/pull/4908) | [atomesh] kv_aware routing for prefill and regular pools: th... | @Yuechguo | open | 2026-12-29 | 2026-12-29 |
+| [#4931](https://github.com/ROCm/ATOM/pull/4931) | DP LM head calibration: time a losing count again before bel... | @MeiFei-May | open | 2026-12-29 | 2026-12-29 |
+| [#4941](https://github.com/ROCm/ATOM/pull/4941) | feat(spec): ATOM_SPEC_BLOCK_VERIFY forces block verification... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4942](https://github.com/ROCm/ATOM/pull/4942) | [Muse Spark] Split the QKVG projection with torch.split | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4943](https://github.com/ROCm/ATOM/pull/4943) | [Muse Spark] gfx1250: FP8 KV cache on AITER's head-major FP8... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4944](https://github.com/ROCm/ATOM/pull/4944) | [Muse Spark] gfx1250: lm_head on AITER's tuned BF16 GEMM, bf... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4947](https://github.com/ROCm/ATOM/pull/4947) | [Muse Spark] gfx1250: fused residual gate, split-router top-... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4948](https://github.com/ROCm/ATOM/pull/4948) | [Muse Spark] gfx1250 EP: hand the experts the top-k ids, com... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4949](https://github.com/ROCm/ATOM/pull/4949) | [Muse Spark] gfx1250 MoE entry: router and pre_expert_proj a... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4950](https://github.com/ROCm/ATOM/pull/4950) | [Muse Spark] gfx1250: load prefill kernels on every rank bef... | @amd-ruitang3 | open | 2026-12-29 | 2026-12-29 |
+| [#4969](https://github.com/ROCm/ATOM/pull/4969) | [AtomRL] Protect the last committed Ray checkpoint from prun... | @ZhangDanyang-AMD | open | 2026-12-29 | 2026-12-29 |
+| [#4975](https://github.com/ROCm/ATOM/pull/4975) | fix(state): rebuild draft windows for cached shared-pool pre... | @wuyl1 | draft | 2026-12-29 | 2026-12-29 |
+| [#3831](https://github.com/ROCm/ATOM/pull/3831) | perf(deepseek-v41): capture quantized prefill attention prep... | @yzhou103 | open | 2026-11-25 | 2026-12-29 |
+| [#4538](https://github.com/ROCm/ATOM/pull/4538) | feat(moe): dump per-forward EP expert loads and correlate th... | @amd-ruitang3 | open | 2026-12-16 | 2026-12-29 |
+| [#4848](https://github.com/ROCm/ATOM/pull/4848) | [rl] DeepSeek-V4.1: LoRA adapters on the attention and the s... | @xysheng-AMD | open | 2026-12-26 | 2026-12-29 |
+| [#3298](https://github.com/ROCm/ATOM/pull/3298) | test: cover PR welcome CI label table | @gyohuangxin | open | 2026-11-13 | 2026-12-29 |
+| [#4359](https://github.com/ROCm/ATOM/pull/4359) | test(ci-gate): tracked_files works on a copy of the tree wit... | @PerryZhang01 | open | 2026-12-09 | 2026-12-29 |
+| [#3790](https://github.com/ROCm/ATOM/pull/3790) | docs(recipes): MiniMax-M3.1 TP4 AgentX opt-in flags and the ... | @ganyi1996ppo | open | 2026-11-24 | 2026-12-29 |
+| [#4952](https://github.com/ROCm/ATOM/pull/4952) | MiniMax-M3 indexer CP: dealt scorer workgroups, and the cand... | @gbyu-amd | draft | 2026-12-29 | 2026-12-29 |
+| [#4808](https://github.com/ROCm/ATOM/pull/4808) | feat(h2d): optional zero-copy scatter from the pinned packed... | @MengqingCao | open | 2026-12-25 | 2026-12-29 |
+| [#3188](https://github.com/ROCm/ATOM/pull/3188) | perf(engram): tune quantized UVA lookup geometry on gfx1250 | @amd-ruitang3 | open | 2026-11-11 | 2026-12-29 |
+| [#4174](https://github.com/ROCm/ATOM/pull/4174) | [atomesh] share_cache routing for prefill and regular pools;... | @Yuechguo | open | 2026-12-04 | 2026-12-29 |
+| [#4186](https://github.com/ROCm/ATOM/pull/4186) | [Muse][Perf] Integrate the gfx1250 AITER and FlyDSL operator... | @junhaha666 | draft | 2026-12-04 | 2026-12-29 |
+| [#3861](https://github.com/ROCm/ATOM/pull/3861) | feat(mesh): charge non-streaming single-worker prefill, rele... | @MengqingCao | open | 2026-11-25 | 2026-12-29 |
+| [#3860](https://github.com/ROCm/ATOM/pull/3860) | feat(mesh): charge ext-proc single-worker streaming prefill | @MengqingCao | open | 2026-11-25 | 2026-12-29 |
+| [#4897](https://github.com/ROCm/ATOM/pull/4897) | Carry the FP4 sparse-indexer planes over Mooncake P/D | @MengqingCao | open | 2026-12-28 | 2026-12-29 |
+| [#4886](https://github.com/ROCm/ATOM/pull/4886) | fix(review-pr): pin the fetch's git calls, refuse an unvoted... | @zufayu | open | 2026-12-28 | 2026-12-29 |
+| [#4784](https://github.com/ROCm/ATOM/pull/4784) | fix(offload): count a request once when it prefills to a chu... | @ChengYM5685 | open | 2026-12-24 | 2026-12-29 |
+| [#4608](https://github.com/ROCm/ATOM/pull/4608) | fix(engine): a rank that fails alone ends its process | @XiaobingSuper | open | 2026-12-18 | 2026-12-29 |
+| [#4191](https://github.com/ROCm/ATOM/pull/4191) | Support native eager mixed prefill and decode on DeepSeek V4... | @jiayyu | open | 2026-12-04 | 2026-12-29 |
+| [#4768](https://github.com/ROCm/ATOM/pull/4768) | [SGL ATOM] Upgrade SGLang to 1.0.0 | @zhangxinyuanliuhengyu | open | 2026-12-23 | 2026-12-29 |
+| [#2274](https://github.com/ROCm/ATOM/pull/2274) | [atom-rl] Enable Rollout Router Replay (R3) | @sudhu2k | open | 2026-09-17 | 2026-12-29 |
+| [#4676](https://github.com/ROCm/ATOM/pull/4676) | [BugFix] multimodal_cache_seed: hash only the image spans of... | @Perch-Terminal-AI | open | 2026-12-21 | 2026-12-29 |
+| [#4635](https://github.com/ROCm/ATOM/pull/4635) | perf(engram): skip redundant per-layer sync events when stag... | @JiaoliangYu | open | 2026-12-18 | 2026-12-29 |
+| [#3971](https://github.com/ROCm/ATOM/pull/3971) |  fix(moe): run 128x128 block-FP8 experts on aiter's Triton M... | @hubertlu-tw | open | 2026-11-30 | 2026-12-29 |
+| [#4884](https://github.com/ROCm/ATOM/pull/4884) | [AtomRL] Add opt-in GSPO loss and token-weighted clipping me... | @MeiFei-May | open | 2026-12-28 | 2026-12-29 |
+| [#4885](https://github.com/ROCm/ATOM/pull/4885) | [gfx1250] Opt DeepSeek-V4.1 MXFP8 projections into AITER GEM... | @Zzz9990 | open | 2026-12-28 | 2026-12-29 |
+| [#4895](https://github.com/ROCm/ATOM/pull/4895) | fix(attention): read the MHA cache through kernel-page table... | @ZhangLirong-amd | open | 2026-12-28 | 2026-12-29 |
+| [#4901](https://github.com/ROCm/ATOM/pull/4901) | [CI] Collect GPU traces and input shapes for DeepSeek and Qw... | @mengfei-jiang | open | 2026-12-28 | 2026-12-29 |
+| [#4847](https://github.com/ROCm/ATOM/pull/4847) | [atomrl] DeepSeek-V4.1-Flash training model | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
 | [#4249](https://github.com/ROCm/ATOM/pull/4249) | [atomesh] share_cache: charge at selection; balance on the r... | @Yuechguo | open | 2026-12-06 | 2026-12-28 |
 | [#4787](https://github.com/ROCm/ATOM/pull/4787) | [gfx1250] DeepSeek-V4.1 model-isolated TP4/DEP4 serving reci... | @Wanzizhu | open | 2026-12-24 | 2026-12-28 |
-| [#4899](https://github.com/ROCm/ATOM/pull/4899) | perf(kimi_k3): K3.1 prefill hooks kvbq, vgate, ofp8 and the ... | @whx-sjtu | open | 2026-12-28 | 2026-12-28 |
-| [#4850](https://github.com/ROCm/ATOM/pull/4850) | [atomrl] GRPOPerf: Qwen3-32B and Qwen3-235B-A22B cases, two ... | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
-| [#4635](https://github.com/ROCm/ATOM/pull/4635) | perf(engram): skip redundant per-layer sync events when stag... | @JiaoliangYu | open | 2026-12-18 | 2026-12-28 |
-| [#4847](https://github.com/ROCm/ATOM/pull/4847) | [atomrl] DeepSeek-V4.1-Flash training model | @xysheng-AMD | open | 2026-12-26 | 2026-12-28 |
-| [#4879](https://github.com/ROCm/ATOM/pull/4879) | [Kimi-K3.1] PP8 prefill on k3/perf: PP compile-cache key, si... | @whx-sjtu | open | 2026-12-28 | 2026-12-28 |
 | [#3882](https://github.com/ROCm/ATOM/pull/3882) | [gfx1250] Mxfp4 MoE: shuffle weight and scale with moe_shuff... | @Boss2002n | open | 2026-11-26 | 2026-12-28 |
 | [#4880](https://github.com/ROCm/ATOM/pull/4880) | [Kimi-K3.1] PD decode node: DSpark block verify, one NoPE ro... | @whx-sjtu | open | 2026-12-28 | 2026-12-28 |
 | [#4414](https://github.com/ROCm/ATOM/pull/4414) | perf(moriio): move producer write servicing to a dedicated b... | @JiaoliangYu | open | 2026-12-10 | 2026-12-28 |
-| [#4897](https://github.com/ROCm/ATOM/pull/4897) | Carry the FP4 sparse-indexer planes over Mooncake P/D | @MengqingCao | open | 2026-12-28 | 2026-12-28 |
-| [#4668](https://github.com/ROCm/ATOM/pull/4668) | [AtomRL] Add Qwen3 DSpark RL draft co-training | @ZhangDanyang-AMD | open | 2026-12-20 | 2026-12-28 |
-| [#4895](https://github.com/ROCm/ATOM/pull/4895) | fix(attention): read the MHA cache through kernel-page table... | @ZhangLirong-amd | open | 2026-12-28 | 2026-12-28 |
-| [#4793](https://github.com/ROCm/ATOM/pull/4793) | EAGLE/MTP draft, LM head TP pick: fewer launches around the ... | @ZhiweiYan-96 | open | 2026-12-24 | 2026-12-28 |
-| [#4872](https://github.com/ROCm/ATOM/pull/4872) | [atomrl] Keep userptr memory in ATOM replicas and teachers t... | @xysheng-AMD | open | 2026-12-27 | 2026-12-28 |
-| [#4594](https://github.com/ROCm/ATOM/pull/4594) | aiter_mla: stage DCP prefill indexer key metadata through pe... | @ZhiweiYan-96 | open | 2026-12-17 | 2026-12-28 |
-| [#4788](https://github.com/ROCm/ATOM/pull/4788) | feat(eplb): slot_order remote_first, a GPU's slot order for ... | @ZhangLirong-amd | open | 2026-12-24 | 2026-12-28 |
-| [#4887](https://github.com/ROCm/ATOM/pull/4887) | [qwen38 mono] Pin the thread index in linear HC prefetch and... | @ZhangLirong-amd | open | 2026-12-28 | 2026-12-28 |
 | [#4894](https://github.com/ROCm/ATOM/pull/4894) | MegaMoE: tell aiter's early row sends how many rows every ra... | @qichu-yun | draft | 2026-12-28 | 2026-12-28 |
-| [#4278](https://github.com/ROCm/ATOM/pull/4278) | fix(qwen4_exp): gate QSA FlyDSL dispatch on AITER's public s... | @zovonoir | open | 2026-12-07 | 2026-12-28 |
-| [#4572](https://github.com/ROCm/ATOM/pull/4572) | perf(qsa): tune MI308X 80-CU decode kv_splits and allow L1 K... | @zovonoir | open | 2026-12-17 | 2026-12-28 |
-| [#4573](https://github.com/ROCm/ATOM/pull/4573) | perf(replayssm): resolve gfx942 factorized T<=4 verify per p... | @zovonoir | open | 2026-12-17 | 2026-12-28 |
 | [#4652](https://github.com/ROCm/ATOM/pull/4652) | [Perf] Batch digest encoding for KV Store lookup and renewal... | @ZhangLirong-amd | open | 2026-12-19 | 2026-12-28 |
-| [#4327](https://github.com/ROCm/ATOM/pull/4327) | fix(sglang): load Qwen4Exp checkpoints into the Native model | @zovonoir | open | 2026-12-08 | 2026-12-28 |
-| [#4579](https://github.com/ROCm/ATOM/pull/4579) | Kimi-K3.1: the remaining ATOM perf changes from the optimiza... | @whx-sjtu | open | 2026-12-17 | 2026-12-28 |
-| [#4761](https://github.com/ROCm/ATOM/pull/4761) | [API server] Keep prompt ids out of the GC | @ganyi1996ppo | open | 2026-12-23 | 2026-12-28 |
 | [#4627](https://github.com/ROCm/ATOM/pull/4627) | perf(spec): overlap post-reply drafter execution with Engine... | @JiaoliangYu | open | 2026-12-18 | 2026-12-28 |
-| [#4866](https://github.com/ROCm/ATOM/pull/4866) | loader: unloaded_param_names names a packed parameter's miss... | @ZhangDanyang-AMD | draft | 2026-12-27 | 2026-12-28 |
-| [#4865](https://github.com/ROCm/ATOM/pull/4865) | [DFlash2] One layer-stride check for the multi-layer context... | @ZhangDanyang-AMD | draft | 2026-12-27 | 2026-12-28 |
-| [#4864](https://github.com/ROCm/ATOM/pull/4864) | [DFlash2] Reuse the DSpark base's block_backbone and prepare... | @ZhangDanyang-AMD | draft | 2026-12-27 | 2026-12-28 |
-| [#4125](https://github.com/ROCm/ATOM/pull/4125) | [Model] Add multi-family DFlash2 speculative decoding | @ZhangDanyang-AMD | open | 2026-12-03 | 2026-12-28 |
-| [#4538](https://github.com/ROCm/ATOM/pull/4538) | feat(moe): dump per-forward EP expert loads and correlate th... | @amd-ruitang3 | open | 2026-12-16 | 2026-12-28 |
 | [#4571](https://github.com/ROCm/ATOM/pull/4571) | perf(qwen4_exp): unlock aiter FlyDSL QSA sparse prefill for ... | @zovonoir | open | 2026-12-17 | 2026-12-28 |
-| [#4785](https://github.com/ROCm/ATOM/pull/4785) | perf(dp): --dp-share-cache-lockstep also places requests ove... | @ChengYM5685 | open | 2026-12-24 | 2026-12-28 |
-| [#4891](https://github.com/ROCm/ATOM/pull/4891) | pool: number of fetch threads per rank as a setting (ATOM_PO... | @Jasen2201 | draft | 2026-12-28 | 2026-12-28 |
-| [#4890](https://github.com/ROCm/ATOM/pull/4890) | KV pool: admission, P/D landing and evictions in whole runs ... | @Jasen2201 | draft | 2026-12-28 | 2026-12-28 |
-| [#4889](https://github.com/ROCm/ATOM/pull/4889) | api server: end a streamed request when its client leaves | @Jasen2201 | draft | 2026-12-28 | 2026-12-28 |
-| [#4888](https://github.com/ROCm/ATOM/pull/4888) | scheduler: keep the DP balance floor across requests (ATOM_D... | @Jasen2201 | draft | 2026-12-28 | 2026-12-28 |
 | [#4842](https://github.com/ROCm/ATOM/pull/4842) | test(gpu): count only side-stream trials that staged the rac... | @MeiFei-May | open | 2026-12-25 | 2026-12-28 |
-| [#4886](https://github.com/ROCm/ATOM/pull/4886) | fix(review-pr): pin the fetch's git calls, refuse an unvoted... | @zufayu | open | 2026-12-28 | 2026-12-28 |
 | [#4871](https://github.com/ROCm/ATOM/pull/4871) | fix(fla_ops): read gate and beta views of fused_sigmoid_gati... | @johnodin99 | open | 2026-12-27 | 2026-12-28 |
 | [#4508](https://github.com/ROCm/ATOM/pull/4508) | feat(rdna4): gfx1201 enable in ATOM | @Zhu-Jingwen | open | 2026-12-15 | 2026-12-28 |
-| [#3831](https://github.com/ROCm/ATOM/pull/3831) | perf(deepseek-v41): capture quantized prefill attention prep... | @yzhou103 | open | 2026-11-25 | 2026-12-28 |
 | [#4783](https://github.com/ROCm/ATOM/pull/4783) | MiniMax-M3 indexer CP: candidate exchange inside the sparse ... | @qichu-yun | draft | 2026-12-24 | 2026-12-28 |
 | [#4825](https://github.com/ROCm/ATOM/pull/4825) | ParallelLMHead TP picks: argmax tiles and a one-launch winne... | @qichu-yun | draft | 2026-12-25 | 2026-12-28 |
-| [#2274](https://github.com/ROCm/ATOM/pull/2274) | [atom-rl] Enable Rollout Router Replay (R3) | @sudhu2k | open | 2026-09-17 | 2026-12-28 |
-| [#4885](https://github.com/ROCm/ATOM/pull/4885) | [gfx1250] Opt DeepSeek-V4.1 MXFP8 projections into AITER GEM... | @Zzz9990 | open | 2026-12-28 | 2026-12-28 |
-| [#4174](https://github.com/ROCm/ATOM/pull/4174) | [atomesh] share_cache routing for prefill and regular pools;... | @Yuechguo | open | 2026-12-04 | 2026-12-28 |
 | [#4677](https://github.com/ROCm/ATOM/pull/4677) | [grpc] Prefill pull: each rank reports the prefill it can ta... | @Yuechguo | draft | 2026-12-21 | 2026-12-28 |
-| [#4369](https://github.com/ROCm/ATOM/pull/4369) | Metrics: per-stage PP time, P/D send phases, deferred-free s... | @Jasen2201 | draft | 2026-12-09 | 2026-12-28 |
 | [#4639](https://github.com/ROCm/ATOM/pull/4639) | [Perf] Fast-path built-in integer IDs in the DSV4 page codec | @ZhangLirong-amd | open | 2026-12-18 | 2026-12-28 |
 | [#4878](https://github.com/ROCm/ATOM/pull/4878) | fix(linear): stop passing the MXFP4 output buffer as gemm_a4... | @zufayu | open | 2026-12-28 | 2026-12-28 |
 | [#4611](https://github.com/ROCm/ATOM/pull/4611) | perf(sglang): Qwen3.8-Flash-Next SP over SDMA: zero the sign... | @yicyang | open | 2026-12-18 | 2026-12-28 |
-| [#4348](https://github.com/ROCm/ATOM/pull/4348) | Engine tracepoints: per-request P/D and PP notes an external... | @Jasen2201 | open | 2026-12-09 | 2026-12-28 |
 | [#3910](https://github.com/ROCm/ATOM/pull/3910) | feat(mesh): serve P/D legs from ATOM standalone's Rust front... | @Yuechguo | open | 2026-11-26 | 2026-12-28 |
-| [#4810](https://github.com/ROCm/ATOM/pull/4810) | fix(pp): number block-table deltas and send them over the PP... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
 | [#4780](https://github.com/ROCm/ATOM/pull/4780) | [SGLang] Opt-in aiter fused GDN decode and MTP verify, with ... | @yicyang | draft | 2026-12-24 | 2026-12-28 |
-| [#4819](https://github.com/ROCm/ATOM/pull/4819) | feat(runtime): host waits on GPU events that can sleep inste... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4816](https://github.com/ROCm/ATOM/pull/4816) | feat(memory): measured KV memory plan and PP stage memory ad... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4884](https://github.com/ROCm/ATOM/pull/4884) | [AtomRL] Add opt-in GSPO loss and token-weighted clipping me... | @MeiFei-May | open | 2026-12-28 | 2026-12-28 |
-| [#4790](https://github.com/ROCm/ATOM/pull/4790) | [Offload] DSV4: SLOT loads of consecutive steps share one st... | @yitingw1 | open | 2026-12-24 | 2026-12-28 |
-| [#4815](https://github.com/ROCm/ATOM/pull/4815) | feat(scheduler): soft seat cap for new admissions (ATOM_MNS_... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4813](https://github.com/ROCm/ATOM/pull/4813) | feat(metrics): count graph-replayed and eager forwards | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4811](https://github.com/ROCm/ATOM/pull/4811) | fix(prefill-delayer): do not repeat a DP group prefill tick ... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4812](https://github.com/ROCm/ATOM/pull/4812) | feat(engine): send a finished step's stream outputs before f... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4809](https://github.com/ROCm/ATOM/pull/4809) | feat(pd): a [PD-SEND] line per Mooncake producer rank every ... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4700](https://github.com/ROCm/ATOM/pull/4700) | feat(eplb): support canonical-order expert migration for IOD... | @yhl-amd | open | 2026-12-21 | 2026-12-28 |
 | [#4192](https://github.com/ROCm/ATOM/pull/4192) | Replay DeepSeek V4 mixed prefill and decode with token graph... | @jiayyu | open | 2026-12-04 | 2026-12-28 |
-| [#4823](https://github.com/ROCm/ATOM/pull/4823) | feat(offload): OFFLOAD_KEEP_UNALIGNED_HIT keeps a tier hit b... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4808](https://github.com/ROCm/ATOM/pull/4808) | feat(h2d): optional zero-copy scatter from the pinned packed... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4822](https://github.com/ROCm/ATOM/pull/4822) | feat(pd): ATOM_PD_SLOT_WRITE_READY orders a slot write after... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4191](https://github.com/ROCm/ATOM/pull/4191) | Support native eager mixed prefill and decode on DeepSeek V4... | @jiayyu | open | 2026-12-04 | 2026-12-28 |
 | [#4653](https://github.com/ROCm/ATOM/pull/4653) | [Perf] Avoid redundant free-list work on fresh KV block allo... | @ZhangLirong-amd | open | 2026-12-19 | 2026-12-28 |
-| [#4814](https://github.com/ROCm/ATOM/pull/4814) | feat(dp): least_kv DP routing by request slots and KV pool f... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4824](https://github.com/ROCm/ATOM/pull/4824) | feat(offload): PP head sends Store loads ahead to later stag... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4818](https://github.com/ROCm/ATOM/pull/4818) | feat(offload): lmcache_mp switches to keep event work off th... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4807](https://github.com/ROCm/ATOM/pull/4807) | feat(pd): send process notifier thread, 1 ms switch interval... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4817](https://github.com/ROCm/ATOM/pull/4817) | feat(scheduler): free a finished P/D source's unread prefix ... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
 | [#4869](https://github.com/ROCm/ATOM/pull/4869) | [atomrl] Fix wrong labels in --lumen-cross-entropy at micro-... | @johnodin99 | open | 2026-12-27 | 2026-12-28 |
 | [#4713](https://github.com/ROCm/ATOM/pull/4713) | feat(mesh): dp_session decode prefix cache model and cost pl... | @MengqingCao | open | 2026-12-21 | 2026-12-28 |
 | [#4711](https://github.com/ROCm/ATOM/pull/4711) | feat(mesh): dp_session decode policy, a DP rank per session ... | @MengqingCao | open | 2026-12-21 | 2026-12-28 |
@@ -2450,20 +2484,13 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4714](https://github.com/ROCm/ATOM/pull/4714) | feat(mesh): dp_session --dp-session-late-bind, the decode ra... | @MengqingCao | open | 2026-12-21 | 2026-12-28 |
 | [#4712](https://github.com/ROCm/ATOM/pull/4712) | feat(mesh): dp_session --dp-session-sent-room and --dp-sessi... | @MengqingCao | open | 2026-12-21 | 2026-12-28 |
 | [#4553](https://github.com/ROCm/ATOM/pull/4553) | [atomrl] Enable DSV4-Flash FP8 GRPO with ATOM rollouts | @ZhuoBohang-AMD | open | 2026-12-16 | 2026-12-28 |
-| [#4821](https://github.com/ROCm/ATOM/pull/4821) | feat(pp): opt-in runner-side last-stage reports and stage KV... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4820](https://github.com/ROCm/ATOM/pull/4820) | feat(pp): opt-in lean PP head loop (lagged forward reply, on... | @MengqingCao | open | 2026-12-25 | 2026-12-28 |
-| [#4767](https://github.com/ROCm/ATOM/pull/4767) | [Offload] Mooncake Store on a DWDP P/D prefill: pack / unpac... | @yitingw1 | open | 2026-12-23 | 2026-12-28 |
 | [#4727](https://github.com/ROCm/ATOM/pull/4727) | perf(tokenizer): cache long text between added tokens in chu... | @ZhangLirong-amd | open | 2026-12-22 | 2026-12-28 |
-| [#4725](https://github.com/ROCm/ATOM/pull/4725) | [Offload] Publish prompt blocks only and cap state images pe... | @ZhangLirong-amd | open | 2026-12-22 | 2026-12-28 |
 | [#4792](https://github.com/ROCm/ATOM/pull/4792) | [AtomRL] Add opt-in GRESO pre-rollout selection for DAPO | @MeiFei-May | open | 2026-12-24 | 2026-12-28 |
 | [#4791](https://github.com/ROCm/ATOM/pull/4791) | [AtomRL] Consolidate duplicate training config definitions | @MeiFei-May | open | 2026-12-24 | 2026-12-28 |
 | [#4701](https://github.com/ROCm/ATOM/pull/4701) | feat(dsv41): fuse local MXFP8 shared experts into MegaMoE S1... | @yhl-amd | open | 2026-12-21 | 2026-12-28 |
-| [#4784](https://github.com/ROCm/ATOM/pull/4784) | fix(offload): count a request once when it prefills to a chu... | @ChengYM5685 | open | 2026-12-24 | 2026-12-28 |
 | [#4853](https://github.com/ROCm/ATOM/pull/4853) | recipes: Qwen4-35B MI308X TP1 TTFT/TPOT tuning recipe | @Luciacao | open | 2026-12-26 | 2026-12-28 |
 | [#4828](https://github.com/ROCm/ATOM/pull/4828) | [Kimi-K3.1] DSpark: the greedy Markov block under TP in one ... | @whx-sjtu | open | 2026-12-25 | 2026-12-27 |
-| [#4630](https://github.com/ROCm/ATOM/pull/4630) | fix(pd): enable early handoff with multi-worker API servers ... | @JiaoliangYu | open | 2026-12-18 | 2026-12-27 |
 | [#4385](https://github.com/ROCm/ATOM/pull/4385) | [DeepSeek V4.1][gfx942] Fuse Decode BF16 grouped output proj... | @TianHao65 | open | 2026-12-10 | 2026-12-27 |
-| [#4860](https://github.com/ROCm/ATOM/pull/4860) | feat(glm5.4): GLM-5.4 (GlmLoopForConditionalGeneration), tex... | @carlushuang | draft | 2026-12-27 | 2026-12-27 |
 | [#4837](https://github.com/ROCm/ATOM/pull/4837) | feat(mesh): vLLM PD late decode leg with router-picked DP ra... | @whx-sjtu | draft | 2026-12-25 | 2026-12-26 |
 | [#4806](https://github.com/ROCm/ATOM/pull/4806) | fix(sglang-plugin): MHA prefill with a prefix faults; graph ... | @junyyang-amd | open | 2026-12-25 | 2026-12-26 |
 | [#4826](https://github.com/ROCm/ATOM/pull/4826) | [Kimi-K3.1] GDN spec decode: the metadata tail in one launch... | @whx-sjtu | open | 2026-12-25 | 2026-12-26 |
@@ -2482,16 +2509,10 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4710](https://github.com/ROCm/ATOM/pull/4710) | feat(mesh): opt-in pull-after-prefill dispatch for vLLM Moon... | @MengqingCao | open | 2026-12-21 | 2026-12-25 |
 | [#4805](https://github.com/ROCm/ATOM/pull/4805) | perf(deepseek_v4): gather MoE rows in MXFP8 when aiter takes... | @zufayu | draft | 2026-12-25 | 2026-12-25 |
 | [#4797](https://github.com/ROCm/ATOM/pull/4797) | perf(tbo): cap RCCL channels for DeepSeek-V4 DPA TBO on gfx9... | @zufayu | open | 2026-12-24 | 2026-12-25 |
-| [#4216](https://github.com/ROCm/ATOM/pull/4216) | feat(mesh): a store vLLM engines share is declared to the ro... | @wanzhenchn | open | 2026-12-04 | 2026-12-25 |
 | [#4451](https://github.com/ROCm/ATOM/pull/4451) | feat(mesh): atomesh-mocker calibrate, service-time tables fi... | @wanzhenchn | draft | 2026-12-12 | 2026-12-25 |
-| [#4768](https://github.com/ROCm/ATOM/pull/4768) | [SGL ATOM] Upgrade SGLang to 1.0.0 | @zhangxinyuanliuhengyu | open | 2026-12-23 | 2026-12-25 |
-| [#4217](https://github.com/ROCm/ATOM/pull/4217) | feat(mesh): a declared store's key rule is held to its reade... | @wanzhenchn | open | 2026-12-04 | 2026-12-25 |
-| [#4363](https://github.com/ROCm/ATOM/pull/4363) | feat(mesh): agentic prices a load from the store and caps a ... | @wanzhenchn | open | 2026-12-09 | 2026-12-25 |
 | [#4781](https://github.com/ROCm/ATOM/pull/4781) | recipes: GLM-5.3 AgentX on MI355X, single node C1-C16 (seven... | @ZhiweiYan-96 | open | 2026-12-24 | 2026-12-25 |
-| [#4362](https://github.com/ROCm/ATOM/pull/4362) | feat(mesh): a worker's KV event sources can be declared to t... | @wanzhenchn | open | 2026-12-09 | 2026-12-25 |
 | [#4386](https://github.com/ROCm/ATOM/pull/4386) | [DeepSeek V4.1][gfx942] Fuse dual RMSNorm, FP8 quantization,... | @TianHao65 | open | 2026-12-10 | 2026-12-24 |
 | [#4384](https://github.com/ROCm/ATOM/pull/4384) | [DeepSeek V4.1][gfx942] Shard paged FP8 Prefill Indexer rows... | @TianHao65 | open | 2026-12-10 | 2026-12-24 |
-| [#4600](https://github.com/ROCm/ATOM/pull/4600) | mooncake_store: P/D tiers - paired HBM, local DRAM, decode D... | @zejunchen-zejun | draft | 2026-12-17 | 2026-12-24 |
 | [#4795](https://github.com/ROCm/ATOM/pull/4795) | MiniMax-M3: wide-row all-reduce + RMSNorm hook, also on the ... | @qichu-yun | draft | 2026-12-24 | 2026-12-24 |
 | [#4770](https://github.com/ROCm/ATOM/pull/4770) | perf(eplb): hot_slots_middle, a slot order for MegaMoE's lar... | @binding7012 | draft | 2026-12-23 | 2026-12-24 |
 | [#4434](https://github.com/ROCm/ATOM/pull/4434) | perf(moriio): vectorize fabric _page_batch offsets with NumP... | @amd-ruitang3 | open | 2026-12-11 | 2026-12-24 |
@@ -2514,7 +2535,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4731](https://github.com/ROCm/ATOM/pull/4731) | perf(qwen4_exp): gfx950 Gluon GDN chunk prefill for Qwen3.8-... | @ZhangLirong-amd | open | 2026-12-22 | 2026-12-23 |
 | [#4736](https://github.com/ROCm/ATOM/pull/4736) | test(gpu): stabilize weight-cache compaction fixture | @zufayu | open | 2026-12-22 | 2026-12-23 |
 | [#4732](https://github.com/ROCm/ATOM/pull/4732) | perf(qwen4_exp): gfx950 Gluon QSA prefill schedule and a 1 G... | @ZhangLirong-amd | open | 2026-12-22 | 2026-12-22 |
-| [#4608](https://github.com/ROCm/ATOM/pull/4608) | fix(engine): a rank that fails alone ends its process | @XiaobingSuper | open | 2026-12-18 | 2026-12-22 |
 | [#4184](https://github.com/ROCm/ATOM/pull/4184) | Add gfx1250 H3 execution options and VideoGenX request compa... | @ZLkanyo009 | open | 2026-12-04 | 2026-12-22 |
 | [#4692](https://github.com/ROCm/ATOM/pull/4692) | [atomesh] --atom-prefill-preload: tell a pair's prefill rank... | @Yuechguo | draft | 2026-12-21 | 2026-12-22 |
 | [#4691](https://github.com/ROCm/ATOM/pull/4691) | [grpc] Preload instruction: a rank loads a prompt's prefix i... | @Yuechguo | draft | 2026-12-21 | 2026-12-22 |
@@ -2523,18 +2543,13 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4693](https://github.com/ROCm/ATOM/pull/4693) | build: move the ROCm 10.3 image to the GA SDK (hold until 10... | @zufayu | draft | 2026-12-21 | 2026-12-22 |
 | [#4702](https://github.com/ROCm/ATOM/pull/4702) | feat(scheduler): add scheduler_max_num_seqs cap and prefill_... | @yhl-amd | open | 2026-12-21 | 2026-12-22 |
 | [#3937](https://github.com/ROCm/ATOM/pull/3937) | [DO NOT MERGE] AtomRL running NeMo-RL v0.8's GRPO on MI355X:... | @xysheng-AMD | draft | 2026-11-27 | 2026-12-22 |
-| [#3992](https://github.com/ROCm/ATOM/pull/3992) | feat(kimi-k3.1): land a PP stage's MLA token rows on a DCP d... | @MengqingCao | open | 2026-11-30 | 2026-12-22 |
 | [#4688](https://github.com/ROCm/ATOM/pull/4688) | fix(umbp): the FABRIC pool takes the extension MORI accepts,... | @isytwu | open | 2026-12-21 | 2026-12-22 |
-| [#3861](https://github.com/ROCm/ATOM/pull/3861) | feat(mesh): charge non-streaming single-worker prefill, rele... | @MengqingCao | open | 2026-11-25 | 2026-12-21 |
-| [#3860](https://github.com/ROCm/ATOM/pull/3860) | feat(mesh): charge ext-proc single-worker streaming prefill | @MengqingCao | open | 2026-11-25 | 2026-12-21 |
 | [#4484](https://github.com/ROCm/ATOM/pull/4484) | perf(qwen4_exp): MI308X hyper-connection mix through aiter's... | @LiuYinfeng01 | draft | 2026-12-14 | 2026-12-21 |
 | [#4694](https://github.com/ROCm/ATOM/pull/4694) | fix(umbp): the FABRIC pool reads no version attribute of the... | @isytwu | open | 2026-12-21 | 2026-12-21 |
 | [#3763](https://github.com/ROCm/ATOM/pull/3763) | [Qwen3.8-Flash-Next] Run the QSA FlyDSL prefill attention un... | @zovonoir | open | 2026-11-24 | 2026-12-21 |
 | [#3590](https://github.com/ROCm/ATOM/pull/3590) | [MoE] Opt in to native FlyDSL A16W4 routed experts for DeepS... | @LiuYinfeng01 | draft | 2026-11-19 | 2026-12-21 |
-| [#4690](https://github.com/ROCm/ATOM/pull/4690) | docs(weight_cache): the weight contract | @HaonanWang98 | draft | 2026-12-21 | 2026-12-21 |
 | [#4095](https://github.com/ROCm/ATOM/pull/4095) | [MiniMax-M3.1] TP1 prefill: MoE per-route rows summed in the... | @MengqingCao | open | 2026-12-02 | 2026-12-21 |
 | [#4373](https://github.com/ROCm/ATOM/pull/4373) | perf(dsa-indexer): dense HIP prefill scoring for the packed ... | @rbrugaro-amd | open | 2026-12-09 | 2026-12-21 |
-| [#4676](https://github.com/ROCm/ATOM/pull/4676) | [BugFix] multimodal_cache_seed: hash only the image spans of... | @Perch-Terminal-AI | open | 2026-12-21 | 2026-12-21 |
 | [#4632](https://github.com/ROCm/ATOM/pull/4632) | perf(h2d): use 8-slot pinned-host staging ring to eliminate ... | @JiaoliangYu | open | 2026-12-18 | 2026-12-21 |
 | [#4633](https://github.com/ROCm/ATOM/pull/4633) | perf(sampler): add V=129280 zero-mat HIP online-softmax samp... | @JiaoliangYu | open | 2026-12-18 | 2026-12-21 |
 | [#4681](https://github.com/ROCm/ATOM/pull/4681) | fix(kimi-k3): compare QuantType by value in the quant-fusion... | @qichu-yun | draft | 2026-12-21 | 2026-12-21 |
@@ -2551,8 +2566,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4449](https://github.com/ROCm/ATOM/pull/4449) | feat(mesh): shadow policy beside the prefill pool's policy (... | @wanzhenchn | draft | 2026-12-12 | 2026-12-19 |
 | [#4447](https://github.com/ROCm/ATOM/pull/4447) | feat(mesh): decision record of each routing decision, dispat... | @wanzhenchn | draft | 2026-12-12 | 2026-12-19 |
 | [#4446](https://github.com/ROCm/ATOM/pull/4446) | fix(mesh): reconcile a vLLM P/D request with the cached toke... | @wanzhenchn | draft | 2026-12-12 | 2026-12-19 |
-| [#4546](https://github.com/ROCm/ATOM/pull/4546) | [Muse Spark] MoE entry: router and pre_expert_proj as one GE... | @amd-ruitang3 | draft | 2026-12-16 | 2026-12-19 |
-| [#4658](https://github.com/ROCm/ATOM/pull/4658) | [Muse Spark] lm_head on AITER's tuned BF16 GEMM | @amd-ruitang3 | draft | 2026-12-19 | 2026-12-19 |
 | [#2961](https://github.com/ROCm/ATOM/pull/2961) | perf(mla): opt-in opus flat-row decode for DCP8/DCP1 MTP (AT... | @nehmathe2 | open | 2026-11-04 | 2026-12-18 |
 | [#4641](https://github.com/ROCm/ATOM/pull/4641) | perf(moe): reuse fused FFN MXFP8 input in dual-stream shared... | @JiaoliangYu | draft | 2026-12-18 | 2026-12-18 |
 | [#4624](https://github.com/ROCm/ATOM/pull/4624) | [P/D] A PP prefill's stage 0 gives back a source its decode ... | @wanzhenchn | draft | 2026-12-18 | 2026-12-18 |
@@ -2578,15 +2591,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4128](https://github.com/ROCm/ATOM/pull/4128) | perf(minimax-m3): take the greedy Markov block at TP 1 too | @XiaobingSuper | open | 2026-12-03 | 2026-12-18 |
 | [#4132](https://github.com/ROCm/ATOM/pull/4132) | perf(minimax-m3): DSpark Markov block on the DP vocab shards... | @XiaobingSuper | draft | 2026-12-03 | 2026-12-18 |
 | [#3702](https://github.com/ROCm/ATOM/pull/3702) | perf(offload): MiniMax-M3 in-process LMCache saves ship as p... | @XiaobingSuper | draft | 2026-11-23 | 2026-12-17 |
-| [#4333](https://github.com/ROCm/ATOM/pull/4333) | [Muse Spark] gfx1250: FP8 KV cache on AITER's head-major FP8... | @amd-ruitang3 | draft | 2026-12-08 | 2026-12-17 |
-| [#4332](https://github.com/ROCm/ATOM/pull/4332) | feat(kv): the unified-attention builder admits the SWA windo... | @amd-ruitang3 | draft | 2026-12-08 | 2026-12-17 |
-| [#4168](https://github.com/ROCm/ATOM/pull/4168) | [Muse Spark] gfx1250: load the prefill kernels on every rank... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
-| [#4331](https://github.com/ROCm/ATOM/pull/4331) | [Muse Spark] EP: hand the experts the top-k ids and combine ... | @amd-ruitang3 | draft | 2026-12-08 | 2026-12-17 |
-| [#4170](https://github.com/ROCm/ATOM/pull/4170) | [KV offload] Keep a draft's fixed per-tensor K/V scale out o... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
-| [#4167](https://github.com/ROCm/ATOM/pull/4167) | [Muse Spark] Log which experts each rank owns under expert p... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
-| [#4166](https://github.com/ROCm/ATOM/pull/4166) | [Muse Spark] gfx1250: project QKV and the attention output g... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
-| [#4165](https://github.com/ROCm/ATOM/pull/4165) | [Muse Spark] gfx1250: router logits from one BF16 GEMM, top-... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
-| [#4164](https://github.com/ROCm/ATOM/pull/4164) | [Muse Spark] gfx1250: run the BF16 expert layers on AITER's ... | @amd-ruitang3 | draft | 2026-12-04 | 2026-12-17 |
 | [#4113](https://github.com/ROCm/ATOM/pull/4113) | fix(triton): keep a runtime eps FP32 in every Triton kernel ... | @XiaobingSuper | open | 2026-12-02 | 2026-12-17 |
 | [#4288](https://github.com/ROCm/ATOM/pull/4288) | feat(mesh): a vLLM gRPC model profile that renders and reads... | @whx-sjtu | open | 2026-12-07 | 2026-12-17 |
 | [#4491](https://github.com/ROCm/ATOM/pull/4491) | fix(api): a streaming client that hangs up ends its engine r... | @XiaobingSuper | open | 2026-12-14 | 2026-12-17 |
@@ -2677,7 +2681,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4346](https://github.com/ROCm/ATOM/pull/4346) | fix(pd): a Mooncake producer connects to each consumer befor... | @PerryZhang01 | open | 2026-12-09 | 2026-12-10 |
 | [#4349](https://github.com/ROCm/ATOM/pull/4349) | feat(kv): SWA window KV pool beside the Mooncake Store offlo... | @yhl-amd | open | 2026-12-09 | 2026-12-10 |
 | [#4358](https://github.com/ROCm/ATOM/pull/4358) | fix(quant): blockscale FP8 constants import with no GPU, fro... | @PerryZhang01 | open | 2026-12-09 | 2026-12-10 |
-| [#4359](https://github.com/ROCm/ATOM/pull/4359) | test(ci-gate): tracked_files works on a copy of the tree wit... | @PerryZhang01 | open | 2026-12-09 | 2026-12-10 |
 | [#4364](https://github.com/ROCm/ATOM/pull/4364) | test(replayssm): launch-config fixture undoes its patches be... | @PerryZhang01 | open | 2026-12-09 | 2026-12-10 |
 | [#4351](https://github.com/ROCm/ATOM/pull/4351) | feat(kv-transfer): MoRIIO 支持 PP prefill 到 TP+DCP decode 的 KV... | @ZLkanyo009 | draft | 2026-12-09 | 2026-12-09 |
 | [#2629](https://github.com/ROCm/ATOM/pull/2629) | follow-up(#2535): mono review items that need no GPU | @ganyi1996ppo | open | 2026-10-19 | 2026-12-09 |
@@ -2690,7 +2693,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4345](https://github.com/ROCm/ATOM/pull/4345) | Opt into local MXFP8 shared experts on gfx1250 MoRI v2 | @JiaoliangYu | draft | 2026-12-09 | 2026-12-09 |
 | [#3559](https://github.com/ROCm/ATOM/pull/3559) | test(gfx1250): skip pa_fwd_asm and gfx950-only FP4 / GLM-5.2... | @PerryZhang01 | open | 2026-11-19 | 2026-12-09 |
 | [#3977](https://github.com/ROCm/ATOM/pull/3977) | fix(openai): abort a stream whose client leaves while it wai... | @PerryZhang01 | open | 2026-11-30 | 2026-12-09 |
-| [#3196](https://github.com/ROCm/ATOM/pull/3196) | fix(scheduler): a DP prefill rank whose cost sets the step's... | @PerryZhang01 | open | 2026-11-11 | 2026-12-09 |
 | [#3200](https://github.com/ROCm/ATOM/pull/3200) | fix(models): the Qwen3.5 MTP drafter loads on a dense target | @PerryZhang01 | open | 2026-11-11 | 2026-12-09 |
 | [#3201](https://github.com/ROCm/ATOM/pull/3201) | fix(kv): an abort before decode's pull retires prefill's sen... | @PerryZhang01 | open | 2026-11-11 | 2026-12-09 |
 | [#3541](https://github.com/ROCm/ATOM/pull/3541) | fix(pd): a producer's staged state-slot gather waits only fo... | @PerryZhang01 | open | 2026-11-19 | 2026-12-09 |
@@ -2705,7 +2707,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#3751](https://github.com/ROCm/ATOM/pull/3751) | fix(models): each PP stage builds only the embedding, norm a... | @PerryZhang01 | open | 2026-11-23 | 2026-12-09 |
 | [#4325](https://github.com/ROCm/ATOM/pull/4325) | fix(pp): keep a dynamic chunk whose root rounds a few ulp of... | @PerryZhang01 | open | 2026-12-08 | 2026-12-09 |
 | [#4342](https://github.com/ROCm/ATOM/pull/4342) | feat(minimax-m3): NVFP4 sparse KV on gfx1250 with plan-free ... | @XiaobingSuper | draft | 2026-12-09 | 2026-12-09 |
-| [#3971](https://github.com/ROCm/ATOM/pull/3971) |  fix(moe): run 128x128 block-FP8 experts on aiter's Triton M... | @hubertlu-tw | open | 2026-11-30 | 2026-12-09 |
 | [#3550](https://github.com/ROCm/ATOM/pull/3550) | feat(dp): optional RCCL backend for the per-step DP metadata... | @JiaoliangYu | draft | 2026-11-19 | 2026-12-08 |
 | [#3770](https://github.com/ROCm/ATOM/pull/3770) | fix(eplb): bring up the migration communicator at the first ... | @JiaoliangYu | draft | 2026-11-24 | 2026-12-08 |
 | [#3978](https://github.com/ROCm/ATOM/pull/3978) | recipes: the M3.1 P/D Store recipe runs in an image without ... | @PerryZhang01 | open | 2026-11-30 | 2026-12-08 |
@@ -2713,7 +2714,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#2203](https://github.com/ROCm/ATOM/pull/2203) | [KV-events] match vLLM/SGLang ZMQ framing and per-DP-rank po... | @vMaroon | draft | 2026-09-11 | 2026-12-07 |
 | [#2701](https://github.com/ROCm/ATOM/pull/2701) | fix(kimi-k3): load a checkpoint with statically FP8-quantize... | @rbrugaro-amd | open | 2026-10-25 | 2026-12-07 |
 | [#4003](https://github.com/ROCm/ATOM/pull/4003) | feat(umbp): enable M3 canonical PP-DP HBM and DRAM sharing | @wuyl1 | draft | 2026-11-30 | 2026-12-07 |
-| [#4186](https://github.com/ROCm/ATOM/pull/4186) | [Muse][Perf] Integrate the gfx1250 AITER and FlyDSL operator... | @junhaha666 | draft | 2026-12-04 | 2026-12-07 |
 | [#4245](https://github.com/ROCm/ATOM/pull/4245) | fix(deepseek_v41 mono): poll peer units at device scope on g... | @jgong5 | open | 2026-12-06 | 2026-12-07 |
 | [#4251](https://github.com/ROCm/ATOM/pull/4251) | perf(offload): bound the KV blocks unfinished saves pin, and... | @yhl-amd | open | 2026-12-06 | 2026-12-07 |
 | [#4252](https://github.com/ROCm/ATOM/pull/4252) | perf(offload): Mooncake Store over TCP keeps its transfer sl... | @yhl-amd | open | 2026-12-06 | 2026-12-07 |
@@ -2754,8 +2754,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4131](https://github.com/ROCm/ATOM/pull/4131) | [P/D] DeepSeek-V4.1 over MoRIIO fabric read: receive only th... | @ZhangLirong-amd | draft | 2026-12-03 | 2026-12-03 |
 | [#4078](https://github.com/ROCm/ATOM/pull/4078) | feat(ergo): Amazon Ergo (ErgoForCausalLM), MXFP4 text path | @carlushuang | draft | 2026-12-02 | 2026-12-03 |
 | [#4133](https://github.com/ROCm/ATOM/pull/4133) | test(moe): the router-weight routing under DP attention (EP ... | @XiaobingSuper | draft | 2026-12-03 | 2026-12-03 |
-| [#3800](https://github.com/ROCm/ATOM/pull/3800) | [MiniMax-M3.1] P/D prefill PP stage boundary over HIP IPC: S... | @Jasen2201 | open | 2026-11-24 | 2026-12-03 |
-| [#3536](https://github.com/ROCm/ATOM/pull/3536) | [PD][Mooncake] Hold a failed receive only when a producer ra... | @Jasen2201 | open | 2026-11-19 | 2026-12-03 |
 | [#2814](https://github.com/ROCm/ATOM/pull/2814) | kimi-k3: route gfx1250 attention residual through AITER Gluo... | @yanxuer-999 | open | 2026-10-29 | 2026-12-03 |
 | [#4105](https://github.com/ROCm/ATOM/pull/4105) | feat(pd): DeepSeek-V4.1: admit a MoRIIO fabric producer besi... | @JiaoliangYu | open | 2026-12-02 | 2026-12-03 |
 | [#2988](https://github.com/ROCm/ATOM/pull/2988) | perf(minimax-m3): reduce split-K QKV and gate/up partials in... | @lirui927 | draft | 2026-11-04 | 2026-12-02 |
@@ -2767,23 +2765,15 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#4039](https://github.com/ROCm/ATOM/pull/4039) | [fix] Releasing only the KV pool holds the engine until it i... | @demonsan | draft | 2026-12-01 | 2026-12-02 |
 | [#4038](https://github.com/ROCm/ATOM/pull/4038) | [fix] Sleep / wake on DeepSeek-V4.1: a KV pool the attention... | @demonsan | draft | 2026-12-01 | 2026-12-02 |
 | [#4027](https://github.com/ROCm/ATOM/pull/4027) | feat(metrics): report early producer lifecycle through conne... | @ZhangLirong-amd | draft | 2026-12-01 | 2026-12-02 |
-| [#3791](https://github.com/ROCm/ATOM/pull/3791) | [MiniMax-M3.1] Sparse prefill on the GQA-16 ASM kernel; gfx9... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
-| [#3821](https://github.com/ROCm/ATOM/pull/3821) | [MiniMax-M3.1] TP1 prefill: aiter's one-launch MoE sort as a... | @Jasen2201 | draft | 2026-11-25 | 2026-12-02 |
-| [#3820](https://github.com/ROCm/ATOM/pull/3820) | [MiniMax-M3.1] TP1 prefill: SwiGLU-OAI and down's MXFP8 quan... | @Jasen2201 | draft | 2026-11-25 | 2026-12-02 |
-| [#3819](https://github.com/ROCm/ATOM/pull/3819) | [MiniMax-M3.1] TP1 prefill: MoE route rows from aiter's 8-wa... | @Jasen2201 | draft | 2026-11-25 | 2026-12-02 |
-| [#3799](https://github.com/ROCm/ATOM/pull/3799) | [MiniMax-M3.1] TP1 prefill: MoE route rows from aiter's ragg... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
-| [#3798](https://github.com/ROCm/ATOM/pull/3798) | [MiniMax-M3.1] TP1 prefill: MoE per-route rows summed in the... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#3682](https://github.com/ROCm/ATOM/pull/3682) | perf(moe): route from the router weight; MiniMax-M3 router G... | @XiaobingSuper | draft | 2026-11-21 | 2026-12-02 |
 | [#4043](https://github.com/ROCm/ATOM/pull/4043) | perf(qwen38): QSA decode preprocessing and sparse-attention ... | @minmengdie | open | 2026-12-01 | 2026-12-02 |
 | [#2604](https://github.com/ROCm/ATOM/pull/2604) | fix(cudagraph): run the model runner on a High-priority stre... | @nehmathe2 | open | 2026-10-16 | 2026-12-02 |
 | [#4073](https://github.com/ROCm/ATOM/pull/4073) | perf(minimax-m3): routed-first also on the gate GEMM path (E... | @lirui927 | draft | 2026-12-02 | 2026-12-02 |
 | [#3949](https://github.com/ROCm/ATOM/pull/3949) | [PP][Kimi-K3] PP mailbox: stage handoff without NCCL send/re... | @zejunchen-zejun | open | 2026-11-27 | 2026-12-02 |
-| [#3796](https://github.com/ROCm/ATOM/pull/3796) | [MiniMax-M3.1] TP1 decoder layer: fused add+RMSNorm with MXF... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#3405](https://github.com/ROCm/ATOM/pull/3405) | perf(mha): Gemma q/k norm + RoPE + KV write through aiter fu... | @lirui927 | draft | 2026-11-16 | 2026-12-01 |
 | [#2922](https://github.com/ROCm/ATOM/pull/2922) | [ATOMesh] Add Kimi-K2.6-MXFP4 1P1D TP8 + 2P1D TP8 Mooncake d... | @itej89 | open | 2026-11-02 | 2026-12-01 |
 | [#3757](https://github.com/ROCm/ATOM/pull/3757) | [Feature] IQ2R glm53_moe: load IQ2R-v2 checkpoints (glm53-pa... | @ssharma4-amd | open | 2026-11-23 | 2026-12-01 |
 | [#4053](https://github.com/ROCm/ATOM/pull/4053) | feat(models): add GLM-OCR and WeMM-Video (image, audio, vide... | @chuanbowang2026 | draft | 2026-12-01 | 2026-12-02 |
-| [#3790](https://github.com/ROCm/ATOM/pull/3790) | docs(recipes): MiniMax-M3.1 TP4 AgentX opt-in flags and the ... | @ganyi1996ppo | open | 2026-11-24 | 2026-12-01 |
 | [#4036](https://github.com/ROCm/ATOM/pull/4036) | feat(kimi-k3): static expert placement from a file (ATOM_EXP... | @qichu-yun | draft | 2026-12-01 | 2026-12-01 |
 | [#3739](https://github.com/ROCm/ATOM/pull/3739) | perf(qwen38): Triton router top-k and fused hyper-connection... | @minmengdie | open | 2026-11-23 | 2026-12-01 |
 | [#3513](https://github.com/ROCm/ATOM/pull/3513) | feat(pd): MoRIIO P/D KV over the UALoE fabric (moriio_backen... | @Yuechguo | open | 2026-11-18 | 2026-12-01 |
@@ -2797,9 +2787,7 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#3987](https://github.com/ROCm/ATOM/pull/3987) | feat(sglang): support Qwen4Exp PD prefill prefix caching | @apinge | open | 2026-11-30 | 2026-12-01 |
 | [#4011](https://github.com/ROCm/ATOM/pull/4011) | feat(v41): DeepSeek-V4.1 P/D over MoRI-IO | @TianDi101 | draft | 2026-12-01 | 2026-12-01 |
 | [#3447](https://github.com/ROCm/ATOM/pull/3447) | [Sampling] presence_penalty on decode and speculative-verify... | @vgokhale | open | 2026-11-16 | 2026-11-30 |
-| [#3990](https://github.com/ROCm/ATOM/pull/3990) | fix(pd): MoRIIO transfers wait for the forwards that write t... | @Yuechguo | draft | 2026-11-30 | 2026-11-30 |
 | [#3835](https://github.com/ROCm/ATOM/pull/3835) | moriio: incremental push and held-prefix verify on the fabri... | @lirui927 | draft | 2026-11-25 | 2026-11-30 |
-| [#3488](https://github.com/ROCm/ATOM/pull/3488) | GFX1250 PD fix | @zejunchen-zejun | draft | 2026-11-18 | 2026-11-30 |
 | [#3041](https://github.com/ROCm/ATOM/pull/3041) | [Bugfix][Qwen3.5] Give image prompts embedding spans so pref... | @syang-genai | open | 2026-11-05 | 2026-11-30 |
 | [#3975](https://github.com/ROCm/ATOM/pull/3975) | [Draft][Feat] ATOMesh + vllm moriio WRITE mode | @tjtanaa | draft | 2026-11-30 | 2026-11-30 |
 | [#3833](https://github.com/ROCm/ATOM/pull/3833) | Default ATOM_MORI_V2 to on for gfx1250 | @lirui927 | draft | 2026-11-25 | 2026-11-30 |
@@ -2813,9 +2801,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#1926](https://github.com/ROCm/ATOM/pull/1926) | perf(eplb): remove shared-expert cold-start and decode overh... | @JiaoliangYu | open | 2026-08-17 | 2026-11-26 |
 | [#3540](https://github.com/ROCm/ATOM/pull/3540) | fix(tests): the freeze, load-counter and Mooncake-port tests... | @PerryZhang01 | open | 2026-11-19 | 2026-11-26 |
 | [#3845](https://github.com/ROCm/ATOM/pull/3845) | feat(eplb): gate-permute EPLB with a swap policy, no redunda... | @zhiding512 | draft | 2026-11-25 | 2026-11-26 |
-| [#3794](https://github.com/ROCm/ATOM/pull/3794) | [MiniMax-M3.1] TP1 prefill: aiter qknorm_v3 for the q/k/inde... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
-| [#3795](https://github.com/ROCm/ATOM/pull/3795) | [MiniMax-M3.1] Token-tiled sparse prefill attention at TP1 f... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
-| [#3801](https://github.com/ROCm/ATOM/pull/3801) | [MiniMax-M3.1] DSpark draft context K/V at TP1: one stacked ... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
 | [#3857](https://github.com/ROCm/ATOM/pull/3857) | NVFP4 MLA decode: KV-only update and Q RoPE in the decoder b... | @JiaoliangYu | draft | 2026-11-25 | 2026-11-25 |
 | [#2855](https://github.com/ROCm/ATOM/pull/2855) | perf(attn): unified attention for prefix-hit FP8 prefill + s... | @ZhiweiYan-96 | draft | 2026-10-30 | 2026-11-25 |
 | [#2854](https://github.com/ROCm/ATOM/pull/2854) | Qwen3.5 MTP: gather the fc output with aiter's custom all-ga... | @ZhiweiYan-96 | draft | 2026-10-30 | 2026-11-25 |
@@ -2832,15 +2817,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#3832](https://github.com/ROCm/ATOM/pull/3832) | PP: receive and send stage payloads through resident row-bou... | @lirui927 | draft | 2026-11-25 | 2026-11-25 |
 | [#3554](https://github.com/ROCm/ATOM/pull/3554) | [MLA] [gfx1250] Write BF16 prefill K/V in final layout | @XiaobingSuper | draft | 2026-11-19 | 2026-11-25 |
 | [#3711](https://github.com/ROCm/ATOM/pull/3711) | perf(minimax-m3): merge the NVFP4 sparse decode's top-k wind... | @XiaobingSuper | draft | 2026-11-23 | 2026-11-25 |
-| [#3827](https://github.com/ROCm/ATOM/pull/3827) | [MiniMax-M3.1] P/D prefill producer under PP: small prefill ... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
-| [#3826](https://github.com/ROCm/ATOM/pull/3826) | [MiniMax-M3.1] Startup warmup: build the step-size and atten... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
-| [#3825](https://github.com/ROCm/ATOM/pull/3825) | [MiniMax-M3.1] gfx950 prefill top-k selector: rows of at mos... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
-| [#3824](https://github.com/ROCm/ATOM/pull/3824) | [MiniMax-M3.1] Token-tiled prefill steps select without the ... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
-| [#3823](https://github.com/ROCm/ATOM/pull/3823) | [MiniMax-M3.1] Token-tiled prefill: the step's row and tile ... | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
-| [#3822](https://github.com/ROCm/ATOM/pull/3822) | [MiniMax-M3.1] Token-tiled sparse prefill up to 64K context | @Jasen2201 | draft | 2026-11-25 | 2026-11-25 |
-| [#3797](https://github.com/ROCm/ATOM/pull/3797) | [MiniMax-M3.1] TP1 prefill: MXFP8 GEMMs read preshuffled e8m... | @Jasen2201 | draft | 2026-11-24 | 2026-12-02 |
-| [#3793](https://github.com/ROCm/ATOM/pull/3793) | [MiniMax-M3.1] FP8 index prefill: aiter's fused scorer + top... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
-| [#3792](https://github.com/ROCm/ATOM/pull/3792) | [MiniMax-M3.1] FP8 index prefill: one fixed score workspace ... | @Jasen2201 | draft | 2026-11-24 | 2026-11-25 |
 | [#3555](https://github.com/ROCm/ATOM/pull/3555) | fix(sglang): support R-Fork (remote_instance) loading for Qw... | @yicyang | open | 2026-11-19 | 2026-11-25 |
 | [#3645](https://github.com/ROCm/ATOM/pull/3645) | perf(dsv41): DEP8 kernel/model integration and BF16 guards (... | @xytpai | draft | 2026-11-20 | 2026-11-24 |
 | [#3639](https://github.com/ROCm/ATOM/pull/3639) | perf(dsv41): fuse draft embedding gather, indices and block ... | @xytpai | draft | 2026-11-20 | 2026-11-24 |
@@ -2853,7 +2829,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#2760](https://github.com/ROCm/ATOM/pull/2760) | [DSpark][DCP] Allow speculative decode with DCP on gfx1250's... | @gbyu-amd | open | 2026-10-27 | 2026-11-24 |
 | [#3771](https://github.com/ROCm/ATOM/pull/3771) | [gfx1250] Route FP16/BF16 ReplaySSM checkpoints to AITER | @gbyu-amd | draft | 2026-11-24 | 2026-11-24 |
 | [#3766](https://github.com/ROCm/ATOM/pull/3766) | feat(offload): lazy LMCache save policy that stores what HBM... | @lirui927 | draft | 2026-11-24 | 2026-11-24 |
-| [#3725](https://github.com/ROCm/ATOM/pull/3725) | fix(pd): raise the RLIMIT_MEMLOCK soft limit to the hard lim... | @Jasen2201 | open | 2026-11-23 | 2026-11-24 |
 | [#1834](https://github.com/ROCm/ATOM/pull/1834) | [ATOM SGL] [bug fix]fix glm52 regression | @ZhiweiYan-96 | draft | 2026-08-07 | 2026-11-23 |
 | [#1891](https://github.com/ROCm/ATOM/pull/1891) | [ATOM SGL] fix ci error | @ZhiweiYan-96 | draft | 2026-08-13 | 2026-11-23 |
 | [#3159](https://github.com/ROCm/ATOM/pull/3159) | fix(api): take Kimi-K3 chat prompt ids from its tokenizer's ... | @ZhiweiYan-96 | draft | 2026-11-10 | 2026-11-23 |
@@ -2865,22 +2840,17 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#3697](https://github.com/ROCm/ATOM/pull/3697) | state checkpoints: LRU policy for an anchor's first restore ... | @zejunchen-zejun | open | 2026-11-22 | 2026-11-23 |
 | [#3634](https://github.com/ROCm/ATOM/pull/3634) | [MiniMax-M3] NVFP4 sparse attention writes o_proj's MXFP8 in... | @lirui927 | draft | 2026-11-20 | 2026-11-23 |
 | [#3650](https://github.com/ROCm/ATOM/pull/3650) | [ATOMesh] Add GLM-5.3-Quark-MXFP4-AttnFP8 disagg tests | @itej89 | open | 2026-11-21 | 2026-11-23 |
-| [#3696](https://github.com/ROCm/ATOM/pull/3696) | fix(compile): key the torch.compile cache by each PP stage's... | @zejunchen-zejun | open | 2026-11-22 | 2026-11-23 |
 | [#3594](https://github.com/ROCm/ATOM/pull/3594) | [PP] Run one pipeline's stages on several nodes (multi-node ... | @zejunchen-zejun | draft | 2026-11-19 | 2026-11-22 |
 | [#3648](https://github.com/ROCm/ATOM/pull/3648) | profiler: clear inherited ROCPROFILER_REGISTER_LIBRARY befor... | @vecheruk-amd | open | 2026-11-20 | 2026-11-21 |
-| [#3656](https://github.com/ROCm/ATOM/pull/3656) | [draft][PD][Kimi-K3] moriio: PP prefill producer for TP/DCP/... | @zejunchen-zejun | draft | 2026-11-21 | 2026-11-21 |
 | [#3362](https://github.com/ROCm/ATOM/pull/3362) | [gfx1250] KDA Decode with AITER fused gating on GFX1250 | @Liang-jianhao97 | open | 2026-11-15 | 2026-11-21 |
 | [#3336](https://github.com/ROCm/ATOM/pull/3336) | fix(dspark): keep the GQA draft's per-tensor KV scale out of... | @rbrugaro-amd | open | 2026-11-14 | 2026-11-21 |
 | [#2112](https://github.com/ROCm/ATOM/pull/2112) | Adding support to define profiler window  | @devalshahamd | open | 2026-09-02 | 2026-11-20 |
-| [#3572](https://github.com/ROCm/ATOM/pull/3572) | feat(pd): receive only the suffix past the decode's prefix, ... | @Jasen2201 | open | 2026-11-19 | 2026-11-20 |
 | [#3529](https://github.com/ROCm/ATOM/pull/3529) | feat(plugins): capture and replay all ATOM plugin seams | @demonsan | draft | 2026-11-18 | 2026-11-20 |
 | [#3641](https://github.com/ROCm/ATOM/pull/3641) | feat(mesh): split Entrypoints out of Mesh behind a token-lev... | @MengqingCao | draft | 2026-11-20 | 2026-11-20 |
-| [#3551](https://github.com/ROCm/ATOM/pull/3551) | feat(moriio): move ReplaySSM records and cursor with the lin... | @Jasen2201 | open | 2026-11-19 | 2026-11-20 |
 | [#3581](https://github.com/ROCm/ATOM/pull/3581) | [MiniMax-M3] NVFP4 sparse KV and FP4 index on gfx1250 (stack... | @lirui927 | draft | 2026-11-19 | 2026-11-20 |
 | [#3424](https://github.com/ROCm/ATOM/pull/3424) | [PD] Share the KV staging and landing test fakes | @MengqingCao | draft | 2026-11-16 | 2026-11-20 |
 | [#3532](https://github.com/ROCm/ATOM/pull/3532) | ci(agentic): add the DSv4.1 DEP8 c256 cell (8192-token prefi... | @xytpai | open | 2026-11-19 | 2026-11-20 |
 | [#3604](https://github.com/ROCm/ATOM/pull/3604) | feat(pd): Mooncake receives only the suffix past the decode'... | @rbrugaro-amd | draft | 2026-11-19 | 2026-11-19 |
-| [#3479](https://github.com/ROCm/ATOM/pull/3479) | fix(pd): apply the decode reserve to every Mooncake P/D rece... | @Jasen2201 | open | 2026-11-17 | 2026-11-19 |
 | [#3527](https://github.com/ROCm/ATOM/pull/3527) | fix(dsv41): launch the router GEMV through its compiled func... | @zhiding512 | draft | 2026-11-18 | 2026-11-19 |
 | [#3520](https://github.com/ROCm/ATOM/pull/3520) | feat(plugins): v41.block.ffn capability carries the FFN modu... | @zhiding512 | draft | 2026-11-18 | 2026-11-18 |
 | [#2656](https://github.com/ROCm/ATOM/pull/2656) | feat(qwen3.5): Qwen3.5-397B mono decode | @amd-weisun | open | 2026-10-20 | 2026-11-18 |
@@ -2891,22 +2861,18 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#2876](https://github.com/ROCm/ATOM/pull/2876) | [MiniMax-M3.1] Run the DSpark draft's MXFP8 linears on AITER... | @zhuyuhua-v | open | 2026-11-01 | 2026-11-18 |
 | [#3483](https://github.com/ROCm/ATOM/pull/3483) | fix(dsv41 hi): sgpr_spill_ok resolves an explicit RESIDUAL | @xytpai | open | 2026-11-17 | 2026-11-18 |
 | [#3082](https://github.com/ROCm/ATOM/pull/3082) | Share the DeepSeek-V4 target with SGLang's DSpark draft | @vbayanag | draft | 2026-11-06 | 2026-11-17 |
-| [#3470](https://github.com/ROCm/ATOM/pull/3470) | feat(mooncake-store): Kimi-K3's KV and KDA state tier on the... | @Jasen2201 | draft | 2026-11-17 | 2026-11-17 |
 | [#2620](https://github.com/ROCm/ATOM/pull/2620) | [GFX-1250][DP][Kimi-K3 DSpark] Pad the draft's block decode ... | @zejunchen-zejun | open | 2026-10-17 | 2026-11-17 |
-| [#2621](https://github.com/ROCm/ATOM/pull/2621) | feat(offload): run lmcache_mp under multi-node DP with one l... | @zejunchen-zejun | open | 2026-10-17 | 2026-11-17 |
 | [#1908](https://github.com/ROCm/ATOM/pull/1908) | Enable Cohere Command-R (CohereForCausalLM / Cohere2ForCausa... | @jatseng-ai | open | 2026-08-15 | 2026-11-17 |
 | [#2301](https://github.com/ROCm/ATOM/pull/2301) | [Spec Decode] Add opt-in synthetic forward for forced accept... | @gbyu-amd | open | 2026-09-20 | 2026-11-17 |
 | [#2152](https://github.com/ROCm/ATOM/pull/2152) | [CI] Add opt-in paired performance check for pull requests (... | @zufayu | draft | 2026-09-07 | 2026-11-17 |
 | [#3049](https://github.com/ROCm/ATOM/pull/3049) | perf(minimax-m3): quantize the dense MLP activation in the S... | @lirui927 | draft | 2026-11-06 | 2026-11-17 |
 | [#3399](https://github.com/ROCm/ATOM/pull/3399) | feat(plugins): boot-only v41.mono.install seam for a plugin ... | @zhiding512 | draft | 2026-11-16 | 2026-11-17 |
 | [#2355](https://github.com/ROCm/ATOM/pull/2355) | CI: allow overriding ATOM inference watchdog threshold | @gyohuangxin | open | 2026-09-22 | 2026-11-17 |
-| [#3298](https://github.com/ROCm/ATOM/pull/3298) | test: cover PR welcome CI label table | @gyohuangxin | open | 2026-11-13 | 2026-11-16 |
 | [#3193](https://github.com/ROCm/ATOM/pull/3193) | perf(dcp): merge decode partials with aiter's fused DCP merg... | @zejunchen-zejun | open | 2026-11-11 | 2026-11-16 |
 | [#3401](https://github.com/ROCm/ATOM/pull/3401) | Yzhou103/dsv41 planar followup 20261116 | @yzhou103 | draft | 2026-11-16 | 2026-11-16 |
 | [#3199](https://github.com/ROCm/ATOM/pull/3199) | [MiniMax-M3.1] Fused all-reduce + Gemma RMSNorm writes qkv_p... | @zhuyuhua-v | draft | 2026-11-11 | 2026-11-16 |
 | [#3398](https://github.com/ROCm/ATOM/pull/3398) | Kimi-K3: fold the KDA f_a gather into the block-FP8 activati... | @gbyu-amd | draft | 2026-11-16 | 2026-11-16 |
 | [#3373](https://github.com/ROCm/ATOM/pull/3373) | [gfx1250] Integrate AITER ReplaySSM KDA backend | @Liang-jianhao97 | open | 2026-11-15 | 2026-11-16 |
-| [#3188](https://github.com/ROCm/ATOM/pull/3188) | perf(engram): tune quantized UVA lookup geometry on gfx1250 | @amd-ruitang3 | open | 2026-11-11 | 2026-11-15 |
 | [#2960](https://github.com/ROCm/ATOM/pull/2960) | [Kimi-K3] Prefill token graphs: the KDA/MLA backend takes a ... | @davzhuAMD | open | 2026-11-03 | 2026-11-14 |
 | [#3351](https://github.com/ROCm/ATOM/pull/3351) | ReplaySSM: park the prefill record cursors without a device ... | @gbyu-amd | draft | 2026-11-14 | 2026-11-14 |
 | [#3267](https://github.com/ROCm/ATOM/pull/3267) | feat(kv): pluggable KV pool backend, with MORI-UMBP owning t... | @TianDi101 | draft | 2026-11-12 | 2026-11-14 |
@@ -2954,7 +2920,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#3081](https://github.com/ROCm/ATOM/pull/3081) | [DO NOT MERGE] [gfx1250][GDN] Prefill chain: conv1d, fused K... | @Boss2002n | draft | 2026-11-06 | 2026-11-06 |
 | [#2997](https://github.com/ROCm/ATOM/pull/2997) | feat(mesh): defer ATOM Decode placement until Prefill handof... | @ZhangLirong-amd | draft | 2026-11-04 | 2026-11-06 |
 | [#2381](https://github.com/ROCm/ATOM/pull/2381) | [Performance] Reduce TP host-control overhead for C16 | @yhl-amd | draft | 2026-09-24 | 2026-11-06 |
-| [#2973](https://github.com/ROCm/ATOM/pull/2973) | [GFX1250][K3][LMCache] Enable LMCache MP for K3 TP8DCP8 on G... | @zejunchen-zejun | draft | 2026-11-04 | 2026-11-05 |
 | [#3031](https://github.com/ROCm/ATOM/pull/3031) | [Kimi-K3] docs(recipes): Kimi-K3.1 AgentX recipe on MI355X | @zhuyuhua-v | draft | 2026-11-05 | 2026-11-05 |
 | [#3014](https://github.com/ROCm/ATOM/pull/3014) | [DO NOT MERGE] [gfx1250][GDN] chunk_h: last-gate lookup, per... | @Boss2002n | draft | 2026-11-04 | 2026-11-04 |
 | [#3010](https://github.com/ROCm/ATOM/pull/3010) | [DO NOT MERGE] [gfx1250][GDN] Fuse KKT + gating into the Glu... | @Boss2002n | draft | 2026-11-04 | 2026-11-04 |
@@ -3003,7 +2968,6 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#2639](https://github.com/ROCm/ATOM/pull/2639) | refactor(mono): use FlyDSL JIT and typed device APIs | @coderfeli | open | 2026-10-19 | 2026-10-22 |
 | [#2608](https://github.com/ROCm/ATOM/pull/2608) | (recipe) Add Qwen3.8-Flash-Next AgentX Recipe | @zhuyuhua-v | draft | 2026-10-16 | 2026-10-16 |
 | [#2597](https://github.com/ROCm/ATOM/pull/2597) | add asm mla qh64 kvsf  | @feifei14119 | open | 2026-10-15 | 2026-10-16 |
-| [#2596](https://github.com/ROCm/ATOM/pull/2596) | [DP] Decouple prefill cost balancing from PrefillDelayer, ro... | @zejunchen-zejun | draft | 2026-10-15 | 2026-10-16 |
 | [#2248](https://github.com/ROCm/ATOM/pull/2248) | [WIP]fix(attention): stabilize MLA/MHA outputs for piecewise... | @MengqingCao | open | 2026-09-15 | 2026-10-16 |
 | [#2405](https://github.com/ROCm/ATOM/pull/2405) | [MORI] Multi-node + MORI_V2- #5855 | @k50112113 | open | 2026-09-25 | 2026-10-15 |
 | [#2501](https://github.com/ROCm/ATOM/pull/2501) | fix(plugin/dsv4): score 1-token prefill rows on the dense in... | @linsun12 | open | 2026-10-08 | 2026-10-13 |
@@ -3058,128 +3022,88 @@ Repo: `ROCm/ATOM` | Last collected: 2026-12-28T18:17:08Z
 | [#1808](https://github.com/ROCm/ATOM/pull/1808) | feat: add reliable DP/TP collective RPC support for ATOM wor... | @JiaoliangYu | draft | 2026-08-06 | 2026-08-13 |
 | [#1871](https://github.com/ROCm/ATOM/pull/1871) | [ATOM SGL] k3 dspark perf | @ZhiweiYan-96 | draft | 2026-08-12 | 2026-08-12 |
 | [#837](https://github.com/ROCm/ATOM/pull/837) | [Triton] remove MOE activation downcast | @k50112113 | draft | 2026-05-19 | 2026-07-03 |
+| [#4906](https://github.com/ROCm/ATOM/pull/4906) | fix(dwdp): keep the expert pulls on their own SDMA engines a... | @yitingw1 | merged | 2026-12-28 | 2026-12-29 |
+| [#4327](https://github.com/ROCm/ATOM/pull/4327) | fix(sglang): load Qwen4Exp checkpoints into the Native model | @zovonoir | merged | 2026-12-08 | 2026-12-29 |
+| [#4982](https://github.com/ROCm/ATOM/pull/4982) | MiniMax-M3: the q/k/index insert stores whole heads and the ... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4788](https://github.com/ROCm/ATOM/pull/4788) | feat(eplb): slot_order remote_first, a GPU's slot order for ... | @ZhangLirong-amd | merged | 2026-12-24 | 2026-12-29 |
+| [#4905](https://github.com/ROCm/ATOM/pull/4905) | [Offload] DSV4: do not save a prompt-end SLOT after decode w... | @yitingw1 | merged | 2026-12-28 | 2026-12-29 |
+| [#4852](https://github.com/ROCm/ATOM/pull/4852) | [Mooncake Store] Drop superseded state images once the Store... | @yitingw1 | merged | 2026-12-26 | 2026-12-29 |
+| [#4983](https://github.com/ROCm/ATOM/pull/4983) | MiniMax-M3: a norm's MX scales leave a row in one store inst... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4922](https://github.com/ROCm/ATOM/pull/4922) | feat(utils): warn at start about AITER JIT modules older tha... | @whx-sjtu | merged | 2026-12-29 | 2026-12-29 |
+| [#4903](https://github.com/ROCm/ATOM/pull/4903) | [sched] ATOM_PREFILL_SHORTEST_FIRST_MAX_WAIT_S: a bound on t... | @whx-sjtu | merged | 2026-12-28 | 2026-12-29 |
+| [#4980](https://github.com/ROCm/ATOM/pull/4980) | MiniMax-M3: the gfx1250 norms in fewer instructions, the sam... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4924](https://github.com/ROCm/ATOM/pull/4924) | feat(muse_spark): support lossless probabilistic DFlash2 sam... | @yhl-amd | merged | 2026-12-29 | 2026-12-29 |
+| [#3446](https://github.com/ROCm/ATOM/pull/3446) | perf(dsv4): run the shared expert's SwiGLU and MXFP8 quant i... | @yhl-amd | merged | 2026-11-16 | 2026-12-29 |
+| [#4668](https://github.com/ROCm/ATOM/pull/4668) | [AtomRL] Add Qwen3 DSpark RL draft co-training | @ZhangDanyang-AMD | merged | 2026-12-20 | 2026-12-29 |
+| [#4594](https://github.com/ROCm/ATOM/pull/4594) | aiter_mla: stage DCP prefill indexer key metadata through pe... | @ZhiweiYan-96 | merged | 2026-12-17 | 2026-12-29 |
+| [#4923](https://github.com/ROCm/ATOM/pull/4923) | MiniMax-M3: the EP combine tail in the next input norm on pr... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#3325](https://github.com/ROCm/ATOM/pull/3325) | [Qwen3.5 MTP] Speculative rejection sampling for MTP drafts ... | @vgokhale | merged | 2026-11-13 | 2026-12-29 |
+| [#4887](https://github.com/ROCm/ATOM/pull/4887) | [qwen38 mono] Pin the thread index in linear HC prefetch and... | @ZhangLirong-amd | merged | 2026-12-28 | 2026-12-29 |
+| [#4642](https://github.com/ROCm/ATOM/pull/4642) | perf(postprocess): carry sampled ids and logprobs on D2HQueu... | @JiaoliangYu | merged | 2026-12-18 | 2026-12-29 |
+| [#4883](https://github.com/ROCm/ATOM/pull/4883) | Graph capture: do not wait on nccl2's watchdog (torch >= 2.1... | @yitingw1 | merged | 2026-12-28 | 2026-12-29 |
+| [#4909](https://github.com/ROCm/ATOM/pull/4909) | region graph: a replayed region may write the next segment's... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4921](https://github.com/ROCm/ATOM/pull/4921) | MiniMax-M3: the routed MoE's gather-reduce in the next layer... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4920](https://github.com/ROCm/ATOM/pull/4920) | MiniMax-M3: a MoE layer's norm writes the experts' MXFP4 row... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4919](https://github.com/ROCm/ATOM/pull/4919) | MiniMax-M3: the q/k/index insert's NVFP4 codes from gfx1250'... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4890](https://github.com/ROCm/ATOM/pull/4890) | KV pool: admission, P/D landing and evictions in whole runs ... | @Jasen2201 | merged | 2026-12-28 | 2026-12-29 |
+| [#4917](https://github.com/ROCm/ATOM/pull/4917) | pool: one engine may leave its asks to the forward too (ATOM... | @Jasen2201 | merged | 2026-12-29 | 2026-12-29 |
+| [#4916](https://github.com/ROCm/ATOM/pull/4916) | umbp pool: a fabric pool can name its GPU by its place in th... | @Jasen2201 | merged | 2026-12-29 | 2026-12-29 |
+| [#4915](https://github.com/ROCm/ATOM/pull/4915) | MoRIIO fabric: plan a push cut for another TP size as array ... | @Jasen2201 | merged | 2026-12-29 | 2026-12-29 |
+| [#4891](https://github.com/ROCm/ATOM/pull/4891) | pool: number of fetch threads per rank as a setting (ATOM_PO... | @Jasen2201 | merged | 2026-12-28 | 2026-12-29 |
+| [#4889](https://github.com/ROCm/ATOM/pull/4889) | api server: end a streamed request when its client leaves | @Jasen2201 | merged | 2026-12-28 | 2026-12-29 |
+| [#4888](https://github.com/ROCm/ATOM/pull/4888) | scheduler: keep the DP balance floor across requests (ATOM_D... | @Jasen2201 | merged | 2026-12-28 | 2026-12-29 |
+| [#4913](https://github.com/ROCm/ATOM/pull/4913) | MiniMax-M3: SwiGLU and its MXFP8 quant in the gate/up GEMM (... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4912](https://github.com/ROCm/ATOM/pull/4912) | MiniMax-M3: the prefill's block selection, one wave a row (A... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4911](https://github.com/ROCm/ATOM/pull/4911) | MiniMax-M3: the q/k/index norm + RoPE + NVFP4 insert on a Fl... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4910](https://github.com/ROCm/ATOM/pull/4910) | MiniMax-M3: both TP 1 norms of a layer on FlyDSL kernels (AT... | @ZLkanyo009 | merged | 2026-12-29 | 2026-12-29 |
+| [#4900](https://github.com/ROCm/ATOM/pull/4900) | perf(pp): ATOM_PP_HEAD_STEP_LAUNCH=1, the PP head launches o... | @whx-sjtu | merged | 2026-12-28 | 2026-12-29 |
+| [#4899](https://github.com/ROCm/ATOM/pull/4899) | perf(kimi_k3): K3.1 prefill hooks kvbq, vgate, ofp8 and the ... | @whx-sjtu | merged | 2026-12-28 | 2026-12-29 |
+| [#4898](https://github.com/ROCm/ATOM/pull/4898) | perf(pp): ATOM_PP_IPC_SLOTS sets the IPC ring's slot count (... | @whx-sjtu | merged | 2026-12-28 | 2026-12-29 |
+| [#4879](https://github.com/ROCm/ATOM/pull/4879) | [Kimi-K3.1] PP8 prefill on k3/perf: PP compile-cache key, si... | @whx-sjtu | merged | 2026-12-28 | 2026-12-29 |
 | [#4862](https://github.com/ROCm/ATOM/pull/4862) | refactor(muse_spark): consolidate muse_spark package, ship m... | @yhl-amd | merged | 2026-12-27 | 2026-12-28 |
-| [#4892](https://github.com/ROCm/ATOM/pull/4892) | ci: install the atom-mono wheel in the nightly image | @yifehuan | merged | 2026-12-28 | 2026-12-28 |
-| [#4834](https://github.com/ROCm/ATOM/pull/4834) | tests: pass the Markov tables to poisoned_work in two TP tes... | @ganyi1996ppo | merged | 2026-12-25 | 2026-12-28 |
-| [#4794](https://github.com/ROCm/ATOM/pull/4794) | Skip the unread dense work plan at sparse MTP verify | @ZhiweiYan-96 | merged | 2026-12-24 | 2026-12-28 |
-| [#4617](https://github.com/ROCm/ATOM/pull/4617) | fix(mesh): /engine_metrics keeps the engines' metric names a... | @wanzhenchn | merged | 2026-12-18 | 2026-12-28 |
-| [#4651](https://github.com/ROCm/ATOM/pull/4651) | [Perf] Decode pre-tokenized OpenAI prompts with msgspec | @ZhangLirong-amd | merged | 2026-12-19 | 2026-12-28 |
-| [#4833](https://github.com/ROCm/ATOM/pull/4833) | fix(api): hold Kimi-K3 tool calls to their schemas on Messag... | @junyyang-amd | merged | 2026-12-25 | 2026-12-28 |
-| [#4877](https://github.com/ROCm/ATOM/pull/4877) | [gfx1250] Fix the MXFP4 IOD placement test for AITER #9769 | @liyjiang | merged | 2026-12-28 | 2026-12-28 |
-| [#4876](https://github.com/ROCm/ATOM/pull/4876) | Fix NaNs in MiniMax M3 Triton sparse attention on masked and... | @jiayyu | merged | 2026-12-28 | 2026-12-28 |
-| [#4843](https://github.com/ROCm/ATOM/pull/4843) | umbp: a waiting request reserves the KV it needs before it r... | @Jasen2201 | merged | 2026-12-25 | 2026-12-28 |
-| [#4840](https://github.com/ROCm/ATOM/pull/4840) | umbp: pool bookkeeping under the forward, and asks that only... | @Jasen2201 | merged | 2026-12-25 | 2026-12-28 |
-| [#4682](https://github.com/ROCm/ATOM/pull/4682) | umbp: draft window over the UMBP pool, #4616 reservations an... | @zejunchen-zejun | merged | 2026-12-21 | 2026-12-28 |
-| [#4047](https://github.com/ROCm/ATOM/pull/4047) | feat(pd): MoRIIO P/D KV over the UALoE fabric and DeepSeek-V... | @JiaoliangYu | merged | 2026-12-01 | 2026-12-28 |
-| [#4756](https://github.com/ROCm/ATOM/pull/4756) | fix(runtime): restore GTT-backed GPU worker host memory on R... | @yifehuan | merged | 2026-12-23 | 2026-12-28 |
-| [#4856](https://github.com/ROCm/ATOM/pull/4856) | [gfx1250] DSV4.1 single-launch step: fix c16 poll timeout af... | @yifehuan | merged | 2026-12-26 | 2026-12-28 |
-| [#4875](https://github.com/ROCm/ATOM/pull/4875) | perf(v41): settle verify steps in place, read Engram rows in... | @valarLip | merged | 2026-12-28 | 2026-12-28 |
-| [#4882](https://github.com/ROCm/ATOM/pull/4882) | ci(nightly-deadline): do not fail when no scheduled MI355 ru... | @zufayu | merged | 2026-12-28 | 2026-12-28 |
-| [#4778](https://github.com/ROCm/ATOM/pull/4778) | [Offload] In-process KV offload loads wait for the forwards ... | @yitingw1 | merged | 2026-12-24 | 2026-12-28 |
-| [#4851](https://github.com/ROCm/ATOM/pull/4851) | LMCache MP: hand LMCache the request's token array, not a li... | @yitingw1 | merged | 2026-12-26 | 2026-12-28 |
-| [#4858](https://github.com/ROCm/ATOM/pull/4858) | [455-CI] tools: judge DeepSeek R1 by its speed over every ge... | @qichu-yun | merged | 2026-12-26 | 2026-12-28 |
-| [#4873](https://github.com/ROCm/ATOM/pull/4873) | [455-CI] recipe: DeepSeek-V4.1-Flash bench samples with its ... | @qichu-yun | merged | 2026-12-27 | 2026-12-28 |
-| [#4857](https://github.com/ROCm/ATOM/pull/4857) | [455-CI] tools: report links use '/' on Windows; GSM8K headi... | @qichu-yun | merged | 2026-12-26 | 2026-12-28 |
-| [#4733](https://github.com/ROCm/ATOM/pull/4733) | [qwen4_exp] Fuse the QSA decode prologues into one launch ea... | @ZhangLirong-amd | merged | 2026-12-22 | 2026-12-28 |
-| [#4854](https://github.com/ROCm/ATOM/pull/4854) | [455-CI] 2026-12-26 session (MLPerf Endpoint + 8K/1K): 8/8 p... | @qichu-yun | merged | 2026-12-26 | 2026-12-27 |
-| [#4855](https://github.com/ROCm/ATOM/pull/4855) | feat(muse_mono): add prebuilt gfx950 mono decode StepOverrid... | @yhl-amd | merged | 2026-12-26 | 2026-12-27 |
-| [#4804](https://github.com/ROCm/ATOM/pull/4804) | fix(plugin): do not hand vLLM's KV connector name to ATOM's ... | @yitingw1 | merged | 2026-12-25 | 2026-12-26 |
-| [#4836](https://github.com/ROCm/ATOM/pull/4836) | fix(region_graph): pause GC while a graph is recorded | @MeiFei-May | merged | 2026-12-25 | 2026-12-26 |
-| [#4470](https://github.com/ROCm/ATOM/pull/4470) | [atomrl] Support large Megatron models with pipeline weight ... | @xysheng-AMD | merged | 2026-12-14 | 2026-12-26 |
-| [#4845](https://github.com/ROCm/ATOM/pull/4845) | LM head: the wide kernel in two halves at 193-384 rows (opt-... | @Jasen2201 | merged | 2026-12-25 | 2026-12-25 |
-| [#4588](https://github.com/ROCm/ATOM/pull/4588) | gfx1250: match gfx1250-strict through aiter's family predica... | @JiaoliangYu | merged | 2026-12-17 | 2026-12-25 |
-| [#4844](https://github.com/ROCm/ATOM/pull/4844) | scheduler: log a preemption | @Jasen2201 | merged | 2026-12-25 | 2026-12-25 |
-| [#4830](https://github.com/ROCm/ATOM/pull/4830) | [qwen38 mono] Follow-up to #4708: GateMode for the gate/up l... | @ZhangLirong-amd | merged | 2026-12-25 | 2026-12-25 |
-| [#4838](https://github.com/ROCm/ATOM/pull/4838) | Clear inherited rocprofiler-register env before spawning wor... | @ZhangLirong-amd | merged | 2026-12-25 | 2026-12-25 |
-| [#4772](https://github.com/ROCm/ATOM/pull/4772) | [Perf][Spec] Lossless race: fuse the race sampling into the ... | @ZhangLirong-amd | merged | 2026-12-23 | 2026-12-25 |
-| [#4432](https://github.com/ROCm/ATOM/pull/4432) | Session affinity: credit a later turn only the history it re... | @yitingw1 | merged | 2026-12-11 | 2026-12-25 |
-| [#4551](https://github.com/ROCm/ATOM/pull/4551) | [atomrl] Sync DeepSeek-V4 FP8 checkpoint-format weights over... | @ZhuoBohang-AMD | merged | 2026-12-16 | 2026-12-25 |
-| [#4796](https://github.com/ROCm/ATOM/pull/4796) | feat(m3.1): lossless DSpark sampling with block verification | @ganyi1996ppo | merged | 2026-12-24 | 2026-12-25 |
-| [#4841](https://github.com/ROCm/ATOM/pull/4841) | Install LMCache ROCm runtime dependencies in nightly images | @zufayu | merged | 2026-12-25 | 2026-12-25 |
-| [#4488](https://github.com/ROCm/ATOM/pull/4488) | [atomrl] Update the release image's dependencies and harden ... | @xysheng-AMD | merged | 2026-12-14 | 2026-12-25 |
-| [#4752](https://github.com/ROCm/ATOM/pull/4752) | perf(offload): use pinned host lanes and async copy for Moon... | @yhl-amd | merged | 2026-12-23 | 2026-12-25 |
-| [#4839](https://github.com/ROCm/ATOM/pull/4839) | P/D prefill: reply at launch, prompts end in one pass, pushe... | @Jasen2201 | merged | 2026-12-25 | 2026-12-25 |
-| [#4623](https://github.com/ROCm/ATOM/pull/4623) | perf(spec): gfx1250 async copies and whole-row stores in mar... | @junhaha666 | merged | 2026-12-18 | 2026-12-25 |
-| [#4786](https://github.com/ROCm/ATOM/pull/4786) | fix(api): a chat template's refusal is a 400, not a 500 | @yitingw1 | merged | 2026-12-24 | 2026-12-25 |
-| [#4832](https://github.com/ROCm/ATOM/pull/4832) | [Fix][Test] qwen4_exp MTP prefill last-rows UT: bind caches ... | @ZhangLirong-amd | merged | 2026-12-25 | 2026-12-25 |
-| [#4777](https://github.com/ROCm/ATOM/pull/4777) | fix(qsa): bound MFMA scorer tail page-table loads | @Gongen-Ali | merged | 2026-12-24 | 2026-12-25 |
-| [#4708](https://github.com/ROCm/ATOM/pull/4708) | [qwen38 mono] Read ATOM's MXFP4 experts in place instead of ... | @ZhangLirong-amd | merged | 2026-12-21 | 2026-12-25 |
-| [#4800](https://github.com/ROCm/ATOM/pull/4800) | Fix LMCache wheel imports in nightly Docker builds | @zufayu | merged | 2026-12-25 | 2026-12-25 |
-| [#4394](https://github.com/ROCm/ATOM/pull/4394) | feat(kv): UMBP L1 + DRAM 1/2 — a rank reports the DRAM store... | @wanzhenchn | merged | 2026-12-10 | 2026-12-25 |
-| [#4735](https://github.com/ROCm/ATOM/pull/4735) | perf(qwen4_exp): MTP draft prefill computes only the rows it... | @ZhangLirong-amd | merged | 2026-12-22 | 2026-12-25 |
-| [#4726](https://github.com/ROCm/ATOM/pull/4726) | [qwen4_exp] Keep a window of raw index keys a page in the QS... | @ZhangLirong-amd | merged | 2026-12-22 | 2026-12-25 |
-| [#3896](https://github.com/ROCm/ATOM/pull/3896) | Kimi-K3.1 KDA prefill: paged FlashKDA state, aiter tile conv... | @whx-sjtu | merged | 2026-11-26 | 2026-12-25 |
-| [#4798](https://github.com/ROCm/ATOM/pull/4798) | perf(spec): DeepSeek-V4.1 mono LM head verifies lossless DSp... | @valarLip | merged | 2026-12-24 | 2026-12-25 |
-| [#4215](https://github.com/ROCm/ATOM/pull/4215) | feat(mesh): the keys vLLM's Mooncake Store connector gives a... | @wanzhenchn | merged | 2026-12-04 | 2026-12-25 |
-| [#4578](https://github.com/ROCm/ATOM/pull/4578) | [PD] P/D prefill and decode admission and DSpark draft ring ... | @ganyi1996ppo | merged | 2026-12-17 | 2026-12-24 |
-| [#4743](https://github.com/ROCm/ATOM/pull/4743) | [SGLang] Qwen4Exp: compute logits with ParallelLMHead.local_... | @ZLkanyo009 | merged | 2026-12-22 | 2026-12-24 |
-| [#4605](https://github.com/ROCm/ATOM/pull/4605) | [atomrl] Sync FP8 checkpoint-format weights into a DeepSeek-... | @ZhuoBohang-AMD | merged | 2026-12-17 | 2026-12-24 |
-| [#4536](https://github.com/ROCm/ATOM/pull/4536) | feat(eplb): add MoRIIO (fabric/rdma) & MoRI CCO symm_mem com... | @JiaoliangYu | merged | 2026-12-16 | 2026-12-24 |
-| [#4789](https://github.com/ROCm/ATOM/pull/4789) | Integrate validated Store support and destination-ready GET ... | @Jasen2201 | merged | 2026-12-24 | 2026-12-24 |
-| [#4776](https://github.com/ROCm/ATOM/pull/4776) | [SGL ATOM] Pause GC while SGLang records a CUDA graph | @ZLkanyo009 | merged | 2026-12-24 | 2026-12-24 |
-| [#4524](https://github.com/ROCm/ATOM/pull/4524) | fix(api): n > 1 and multimodal answers report the cached tok... | @wanzhenchn | merged | 2026-12-15 | 2026-12-24 |
-| [#4753](https://github.com/ROCm/ATOM/pull/4753) | feat(muse): add SWA hybrid KV pool, offload plumbing, admiss... | @yhl-amd | merged | 2026-12-23 | 2026-12-24 |
-| [#4723](https://github.com/ROCm/ATOM/pull/4723) | perf(gdn): compute the GDN gates in the conv launch on a Rep... | @ZhangLirong-amd | merged | 2026-12-22 | 2026-12-24 |
-| [#4754](https://github.com/ROCm/ATOM/pull/4754) | feat(muse): add Muse Spark model core with FlyDSL attention,... | @yhl-amd | merged | 2026-12-23 | 2026-12-24 |
-| [#4755](https://github.com/ROCm/ATOM/pull/4755) | feat(muse): add DFlash2 speculative decoding with fused conv... | @yhl-amd | merged | 2026-12-23 | 2026-12-24 |
-| [#4720](https://github.com/ROCm/ATOM/pull/4720) | [atomrl] GRPOPerf docs: give AtomRL's own MI355X figures onl... | @xysheng-AMD | merged | 2026-12-22 | 2026-12-24 |
-| [#4706](https://github.com/ROCm/ATOM/pull/4706) | perf(qwen4_exp): serve Qwen3.8 with a BF16 GDN state (mm ver... | @ZhangLirong-amd | merged | 2026-12-21 | 2026-12-24 |
-| [#4771](https://github.com/ROCm/ATOM/pull/4771) | [kv_transfer] lmcache_mp: support client_chunk_hashes and bu... | @yhl-amd | merged | 2026-12-23 | 2026-12-23 |
-| [#4758](https://github.com/ROCm/ATOM/pull/4758) | ROCm 10.3 follow-ups: image ROCPROFILER default, pp_ipc coun... | @zufayu | merged | 2026-12-23 | 2026-12-23 |
-| [#4622](https://github.com/ROCm/ATOM/pull/4622) | [gfx1250] DSV4.1 decode (TP4, TP8 c1): single-launch step as... | @yifehuan | merged | 2026-12-18 | 2026-12-23 |
-| [#4498](https://github.com/ROCm/ATOM/pull/4498) | aiter_mla: split the FP4 prefill indexer's rows over TP | @ZhiweiYan-96 | merged | 2026-12-15 | 2026-12-23 |
-| [#4391](https://github.com/ROCm/ATOM/pull/4391) | [GDN] Opt-in aiter FlyDSL prefill front for SGLang eager bat... | @ZLkanyo009 | merged | 2026-12-10 | 2026-12-23 |
-| [#4580](https://github.com/ROCm/ATOM/pull/4580) | KVV: Kimi-K3 OpenAI front-end fixes (structured output, tool... | @whx-sjtu | merged | 2026-12-17 | 2026-12-23 |
-| [#4664](https://github.com/ROCm/ATOM/pull/4664) | [Perf][Spec] Lossless draft by an exponential race, no top-n... | @ZhangLirong-amd | merged | 2026-12-19 | 2026-12-23 |
-| [#4707](https://github.com/ROCm/ATOM/pull/4707) | [Qwen3.8] tools: serve the official FP8 PLE n-gram table wit... | @ZhangLirong-amd | merged | 2026-12-21 | 2026-12-23 |
-| [#4370](https://github.com/ROCm/ATOM/pull/4370) | feat(mesh): the gRPC routers tell a policy of the request th... | @wanzhenchn | merged | 2026-12-09 | 2026-12-23 |
-| [#3888](https://github.com/ROCm/ATOM/pull/3888) | [SGL ATOM] Upgrade SGLang to 0.5.23 | @zhangxinyuanliuhengyu | merged | 2026-11-26 | 2026-12-23 |
-| [#4593](https://github.com/ROCm/ATOM/pull/4593) | [atomrl] Fix DSV4 rollout sleep/wake and packed H2D launches | @ZhuoBohang-AMD | merged | 2026-12-17 | 2026-12-23 |
 
 ## mori (Active Development)
-Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
+Repo: `ROCm/mori` | Last collected: 2026-12-29T16:04:11Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#1191](https://github.com/ROCm/mori/pull/1191) | feat(io/xgmi): strided batch reads as 2D copy batches | @sudhu2k | open | 2026-12-09 | 2026-12-28 |
-| [#966](https://github.com/ROCm/mori/pull/966) | feat(ep): GPU-free dispatch/combine simulation with config-d... | @TianDi101 | open | 2026-11-10 | 2026-12-28 |
-| [#1313](https://github.com/ROCm/mori/pull/1313) | feat(io): fence same-node XGMI peers so their KV buffers can... | @tjtanaa | open | 2026-12-27 | 2026-12-28 |
-| [#1321](https://github.com/ROCm/mori/pull/1321) | feat(fused): kernel-initiated async SDMA EPLB and in-kernel ... | @kawhil-amd | draft | 2026-12-28 | 2026-12-28 |
-| [#1322](https://github.com/ROCm/mori/pull/1322) | feat(tools): agent-native mori check, record and setup, and ... | @QizhouZhang97 | open | 2026-12-28 | 2026-12-28 |
-| [#1323](https://github.com/ROCm/mori/pull/1323) | perf(umbp): write an SSD record's whole blocks straight from... | @haoshan98 | open | 2026-12-28 | 2026-12-28 |
-| [#1325](https://github.com/ROCm/mori/pull/1325) | feat(umbp): let ranged reads take their pointers, sizes and ... | @kliuae | open | 2026-12-28 | 2026-12-28 |
-| [#1315](https://github.com/ROCm/mori/pull/1315) | fix(EPv2): stale data after the FlyDSL intranode dispatch on... | @AMD-yanfeiwang | open | 2026-12-27 | 2026-12-28 |
-| [#1310](https://github.com/ROCm/mori/pull/1310) | feat(umbp): split tier transition delay by stage | @Flink-ddd | open | 2026-12-25 | 2026-12-28 |
+| [#1313](https://github.com/ROCm/mori/pull/1313) | feat(io): fence same-node XGMI peers so their KV buffers can... | @tjtanaa | open | 2026-12-27 | 2026-12-29 |
+| [#1333](https://github.com/ROCm/mori/pull/1333) | fix(umbp-l1): a copy that has not landed does not stand in f... | @isytwu | open | 2026-12-29 | 2026-12-29 |
+| [#1335](https://github.com/ROCm/mori/pull/1335) | perf(umbp): a read stage for cross-node reads, parallel demo... | @wuyl1 | draft | 2026-12-29 | 2026-12-29 |
+| [#1301](https://github.com/ROCm/mori/pull/1301) | feat(io): XGMI transfers can run on the SDMA engines, posted... | @jhchouuu | open | 2026-12-24 | 2026-12-29 |
+| [#1175](https://github.com/ROCm/mori/pull/1175) | fix(umbp): measure transfer time from Submit, not Wait | @Flink-ddd | open | 2026-12-07 | 2026-12-29 |
+| [#1322](https://github.com/ROCm/mori/pull/1322) | feat(tools): agent-native mori check, record and setup, and ... | @QizhouZhang97 | open | 2026-12-28 | 2026-12-29 |
+| [#1321](https://github.com/ROCm/mori/pull/1321) | feat(fused): kernel-initiated async SDMA EPLB and in-kernel ... | @kawhil-amd | draft | 2026-12-28 | 2026-12-29 |
+| [#911](https://github.com/ROCm/mori/pull/911) | feat(ras): host NIC inventory, topology, and labels in the i... | @i-chaochen | open | 2026-11-04 | 2026-12-29 |
+| [#1310](https://github.com/ROCm/mori/pull/1310) | feat(umbp): split tier transition delay by stage | @Flink-ddd | open | 2026-12-25 | 2026-12-29 |
+| [#1323](https://github.com/ROCm/mori/pull/1323) | perf(umbp): write an SSD record's whole blocks straight from... | @haoshan98 | open | 2026-12-28 | 2026-12-29 |
+| [#1332](https://github.com/ROCm/mori/pull/1332) | fix(io): drain failed XGMI copies before reporting them, dro... | @maning00 | open | 2026-12-29 | 2026-12-29 |
+| [#1314](https://github.com/ROCm/mori/pull/1314) | fix(umbp): engines keep running when the master or the stand... | @isytwu | open | 2026-12-27 | 2026-12-29 |
+| [#1220](https://github.com/ROCm/mori/pull/1220) | fix(umbp): let the master take a full sync in several heartb... | @ZeXi0308 | open | 2026-12-14 | 2026-12-29 |
+| [#1109](https://github.com/ROCm/mori/pull/1109) |  feat(metrics): IO / EP traffic metrics with Prometheus expo... | @QizhouZhang97 | open | 2026-11-27 | 2026-12-29 |
+| [#1331](https://github.com/ROCm/mori/pull/1331) | perf(umbp): read a peer's pool in one grant per 1,024 blocks... | @isytwu | draft | 2026-12-29 | 2026-12-29 |
+| [#1300](https://github.com/ROCm/mori/pull/1300) | feat(EPv2/gfx1250): pair combine returns a TP pair's rows to... | @EricKing626 | open | 2026-12-24 | 2026-12-29 |
+| [#1305](https://github.com/ROCm/mori/pull/1305) | feat(umbp): take the DRAM pool from hipHostMalloc where huge... | @isytwu | draft | 2026-12-24 | 2026-12-29 |
+| [#1327](https://github.com/ROCm/mori/pull/1327) | perf(umbp): a local read builds one item per run of pages | @isytwu | draft | 2026-12-29 | 2026-12-29 |
+| [#1326](https://github.com/ROCm/mori/pull/1326) | fix(io): memory the NIC refuses fails the transfer, not the ... | @isytwu | draft | 2026-12-28 | 2026-12-28 |
 | [#1324](https://github.com/ROCm/mori/pull/1324) | perf(umbp): the standalone server copies over the fabric on ... | @isytwu | draft | 2026-12-28 | 2026-12-28 |
-| [#1314](https://github.com/ROCm/mori/pull/1314) | fix(umbp): engines keep running when the master or the stand... | @isytwu | draft | 2026-12-27 | 2026-12-28 |
-| [#1318](https://github.com/ROCm/mori/pull/1318) | feat(umbp): a read asks the L1 master where a block is | @isytwu | draft | 2026-12-27 | 2026-12-28 |
-| [#1311](https://github.com/ROCm/mori/pull/1311) | feat(ops): UlyssesA2AOp, the all-to-alls around Ulysses atte... | @AMD-yanfeiwang | open | 2026-12-25 | 2026-12-28 |
 | [#1142](https://github.com/ROCm/mori/pull/1142) | perf(umbp): batch promotions with deep-queue reads, parallel... | @Duyi-Wang | open | 2026-12-02 | 2026-12-28 |
 | [#1143](https://github.com/ROCm/mori/pull/1143) | perf(umbp): asynchronous BatchPrefetch with a read-aware bud... | @Duyi-Wang | open | 2026-12-02 | 2026-12-28 |
-| [#1301](https://github.com/ROCm/mori/pull/1301) | feat(io): XGMI transfers can run on the SDMA engines, posted... | @jhchouuu | open | 2026-12-24 | 2026-12-28 |
 | [#1217](https://github.com/ROCm/mori/pull/1217) | feat(umbp): lock each SSD directory | @Hoipang | open | 2026-12-14 | 2026-12-28 |
 | [#1319](https://github.com/ROCm/mori/pull/1319) | feat(umbp): add a replayable KV traffic dashboard with nativ... | @TianDi101 | open | 2026-12-28 | 2026-12-28 |
 | [#1320](https://github.com/ROCm/mori/pull/1320) | feat(umbp-l1): transfer KV writeback ownership to decode aft... | @TianDi101 | draft | 2026-12-28 | 2026-12-28 |
 | [#1144](https://github.com/ROCm/mori/pull/1144) | docs(umbp): RFC for SSD tier recovery across a process resta... | @Hoipang | open | 2026-12-02 | 2026-12-28 |
-| [#1220](https://github.com/ROCm/mori/pull/1220) | fix(umbp): let the master take a full sync in several heartb... | @ZeXi0308 | open | 2026-12-14 | 2026-12-28 |
-| [#1300](https://github.com/ROCm/mori/pull/1300) | feat(EPv2/gfx1250): pair combine returns a TP pair's rows to... | @EricKing626 | open | 2026-12-24 | 2026-12-28 |
-| [#1317](https://github.com/ROCm/mori/pull/1317) | fix(umbp-l1): load and remove waits for a copy that has land... | @isytwu | open | 2026-12-27 | 2026-12-28 |
-| [#1316](https://github.com/ROCm/mori/pull/1316) | perf(umbp): keep up with full stores under the L1 master | @isytwu | draft | 2026-12-27 | 2026-12-27 |
-| [#1287](https://github.com/ROCm/mori/pull/1287) | feat(umbp): a directory of the L1 pools in the master (UMBP_... | @isytwu | open | 2026-12-22 | 2026-12-27 |
 | [#1206](https://github.com/ROCm/mori/pull/1206) | Umbp/integrity checksum | @amirakb89 | open | 2026-12-13 | 2026-12-27 |
 | [#1193](https://github.com/ROCm/mori/pull/1193) | feat(umbp-l1): UMBP_L1_DRAM_WRITE=off for pools that never w... | @TianDi101 | open | 2026-12-09 | 2026-12-26 |
 | [#1307](https://github.com/ROCm/mori/pull/1307) | feat(umbp): give reused SSD keys a bounded eviction preferen... | @TianDi101 | open | 2026-12-25 | 2026-12-26 |
-| [#1305](https://github.com/ROCm/mori/pull/1305) | feat(umbp): take the DRAM pool from hipHostMalloc where huge... | @isytwu | draft | 2026-12-24 | 2026-12-24 |
 | [#1306](https://github.com/ROCm/mori/pull/1306) | test(umbp): order the memset before the copy in HostRegistra... | @isytwu | draft | 2026-12-24 | 2026-12-24 |
 | [#1304](https://github.com/ROCm/mori/pull/1304) | perf(umbp): objects of one tensor per layer take the SDMA ba... | @isytwu | draft | 2026-12-24 | 2026-12-24 |
 | [#1295](https://github.com/ROCm/mori/pull/1295) | perf(cco): gfx950 ptpc tile for the fused ops' Triton GEMMs | @yangyuhuiling | open | 2026-12-23 | 2026-12-24 |
 | [#1187](https://github.com/ROCm/mori/pull/1187) | UMBP: add HiSparse refill, sealed KV and ROCm graph windows | @ChongHu1123 | open | 2026-12-09 | 2026-12-24 |
 | [#1190](https://github.com/ROCm/mori/pull/1190) | feat(ep/v2): KIWI as an EPv2 internode kernel family (#935 s... | @charlifu | draft | 2026-12-09 | 2026-12-24 |
-| [#1175](https://github.com/ROCm/mori/pull/1175) | fix(umbp): measure transfer time from Submit, not Wait | @Flink-ddd | open | 2026-12-07 | 2026-12-24 |
 | [#1260](https://github.com/ROCm/mori/pull/1260) | feat(umbp_tuning): the settings document tells a weight's lo... | @lixiufei-leo | open | 2026-12-18 | 2026-12-24 |
 | [#1134](https://github.com/ROCm/mori/pull/1134) | feat(ep): peer-wait timeout, fault mask and recovery for the... | @Rohan138 | open | 2026-12-01 | 2026-12-23 |
 | [#1184](https://github.com/ROCm/mori/pull/1184) | fix(ep/v2): launch the FlyDSL intranode kernels through Pinn... | @Rohan138 | open | 2026-12-08 | 2026-12-23 |
-| [#911](https://github.com/ROCm/mori/pull/911) | feat(ras): host NIC inventory, topology, and labels in the i... | @i-chaochen | open | 2026-11-04 | 2026-12-23 |
 | [#1297](https://github.com/ROCm/mori/pull/1297) | perf(umbp): skip the gap between range clusters in SSD range... | @amd-weisun | draft | 2026-12-23 | 2026-12-23 |
 | [#1216](https://github.com/ROCm/mori/pull/1216) | fix(umbp): CRC fixes in the SSD tier | @Hoipang | open | 2026-12-14 | 2026-12-23 |
 | [#1234](https://github.com/ROCm/mori/pull/1234) | feat(umbp): read-only admin HTTP API and mori umbp CLI | @amd-weisun | open | 2026-12-15 | 2026-12-22 |
@@ -3188,7 +3112,6 @@ Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
 | [#1275](https://github.com/ROCm/mori/pull/1275) | fix(umbp): R1 short grant + R6 HBM→DRAM async copy | @TianDi101 | draft | 2026-12-20 | 2026-12-22 |
 | [#797](https://github.com/ROCm/mori/pull/797) | Fall back to scoped 64-bit atomics when b128 global builtins... | @aokblast | open | 2026-10-18 | 2026-12-21 |
 | [#1235](https://github.com/ROCm/mori/pull/1235) | feat(umbp): master/server container images, CI smoke test an... | @amd-weisun | open | 2026-12-15 | 2026-12-21 |
-| [#1246](https://github.com/ROCm/mori/pull/1246) | fix(umbp): let the standalone server's Flush run alongside r... | @kliuae | open | 2026-12-16 | 2026-12-17 |
 | [#1172](https://github.com/ROCm/mori/pull/1172) | feat(ep/v1): zero-copy combine for InterNodeV1 and InterNode... | @amirakb89 | open | 2026-12-04 | 2026-12-16 |
 | [#1236](https://github.com/ROCm/mori/pull/1236) | Introduce rbe builder | @alekstheod | draft | 2026-12-15 | 2026-12-16 |
 | [#1176](https://github.com/ROCm/mori/pull/1176) | feat(umbp): eager DRAM->SSD write-through, instant clean rec... | @benenzhu | open | 2026-12-07 | 2026-12-16 |
@@ -3203,7 +3126,6 @@ Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
 | [#1227](https://github.com/ROCm/mori/pull/1227) | ci(claude-review): a review cut short is a failed job, not a... | @TianDi101 | draft | 2026-12-15 | 2026-12-15 |
 | [#1152](https://github.com/ROCm/mori/pull/1152) | feat(m2n): add the M2N resharding planner (RFC #952, P1) | @i-chaochen | open | 2026-12-02 | 2026-12-15 |
 | [#842](https://github.com/ROCm/mori/pull/842) | fix(umbp): master routes a repeat put of an in-flight key to... | @TianDi101 | open | 2026-10-26 | 2026-12-14 |
-| [#1109](https://github.com/ROCm/mori/pull/1109) |  feat(metrics): IO / EP traffic metrics with Prometheus expo... | @QizhouZhang97 | open | 2026-11-27 | 2026-12-11 |
 | [#997](https://github.com/ROCm/mori/pull/997) | feat(sdma): plan gfx942/gfx950 SDMA engines per link and ski... | @jhchouuu | open | 2026-11-13 | 2026-12-10 |
 | [#1173](https://github.com/ROCm/mori/pull/1173) | perf(umbp): relay the SDMA batch copy over other GPUs' copy ... | @kawhil-amd | draft | 2026-12-06 | 2026-12-10 |
 | [#1186](https://github.com/ROCm/mori/pull/1186) | fix(umbp): map a standalone client's GPU to the server's ord... | @ChengYM5685 | draft | 2026-12-09 | 2026-12-09 |
@@ -3212,7 +3134,6 @@ Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
 | [#1181](https://github.com/ROCm/mori/pull/1181) | feat(opt): one process topology, group views agreed at M2N a... | @i-chaochen | draft | 2026-12-08 | 2026-12-08 |
 | [#1180](https://github.com/ROCm/mori/pull/1180) | feat(opt): libmori_opt boundaries, M2N region maps and the s... | @i-chaochen | draft | 2026-12-08 | 2026-12-08 |
 | [#850](https://github.com/ROCm/mori/pull/850) | [UMBP] Add async prefetch requests for Router integration | @wuyl1 | open | 2026-10-27 | 2026-12-07 |
-| [#1136](https://github.com/ROCm/mori/pull/1136) | feat(umbp): opt-in madvise THP for prefaulted anonymous host... | @seungrokj | open | 2026-12-02 | 2026-12-04 |
 | [#1033](https://github.com/ROCm/mori/pull/1033) | feat(cco): per-comm config with cpuAffinity and an lsaOnly g... | @jhchouuu | draft | 2026-11-17 | 2026-12-04 |
 | [#1035](https://github.com/ROCm/mori/pull/1035) | feat(allocator): contract-complete torch.symm_mem backend, d... | @jhchouuu | draft | 2026-11-17 | 2026-12-04 |
 | [#1034](https://github.com/ROCm/mori/pull/1034) | feat(cco): versioned host C ABI (cco_c.h 1.1) and libmori_cc... | @jhchouuu | draft | 2026-11-17 | 2026-12-04 |
@@ -3262,7 +3183,6 @@ Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
 | [#961](https://github.com/ROCm/mori/pull/961) | gemm_ar: triggered GEMM + two-shot all-reduce op | @BKP | open | 2026-11-09 | 2026-11-09 |
 | [#960](https://github.com/ROCm/mori/pull/960) | gemm_ar: gate table and gate-epilogue view | @BKP | open | 2026-11-09 | 2026-11-09 |
 | [#946](https://github.com/ROCm/mori/pull/946) | fix(cco): import a torch.symm_mem buffer whose data starts i... | @jhchouuu | open | 2026-11-09 | 2026-11-09 |
-| [#933](https://github.com/ROCm/mori/pull/933) | feat(io/sim): post_on_host -- per-op / per-segment cost on t... | @ZhaiFeiyue | open | 2026-11-07 | 2026-11-08 |
 | [#934](https://github.com/ROCm/mori/pull/934) | fix(io/sim): skip unknown catalog fields with a warning; MOR... | @ZhaiFeiyue | open | 2026-11-07 | 2026-11-07 |
 | [#632](https://github.com/ROCm/mori/pull/632) | fix(cco): take allocMutex on the window paths | @jhchouuu | open | 2026-09-02 | 2026-11-06 |
 | [#904](https://github.com/ROCm/mori/pull/904) | feat(cco): example 13 -- MegaMoE Stage1 with the dispatch on... | @yangyuhuiling | draft | 2026-11-03 | 2026-11-06 |
@@ -3303,6 +3223,20 @@ Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
 | [#177](https://github.com/ROCm/mori/pull/177) | [IO] Add TCP backend and benchmark/test coverage | @maning00 | open | 2026-03-02 | 2026-08-31 |
 | [#92](https://github.com/ROCm/mori/pull/92) | Enhancement of mori ep unit test | @dongmin-ra | open | 2025-10-23 | 2026-08-31 |
 | [#598](https://github.com/ROCm/mori/pull/598) | tune(ep/v2): give fp8 dispatch its own gfx1250 EP4 row | @jhchouuu | open | 2026-08-24 | 2026-08-31 |
+| [#1325](https://github.com/ROCm/mori/pull/1325) | feat(umbp): let ranged reads take their pointers, sizes and ... | @kliuae | merged | 2026-12-28 | 2026-12-29 |
+| [#1317](https://github.com/ROCm/mori/pull/1317) | fix(umbp-l1): load and remove waits for a copy that has land... | @isytwu | merged | 2026-12-27 | 2026-12-29 |
+| [#1330](https://github.com/ROCm/mori/pull/1330) | perf(umbp): move L1 blocks across trays without a lock, a lo... | @isytwu | merged | 2026-12-29 | 2026-12-29 |
+| [#1329](https://github.com/ROCm/mori/pull/1329) | perf(umbp): the L1 master over a store with an SSD below its... | @isytwu | merged | 2026-12-29 | 2026-12-29 |
+| [#1246](https://github.com/ROCm/mori/pull/1246) | fix(umbp): let the standalone server's Flush run alongside r... | @kliuae | merged | 2026-12-16 | 2026-12-29 |
+| [#1311](https://github.com/ROCm/mori/pull/1311) | feat(ops): UlyssesA2AOp, the all-to-alls around Ulysses atte... | @AMD-yanfeiwang | merged | 2026-12-25 | 2026-12-29 |
+| [#1136](https://github.com/ROCm/mori/pull/1136) | feat(umbp): opt-in madvise THP for prefaulted anonymous host... | @seungrokj | merged | 2026-12-02 | 2026-12-29 |
+| [#1328](https://github.com/ROCm/mori/pull/1328) | feat(io/sim, umbp/sim): transfer times by the two ends of a ... | @jhchouuu | merged | 2026-12-29 | 2026-12-29 |
+| [#966](https://github.com/ROCm/mori/pull/966) | feat(ep): GPU-free dispatch/combine simulation (MORI_EP_SIM_... | @TianDi101 | merged | 2026-11-10 | 2026-12-29 |
+| [#1191](https://github.com/ROCm/mori/pull/1191) | feat(io/xgmi): strided batch reads as 2D copy batches | @sudhu2k | merged | 2026-12-09 | 2026-12-29 |
+| [#1318](https://github.com/ROCm/mori/pull/1318) | feat(umbp): a read asks the L1 master where a block is | @isytwu | merged | 2026-12-27 | 2026-12-29 |
+| [#1316](https://github.com/ROCm/mori/pull/1316) | perf(umbp): keep up with full stores under the L1 master | @isytwu | merged | 2026-12-27 | 2026-12-29 |
+| [#1287](https://github.com/ROCm/mori/pull/1287) | feat(umbp): a directory of the L1 pools in the master (UMBP_... | @isytwu | merged | 2026-12-22 | 2026-12-29 |
+| [#1315](https://github.com/ROCm/mori/pull/1315) | fix(EPv2): stale data after the FlyDSL intranode dispatch on... | @AMD-yanfeiwang | merged | 2026-12-27 | 2026-12-29 |
 | [#1309](https://github.com/ROCm/mori/pull/1309) | feat(io): expose MemoryDesc fabric fields in Python and rais... | @JiaoliangYu | merged | 2026-12-25 | 2026-12-28 |
 | [#1115](https://github.com/ROCm/mori/pull/1115) | mori-ras CI : Add ASan/UBSan, TSan, MSan checks and nightly ... | @linchen1-robot | merged | 2026-11-30 | 2026-12-28 |
 | [#1312](https://github.com/ROCm/mori/pull/1312) | fix(io,umbp): load on a ROCr without hsa_amd_memory_async_ba... | @jhchouuu | merged | 2026-12-26 | 2026-12-28 |
@@ -3377,21 +3311,14 @@ Repo: `ROCm/mori` | Last collected: 2026-12-28T18:17:20Z
 | [#806](https://github.com/ROCm/mori/pull/806) | perf(gemm-ar): mxfp8 with row-major scales staged through LD... | @yangyuhuiling | merged | 2026-10-19 | 2026-12-17 |
 | [#748](https://github.com/ROCm/mori/pull/748) | perf(gemm-ar): opt-in optimization paths, and their measurem... | @yangyuhuiling | merged | 2026-10-12 | 2026-12-17 |
 | [#979](https://github.com/ROCm/mori/pull/979) | fix(fused-ops): make supports() and the tile check match con... | @yangyuhuiling | merged | 2026-11-10 | 2026-12-17 |
-| [#973](https://github.com/ROCm/mori/pull/973) | docs: organize the site by component, add a UMBP overview, d... | @yangyuhuiling | merged | 2026-11-10 | 2026-12-17 |
-| [#972](https://github.com/ROCm/mori/pull/972) | docs: organize the site by component, and fix pages that no ... | @yangyuhuiling | merged | 2026-11-10 | 2026-12-17 |
-| [#695](https://github.com/ROCm/mori/pull/695) | gemm_a2a: fuse a column-sharded all-to-all into the fp8 GEMM... | @yangyuhuiling | merged | 2026-09-22 | 2026-12-17 |
-| [#875](https://github.com/ROCm/mori/pull/875) | fix(ep/v2): AsyncLL fused-receive deadlock under two streams... | @yangyuhuiling | merged | 2026-10-30 | 2026-12-17 |
-| [#809](https://github.com/ROCm/mori/pull/809) | ag_gemm: all-gather fused into the fp8 GEMM that consumes it | @yangyuhuiling | merged | 2026-10-19 | 2026-12-17 |
-| [#1245](https://github.com/ROCm/mori/pull/1245) | fix(EPv2/gfx1250): advance the barrier epoch after the block... | @zhangfei829 | merged | 2026-12-16 | 2026-12-16 |
-| [#1230](https://github.com/ROCm/mori/pull/1230) | feat(ops): aiter's Triton GEMMs on the fusion hooks, and bf1... | @yangyuhuiling | merged | 2026-12-15 | 2026-12-16 |
-| [#1229](https://github.com/ROCm/mori/pull/1229) | feat(cco,ops): fusion hooks, and the FlyDSL fused ops on the... | @yangyuhuiling | merged | 2026-12-15 | 2026-12-16 |
-| [#1237](https://github.com/ROCm/mori/pull/1237) | feat(umbp_tuning): autotune, a rule table from a recorded pr... | @TianDi101 | merged | 2026-12-16 | 2026-12-16 |
 
 ## flydsl (Active Development)
-Repo: `ROCm/FlyDSL` | Last collected: 2026-12-28T18:17:27Z
+Repo: `ROCm/FlyDSL` | Last collected: 2026-12-29T16:04:16Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
+| [#1557](https://github.com/ROCm/FlyDSL/pull/1557) | [Runtime] Reuse a live ROCm torch context for arch detection | @Shan2L | open | 2026-12-02 | 2026-12-29 |
+| [#1689](https://github.com/ROCm/FlyDSL/pull/1689) | [DSL] Unify instruction scheduling modes in ScheduleRegion | @Phil-amd | open | 2026-12-28 | 2026-12-29 |
 | [#1687](https://github.com/ROCm/FlyDSL/pull/1687) | [Kernel][Bugfix] Reject bf16/f16 rows with a stride or anoth... | @johnodin99 | open | 2026-12-27 | 2026-12-28 |
 | [#1681](https://github.com/ROCm/FlyDSL/pull/1681) | [Dialect][DSL] Add GFX1250 SWMMAC 2:4 sparse MMA atom | @dimitri91209 | draft | 2026-12-26 | 2026-12-28 |
 | [#1680](https://github.com/ROCm/FlyDSL/pull/1680) | [Dialect][DSL] Add CDNA3/CDNA4 SMFMAC 2:4 sparse MMA atom | @dimitri91209 | draft | 2026-12-26 | 2026-12-28 |
@@ -3399,10 +3326,8 @@ Repo: `ROCm/FlyDSL` | Last collected: 2026-12-28T18:17:27Z
 | [#1678](https://github.com/ROCm/FlyDSL/pull/1678) | [Dialect][DSL] Add CuTe-style sparsity abstraction (SparseEl... | @dimitri91209 | draft | 2026-12-26 | 2026-12-28 |
 | [#1690](https://github.com/ROCm/FlyDSL/pull/1690) | [DSL] Select the machine form when a call uses a force-only ... | @sjfeng1999 | open | 2026-12-28 | 2026-12-28 |
 | [#1675](https://github.com/ROCm/FlyDSL/pull/1675) | [DSL] Expose assembly-level control in experimental.inst | @sjfeng1999 | open | 2026-12-25 | 2026-12-28 |
-| [#1676](https://github.com/ROCm/FlyDSL/pull/1676) | [Doc] Add core maintainers to every CODEOWNERS rule and exte... | @coderfeli | open | 2026-12-26 | 2026-12-28 |
 | [#1673](https://github.com/ROCm/FlyDSL/pull/1673) | [Bugfix][Dialect] Preserve alignment in UniversalCopy SSA lo... | @Peter9606 | open | 2026-12-25 | 2026-12-28 |
 | [#1608](https://github.com/ROCm/FlyDSL/pull/1608) | [DSL][LLT] Enable explicit AMDGPU instruction selection in F... | @Phil-amd | open | 2026-12-09 | 2026-12-28 |
-| [#1689](https://github.com/ROCm/FlyDSL/pull/1689) | [DSL] Unify instruction scheduling modes in ScheduleRegion | @Phil-amd | open | 2026-12-28 | 2026-12-28 |
 | [#1377](https://github.com/ROCm/FlyDSL/pull/1377) | [Dialect][DSL] Add GFX120X SWMMAC 2:4 sparse MMA dialect ato... | @dimitri91209 | draft | 2026-11-05 | 2026-12-26 |
 | [#1628](https://github.com/ROCm/FlyDSL/pull/1628) | [Bugfix] Isolate kernel state during concurrent JIT tracing | @sjfeng1999 | open | 2026-12-17 | 2026-12-24 |
 | [#1667](https://github.com/ROCm/FlyDSL/pull/1667) | [Bugfix] Reject a16wmix MoE GEMM tiles with TILE_K below 128 | @francois141 | open | 2026-12-23 | 2026-12-24 |
@@ -3420,7 +3345,6 @@ Repo: `ROCm/FlyDSL` | Last collected: 2026-12-28T18:17:27Z
 | [#1645](https://github.com/ROCm/FlyDSL/pull/1645) | [Kernel][Perf] Optimize BF16 forward convolutions on gfx950 | @amd-nprotaso | open | 2026-12-22 | 2026-12-23 |
 | [#1621](https://github.com/ROCm/FlyDSL/pull/1621) | [LLVM] Add WMMA RAM bank hint for gfx1250 register allocatio... | @jli-melchior | open | 2026-12-15 | 2026-12-23 |
 | [#1489](https://github.com/ROCm/FlyDSL/pull/1489) | [Bugfix] Reject a non-contiguous out in flydsl_flash_attn_fu... | @Nikunj-Mehndiratta | open | 2026-11-23 | 2026-12-23 |
-| [#1557](https://github.com/ROCm/FlyDSL/pull/1557) | [Runtime] Reuse a live ROCm torch context for arch detection | @Shan2L | open | 2026-12-02 | 2026-12-22 |
 | [#1640](https://github.com/ROCm/FlyDSL/pull/1640) | [ROCDL][Bugfix] Harden ScheduleRegion against competing ops,... | @jhinpan | open | 2026-12-20 | 2026-12-20 |
 | [#1639](https://github.com/ROCm/FlyDSL/pull/1639) | [DNM][Compiler] Add pre-trace L1 dependency-manifest cache f... | @benenzhu | draft | 2026-12-20 | 2026-12-20 |
 | [#1635](https://github.com/ROCm/FlyDSL/pull/1635) | [Bugfix] Load CompiledArtifact GPU module per active device | @jhinpan | open | 2026-12-19 | 2026-12-19 |
@@ -3591,15 +3515,14 @@ Repo: `ROCm/FlyDSL` | Last collected: 2026-12-28T18:17:27Z
 | [#1494](https://github.com/ROCm/FlyDSL/pull/1494) | [Bugfix] Fix custom all-reduce outputs that differ between r... | @Arist12 | merged | 2026-11-23 | 2026-11-26 |
 | [#1513](https://github.com/ROCm/FlyDSL/pull/1513) | [Bugfix] Fix the A-tile LDS race in mxfp_moe stage-1 GEMM at... | @thechenli | merged | 2026-11-25 | 2026-11-26 |
 | [#1512](https://github.com/ROCm/FlyDSL/pull/1512) | [Bugfix] Fix A-tile LDS overlap in MoE stage-1 GEMM at tile_... | @thechenli | merged | 2026-11-25 | 2026-11-26 |
-| [#1509](https://github.com/ROCm/FlyDSL/pull/1509) | [Bugfix] Fix the 2-stage custom all-reduce all-gather for un... | @thechenli | merged | 2026-11-25 | 2026-11-26 |
 
 ## transformer_engine (Active Development)
-Repo: `ROCm/TransformerEngine` | Last collected: 2026-12-28T18:17:32Z
+Repo: `ROCm/TransformerEngine` | Last collected: 2026-12-29T16:04:21Z
 
 | # | Title | Author | Status | Created | Updated |
 |---|-------|--------|--------|---------|---------|
-| [#837](https://github.com/ROCm/TransformerEngine/pull/837) | Bump the github-actions group across 1 directory with 10 upd... | @dependabot[bot] | open | 2026-12-11 | 2026-12-28 |
-| [#836](https://github.com/ROCm/TransformerEngine/pull/836) | Bump ROCm/rocm-security-gh/.github/workflows/security-baseli... | @dependabot[bot] | open | 2026-12-11 | 2026-12-28 |
+| [#837](https://github.com/ROCm/TransformerEngine/pull/837) | Bump the github-actions group across 1 directory with 10 upd... | @dependabot[bot] | open | 2026-12-11 | 2026-12-29 |
+| [#836](https://github.com/ROCm/TransformerEngine/pull/836) | Bump ROCm/rocm-security-gh/.github/workflows/security-baseli... | @dependabot[bot] | open | 2026-12-11 | 2026-12-29 |
 | [#853](https://github.com/ROCm/TransformerEngine/pull/853) | [ROCm] Skip redundant zero fills in Triton LayerNorm backwar... | @Lzeray | open | 2026-12-24 | 2026-12-24 |
 | [#848](https://github.com/ROCm/TransformerEngine/pull/848) | [gfx950][FlyDSL] GEMM Optimizations | @aris134 | draft | 2026-12-21 | 2026-12-23 |
 | [#852](https://github.com/ROCm/TransformerEngine/pull/852) | [TE] Quantize fused MXFP8 norm output from FP32 | @AllenFarcas | open | 2026-12-22 | 2026-12-22 |

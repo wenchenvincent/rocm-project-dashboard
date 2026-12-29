@@ -1,15 +1,80 @@
 {
-  "collected_at": "2026-12-28T18:17:16Z",
+  "collected_at": "2026-12-29T16:04:08Z",
   "issues": [
+    {
+      "number": 4988,
+      "title": "[SGLang] DeepSeek-V4: a new request can take the state slot of a running one at full concurrency",
+      "author": "yitingw1",
+      "state": "open",
+      "created_at": "2026-12-29T14:49:37Z",
+      "updated_at": "2026-12-29T14:49:37Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4988",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 4986,
+      "title": "Mooncake buffers are reused after a failed transfer: image embedding reader, AtomRL Eagle3 store",
+      "author": "Jasen2201",
+      "state": "open",
+      "created_at": "2026-12-29T12:11:32Z",
+      "updated_at": "2026-12-29T14:13:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4986",
+      "labels": []
+    },
+    {
+      "number": 4122,
+      "title": "[MI455 A0] DeepSeek R1 needs an A0 fallback for shuffled FP8 MLA decode",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-03T02:00:06Z",
+      "updated_at": "2026-12-29T07:04:33Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4122",
+      "labels": []
+    },
     {
       "number": 4893,
       "title": "[Bug]: `_d1_reduce_kernel` in `atom/models/muse_balanced_attn.py` produces NaN on all-(-inf) segments, defeating the `gexp == 0.0` guard",
       "author": "xfluxor",
       "state": "open",
       "created_at": "2026-12-28T10:13:08Z",
-      "updated_at": "2026-12-28T10:13:08Z",
+      "updated_at": "2026-12-28T23:43:50Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4893",
       "labels": []
+    },
+    {
+      "number": 4066,
+      "title": "[RFC][Feature]: siphon, pull-based weight sync for AtomRL",
+      "author": "sudhu2k",
+      "state": "open",
+      "created_at": "2026-12-02T01:37:41Z",
+      "updated_at": "2026-12-28T23:43:47Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4066",
+      "labels": []
+    },
+    {
+      "number": 1927,
+      "title": "[Feature]: Add Kimi\u2011K3 support to the ATOM SGLang plugin (enable ATOM\u2011SGLang serving/benchmarking of Kimi\u2011K3)",
+      "author": "ibeattyo",
+      "state": "open",
+      "created_at": "2026-08-17T10:33:14Z",
+      "updated_at": "2026-12-28T23:43:46Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/1927",
+      "labels": []
+    },
+    {
+      "number": 4904,
+      "title": "[Perf Regression] 5 config(s) regressed @ 86b70437",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-28T23:13:21Z",
+      "updated_at": "2026-12-28T23:13:21Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4904",
+      "labels": [
+        "performance",
+        "regression"
+      ]
     },
     {
       "number": 4863,
@@ -31,16 +96,6 @@
       "created_at": "2026-11-26T10:35:37Z",
       "updated_at": "2026-12-28T05:51:20Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/3893",
-      "labels": []
-    },
-    {
-      "number": 3913,
-      "title": "drain_nccl_works() crashes CUDA graph capture on torch 2.15: \"nccl\" is now ProcessGroupNCCL2 (nccl2), which lacks waitForPendingWorks",
-      "author": "srinivamd",
-      "state": "open",
-      "created_at": "2026-11-26T16:39:47Z",
-      "updated_at": "2026-12-28T05:47:08Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3913",
       "labels": []
     },
     {
@@ -583,16 +638,6 @@
       "labels": []
     },
     {
-      "number": 4066,
-      "title": "[RFC][Feature]: siphon, pull-based weight sync for AtomRL",
-      "author": "sudhu2k",
-      "state": "open",
-      "created_at": "2026-12-02T01:37:41Z",
-      "updated_at": "2026-12-03T16:23:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4066",
-      "labels": []
-    },
-    {
       "number": 4138,
       "title": "[Tracking] Kimi-K3 P/D GPU runs for #3901: TP8 to TP8/DCP8 (main vs head) and PP8 x TP1 to TP8/DCP8",
       "author": "Jasen2201",
@@ -600,16 +645,6 @@
       "created_at": "2026-12-03T09:54:50Z",
       "updated_at": "2026-12-03T09:54:54Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4138",
-      "labels": []
-    },
-    {
-      "number": 4122,
-      "title": "[MI455 A0] DeepSeek R1 needs an A0 fallback for shuffled FP8 MLA decode",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-03T02:00:06Z",
-      "updated_at": "2026-12-03T02:43:30Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4122",
       "labels": []
     },
     {
@@ -1435,16 +1470,6 @@
       "created_at": "2025-12-17T18:57:20Z",
       "updated_at": "2026-08-25T18:11:28Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/69",
-      "labels": []
-    },
-    {
-      "number": 1927,
-      "title": "[Feature]: Add Kimi\u2011K3 support to the ATOM SGLang plugin (enable ATOM\u2011SGLang serving/benchmarking of Kimi\u2011K3)",
-      "author": "ibeattyo",
-      "state": "open",
-      "created_at": "2026-08-17T10:33:14Z",
-      "updated_at": "2026-08-19T17:45:13Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/1927",
       "labels": []
     },
     {

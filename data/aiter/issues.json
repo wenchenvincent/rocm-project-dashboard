@@ -1,24 +1,44 @@
 {
-  "collected_at": "2026-12-28T18:17:01Z",
+  "collected_at": "2026-12-29T16:03:53Z",
   "issues": [
     {
-      "number": 10295,
-      "title": "Deterministic MHA backward returns a wrong dQ past 4 GiB of dq_acc: the CK fix (rocm-libraries#16563) is not in aiter main or any release yet",
-      "author": "sunxm2357",
+      "number": 8139,
+      "title": "[Issue]: layer_norm backward reads wrong gradient elements for expanded gradients",
+      "author": "jeffchen006",
       "state": "open",
-      "created_at": "2026-12-25T20:50:27Z",
-      "updated_at": "2026-12-28T13:36:12Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10295",
+      "created_at": "2026-11-17T23:36:08Z",
+      "updated_at": "2026-12-29T13:11:27Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8139",
       "labels": []
     },
     {
-      "number": 10375,
-      "title": "[Bug] `_general_quant_kernel` in `sage_attention_quant.py` divides `0.0 / 0.0` on all-zero blocks, emitting FP8 `NaN` (`0xff`)",
-      "author": "xfluxor",
+      "number": 10424,
+      "title": "[Issue]: gfx950: MXFP4 MoE rows tuned to `_unsorted` stage 1 (#9360) fault in stage 2 on DeepSeek-V4.1-Flash (HSA_STATUS_ERROR_MEMORY_FAULT)",
+      "author": "dorado269",
       "state": "open",
-      "created_at": "2026-12-28T10:10:40Z",
-      "updated_at": "2026-12-28T10:10:40Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10375",
+      "created_at": "2026-12-29T09:27:40Z",
+      "updated_at": "2026-12-29T09:27:40Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10424",
+      "labels": []
+    },
+    {
+      "number": 8533,
+      "title": "[Issue]: test_gemm_a16wfp4 (256, 106496, 16384) intermittently never finishes on gfx1250 and holds the GPU",
+      "author": "andyluo7",
+      "state": "open",
+      "created_at": "2026-11-24T03:06:08Z",
+      "updated_at": "2026-12-29T08:55:21Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8533",
+      "labels": []
+    },
+    {
+      "number": 9906,
+      "title": "[op_tests] Reduce redundant CI tests 1/13: CI framework (stop timing in correctness runs, silent tests, shared refs)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-18T08:29:04Z",
+      "updated_at": "2026-12-29T08:06:06Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9906",
       "labels": []
     },
     {
@@ -27,11 +47,21 @@
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-28T08:01:33Z",
+      "updated_at": "2026-12-29T07:59:29Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
         "triton-nightly"
       ]
+    },
+    {
+      "number": 10401,
+      "title": "Flaky on MI300X: test_mla_sparse.py test_sparse_mla_fp8 quant_err >= 0.05 (3 main failures in 2 weeks)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-29T03:06:45Z",
+      "updated_at": "2026-12-29T03:06:45Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10401",
+      "labels": []
     },
     {
       "number": 10353,
@@ -39,7 +69,7 @@
       "author": "Zhu-Jingwen",
       "state": "open",
       "created_at": "2026-12-28T03:02:08Z",
-      "updated_at": "2026-12-28T07:38:10Z",
+      "updated_at": "2026-12-28T23:43:09Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10353",
       "labels": []
     },
@@ -49,8 +79,28 @@
       "author": "aiter-bot",
       "state": "open",
       "created_at": "2026-12-28T07:11:59Z",
-      "updated_at": "2026-12-28T07:11:59Z",
+      "updated_at": "2026-12-28T23:43:07Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10369",
+      "labels": []
+    },
+    {
+      "number": 10375,
+      "title": "[Bug] `_general_quant_kernel` in `sage_attention_quant.py` divides `0.0 / 0.0` on all-zero blocks, emitting FP8 `NaN` (`0xff`)",
+      "author": "xfluxor",
+      "state": "open",
+      "created_at": "2026-12-28T10:10:40Z",
+      "updated_at": "2026-12-28T23:43:05Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10375",
+      "labels": []
+    },
+    {
+      "number": 10295,
+      "title": "Deterministic MHA backward returns a wrong dQ past 4 GiB of dq_acc: the CK fix (rocm-libraries#16563) is not in aiter main or any release yet",
+      "author": "sunxm2357",
+      "state": "open",
+      "created_at": "2026-12-25T20:50:27Z",
+      "updated_at": "2026-12-28T13:36:12Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10295",
       "labels": []
     },
     {
@@ -476,16 +526,6 @@
       "labels": []
     },
     {
-      "number": 9897,
-      "title": "[Bug] `csrc/kernels/groupnorm.cu`: unclamped single-pass variance `E[x^2] - E[x]^2` becomes negative and returns `rsqrt = NaN` on constant finite inputs",
-      "author": "xfluxor",
-      "state": "open",
-      "created_at": "2026-12-18T04:11:35Z",
-      "updated_at": "2026-12-25T07:59:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9897",
-      "labels": []
-    },
-    {
       "number": 9923,
       "title": "fused_moe: w1/w2 dtype guard (PR #9818) only covers the 2-stage path, not all _fused_moe_impl exits",
       "author": "shantipriya-amd",
@@ -798,16 +838,6 @@
       "labels": []
     },
     {
-      "number": 9906,
-      "title": "[op_tests] Reduce redundant CI tests 1/13: CI framework (stop timing in correctness runs, silent tests, shared refs)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-18T08:29:04Z",
-      "updated_at": "2026-12-21T02:49:20Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9906",
-      "labels": []
-    },
-    {
       "number": 9933,
       "title": "Tracking: follow-ups from PR #9818 (w1/w2 dtype guard for fused_moe_2stages)",
       "author": "shantipriya-amd",
@@ -1005,16 +1035,6 @@
       "created_at": "2026-12-13T11:37:42Z",
       "updated_at": "2026-12-14T01:04:49Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9655",
-      "labels": []
-    },
-    {
-      "number": 9656,
-      "title": "[ASM] gfx950 MHA v4 MXFP8 hd128: the K-scale load for a later tile can overwrite the scales another wavefront is still reading",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T11:44:10Z",
-      "updated_at": "2026-12-14T01:04:46Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9656",
       "labels": []
     },
     {
@@ -1940,16 +1960,6 @@
       "labels": []
     },
     {
-      "number": 8890,
-      "title": "[Bug][gfx942][fmha_v3_bwd] Missing s_waitcnt lgkmcnt(0) between ds_read_b32 and buffer_store_dword in all 24 bwd_hd*_dq_convert_*.co kernels",
-      "author": "Vvauted",
-      "state": "open",
-      "created_at": "2026-11-29T07:35:37Z",
-      "updated_at": "2026-12-02T01:29:44Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8890",
-      "labels": []
-    },
-    {
       "number": 8892,
       "title": "[Bug][gfx942][fmoe] Off-by-one VGPR allocation collision on v44 causes unawaited VMEM->VALU WAW race in 88 192-wide g1u1 kernels",
       "author": "Vvauted",
@@ -2399,16 +2409,6 @@
       "created_at": "2026-11-20T11:30:29Z",
       "updated_at": "2026-11-25T03:44:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8382",
-      "labels": []
-    },
-    {
-      "number": 8533,
-      "title": "[Issue]: test_gemm_a16wfp4 (256, 106496, 16384) intermittently never finishes on gfx1250 and holds the GPU",
-      "author": "andyluo7",
-      "state": "open",
-      "created_at": "2026-11-24T03:06:08Z",
-      "updated_at": "2026-11-25T01:12:48Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8533",
       "labels": []
     },
     {
@@ -3967,16 +3967,6 @@
       "created_at": "2026-11-10T23:11:44Z",
       "updated_at": "2026-11-23T13:03:48Z",
       "html_url": "https://github.com/ROCm/aiter/issues/7780",
-      "labels": []
-    },
-    {
-      "number": 8139,
-      "title": "[Issue]: layer_norm backward reads wrong gradient elements for expanded gradients",
-      "author": "jeffchen006",
-      "state": "open",
-      "created_at": "2026-11-17T23:36:08Z",
-      "updated_at": "2026-11-23T13:03:47Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8139",
       "labels": []
     },
     {

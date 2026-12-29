@@ -1,13 +1,25 @@
 {
-  "collected_at": "2026-12-28T18:17:23Z",
+  "collected_at": "2026-12-29T16:04:13Z",
   "issues": [
+    {
+      "number": 1334,
+      "title": "[UMBP] Should local eviction and watermark offload both pick keys for the same tier?",
+      "author": "isytwu",
+      "state": "open",
+      "created_at": "2026-12-29T14:46:45Z",
+      "updated_at": "2026-12-29T14:46:46Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1334",
+      "labels": [
+        "enhancement"
+      ]
+    },
     {
       "number": 1160,
       "title": "[Feature]: [RFC]: [ROCm] UMBP backend observability roadmap",
       "author": "Flink-ddd",
       "state": "open",
       "created_at": "2026-12-03T07:08:26Z",
-      "updated_at": "2026-12-25T13:11:29Z",
+      "updated_at": "2026-12-29T12:30:42Z",
       "html_url": "https://github.com/ROCm/mori/issues/1160",
       "labels": []
     },
@@ -229,16 +241,6 @@
       "created_at": "2026-11-07T01:15:07Z",
       "updated_at": "2026-11-07T01:15:07Z",
       "html_url": "https://github.com/ROCm/mori/issues/932",
-      "labels": []
-    },
-    {
-      "number": 931,
-      "title": "io/sim: per-op / per-segment cost is the caller's CPU time on hardware, but the simulator charges it to the link",
-      "author": "ZhaiFeiyue",
-      "state": "open",
-      "created_at": "2026-11-07T01:15:07Z",
-      "updated_at": "2026-11-07T01:15:07Z",
-      "html_url": "https://github.com/ROCm/mori/issues/931",
       "labels": []
     },
     {

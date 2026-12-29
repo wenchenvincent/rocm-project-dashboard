@@ -1,24 +1,24 @@
 {
-  "collected_at": "2026-12-28T18:20:19Z",
+  "collected_at": "2026-12-29T16:07:01Z",
   "project": "atom",
   "repo": "ROCm/ATOM",
   "pr_velocity": {
     "this_week": {
-      "opened": 163,
-      "merged": 104,
-      "closed": 42
+      "opened": 224,
+      "merged": 117,
+      "closed": 90
     },
     "last_week": {
-      "opened": 204,
-      "merged": 78,
-      "closed": 69
+      "opened": 189,
+      "merged": 96,
+      "closed": 57
     },
-    "median_time_to_merge_hours": 68.6,
-    "merge_count": 182,
-    "stale_prs": 253
+    "median_time_to_merge_hours": 49.2,
+    "merge_count": 215,
+    "stale_prs": 231
   },
   "contributors": {
-    "active_this_week": 52,
+    "active_this_week": 57,
     "total_contributors": 130,
     "top_contributors": [
       {
@@ -29,9 +29,9 @@
       },
       {
         "author": "ZhiweiYan-96",
-        "prs_submitted": 42,
-        "prs_merged": 2,
-        "commits": 7
+        "prs_submitted": 41,
+        "prs_merged": 1,
+        "commits": 8
       },
       {
         "author": "PerryZhang01",
@@ -41,39 +41,39 @@
       },
       {
         "author": "JiaoliangYu",
-        "prs_submitted": 39,
-        "prs_merged": 3,
-        "commits": 11
-      },
-      {
-        "author": "Jasen2201",
-        "prs_submitted": 38,
-        "prs_merged": 6,
-        "commits": 11
-      },
-      {
-        "author": "ZhangLirong-amd",
-        "prs_submitted": 34,
-        "prs_merged": 13,
-        "commits": 50
+        "prs_submitted": 36,
+        "prs_merged": 1,
+        "commits": 12
       },
       {
         "author": "yhl-amd",
-        "prs_submitted": 32,
+        "prs_submitted": 27,
+        "prs_merged": 3,
+        "commits": 26
+      },
+      {
+        "author": "Jasen2201",
+        "prs_submitted": 24,
         "prs_merged": 7,
-        "commits": 24
+        "commits": 11
       },
       {
         "author": "whx-sjtu",
-        "prs_submitted": 22,
-        "prs_merged": 2,
+        "prs_submitted": 23,
+        "prs_merged": 6,
         "commits": 29
       },
       {
-        "author": "wanzhenchn",
+        "author": "ZhangLirong-amd",
+        "prs_submitted": 22,
+        "prs_merged": 2,
+        "commits": 52
+      },
+      {
+        "author": "ZLkanyo009",
         "prs_submitted": 20,
-        "prs_merged": 5,
-        "commits": 25
+        "prs_merged": 12,
+        "commits": 19
       },
       {
         "author": "Boss2002n",
@@ -82,18 +82,18 @@
         "commits": 0
       }
     ],
-    "bus_factor": 6
+    "bus_factor": 3
   },
   "issue_health": {
-    "total_open": 148,
-    "opened_this_week": 16,
+    "total_open": 150,
+    "opened_this_week": 19,
     "closed_this_week": 57,
-    "unanswered": 3
+    "unanswered": 2
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 0.5,
+    "days_since_last": 1.4,
     "avg_interval_days": 6.6,
     "total_releases": 5,
     "latest_tag": "v0.1.13"

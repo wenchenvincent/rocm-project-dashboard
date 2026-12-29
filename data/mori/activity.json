@@ -1,49 +1,49 @@
 {
-  "collected_at": "2026-12-28T18:20:52Z",
+  "collected_at": "2026-12-29T16:07:34Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 39,
-      "merged": 33,
-      "closed": 2
+      "opened": 41,
+      "merged": 39,
+      "closed": 1
     },
     "last_week": {
-      "opened": 57,
-      "merged": 51,
+      "opened": 52,
+      "merged": 50,
       "closed": 12
     },
-    "median_time_to_merge_hours": 60.8,
-    "merge_count": 98,
-    "stale_prs": 75
+    "median_time_to_merge_hours": 51.3,
+    "merge_count": 103,
+    "stale_prs": 74
   },
   "contributors": {
-    "active_this_week": 29,
+    "active_this_week": 30,
     "total_contributors": 60,
     "top_contributors": [
       {
         "author": "TianDi101",
-        "prs_submitted": 38,
+        "prs_submitted": 37,
         "prs_merged": 20,
-        "commits": 33
-      },
-      {
-        "author": "yangyuhuiling",
-        "prs_submitted": 31,
-        "prs_merged": 26,
-        "commits": 13
+        "commits": 34
       },
       {
         "author": "isytwu",
-        "prs_submitted": 27,
-        "prs_merged": 6,
-        "commits": 13
+        "prs_submitted": 33,
+        "prs_merged": 12,
+        "commits": 19
       },
       {
         "author": "jhchouuu",
+        "prs_submitted": 25,
+        "prs_merged": 11,
+        "commits": 25
+      },
+      {
+        "author": "yangyuhuiling",
         "prs_submitted": 24,
-        "prs_merged": 10,
-        "commits": 24
+        "prs_merged": 19,
+        "commits": 13
       },
       {
         "author": "kawhil-amd",
@@ -58,16 +58,16 @@
         "commits": 1
       },
       {
+        "author": "wuyl1",
+        "prs_submitted": 7,
+        "prs_merged": 3,
+        "commits": 4
+      },
+      {
         "author": "i-chaochen",
         "prs_submitted": 7,
         "prs_merged": 0,
         "commits": 1
-      },
-      {
-        "author": "wuyl1",
-        "prs_submitted": 6,
-        "prs_merged": 3,
-        "commits": 4
       },
       {
         "author": "BKP",
@@ -82,18 +82,18 @@
         "commits": 1
       }
     ],
-    "bus_factor": 2
+    "bus_factor": 3
   },
   "issue_health": {
     "total_open": 50,
-    "opened_this_week": 1,
-    "closed_this_week": 0,
-    "unanswered": 17
+    "opened_this_week": 2,
+    "closed_this_week": 1,
+    "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 2.7,
+    "days_since_last": 3.6,
     "avg_interval_days": 27.2,
     "total_releases": 5,
     "latest_tag": "v1.2.6"

@@ -1,6 +1,18 @@
 {
-  "collected_at": "2026-12-28T18:16:23Z",
+  "collected_at": "2026-12-29T16:03:18Z",
   "prs": [
+    {
+      "number": 5760,
+      "title": "Fix typo that prevented the channels_last safety check",
+      "author": "kart747",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T05:49:15Z",
+      "updated_at": "2026-12-29T15:03:25Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5760",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 5753,
       "title": "Bump the github-actions group across 1 directory with 15 updates",
@@ -8,12 +20,84 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-23T17:13:28Z",
-      "updated_at": "2026-12-28T12:47:30Z",
+      "updated_at": "2026-12-29T12:45:53Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5753",
       "labels": [
         "dependencies",
         "github_actions"
       ],
+      "draft": false
+    },
+    {
+      "number": 5764,
+      "title": "Open a PR automatically when rocmlirTriton publishes a new release",
+      "author": "apinapak-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T11:06:14Z",
+      "updated_at": "2026-12-29T12:13:55Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5764",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5744,
+      "title": "Bound the channelwise_conv exhaustive tuning grid ",
+      "author": "SanjayAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-21T09:39:09Z",
+      "updated_at": "2026-12-29T08:33:22Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5744",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5754,
+      "title": "Fix wrong MatMulInteger results from zero-point handling",
+      "author": "royzhang-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T10:14:24Z",
+      "updated_at": "2026-12-29T08:15:18Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5754",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5669,
+      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
+      "author": "urpetkov-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T10:32:58Z",
+      "updated_at": "2026-12-29T07:18:13Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5763,
+      "title": "Leave large fp8 GEMMs to hipBLASLt again (ROCM-35692)",
+      "author": "anupsing-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T04:57:04Z",
+      "updated_at": "2026-12-29T05:02:03Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5763",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 5749,
+      "title": "Quantize only convolution and dot in quantize_fp8 ",
+      "author": "anupsing-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T14:38:19Z",
+      "updated_at": "2026-12-29T03:16:09Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5749",
+      "labels": [],
       "draft": false
     },
     {
@@ -28,18 +112,6 @@
       "labels": [
         "Windows"
       ],
-      "draft": false
-    },
-    {
-      "number": 5749,
-      "title": "Quantize only convolution and dot in quantize_fp8 ",
-      "author": "anupsing-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T14:38:19Z",
-      "updated_at": "2026-12-28T08:36:02Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5749",
-      "labels": [],
       "draft": false
     },
     {
@@ -65,18 +137,6 @@
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5761",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 5760,
-      "title": "Fix typo that prevented the channels_last safety check",
-      "author": "kart747",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T05:49:15Z",
-      "updated_at": "2026-12-26T05:49:21Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5760",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 5759,
@@ -150,18 +210,6 @@
       "draft": false
     },
     {
-      "number": 5754,
-      "title": "Apply MatMulInteger zero points in the quant_dot builder",
-      "author": "royzhang-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T10:14:24Z",
-      "updated_at": "2026-12-25T02:18:31Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5754",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 5733,
       "title": "Prevent FP16 scale overflow in quantized add and concat",
       "author": "drakestapleton",
@@ -206,18 +254,6 @@
       "created_at": "2026-12-23T15:56:22Z",
       "updated_at": "2026-12-24T22:01:52Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5751",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5669,
-      "title": "Fix MaskRCNN int8 QDQ with dynamic shapes on GPU",
-      "author": "urpetkov-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T10:32:58Z",
-      "updated_at": "2026-12-24T21:59:33Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5669",
       "labels": [],
       "draft": false
     },
@@ -316,18 +352,6 @@
       "created_at": "2026-12-23T17:04:32Z",
       "updated_at": "2026-12-24T17:17:47Z",
       "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5752",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 5744,
-      "title": "Bound the channelwise_conv exhaustive tuning grid ",
-      "author": "SanjayAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-21T09:39:09Z",
-      "updated_at": "2026-12-23T05:50:35Z",
-      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5744",
       "labels": [],
       "draft": false
     },

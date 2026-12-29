@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-28T18:18:13Z",
+  "collected_at": "2026-12-29T16:04:54Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "CI - Bazel ROCm tests",
-    "run_id": 52354045681,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/52354045681",
-    "run_date": "2026-12-28T18:07:11Z",
+    "run_id": 52555475800,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/52555475800",
+    "run_date": "2026-12-29T15:46:34Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,
@@ -16,7 +16,7 @@
     },
     "suites": [
       {
-        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=pypi_latest, x64=0, build_jax=true, build_jaxlib=false",
+        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=head, x64=0, build_jax=true, build_jaxlib=wheel",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -25,7 +25,7 @@
         "errors": null
       },
       {
-        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=head, x64=0, build_jax=true, build_jaxlib=wheel",
+        "name": "Test / linux x86, py3.14, ROCM=10.2.0, jaxlib=pypi_latest, x64=0, build_jax=true, build_jaxlib=false",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -37,9 +37,9 @@
   },
   "cuda": {
     "workflow_name": "CI - Bazel H100 and B200 CUDA tests",
-    "run_id": 52333518146,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/52333518146",
-    "run_date": "2026-12-28T16:26:46Z",
+    "run_id": 51826989868,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/51826989868",
+    "run_date": "2026-12-25T18:27:16Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,
@@ -50,7 +50,7 @@
     },
     "suites": [
       {
-        "name": "Bazel multiple H100 CUDA tests",
+        "name": "Bazel single B200 CUDA tests",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -59,7 +59,7 @@
         "errors": null
       },
       {
-        "name": "Bazel single B200 CUDA tests",
+        "name": "Bazel multiple H100 CUDA tests",
         "conclusion": "success",
         "tests": null,
         "passed": null,

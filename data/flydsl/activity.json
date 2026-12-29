@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-28T18:21:02Z",
+  "collected_at": "2026-12-29T16:07:44Z",
   "project": "flydsl",
   "repo": "ROCm/FlyDSL",
   "pr_velocity": {
     "this_week": {
-      "opened": 31,
-      "merged": 16,
+      "opened": 29,
+      "merged": 13,
       "closed": 5
     },
     "last_week": {
       "opened": 19,
-      "merged": 10,
+      "merged": 11,
       "closed": 5
     },
     "median_time_to_merge_hours": 52.4,
-    "merge_count": 26,
-    "stale_prs": 64
+    "merge_count": 24,
+    "stale_prs": 65
   },
   "contributors": {
     "active_this_week": 16,
@@ -28,21 +28,21 @@
         "commits": 10
       },
       {
-        "author": "coderfeli",
-        "prs_submitted": 15,
-        "prs_merged": 10,
-        "commits": 10
-      },
-      {
         "author": "jhinpan",
         "prs_submitted": 15,
         "prs_merged": 6,
         "commits": 6
       },
       {
-        "author": "thechenli",
+        "author": "coderfeli",
         "prs_submitted": 14,
-        "prs_merged": 6,
+        "prs_merged": 10,
+        "commits": 10
+      },
+      {
+        "author": "thechenli",
+        "prs_submitted": 13,
+        "prs_merged": 5,
         "commits": 1
       },
       {
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 8.6,
+    "days_since_last": 9.5,
     "avg_interval_days": 9.7,
     "total_releases": 5,
     "latest_tag": "v0.6.0"

@@ -1,21 +1,21 @@
 {
-  "collected_at": "2026-12-28T18:18:32Z",
+  "collected_at": "2026-12-29T16:05:09Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 16,
-      "merged": 7,
-      "closed": 3
+      "opened": 17,
+      "merged": 3,
+      "closed": 2
     },
     "last_week": {
-      "opened": 25,
+      "opened": 21,
       "merged": 17,
-      "closed": 4
+      "closed": 5
     },
     "median_time_to_merge_hours": 144.4,
-    "merge_count": 25,
-    "stale_prs": 83
+    "merge_count": 21,
+    "stale_prs": 84
   },
   "contributors": {
     "active_this_week": 12,
@@ -25,7 +25,7 @@
         "author": "klin-amd",
         "prs_submitted": 37,
         "prs_merged": 14,
-        "commits": 24
+        "commits": 23
       },
       {
         "author": "pfultz2",
@@ -46,16 +46,16 @@
         "commits": 3
       },
       {
-        "author": "menglcai-amd",
-        "prs_submitted": 10,
-        "prs_merged": 6,
-        "commits": 6
-      },
-      {
         "author": "SanjayAMD",
         "prs_submitted": 10,
         "prs_merged": 9,
         "commits": 9
+      },
+      {
+        "author": "menglcai-amd",
+        "prs_submitted": 10,
+        "prs_merged": 6,
+        "commits": 6
       },
       {
         "author": "rlegithub",
@@ -93,7 +93,7 @@
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 31.3,
+    "days_since_last": 32.2,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

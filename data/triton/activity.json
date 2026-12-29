@@ -1,16 +1,16 @@
 {
-  "collected_at": "2026-12-28T18:18:29Z",
+  "collected_at": "2026-12-29T16:05:07Z",
   "project": "triton",
   "repo": "triton-lang/triton",
   "pr_velocity": {
     "this_week": {
-      "opened": 11,
+      "opened": 8,
       "merged": 6,
       "closed": 0
     },
     "last_week": {
-      "opened": 14,
-      "merged": 9,
+      "opened": 16,
+      "merged": 8,
       "closed": 0
     },
     "median_time_to_merge_hours": 164.5,
@@ -22,13 +22,13 @@
     "total_contributors": 38,
     "top_contributors": [
       {
-        "author": "njriasan",
+        "author": "AlexAUT",
         "prs_submitted": 4,
         "prs_merged": 2,
         "commits": 0
       },
       {
-        "author": "AlexAUT",
+        "author": "njriasan",
         "prs_submitted": 4,
         "prs_merged": 2,
         "commits": 0
@@ -40,13 +40,13 @@
         "commits": 0
       },
       {
-        "author": "tnguyeng",
+        "author": "erizheng-amd",
         "prs_submitted": 3,
         "prs_merged": 1,
         "commits": 0
       },
       {
-        "author": "erizheng-amd",
+        "author": "tnguyeng",
         "prs_submitted": 3,
         "prs_merged": 1,
         "commits": 0
@@ -87,7 +87,7 @@
   "issue_health": {
     "total_open": 30,
     "opened_this_week": 6,
-    "closed_this_week": 4,
+    "closed_this_week": 3,
     "unanswered": 10
   },
   "ci_health": {
@@ -110,7 +110,7 @@
     }
   },
   "release_cadence": {
-    "days_since_last": 62.0,
+    "days_since_last": 62.9,
     "avg_interval_days": 69.7,
     "total_releases": 5,
     "latest_tag": "v3.9.0"
