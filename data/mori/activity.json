@@ -1,26 +1,32 @@
 {
-  "collected_at": "2026-12-29T16:07:34Z",
+  "collected_at": "2026-12-30T15:45:00Z",
   "project": "mori",
   "repo": "ROCm/mori",
   "pr_velocity": {
     "this_week": {
-      "opened": 41,
-      "merged": 39,
-      "closed": 1
+      "opened": 54,
+      "merged": 40,
+      "closed": 6
     },
     "last_week": {
-      "opened": 52,
-      "merged": 50,
-      "closed": 12
+      "opened": 45,
+      "merged": 46,
+      "closed": 11
     },
-    "median_time_to_merge_hours": 51.3,
-    "merge_count": 103,
-    "stale_prs": 74
+    "median_time_to_merge_hours": 51.0,
+    "merge_count": 100,
+    "stale_prs": 73
   },
   "contributors": {
     "active_this_week": 30,
     "total_contributors": 60,
     "top_contributors": [
+      {
+        "author": "isytwu",
+        "prs_submitted": 42,
+        "prs_merged": 16,
+        "commits": 22
+      },
       {
         "author": "TianDi101",
         "prs_submitted": 37,
@@ -28,22 +34,16 @@
         "commits": 34
       },
       {
-        "author": "isytwu",
-        "prs_submitted": 33,
-        "prs_merged": 12,
-        "commits": 19
-      },
-      {
         "author": "jhchouuu",
-        "prs_submitted": 25,
+        "prs_submitted": 26,
         "prs_merged": 11,
-        "commits": 25
+        "commits": 23
       },
       {
         "author": "yangyuhuiling",
-        "prs_submitted": 24,
-        "prs_merged": 19,
-        "commits": 13
+        "prs_submitted": 15,
+        "prs_merged": 11,
+        "commits": 14
       },
       {
         "author": "kawhil-amd",
@@ -76,24 +76,24 @@
         "commits": 0
       },
       {
-        "author": "Hoipang",
+        "author": "zhangfei829",
         "prs_submitted": 4,
-        "prs_merged": 1,
-        "commits": 1
+        "prs_merged": 3,
+        "commits": 5
       }
     ],
     "bus_factor": 3
   },
   "issue_health": {
-    "total_open": 50,
-    "opened_this_week": 2,
-    "closed_this_week": 1,
+    "total_open": 49,
+    "opened_this_week": 1,
+    "closed_this_week": 2,
     "unanswered": 16
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 3.6,
+    "days_since_last": 4.6,
     "avg_interval_days": 27.2,
     "total_releases": 5,
     "latest_tag": "v1.2.6"

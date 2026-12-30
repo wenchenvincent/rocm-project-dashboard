@@ -1,30 +1,76 @@
 {
-  "collected_at": "2026-12-29T16:02:56Z",
+  "collected_at": "2026-12-30T15:40:59Z",
   "issues": [
     {
-      "number": 78800,
-      "title": "[Bug][Pooling]: Explicit sigmoid activation silently becomes softmax for multi-output classifiers",
-      "author": "Pengkun-ZHU",
+      "number": 79102,
+      "title": "[Bug]: Synthetic `vllm bench` prompts contain special tokens for tokenizers that keep them in the base vocabulary",
+      "author": "Joelfranklin96",
       "state": "open",
-      "created_at": "2026-12-29T14:24:37Z",
-      "updated_at": "2026-12-29T15:46:52Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78800",
+      "created_at": "2026-12-30T14:32:50Z",
+      "updated_at": "2026-12-30T14:48:58Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/79102",
+      "labels": []
+    },
+    {
+      "number": 79101,
+      "title": "[Bug]: `int4_per_token_head` KV cache with full CUDA graphs: NaN in a padded row spoils a real row in `hadacore_transform` (NaN logits, wrong token)",
+      "author": "armanunix",
+      "state": "open",
+      "created_at": "2026-12-30T14:25:11Z",
+      "updated_at": "2026-12-30T14:32:44Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/79101",
       "labels": [
-        "bug",
-        "pooling"
+        "bug"
       ]
     },
     {
-      "number": 77767,
-      "title": "[Bug] [Multimodal] moss_transcribe_diarize._get_required_token_id silently resolves missing special tokens to unk_token_id",
-      "author": "li-yilin-30",
+      "number": 79012,
+      "title": "[RFC]: In-place KV cache capacity reconfiguration (Phase 3 / L4 Part 1 of #73184)",
+      "author": "recky-c",
       "state": "open",
-      "created_at": "2026-12-25T06:59:51Z",
-      "updated_at": "2026-12-29T15:44:59Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/77767",
+      "created_at": "2026-12-30T09:27:27Z",
+      "updated_at": "2026-12-30T14:13:35Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/79012",
+      "labels": []
+    },
+    {
+      "number": 73433,
+      "title": "[Bug]: [KV Offload][Spec Decode] Hybrid Mamba page padding skips smaller Mamba specs when the largest already matches the attention page",
+      "author": "javascript-jones",
+      "state": "open",
+      "created_at": "2026-12-10T17:59:27Z",
+      "updated_at": "2026-12-30T13:40:39Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/73433",
       "labels": [
-        "bug",
-        "multi-modality"
+        "bug"
+      ]
+    },
+    {
+      "number": 71509,
+      "title": "[Feature]: [RFC]: [ROCm] UMBP framework observability roadmap",
+      "author": "Flink-ddd",
+      "state": "open",
+      "created_at": "2026-12-03T07:06:57Z",
+      "updated_at": "2026-12-30T13:01:32Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/71509",
+      "labels": [
+        "feature request",
+        "rocm"
+      ]
+    },
+    {
+      "number": 73184,
+      "title": "[RFC]: Live engine reconfiguration: hot reload and planned warm restart",
+      "author": "ahenroid",
+      "state": "open",
+      "created_at": "2026-12-09T20:39:51Z",
+      "updated_at": "2026-12-30T10:30:46Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/73184",
+      "labels": [
+        "rocm",
+        "RFC",
+        "nvidia",
+        "quantization"
       ]
     },
     {
@@ -33,10 +79,297 @@
       "author": "Etelis",
       "state": "open",
       "created_at": "2026-12-23T09:32:37Z",
-      "updated_at": "2026-12-29T15:29:09Z",
+      "updated_at": "2026-12-30T09:45:40Z",
       "html_url": "https://github.com/vllm-project/vllm/issues/77160",
       "labels": [
         "help wanted"
+      ]
+    },
+    {
+      "number": 60422,
+      "title": "[RFC]:Ownership boundaries for externally orchestrated checkpoint and restore",
+      "author": "leeZardNav",
+      "state": "open",
+      "created_at": "2026-10-07T15:51:41Z",
+      "updated_at": "2026-12-30T08:36:02Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/60422",
+      "labels": [
+        "RFC"
+      ]
+    },
+    {
+      "number": 78860,
+      "title": "[Bug]: bench sweep passes multi-value options as one string and leaves stale arguments",
+      "author": "xuwanttobeaii",
+      "state": "open",
+      "created_at": "2026-12-29T22:13:26Z",
+      "updated_at": "2026-12-30T08:08:11Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78860",
+      "labels": []
+    },
+    {
+      "number": 63718,
+      "title": "[Tracking] OffloadingConnector layout support",
+      "author": "Etelis",
+      "state": "open",
+      "created_at": "2026-10-26T10:15:35Z",
+      "updated_at": "2026-12-30T08:05:19Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/63718",
+      "labels": [
+        "quantization"
+      ]
+    },
+    {
+      "number": 77865,
+      "title": "[Bug]: `--offload-group-size`: reloaded or transferred weights never reach the offloaded layers (wrong answers, no error)",
+      "author": "armanunix",
+      "state": "open",
+      "created_at": "2026-12-25T15:17:55Z",
+      "updated_at": "2026-12-30T07:59:10Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/77865",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 70758,
+      "title": "[Bug]: vllm.kernels.triton.fused_pre_fc_norms silently computes wrong results on non-contiguous inputs",
+      "author": "qingmengmeng",
+      "state": "open",
+      "created_at": "2026-11-30T08:18:49Z",
+      "updated_at": "2026-12-30T07:34:31Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/70758",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 76972,
+      "title": "[Bug][ROCm] MI300X online FP8 returns repeated hyphens on Qwen2.5-Coder-32B with graph capture enabled (v0.33.0)",
+      "author": "Maha-247",
+      "state": "open",
+      "created_at": "2026-12-22T23:10:15Z",
+      "updated_at": "2026-12-30T07:29:41Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/76972",
+      "labels": [
+        "rocm",
+        "qwen",
+        "quantization"
+      ]
+    },
+    {
+      "number": 70172,
+      "title": "[ROCm][Performance]: --kv-cache-dtype-skip-layers makes fp8 KV decode ~14x slower on MI300X (custom paged attention disabled by stride-padded blocks)",
+      "author": "SRKRZ23",
+      "state": "open",
+      "created_at": "2026-11-26T14:52:43Z",
+      "updated_at": "2026-12-30T06:57:29Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/70172",
+      "labels": [
+        "rocm"
+      ]
+    },
+    {
+      "number": 74863,
+      "title": "[Bug]: Default prefix-cache retention fills the KV cache on hybrid Mamba models and causes preemptions (since #67053)",
+      "author": "jwojciechows",
+      "state": "open",
+      "created_at": "2026-12-16T06:35:39Z",
+      "updated_at": "2026-12-30T06:26:07Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/74863",
+      "labels": []
+    },
+    {
+      "number": 68381,
+      "title": "[Bug]: Models without KV cache crash or return wrong embeddings when one step exceeds ~110k tokens (int32 indexing in torch.compile)",
+      "author": "simon-veitner-redhat",
+      "state": "open",
+      "created_at": "2026-11-18T11:44:20Z",
+      "updated_at": "2026-12-30T06:24:16Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/68381",
+      "labels": [
+        "torch.compile"
+      ]
+    },
+    {
+      "number": 77119,
+      "title": "[RFC]: CUDA graph lifecycle in Model Runner V2",
+      "author": "yiz-liu",
+      "state": "open",
+      "created_at": "2026-12-23T07:07:50Z",
+      "updated_at": "2026-12-30T06:17:38Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/77119",
+      "labels": []
+    },
+    {
+      "number": 76254,
+      "title": "[RFC]: NemoChonk-Nano on AMD GPUs (MI355X, Radeon AI PRO R9700, Strix Halo): plan and tracking",
+      "author": "tanpinsiang",
+      "state": "open",
+      "created_at": "2026-12-21T11:16:07Z",
+      "updated_at": "2026-12-30T05:22:31Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/76254",
+      "labels": [
+        "rocm",
+        "RFC",
+        "quantization"
+      ]
+    },
+    {
+      "number": 78924,
+      "title": "[Bug]: bench serve gives no warning when every warmup request fails",
+      "author": "harvoy",
+      "state": "open",
+      "created_at": "2026-12-30T04:16:47Z",
+      "updated_at": "2026-12-30T04:22:13Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78924",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 73102,
+      "title": "[Bug]: `DotsToolParser` fails on nested `</dots_function_call>` in arguments and silently strips/mutates tags in streaming mode",
+      "author": "jyfct356",
+      "state": "open",
+      "created_at": "2026-12-09T13:38:22Z",
+      "updated_at": "2026-12-30T04:07:55Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/73102",
+      "labels": [
+        "bug",
+        "tool-calling"
+      ]
+    },
+    {
+      "number": 48310,
+      "title": "[RFC] Sleep/Wake Correctness for RL",
+      "author": "aoshen02",
+      "state": "open",
+      "created_at": "2026-07-11T03:26:14Z",
+      "updated_at": "2026-12-30T03:28:01Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/48310",
+      "labels": [
+        "RFC"
+      ]
+    },
+    {
+      "number": 71632,
+      "title": "[RFC]: Network-cost-aware EPLB: the rearrangement gate on every platform, topology-aware migration and locality-aware replica selection",
+      "author": "aminmalekisadr",
+      "state": "open",
+      "created_at": "2026-12-03T16:09:20Z",
+      "updated_at": "2026-12-30T01:44:29Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/71632",
+      "labels": []
+    },
+    {
+      "number": 44300,
+      "title": "[Feature]: Could you help with  implement the KV cache pruning feature on vLLM?",
+      "author": "sankexin",
+      "state": "open",
+      "created_at": "2026-06-02T08:15:45Z",
+      "updated_at": "2026-12-30T01:37:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/44300",
+      "labels": [
+        "feature request",
+        "rocm",
+        "stale"
+      ]
+    },
+    {
+      "number": 75952,
+      "title": "[Performance]: Validate UltraQuant strided KV writes across GPUs and serving workloads",
+      "author": "dineshmc1",
+      "state": "open",
+      "created_at": "2026-12-20T08:25:25Z",
+      "updated_at": "2026-12-30T00:41:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/75952",
+      "labels": [
+        "performance"
+      ]
+    },
+    {
+      "number": 78845,
+      "title": "[Bug]: `/wake_up` while `/sleep?mode=wait` waits for running requests: the engine falls asleep after the wake-up, and the next request kills it (\"Pointer argument cannot be accessed from Triton (cpu tensor?)\")",
+      "author": "armanunix",
+      "state": "open",
+      "created_at": "2026-12-29T20:31:52Z",
+      "updated_at": "2026-12-30T00:04:10Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78845",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 78863,
+      "title": "[Bug]: Tencent HY: `reasoning_effort=\"none\"` fails with 400, or silently runs at `low` on HY3",
+      "author": "Saicharank83",
+      "state": "open",
+      "created_at": "2026-12-29T22:45:24Z",
+      "updated_at": "2026-12-29T22:45:38Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78863",
+      "labels": [
+        "tool-calling"
+      ]
+    },
+    {
+      "number": 78864,
+      "title": "[Bug]: Muse Glimmer: `tool_choice=\"none\"` returns raw message headers in `content` (Python frontend)",
+      "author": "Saicharank83",
+      "state": "open",
+      "created_at": "2026-12-29T22:45:26Z",
+      "updated_at": "2026-12-29T22:45:37Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78864",
+      "labels": [
+        "tool-calling"
+      ]
+    },
+    {
+      "number": 78266,
+      "title": "[Bug]: GLM-5.3-Flash on gfx942: the KDA prefill output depends on a Triton autotune pick (num_warps 8 vs 1/2/4), so two engines of one process are not always bit-identical in vLLM's own layers",
+      "author": "amd-Wang-TianLe",
+      "state": "open",
+      "created_at": "2026-12-27T13:09:17Z",
+      "updated_at": "2026-12-29T22:23:33Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78266",
+      "labels": [
+        "rocm",
+        "glm"
+      ]
+    },
+    {
+      "number": 70064,
+      "title": "[Bug]: GDN ReplaySSM loses the state update of a resumed one-token prefill chunk",
+      "author": "sansblues",
+      "state": "open",
+      "created_at": "2026-11-26T07:12:49Z",
+      "updated_at": "2026-12-29T21:09:34Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/70064",
+      "labels": []
+    },
+    {
+      "number": 78849,
+      "title": "[Bug]: `LoadRecoveryExampleConnector` (example for KV load failures): async loads are skipped but reported as done, and two crashes",
+      "author": "armanunix",
+      "state": "open",
+      "created_at": "2026-12-29T21:00:48Z",
+      "updated_at": "2026-12-29T21:00:48Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78849",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 78800,
+      "title": "[Bug][Pooling]: Explicit sigmoid activation silently becomes softmax for multi-output classifiers",
+      "author": "Pengkun-ZHU",
+      "state": "open",
+      "created_at": "2026-12-29T14:24:37Z",
+      "updated_at": "2026-12-29T16:22:28Z",
+      "html_url": "https://github.com/vllm-project/vllm/issues/78800",
+      "labels": [
+        "bug",
+        "pooling"
       ]
     },
     {
@@ -66,19 +399,6 @@
       ]
     },
     {
-      "number": 65172,
-      "title": "[RFC] Holemiss: Selective KV cache repair after external load failures",
-      "author": "valvarl",
-      "state": "open",
-      "created_at": "2026-11-02T14:27:27Z",
-      "updated_at": "2026-12-29T13:51:19Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/65172",
-      "labels": [
-        "rocm",
-        "RFC"
-      ]
-    },
-    {
       "number": 68184,
       "title": "[Bug]: Extensible KV cache keeps ~2.7 GiB free on an 8 GB GPU, so a 4B model no longer starts at 4096 context",
       "author": "hokwangchoi",
@@ -87,19 +407,6 @@
       "updated_at": "2026-12-29T13:41:18Z",
       "html_url": "https://github.com/vllm-project/vllm/issues/68184",
       "labels": []
-    },
-    {
-      "number": 78767,
-      "title": "[Bug]: Online FSE check allows mixed shared-expert stored formats and silently drops Hadamard transforms",
-      "author": "arpera",
-      "state": "open",
-      "created_at": "2026-12-29T12:10:33Z",
-      "updated_at": "2026-12-29T12:23:27Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78767",
-      "labels": [
-        "bug",
-        "quantization"
-      ]
     },
     {
       "number": 33702,
@@ -124,46 +431,6 @@
       "html_url": "https://github.com/vllm-project/vllm/issues/72894",
       "labels": [
         "speculative-decoding"
-      ]
-    },
-    {
-      "number": 76793,
-      "title": "[Tracking] [MoE] Ensure router weights are applied exactly once across MoE backends",
-      "author": "Lei9Yang",
-      "state": "open",
-      "created_at": "2026-12-22T08:33:19Z",
-      "updated_at": "2026-12-29T11:29:52Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/76793",
-      "labels": [
-        "rocm",
-        "quantization"
-      ]
-    },
-    {
-      "number": 77752,
-      "title": "[RFC]: Build the draft model's config in one place",
-      "author": "novaleolin",
-      "state": "open",
-      "created_at": "2026-12-25T06:07:06Z",
-      "updated_at": "2026-12-29T10:32:52Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/77752",
-      "labels": [
-        "RFC",
-        "speculative-decoding",
-        "quantization"
-      ]
-    },
-    {
-      "number": 71509,
-      "title": "[Feature]: [RFC]: [ROCm] UMBP framework observability roadmap",
-      "author": "Flink-ddd",
-      "state": "open",
-      "created_at": "2026-12-03T07:06:57Z",
-      "updated_at": "2026-12-29T10:15:41Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/71509",
-      "labels": [
-        "feature request",
-        "rocm"
       ]
     },
     {
@@ -205,28 +472,6 @@
       ]
     },
     {
-      "number": 77119,
-      "title": "[RFC]: CUDA graph lifecycle in Model Runner V2",
-      "author": "yiz-liu",
-      "state": "open",
-      "created_at": "2026-12-23T07:07:50Z",
-      "updated_at": "2026-12-29T08:05:52Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/77119",
-      "labels": []
-    },
-    {
-      "number": 75952,
-      "title": "[Performance]: Validate UltraQuant strided KV writes across GPUs and serving workloads",
-      "author": "dineshmc1",
-      "state": "open",
-      "created_at": "2026-12-20T08:25:25Z",
-      "updated_at": "2026-12-29T07:47:14Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/75952",
-      "labels": [
-        "performance"
-      ]
-    },
-    {
       "number": 27433,
       "title": "[Feature]: Batch Invariant Feature and Performance Optimization",
       "author": "yewentao256",
@@ -264,33 +509,6 @@
       "labels": []
     },
     {
-      "number": 60422,
-      "title": "[RFC]:Ownership boundaries for externally orchestrated checkpoint and restore",
-      "author": "leeZardNav",
-      "state": "open",
-      "created_at": "2026-10-07T15:51:41Z",
-      "updated_at": "2026-12-29T05:29:37Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/60422",
-      "labels": [
-        "RFC"
-      ]
-    },
-    {
-      "number": 73184,
-      "title": "[RFC]: Live engine reconfiguration: hot reload and planned warm restart",
-      "author": "ahenroid",
-      "state": "open",
-      "created_at": "2026-12-09T20:39:51Z",
-      "updated_at": "2026-12-29T03:24:15Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/73184",
-      "labels": [
-        "rocm",
-        "RFC",
-        "nvidia",
-        "quantization"
-      ]
-    },
-    {
       "number": 72375,
       "title": "[Bug]: Missing MoE experts load silently: weights tracking only sees module parameters",
       "author": "enfancy",
@@ -304,16 +522,6 @@
       ]
     },
     {
-      "number": 71632,
-      "title": "[RFC]: Network-cost-aware EPLB: the rearrangement gate on every platform, topology-aware migration and locality-aware replica selection",
-      "author": "aminmalekisadr",
-      "state": "open",
-      "created_at": "2026-12-03T16:09:20Z",
-      "updated_at": "2026-12-29T02:10:18Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/71632",
-      "labels": []
-    },
-    {
       "number": 78594,
       "title": "[Bug]: NVFP4 KV cache: wrong output or startup failure with more than 16 query heads per KV head (SM103)",
       "author": "Saicharank83",
@@ -322,18 +530,6 @@
       "updated_at": "2026-12-29T01:33:06Z",
       "html_url": "https://github.com/vllm-project/vllm/issues/78594",
       "labels": []
-    },
-    {
-      "number": 75463,
-      "title": "[RFC]: VecInfer \u2014 2-bit vector-quantized KV cache with outlier suppression",
-      "author": "UtkarshRjn",
-      "state": "open",
-      "created_at": "2026-12-18T04:59:21Z",
-      "updated_at": "2026-12-29T01:05:35Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/75463",
-      "labels": [
-        "quantization"
-      ]
     },
     {
       "number": 78392,
@@ -346,20 +542,6 @@
       "labels": [
         "rocm",
         "minimax"
-      ]
-    },
-    {
-      "number": 60523,
-      "title": "[RFC]: Improving MooncakeConnector",
-      "author": "wangxiyuan",
-      "state": "open",
-      "created_at": "2026-10-08T02:35:00Z",
-      "updated_at": "2026-12-28T22:07:21Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/60523",
-      "labels": [
-        "RFC",
-        "kimi",
-        "k3"
       ]
     },
     {
@@ -431,18 +613,6 @@
       ]
     },
     {
-      "number": 78366,
-      "title": "[Bug]: FlashInfer kernel warmup hardcodes `num_tokens=16` and crashes with `AssertionError` when `max_num_batched_tokens < 16`",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:43:34Z",
-      "updated_at": "2026-12-28T09:42:14Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78366",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
       "number": 78360,
       "title": "[Feature]: Support GLM-5.4 multimodal (image/video) serving in the Python frontend",
       "author": "CodeSlogan",
@@ -489,233 +659,6 @@
       "labels": [
         "rocm",
         "tool-calling"
-      ]
-    },
-    {
-      "number": 78368,
-      "title": "[Bug]: `PiecewiseBackend.__call__` crashes during `profile_run` with `AssertionError: Shape: 2 out of considered ranges: [(1, 1)]` when `max_num_batched_tokens=1`",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:44:53Z",
-      "updated_at": "2026-12-28T08:33:53Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78368",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 74848,
-      "title": "[Bug]: Circular import in the FlashInfer MoE utility module: direct import fails, succeeds after preloading the MoE layer",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-16T05:42:44Z",
-      "updated_at": "2026-12-28T08:25:23Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/74848",
-      "labels": [
-        "bug",
-        "quantization"
-      ]
-    },
-    {
-      "number": 78089,
-      "title": "[Bug]: fused_qk_rmsnorm_rope_gate loses the BF16 key with identity RoPE",
-      "author": "JackYangyang0",
-      "state": "open",
-      "created_at": "2026-12-26T14:39:57Z",
-      "updated_at": "2026-12-28T08:25:12Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78089",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 78091,
-      "title": "[Bug]: Ergo _residual_norm_kernel writes a zero next input for finite FP32 residuals",
-      "author": "JackYangyang0",
-      "state": "open",
-      "created_at": "2026-12-26T14:41:20Z",
-      "updated_at": "2026-12-28T08:25:05Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78091",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 78373,
-      "title": "[Bug]:  `dynamic_shapes_config.type=\"unbacked\"` crashes `aot_compile` with `GuardOnDataDependentSymNode` / `UserError` in `RotaryEmbedding.forward_static` across models using bare `@support_torch_compile`",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:47:35Z",
-      "updated_at": "2026-12-28T07:34:53Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78373",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 78370,
-      "title": "[Bug]:  `data_parallel_backend=\"ray\"` with default `data_parallel_size=1` crashes with `AssertionError: The DP master node (ip: 127.0.0.1) is missing or dead` because `ParallelConfig.__post_init__` clobbers `data_parallel_master_ip`",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:46:01Z",
-      "updated_at": "2026-12-28T05:17:09Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78370",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 78371,
-      "title": "[Bug]: dict `reasoning_config` combined with `reasoning_parser` crashes `EngineArgs._set_default_reasoning_config_args` with `AttributeError`",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:46:33Z",
-      "updated_at": "2026-12-28T05:01:06Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78371",
-      "labels": [
-        "bug",
-        "tool-calling"
-      ]
-    },
-    {
-      "number": 78369,
-      "title": "[Bug]: `convert=\"embed\"` with `runner=\"draft\"` and explicit `pooler_config` bypasses validation and fails internal invariant `tok_pooling_type is not set` during model init",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:45:27Z",
-      "updated_at": "2026-12-28T04:59:57Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78369",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 78367,
-      "title": "[Bug]: `kv_offloading_size=0.0` activates `OffloadingConnector` with `cpu_bytes_to_use=0.0` and crashes worker init with a bare `Exception` naming an internal config key",
-      "author": "jyfct356",
-      "state": "open",
-      "created_at": "2026-12-28T03:44:18Z",
-      "updated_at": "2026-12-28T03:45:29Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78367",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 52911,
-      "title": "[RFC]: DeepSeek-V4-Pro Performance Optimization on ROCm (MI355X) (Phase Two)",
-      "author": "shen-shanshan",
-      "state": "open",
-      "created_at": "2026-08-19T08:46:04Z",
-      "updated_at": "2026-12-28T03:45:08Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/52911",
-      "labels": [
-        "rocm",
-        "RFC",
-        "deepseek",
-        "DSv4"
-      ]
-    },
-    {
-      "number": 59111,
-      "title": "[RFC]: NixlConnector: convert standard KV pages to ROCm AITER shuffled pages on the decode side",
-      "author": "ztang2370",
-      "state": "open",
-      "created_at": "2026-09-29T01:02:03Z",
-      "updated_at": "2026-12-28T03:39:20Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/59111",
-      "labels": [
-        "rocm"
-      ]
-    },
-    {
-      "number": 74461,
-      "title": "[RFC]: DeepSeek-V4.1-Flash Performance Optimization on ROCm (MI355X) (Tracker)",
-      "author": "shen-shanshan",
-      "state": "open",
-      "created_at": "2026-12-15T03:08:33Z",
-      "updated_at": "2026-12-28T03:11:29Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/74461",
-      "labels": [
-        "rocm",
-        "RFC",
-        "deepseek",
-        "DSv4"
-      ]
-    },
-    {
-      "number": 78350,
-      "title": "[Feature]: Add native Hugging Face format support for Mistral Small 4 (Mistral4ForCausalLM)",
-      "author": "zongbobao",
-      "state": "open",
-      "created_at": "2026-12-28T02:39:21Z",
-      "updated_at": "2026-12-28T03:00:16Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78350",
-      "labels": [
-        "quantization",
-        "mistral"
-      ]
-    },
-    {
-      "number": 36802,
-      "title": "[Bug]: Tesla T4 GPU - triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 81920, Hardware limit: 65536. Reducing block sizes or `num_stages`",
-      "author": "ksecurity45",
-      "state": "open",
-      "created_at": "2026-03-11T16:21:59Z",
-      "updated_at": "2026-12-28T01:36:54Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/36802",
-      "labels": [
-        "bug",
-        "stale"
-      ]
-    },
-    {
-      "number": 21182,
-      "title": "[Feature]: Vulkan support",
-      "author": "ericcurtin",
-      "state": "open",
-      "created_at": "2025-07-18T11:21:44Z",
-      "updated_at": "2026-12-28T01:35:21Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/21182",
-      "labels": [
-        "feature request",
-        "unstale"
-      ]
-    },
-    {
-      "number": 78325,
-      "title": "[Bug]: AutoRound block_name_to_quantize selects layers 10 through 19 for model.layers.1",
-      "author": "javierdejesusda",
-      "state": "open",
-      "created_at": "2026-12-27T22:41:50Z",
-      "updated_at": "2026-12-27T23:04:57Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/78325",
-      "labels": [
-        "quantization"
-      ]
-    },
-    {
-      "number": 77852,
-      "title": "[Bug]: DeepSeek-V4.1 Engram CPU offload stalls during TP=4 startup",
-      "author": "Timik232",
-      "state": "open",
-      "created_at": "2026-12-25T12:59:44Z",
-      "updated_at": "2026-12-27T22:54:53Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/77852",
-      "labels": [
-        "deepseek"
-      ]
-    },
-    {
-      "number": 77554,
-      "title": "[Bug]: `/inference/v1/generate` with `mm_hashes` only: the engine's processor cache changes its order, the API server's does not, and later requests with images fail with HTTP 500",
-      "author": "armanunix",
-      "state": "open",
-      "created_at": "2026-12-24T15:05:08Z",
-      "updated_at": "2026-12-27T15:46:23Z",
-      "html_url": "https://github.com/vllm-project/vllm/issues/77554",
-      "labels": [
-        "bug"
       ]
     }
   ]

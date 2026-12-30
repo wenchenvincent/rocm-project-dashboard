@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-12-29T16:04:19Z",
+  "collected_at": "2026-12-30T15:42:14Z",
   "issues": [
+    {
+      "number": 1693,
+      "title": "[Issue]: gfx950: ScheduleRegion(force=True) allows SelectionDAG to reorder interleaved IntrNoMem MFMA chains",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-30T02:04:37Z",
+      "updated_at": "2026-12-30T02:04:37Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1693",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 1692,
+      "title": "[Issue]: gfx950: ScheduleRegion(force=True) reorders/rebuilds LDS load.as3 across scf.if and fails tools/region_check.py",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-30T02:04:18Z",
+      "updated_at": "2026-12-30T02:04:18Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1692",
+      "labels": [
+        "bug"
+      ]
+    },
     {
       "number": 1677,
       "title": "[RFC] CuTe-style structured sparsity and AMD 2:4 sparse MMA atoms",

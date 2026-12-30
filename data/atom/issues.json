@@ -1,17 +1,25 @@
 {
-  "collected_at": "2026-12-29T16:04:08Z",
+  "collected_at": "2026-12-30T15:42:05Z",
   "issues": [
     {
-      "number": 4988,
-      "title": "[SGLang] DeepSeek-V4: a new request can take the state slot of a running one at full concurrency",
+      "number": 5008,
+      "title": "[Bug]: speculative decoding crashes a rank when a request runs up to max_model_len (block table too narrow)",
       "author": "yitingw1",
       "state": "open",
-      "created_at": "2026-12-29T14:49:37Z",
-      "updated_at": "2026-12-29T14:49:37Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/4988",
-      "labels": [
-        "bug"
-      ]
+      "created_at": "2026-12-30T08:03:26Z",
+      "updated_at": "2026-12-30T12:49:55Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/5008",
+      "labels": []
+    },
+    {
+      "number": 3515,
+      "title": "[Tracking] Qwen3.8-Flash-Next prefix-hit prefill and MTP decode: SGLang ATOM / Native ATOM optimization PRs",
+      "author": "ZLkanyo009",
+      "state": "open",
+      "created_at": "2026-11-18T08:51:11Z",
+      "updated_at": "2026-12-30T07:49:08Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/3515",
+      "labels": []
     },
     {
       "number": 4986,
@@ -19,9 +27,34 @@
       "author": "Jasen2201",
       "state": "open",
       "created_at": "2026-12-29T12:11:32Z",
-      "updated_at": "2026-12-29T14:13:08Z",
+      "updated_at": "2026-12-29T23:44:29Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/4986",
       "labels": []
+    },
+    {
+      "number": 4988,
+      "title": "[SGLang] DeepSeek-V4: a new request can take the state slot of a running one at full concurrency",
+      "author": "yitingw1",
+      "state": "open",
+      "created_at": "2026-12-29T14:49:37Z",
+      "updated_at": "2026-12-29T23:44:26Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4988",
+      "labels": [
+        "bug"
+      ]
+    },
+    {
+      "number": 4990,
+      "title": "[Perf Regression] 12 config(s) regressed @ 59282462",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-29T23:13:27Z",
+      "updated_at": "2026-12-29T23:13:27Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/4990",
+      "labels": [
+        "performance",
+        "regression"
+      ]
     },
     {
       "number": 4122,
@@ -209,16 +242,6 @@
         "performance",
         "regression"
       ]
-    },
-    {
-      "number": 3515,
-      "title": "[Tracking] Qwen3.8-Flash-Next prefix-hit prefill and MTP decode: SGLang ATOM / Native ATOM optimization PRs",
-      "author": "ZLkanyo009",
-      "state": "open",
-      "created_at": "2026-11-18T08:51:11Z",
-      "updated_at": "2026-12-25T10:43:19Z",
-      "html_url": "https://github.com/ROCm/ATOM/issues/3515",
-      "labels": []
     },
     {
       "number": 4775,

@@ -1,14 +1,26 @@
 {
-  "collected_at": "2026-12-29T16:03:53Z",
+  "collected_at": "2026-12-30T15:41:52Z",
   "issues": [
     {
-      "number": 8139,
-      "title": "[Issue]: layer_norm backward reads wrong gradient elements for expanded gradients",
-      "author": "jeffchen006",
+      "number": 9218,
+      "title": "Triton nightly status",
+      "author": "github-actions[bot]",
       "state": "open",
-      "created_at": "2026-11-17T23:36:08Z",
-      "updated_at": "2026-12-29T13:11:27Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8139",
+      "created_at": "2026-12-04T07:30:28Z",
+      "updated_at": "2026-12-30T07:12:49Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/9218",
+      "labels": [
+        "triton-nightly"
+      ]
+    },
+    {
+      "number": 10401,
+      "title": "Flaky on MI300X: test_mla_sparse.py test_sparse_mla_fp8 quant_err >= 0.05 (3 main failures in 2 weeks)",
+      "author": "zufayu",
+      "state": "open",
+      "created_at": "2026-12-29T03:06:45Z",
+      "updated_at": "2026-12-29T23:43:41Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10401",
       "labels": []
     },
     {
@@ -17,8 +29,18 @@
       "author": "dorado269",
       "state": "open",
       "created_at": "2026-12-29T09:27:40Z",
-      "updated_at": "2026-12-29T09:27:40Z",
+      "updated_at": "2026-12-29T23:43:38Z",
       "html_url": "https://github.com/ROCm/aiter/issues/10424",
+      "labels": []
+    },
+    {
+      "number": 8139,
+      "title": "[Issue]: layer_norm backward reads wrong gradient elements for expanded gradients",
+      "author": "jeffchen006",
+      "state": "open",
+      "created_at": "2026-11-17T23:36:08Z",
+      "updated_at": "2026-12-29T13:11:27Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/8139",
       "labels": []
     },
     {
@@ -39,28 +61,6 @@
       "created_at": "2026-12-18T08:29:04Z",
       "updated_at": "2026-12-29T08:06:06Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9906",
-      "labels": []
-    },
-    {
-      "number": 9218,
-      "title": "Triton nightly status",
-      "author": "github-actions[bot]",
-      "state": "open",
-      "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-29T07:59:29Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9218",
-      "labels": [
-        "triton-nightly"
-      ]
-    },
-    {
-      "number": 10401,
-      "title": "Flaky on MI300X: test_mla_sparse.py test_sparse_mla_fp8 quant_err >= 0.05 (3 main failures in 2 weeks)",
-      "author": "zufayu",
-      "state": "open",
-      "created_at": "2026-12-29T03:06:45Z",
-      "updated_at": "2026-12-29T03:06:45Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10401",
       "labels": []
     },
     {
@@ -516,16 +516,6 @@
       "labels": []
     },
     {
-      "number": 9993,
-      "title": "[FlyDSL][Windows] import aiter crashes on Windows: unguarded os.register_at_fork in aot/flydsl warm-up modules",
-      "author": "aksugat",
-      "state": "open",
-      "created_at": "2026-12-20T06:18:28Z",
-      "updated_at": "2026-12-25T07:59:54Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9993",
-      "labels": []
-    },
-    {
       "number": 9923,
       "title": "fused_moe: w1/w2 dtype guard (PR #9818) only covers the 2-stage path, not all _fused_moe_impl exits",
       "author": "shantipriya-amd",
@@ -673,16 +663,6 @@
       "created_at": "2026-12-03T21:54:16Z",
       "updated_at": "2026-12-23T06:10:37Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9184",
-      "labels": []
-    },
-    {
-      "number": 8738,
-      "title": "[ASM] [gfx942] Rebuild mhc_seam residual_out with RNE (ATOM and vLLM DeepSeek-V4.1)",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-11-26T07:49:19Z",
-      "updated_at": "2026-12-21T10:07:37Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8738",
       "labels": []
     },
     {
@@ -858,16 +838,6 @@
       "labels": []
     },
     {
-      "number": 9252,
-      "title": "[ASM] gfx950 MXFP4 fmoe 16x128E and emsort 16xstkE kernels write wrong values to the last output columns",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-04T19:22:46Z",
-      "updated_at": "2026-12-17T05:38:52Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9252",
-      "labels": []
-    },
-    {
       "number": 9651,
       "title": "[ASM] topk_softmax_asm returns wrong expert ids and weights when router logits exceed about 85",
       "author": "rumisle",
@@ -965,16 +935,6 @@
       "created_at": "2026-12-13T02:09:48Z",
       "updated_at": "2026-12-14T01:05:09Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9641",
-      "labels": []
-    },
-    {
-      "number": 9645,
-      "title": "[ASM] gfx942 MHA v3 backward returns wrong gradients for batches more than 4 GiB into a tensor",
-      "author": "rumisle",
-      "state": "open",
-      "created_at": "2026-12-13T10:53:59Z",
-      "updated_at": "2026-12-14T01:05:07Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9645",
       "labels": []
     },
     {
@@ -1245,16 +1205,6 @@
       "created_at": "2026-11-17T04:19:49Z",
       "updated_at": "2026-12-08T14:26:33Z",
       "html_url": "https://github.com/ROCm/aiter/issues/8080",
-      "labels": []
-    },
-    {
-      "number": 9281,
-      "title": "[Bug] gfx950: ASM fp8gemm_bf16_blockscale_BpreShuffle kernels truncate the fp32 result to bf16 (and truncate each split-K partial)",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-12-05T01:31:04Z",
-      "updated_at": "2026-12-08T09:59:42Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/9281",
       "labels": []
     },
     {
@@ -2584,26 +2534,6 @@
       "labels": []
     },
     {
-      "number": 8520,
-      "title": "[Triton/Gluon] gfx950 fp8_mqa_logits: 16-head calls with a KV split return wrong logits on Triton 3.7.0",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-11-23T22:39:09Z",
-      "updated_at": "2026-11-24T01:17:39Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8520",
-      "labels": []
-    },
-    {
-      "number": 8521,
-      "title": "[Triton/Gluon] gfx950 unified_attention: short bf16 head-256 queries over cached keys abort the process on Triton 3.7.0",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-11-23T22:39:11Z",
-      "updated_at": "2026-11-24T01:17:36Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/8521",
-      "labels": []
-    },
-    {
       "number": 2946,
       "title": "[CK stage2] SIGABRT / GPU memory fault for E\u2265128, H=7168, ntok\u226564 in fused_moe_2stages (gfx942, primus v26.2)",
       "author": "peymanr",
@@ -3877,16 +3807,6 @@
       "labels": []
     },
     {
-      "number": 7051,
-      "title": "paged_attention_ragged: out-of-context workgroups dominate decode time under SGLang's 1024-partition grid (small and mixed-length batches)",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-10-27T23:47:00Z",
-      "updated_at": "2026-11-23T13:03:57Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/7051",
-      "labels": []
-    },
-    {
       "number": 7007,
       "title": "[gfx950][MLA] FP8-Q persistent decode mla_a8w8_qh16_qseqlen{2,4} returns wrong, nondeterministic output",
       "author": "yuychang",
@@ -4167,16 +4087,6 @@
       "created_at": "2026-05-05T20:33:04Z",
       "updated_at": "2026-11-23T08:39:10Z",
       "html_url": "https://github.com/ROCm/aiter/issues/3038",
-      "labels": []
-    },
-    {
-      "number": 6818,
-      "title": "Fixes from running agentic RL rollouts with SGLang on MI350X / MI355X",
-      "author": "Arist12",
-      "state": "open",
-      "created_at": "2026-10-22T03:35:39Z",
-      "updated_at": "2026-11-23T05:12:31Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/6818",
       "labels": []
     },
     {

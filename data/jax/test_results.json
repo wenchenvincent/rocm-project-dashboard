@@ -1,11 +1,11 @@
 {
-  "collected_at": "2026-12-29T16:04:54Z",
+  "collected_at": "2026-12-30T15:42:31Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "CI - Bazel ROCm tests",
-    "run_id": 52555475800,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/52555475800",
-    "run_date": "2026-12-29T15:46:34Z",
+    "run_id": 52729583951,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/52729583951",
+    "run_date": "2026-12-30T10:32:30Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,
@@ -37,9 +37,9 @@
   },
   "cuda": {
     "workflow_name": "CI - Bazel H100 and B200 CUDA tests",
-    "run_id": 51826989868,
-    "run_url": "https://github.com/jax-ml/jax/actions/runs/51826989868",
-    "run_date": "2026-12-25T18:27:16Z",
+    "run_id": 52766782670,
+    "run_url": "https://github.com/jax-ml/jax/actions/runs/52766782670",
+    "run_date": "2026-12-30T14:26:55Z",
     "conclusion": "success",
     "summary": {
       "total_jobs": 2,
@@ -50,7 +50,7 @@
     },
     "suites": [
       {
-        "name": "Bazel single B200 CUDA tests",
+        "name": "Bazel multiple H100 CUDA tests",
         "conclusion": "success",
         "tests": null,
         "passed": null,
@@ -59,7 +59,7 @@
         "errors": null
       },
       {
-        "name": "Bazel multiple H100 CUDA tests",
+        "name": "Bazel single B200 CUDA tests",
         "conclusion": "success",
         "tests": null,
         "passed": null,

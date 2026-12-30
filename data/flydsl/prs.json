@@ -1,6 +1,70 @@
 {
-  "collected_at": "2026-12-29T16:04:16Z",
+  "collected_at": "2026-12-30T15:42:11Z",
   "prs": [
+    {
+      "number": 1697,
+      "title": "[Bugfix][Dialect] Harden fly-int-swizzle-simplify matcher",
+      "author": "Peter9606",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T11:52:34Z",
+      "updated_at": "2026-12-30T11:52:35Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1697",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1675,
+      "title": "[DSL] Expose assembly-level control in experimental.inst",
+      "author": "sjfeng1999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T13:49:14Z",
+      "updated_at": "2026-12-30T08:49:29Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1675",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1696,
+      "title": "[Kernel][Perf] Use CDNA4 MFMA128, rolled ping-pong, and two-regime dispatch in moe_gemm1",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T03:38:49Z",
+      "updated_at": "2026-12-30T05:17:15Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1696",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1695,
+      "title": "[Kernel][Perf] Use CDNA4 MFMA128, conflict-free swizzle, and two-regime dispatch in moe_gemm2",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T03:38:47Z",
+      "updated_at": "2026-12-30T05:17:13Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1695",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1694,
+      "title": "[Dialect][DSL] Allow register-file-only placement (start_idx=None) in register_allocation",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T02:06:08Z",
+      "updated_at": "2026-12-30T02:06:09Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1694",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1557,
       "title": "[Runtime] Reuse a live ROCm torch context for arch detection",
@@ -86,30 +150,6 @@
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1678",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 1690,
-      "title": "[DSL] Select the machine form when a call uses a force-only parameter",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T13:59:13Z",
-      "updated_at": "2026-12-28T14:03:25Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1690",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1675,
-      "title": "[DSL] Expose assembly-level control in experimental.inst",
-      "author": "sjfeng1999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T13:49:14Z",
-      "updated_at": "2026-12-28T14:00:21Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1675",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 1673,
@@ -1726,6 +1766,18 @@
       "draft": false
     },
     {
+      "number": 1690,
+      "title": "[DSL] Select the machine form when a call uses a force-only parameter",
+      "author": "sjfeng1999",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-28T13:59:13Z",
+      "updated_at": "2026-12-30T08:45:09Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1690",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1688,
       "title": "[Dialect][Bugfix] Stop annotating grid bounds by default",
       "author": "coderfeli",
@@ -2562,20 +2614,6 @@
       "created_at": "2026-11-25T02:16:15Z",
       "updated_at": "2026-11-26T14:39:00Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1513",
-      "labels": [
-        "kernels"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1512,
-      "title": "[Bugfix] Fix A-tile LDS overlap in MoE stage-1 GEMM at tile_m=16/48",
-      "author": "thechenli",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-25T02:15:04Z",
-      "updated_at": "2026-11-26T14:36:02Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1512",
       "labels": [
         "kernels"
       ],

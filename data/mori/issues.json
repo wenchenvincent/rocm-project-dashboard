@@ -1,6 +1,16 @@
 {
-  "collected_at": "2026-12-29T16:04:13Z",
+  "collected_at": "2026-12-30T15:42:09Z",
   "issues": [
+    {
+      "number": 1160,
+      "title": "[Feature]: [RFC]: [ROCm] UMBP backend observability roadmap",
+      "author": "Flink-ddd",
+      "state": "open",
+      "created_at": "2026-12-03T07:08:26Z",
+      "updated_at": "2026-12-30T04:34:51Z",
+      "html_url": "https://github.com/ROCm/mori/issues/1160",
+      "labels": []
+    },
     {
       "number": 1334,
       "title": "[UMBP] Should local eviction and watermark offload both pick keys for the same tier?",
@@ -12,16 +22,6 @@
       "labels": [
         "enhancement"
       ]
-    },
-    {
-      "number": 1160,
-      "title": "[Feature]: [RFC]: [ROCm] UMBP backend observability roadmap",
-      "author": "Flink-ddd",
-      "state": "open",
-      "created_at": "2026-12-03T07:08:26Z",
-      "updated_at": "2026-12-29T12:30:42Z",
-      "html_url": "https://github.com/ROCm/mori/issues/1160",
-      "labels": []
     },
     {
       "number": 920,
@@ -241,16 +241,6 @@
       "created_at": "2026-11-07T01:15:07Z",
       "updated_at": "2026-11-07T01:15:07Z",
       "html_url": "https://github.com/ROCm/mori/issues/932",
-      "labels": []
-    },
-    {
-      "number": 917,
-      "title": "cco: register_window pins every rank's window in system memory and leaves all ranks' KFD queues evicted when the kernel lacks P2P dma-buf (MI355X, intranode)",
-      "author": "maslan-coop26",
-      "state": "open",
-      "created_at": "2026-11-05T01:28:47Z",
-      "updated_at": "2026-11-06T14:38:27Z",
-      "html_url": "https://github.com/ROCm/mori/issues/917",
       "labels": []
     },
     {

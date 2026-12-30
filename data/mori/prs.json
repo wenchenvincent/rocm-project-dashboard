@@ -1,6 +1,220 @@
 {
-  "collected_at": "2026-12-29T16:04:11Z",
+  "collected_at": "2026-12-30T15:42:07Z",
   "prs": [
+    {
+      "number": 1321,
+      "title": "feat(fused): kernel-initiated async SDMA EPLB and in-kernel customed LPLB",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-28T02:25:42Z",
+      "updated_at": "2026-12-30T14:44:22Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1321",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1314,
+      "title": "fix(umbp): engines keep running when the master or the standalone server restarts",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T06:56:32Z",
+      "updated_at": "2026-12-30T14:29:08Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1314",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": true
+    },
+    {
+      "number": 1338,
+      "title": "fix(umbp): an L1 pool goes with the engine that attached it",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:07Z",
+      "updated_at": "2026-12-30T13:53:20Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1338",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1341,
+      "title": "feat(umbp): the keys of a node that cannot be read from are left out for a while",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:13Z",
+      "updated_at": "2026-12-30T13:53:08Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1341",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1343,
+      "title": "chore(umbp): the master's log, two flaky tests, and a hint for failed HIP IPC",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:17Z",
+      "updated_at": "2026-12-30T13:53:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1343",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1342,
+      "title": "fix(umbp): a second master on the same port is refused",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:15Z",
+      "updated_at": "2026-12-30T13:53:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1342",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1340,
+      "title": "fix(io,umbp): a transfer that cannot start is one that failed, and memory a NIC refuses holds up nobody",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:11Z",
+      "updated_at": "2026-12-30T13:53:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1340",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1339,
+      "title": "feat(umbp): external KV registrations outlive the master and the standalone server",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:09Z",
+      "updated_at": "2026-12-30T13:53:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1339",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1337,
+      "title": "fix(umbp): memory larger than an old AINIC translates is registered in pieces",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:05Z",
+      "updated_at": "2026-12-30T13:53:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1337",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1336,
+      "title": "fix(umbp): one RDMA READ in flight per QP on AINIC firmware that cuts READs short",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:55:02Z",
+      "updated_at": "2026-12-30T13:53:07Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1336",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1352,
+      "title": "perf(EPv2): take the EP8 general rows from a run on two trays",
+      "author": "zhangfei829",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T11:49:10Z",
+      "updated_at": "2026-12-30T12:41:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1352",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1344,
+      "title": "feat(mega_moe): 1-launch defer route, eplb rename, orthogonal LPLB/EPLB, and per-node 8-GPU internode",
+      "author": "kawhil-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T03:52:40Z",
+      "updated_at": "2026-12-30T12:34:52Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1344",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1297,
+      "title": "perf(umbp): skip the gap between range clusters in SSD ranged GETs",
+      "author": "amd-weisun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-23T15:30:00Z",
+      "updated_at": "2026-12-30T12:33:48Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1297",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": true
+    },
+    {
+      "number": 1351,
+      "title": "perf(umbp): the standalone server copies to and from host memory on the SDMA engines on gfx1250",
+      "author": "isytwu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T08:33:58Z",
+      "updated_at": "2026-12-30T11:48:21Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1351",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1350,
+      "title": "feat(metrics): IO / EP traffic metrics with Prometheus export (355X)",
+      "author": "QizhouZhang97",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T08:25:48Z",
+      "updated_at": "2026-12-30T08:49:47Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1350",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1300,
+      "title": "feat(EPv2/gfx1250): pair combine returns a TP pair's rows to both ranks",
+      "author": "EricKing626",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T05:02:33Z",
+      "updated_at": "2026-12-30T08:31:42Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1300",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1348,
+      "title": "feat(sim): transfers of MORI-IO and UMBP can share links",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T05:50:56Z",
+      "updated_at": "2026-12-30T06:57:20Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1348",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
     {
       "number": 1313,
       "title": "feat(io): fence same-node XGMI peers so their KV buffers can be reused",
@@ -8,7 +222,7 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-27T03:55:22Z",
-      "updated_at": "2026-12-29T15:31:58Z",
+      "updated_at": "2026-12-30T06:43:08Z",
       "html_url": "https://github.com/ROCm/mori/pull/1313",
       "labels": [
         "review-effort-high"
@@ -16,17 +230,89 @@
       "draft": false
     },
     {
-      "number": 1333,
-      "title": "fix(umbp-l1): a copy that has not landed does not stand in for one that is evicted",
-      "author": "isytwu",
+      "number": 1140,
+      "title": "feat(umbp): restore ranges to multiple GPU destinations [3/N]",
+      "author": "BadrBasowid",
       "state": "open",
       "merged": false,
-      "created_at": "2026-12-29T14:35:05Z",
-      "updated_at": "2026-12-29T15:13:34Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1333",
+      "created_at": "2026-12-02T09:18:56Z",
+      "updated_at": "2026-12-30T06:07:51Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1140",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 1093,
+      "title": "perf(umbp): enable fused paged gather for striped restores [2/N]",
+      "author": "BadrBasowid",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T12:50:28Z",
+      "updated_at": "2026-12-30T05:04:37Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1093",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1346,
+      "title": "feat(umbp): expose tier-transition queue depth",
+      "author": "Flink-ddd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T04:29:46Z",
+      "updated_at": "2026-12-30T05:00:25Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1346",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1301,
+      "title": "feat(io): XGMI transfers can run on the SDMA engines, posted by the CPU",
+      "author": "jhchouuu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T08:44:10Z",
+      "updated_at": "2026-12-30T03:14:30Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1301",
       "labels": [
         "review-effort-high"
       ],
+      "draft": false
+    },
+    {
+      "number": 1175,
+      "title": "fix(umbp): measure transfer time from Submit, not Wait",
+      "author": "Flink-ddd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T07:41:16Z",
+      "updated_at": "2026-12-30T02:11:04Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1175",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1310,
+      "title": "feat(umbp): split tier transition delay by stage",
+      "author": "Flink-ddd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T13:09:57Z",
+      "updated_at": "2026-12-30T02:10:43Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1310",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1323,
+      "title": "perf(umbp): write an SSD record's whole blocks straight from the caller's buffer",
+      "author": "haoshan98",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-28T07:53:23Z",
+      "updated_at": "2026-12-30T01:10:17Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1323",
+      "labels": [],
       "draft": false
     },
     {
@@ -42,58 +328,6 @@
       "draft": true
     },
     {
-      "number": 1301,
-      "title": "feat(io): XGMI transfers can run on the SDMA engines, posted by the CPU",
-      "author": "jhchouuu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T08:44:10Z",
-      "updated_at": "2026-12-29T14:02:35Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1301",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1175,
-      "title": "fix(umbp): measure transfer time from Submit, not Wait",
-      "author": "Flink-ddd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T07:41:16Z",
-      "updated_at": "2026-12-29T10:32:56Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1175",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1322,
-      "title": "feat(tools): agent-native mori check, record and setup, and the mori-check skill",
-      "author": "QizhouZhang97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T07:33:41Z",
-      "updated_at": "2026-12-29T10:22:59Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1322",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
-      "number": 1321,
-      "title": "feat(fused): kernel-initiated async SDMA EPLB and in-kernel customed LPLB",
-      "author": "kawhil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T02:25:42Z",
-      "updated_at": "2026-12-29T10:07:30Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1321",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 911,
       "title": "feat(ras): host NIC inventory, topology, and labels in the identity (RAS 4/5)",
       "author": "i-chaochen",
@@ -102,30 +336,6 @@
       "created_at": "2026-11-04T00:21:37Z",
       "updated_at": "2026-12-29T09:49:44Z",
       "html_url": "https://github.com/ROCm/mori/pull/911",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1310,
-      "title": "feat(umbp): split tier transition delay by stage",
-      "author": "Flink-ddd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T13:09:57Z",
-      "updated_at": "2026-12-29T09:37:59Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1310",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1323,
-      "title": "perf(umbp): write an SSD record's whole blocks straight from the caller's buffer",
-      "author": "haoshan98",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T07:53:23Z",
-      "updated_at": "2026-12-29T08:24:05Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1323",
       "labels": [],
       "draft": false
     },
@@ -144,20 +354,6 @@
       "draft": false
     },
     {
-      "number": 1314,
-      "title": "fix(umbp): engines keep running when the master or the standalone server restarts",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T06:56:32Z",
-      "updated_at": "2026-12-29T06:19:42Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1314",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
       "number": 1220,
       "title": "fix(umbp): let the master take a full sync in several heartbeats",
       "author": "ZeXi0308",
@@ -166,42 +362,6 @@
       "created_at": "2026-12-14T15:30:20Z",
       "updated_at": "2026-12-29T04:26:48Z",
       "html_url": "https://github.com/ROCm/mori/pull/1220",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1109,
-      "title": " feat(metrics): IO / EP traffic metrics with Prometheus export",
-      "author": "QizhouZhang97",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T03:09:17Z",
-      "updated_at": "2026-12-29T03:14:23Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1109",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1331,
-      "title": "perf(umbp): read a peer's pool in one grant per 1,024 blocks, and copy side by side",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T03:00:54Z",
-      "updated_at": "2026-12-29T03:01:20Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1331",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1300,
-      "title": "feat(EPv2/gfx1250): pair combine returns a TP pair's rows to both ranks",
-      "author": "EricKing626",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T05:02:33Z",
-      "updated_at": "2026-12-29T01:51:46Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1300",
       "labels": [],
       "draft": false
     },
@@ -238,18 +398,6 @@
       "created_at": "2026-12-28T21:23:49Z",
       "updated_at": "2026-12-28T22:13:40Z",
       "html_url": "https://github.com/ROCm/mori/pull/1326",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1324,
-      "title": "perf(umbp): the standalone server copies over the fabric on the SDMA engines on gfx1250",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T08:02:06Z",
-      "updated_at": "2026-12-28T08:35:40Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1324",
       "labels": [],
       "draft": true
     },
@@ -394,20 +542,6 @@
       "draft": true
     },
     {
-      "number": 1295,
-      "title": "perf(cco): gfx950 ptpc tile for the fused ops' Triton GEMMs",
-      "author": "yangyuhuiling",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T11:58:46Z",
-      "updated_at": "2026-12-24T12:24:03Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1295",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": false
-    },
-    {
       "number": 1187,
       "title": "UMBP: add HiSparse refill, sealed KV and ROCm graph windows",
       "author": "ChongHu1123",
@@ -468,20 +602,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1184",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 1297,
-      "title": "perf(umbp): skip the gap between range clusters in SSD ranged GETs",
-      "author": "amd-weisun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T15:30:00Z",
-      "updated_at": "2026-12-23T15:51:26Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1297",
-      "labels": [
-        "review-effort-high"
-      ],
-      "draft": true
     },
     {
       "number": 1216,
@@ -798,18 +918,6 @@
       "draft": true
     },
     {
-      "number": 1166,
-      "title": "perf(umbp): route HbmCopyEngine copies by a table measured with compute running",
-      "author": "isytwu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-04T07:37:24Z",
-      "updated_at": "2026-12-08T03:39:59Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1166",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1181,
       "title": "feat(opt): one process topology, group views agreed at M2N attach, LSA peers by KFD node (S1)",
       "author": "i-chaochen",
@@ -942,30 +1050,6 @@
       "draft": true
     },
     {
-      "number": 1140,
-      "title": "feat(umbp): restore ranges to multiple GPU destinations [3/N]",
-      "author": "BadrBasowid",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-02T09:18:56Z",
-      "updated_at": "2026-12-02T10:24:14Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1140",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1093,
-      "title": "perf(umbp): enable fused paged gather for striped restores [2/N]",
-      "author": "BadrBasowid",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T12:50:28Z",
-      "updated_at": "2026-12-02T10:24:12Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1093",
-      "labels": [],
-      "draft": true
-    },
-    {
       "number": 1127,
       "title": "feat(umbp): BatchRemove drops copies under a master too",
       "author": "isytwu",
@@ -1024,30 +1108,6 @@
       "html_url": "https://github.com/ROCm/mori/pull/1004",
       "labels": [],
       "draft": false
-    },
-    {
-      "number": 1069,
-      "title": "perf(fused): SDMA MoE stage1 gemm tile-loop changes behind --tile-opt (driven by mori-harness)",
-      "author": "kawhil-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-22T15:18:44Z",
-      "updated_at": "2026-11-27T05:47:17Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1069",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 1096,
-      "title": "perf(umbp): borrow NumPy descriptors for ranged restores",
-      "author": "BadrBasowid",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T14:54:17Z",
-      "updated_at": "2026-11-25T14:54:17Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1096",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 1088,
@@ -1914,15 +1974,109 @@
       "draft": false
     },
     {
+      "number": 1347,
+      "title": "fix(fabric): keep the copy kernel for fabric copies when HSA_ENABLE_SDMA=0",
+      "author": "isytwu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-30T05:23:22Z",
+      "updated_at": "2026-12-30T11:07:18Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1347",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1324,
+      "title": "perf(umbp): the standalone server copies over the fabric on the SDMA engines on gfx1250",
+      "author": "isytwu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-28T08:02:06Z",
+      "updated_at": "2026-12-30T10:28:45Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1324",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1333,
+      "title": "fix(umbp-l1): a copy that has not landed does not stand in for one that is evicted",
+      "author": "isytwu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-29T14:35:05Z",
+      "updated_at": "2026-12-30T09:41:02Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1333",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1322,
+      "title": "feat(tools): agent-native mori check, record and setup, and the mori-check skill",
+      "author": "QizhouZhang97",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-28T07:33:41Z",
+      "updated_at": "2026-12-30T07:59:52Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1322",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1295,
+      "title": "perf(cco): gfx950 ptpc tile for the fused ops' Triton GEMMs",
+      "author": "yangyuhuiling",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-23T11:58:46Z",
+      "updated_at": "2026-12-30T07:44:20Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1295",
+      "labels": [
+        "review-effort-high"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1349,
+      "title": "perf(EPv2): run the tuned gfx1250 paths on every topk and hidden size",
+      "author": "zhangfei829",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-30T06:43:53Z",
+      "updated_at": "2026-12-30T07:02:54Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1349",
+      "labels": [],
+      "draft": false
+    },
+    {
       "number": 1325,
       "title": "feat(umbp): let ranged reads take their pointers, sizes and offsets from NumPy arrays",
       "author": "kliuae",
       "state": "closed",
       "merged": true,
       "created_at": "2026-12-28T09:42:29Z",
-      "updated_at": "2026-12-29T15:06:56Z",
+      "updated_at": "2026-12-30T04:05:58Z",
       "html_url": "https://github.com/ROCm/mori/pull/1325",
       "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1331,
+      "title": "perf(umbp): read a peer's pool in one grant per 1,024 blocks, and copy side by side",
+      "author": "isytwu",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-29T03:00:54Z",
+      "updated_at": "2026-12-29T19:38:01Z",
+      "html_url": "https://github.com/ROCm/mori/pull/1331",
+      "labels": [
+        "review-effort-high"
+      ],
       "draft": false
     },
     {
@@ -2957,114 +3111,6 @@
       "labels": [
         "review-effort-low"
       ],
-      "draft": false
-    },
-    {
-      "number": 1010,
-      "title": "docs(readme): add a MORI-FUSED GEMM + all-reduce benchmark",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-16T06:01:14Z",
-      "updated_at": "2026-12-17T07:52:25Z",
-      "html_url": "https://github.com/ROCm/mori/pull/1010",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 805,
-      "title": "feat(cco): 2D SDMA put/get via the LINEAR_LARGE_SUB_WINDOW packet",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-19T07:14:15Z",
-      "updated_at": "2026-12-17T07:52:25Z",
-      "html_url": "https://github.com/ROCm/mori/pull/805",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 968,
-      "title": "docs: link the README to the documentation site",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T06:38:40Z",
-      "updated_at": "2026-12-17T07:52:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/968",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 913,
-      "title": "docs: a guide to the fused GEMM + collective operators; fold the GEMM-AR benchmark page into the op README",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-04T02:46:39Z",
-      "updated_at": "2026-12-17T07:52:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/913",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 872,
-      "title": "feat(gemm-ar): BF16 GEMM + all-reduce for layers the checkpoint keeps in BF16",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-29T13:11:13Z",
-      "updated_at": "2026-12-17T07:52:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/872",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 807,
-      "title": "gemm_ag: GEMM fused with an all-gather over cco",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-19T07:48:20Z",
-      "updated_at": "2026-12-17T07:52:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/807",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 806,
-      "title": "perf(gemm-ar): mxfp8 with row-major scales staged through LDS",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-19T07:36:54Z",
-      "updated_at": "2026-12-17T07:52:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/806",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 748,
-      "title": "perf(gemm-ar): opt-in optimization paths, and their measurements",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-12T06:09:18Z",
-      "updated_at": "2026-12-17T07:52:24Z",
-      "html_url": "https://github.com/ROCm/mori/pull/748",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 979,
-      "title": "fix(fused-ops): make supports() and the tile check match construction; fix two doc errors",
-      "author": "yangyuhuiling",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-10T14:03:04Z",
-      "updated_at": "2026-12-17T07:52:23Z",
-      "html_url": "https://github.com/ROCm/mori/pull/979",
-      "labels": [],
       "draft": false
     }
   ]
