@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T15:41:10Z",
+  "collected_at": "2026-12-31T15:51:22Z",
   "issues": [
     {
       "number": 45847,
@@ -7,7 +7,7 @@
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2026-12-30T15:35:08Z",
+      "updated_at": "2026-12-31T15:50:43Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
@@ -19,8 +19,70 @@
       "author": "alisonshao",
       "state": "open",
       "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2026-12-30T14:56:09Z",
+      "updated_at": "2026-12-31T15:36:18Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 62988,
+      "title": "[Bug] Vision attention backends silently drop window_size and sinks (MiMo-VL small text unreadable on Blackwell)",
+      "author": "guqiong96",
+      "state": "open",
+      "created_at": "2026-12-29T18:15:19Z",
+      "updated_at": "2026-12-31T13:43:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/62988",
+      "labels": []
+    },
+    {
+      "number": 42752,
+      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
+      "author": "nvpohanh",
+      "state": "open",
+      "created_at": "2026-10-06T10:42:20Z",
+      "updated_at": "2026-12-31T13:11:50Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
+      "labels": []
+    },
+    {
+      "number": 47830,
+      "title": "[Bug] Hybrid Mamba model + EAGLE: KV-cache sizing error says to raise --mem-fraction-static when the Mamba state cache is what fills memory",
+      "author": "victrgao",
+      "state": "open",
+      "created_at": "2026-11-02T03:43:23Z",
+      "updated_at": "2026-12-31T09:24:10Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/47830",
+      "labels": []
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2026-12-31T08:48:04Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
+      "labels": []
+    },
+    {
+      "number": 62349,
+      "title": "[RFC] Converged Model Loading Interface (Raw, Snapshot, VMM, and Live Updates)",
+      "author": "b8zhong",
+      "state": "open",
+      "created_at": "2026-12-28T04:56:34Z",
+      "updated_at": "2026-12-31T08:33:16Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/62349",
+      "labels": [
+        "RFC"
+      ]
+    },
+    {
+      "number": 49944,
+      "title": "[Tracking] Unified Memory Roadmap",
+      "author": "ch-wan",
+      "state": "open",
+      "created_at": "2026-11-11T23:03:07Z",
+      "updated_at": "2026-12-31T06:01:20Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/49944",
       "labels": []
     },
     {
@@ -31,26 +93,6 @@
       "created_at": "2026-12-30T10:43:16Z",
       "updated_at": "2026-12-30T14:45:03Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/63235",
-      "labels": []
-    },
-    {
-      "number": 42752,
-      "title": "[CI] Flaky tests and CI infrastructure failures seen while babysitting PRs",
-      "author": "nvpohanh",
-      "state": "open",
-      "created_at": "2026-10-06T10:42:20Z",
-      "updated_at": "2026-12-30T14:38:48Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/42752",
-      "labels": []
-    },
-    {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-12-30T08:50:54Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
       "labels": []
     },
     {
@@ -71,26 +113,6 @@
       "created_at": "2026-12-24T13:35:30Z",
       "updated_at": "2026-12-30T02:38:51Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/61278",
-      "labels": []
-    },
-    {
-      "number": 49944,
-      "title": "[Tracking] Unified Memory Roadmap",
-      "author": "ch-wan",
-      "state": "open",
-      "created_at": "2026-11-11T23:03:07Z",
-      "updated_at": "2026-12-30T00:44:59Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/49944",
-      "labels": []
-    },
-    {
-      "number": 62988,
-      "title": "[Bug] Vision attention backends silently drop window_size and sinks (MiMo-VL small text unreadable on Blackwell)",
-      "author": "guqiong96",
-      "state": "open",
-      "created_at": "2026-12-29T18:15:19Z",
-      "updated_at": "2026-12-29T18:15:19Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/62988",
       "labels": []
     },
     {
@@ -152,18 +174,6 @@
       "updated_at": "2026-12-29T05:24:01Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/49327",
       "labels": []
-    },
-    {
-      "number": 62349,
-      "title": "[RFC] Converged Model Loading Interface (Raw, Snapshot, VMM, and Live Updates)",
-      "author": "b8zhong",
-      "state": "open",
-      "created_at": "2026-12-28T04:56:34Z",
-      "updated_at": "2026-12-29T02:45:47Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/62349",
-      "labels": [
-        "RFC"
-      ]
     },
     {
       "number": 51275,
@@ -518,16 +528,6 @@
       "created_at": "2026-12-14T13:15:26Z",
       "updated_at": "2026-12-18T11:59:43Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/58049",
-      "labels": []
-    },
-    {
-      "number": 58514,
-      "title": "[Bug] [AMD] hisparse KV-cache kernel assumes wave64 on every ROCm target, so it hands two tokens the same device-buffer slot on RDNA",
-      "author": "Bye-legumes",
-      "state": "open",
-      "created_at": "2026-12-15T17:15:26Z",
-      "updated_at": "2026-12-17T19:51:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58514",
       "labels": []
     }
   ]

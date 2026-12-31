@@ -1,6 +1,30 @@
 {
-  "collected_at": "2026-12-30T15:41:13Z",
+  "collected_at": "2026-12-31T15:51:24Z",
   "prs": [
+    {
+      "number": 13447,
+      "title": "[AMD][BACKEND] Conservatively handle call ops in UpdateAsyncWaitCount",
+      "author": "AlexAUT",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T14:54:57Z",
+      "updated_at": "2026-12-31T14:54:57Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13447",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 13433,
+      "title": "[AMD] Fix round-tripping of single-warp and batched WMMA layouts",
+      "author": "hxaxd",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-27T06:21:11Z",
+      "updated_at": "2026-12-31T03:09:05Z",
+      "html_url": "https://github.com/triton-lang/triton/pull/13433",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 12809,
       "title": "[AMD] Remove preshuffle overhead from MXFP4 GEMM on gfx950",
@@ -12,18 +36,6 @@
       "html_url": "https://github.com/triton-lang/triton/pull/12809",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 13433,
-      "title": "[AMD] Fix round-tripping of single-warp and batched WMMA layouts",
-      "author": "hxaxd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T06:21:11Z",
-      "updated_at": "2026-12-30T02:47:04Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13433",
-      "labels": [],
-      "draft": false
     },
     {
       "number": 13402,
@@ -706,18 +718,6 @@
       "created_at": "2026-11-28T23:15:40Z",
       "updated_at": "2026-12-06T18:09:15Z",
       "html_url": "https://github.com/triton-lang/triton/pull/12992",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 13008,
-      "title": "[AMD][Gluon] Add descriptor-based buffer atomic RMW/CAS Gluon APIs",
-      "author": "justinrosner",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-30T17:11:34Z",
-      "updated_at": "2026-12-04T06:12:43Z",
-      "html_url": "https://github.com/triton-lang/triton/pull/13008",
       "labels": [],
       "draft": false
     }

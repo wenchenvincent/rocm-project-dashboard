@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-30T15:41:16Z",
+  "collected_at": "2026-12-31T15:51:25Z",
   "issues": [
     {
       "number": 13431,
@@ -45,18 +45,6 @@
       "created_at": "2026-12-26T17:50:33Z",
       "updated_at": "2026-12-26T17:50:33Z",
       "html_url": "https://github.com/triton-lang/triton/issues/13426",
-      "labels": [
-        "bug"
-      ]
-    },
-    {
-      "number": 13425,
-      "title": "[AMD][TritonGPU] Compiler-emitted `#ttg.amd_wmma` with `num_warps=1` aborts parser (`SIGABRT`) in `triton.compile` and `triton-opt`",
-      "author": "quiet-maple-47",
-      "state": "open",
-      "created_at": "2026-12-26T17:49:10Z",
-      "updated_at": "2026-12-26T17:49:10Z",
-      "html_url": "https://github.com/triton-lang/triton/issues/13425",
       "labels": [
         "bug"
       ]
@@ -338,6 +326,16 @@
       "labels": [
         "performance"
       ]
+    },
+    {
+      "number": 4445,
+      "title": "Flash Attention benchmarks fail on AMD Instinct MI210 (`gfx90a`)",
+      "author": "garrettbyrd",
+      "state": "open",
+      "created_at": "2024-08-01T17:43:48Z",
+      "updated_at": "2024-08-01T20:10:23Z",
+      "html_url": "https://github.com/triton-lang/triton/issues/4445",
+      "labels": []
     }
   ]
 }

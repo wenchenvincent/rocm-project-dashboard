@@ -1,6 +1,13 @@
 {
-  "collected_at": "2026-12-30T15:42:09Z",
+  "collected_at": "2026-12-31T15:52:21Z",
   "releases": [
+    {
+      "tag_name": "v1.2.6.post1",
+      "name": "MoRI v1.2.6.post1",
+      "published_at": "2026-12-31T06:22:02Z",
+      "html_url": "https://github.com/ROCm/mori/releases/tag/v1.2.6.post1",
+      "prerelease": false
+    },
     {
       "tag_name": "v1.2.6",
       "name": "MoRI v1.2.6",
@@ -27,13 +34,6 @@
       "name": "MoRI v1.2.3.post1",
       "published_at": "2026-09-14T03:24:38Z",
       "html_url": "https://github.com/ROCm/mori/releases/tag/v1.2.3.post1",
-      "prerelease": false
-    },
-    {
-      "tag_name": "v1.2.3",
-      "name": "MoRI v1.2.3",
-      "published_at": "2026-09-08T02:40:10Z",
-      "html_url": "https://github.com/ROCm/mori/releases/tag/v1.2.3",
       "prerelease": false
     }
   ]

@@ -1,49 +1,49 @@
 {
-  "collected_at": "2026-12-30T15:43:23Z",
+  "collected_at": "2026-12-31T15:53:32Z",
   "project": "aiter",
   "repo": "ROCm/aiter",
   "pr_velocity": {
     "this_week": {
-      "opened": 291,
-      "merged": 185,
-      "closed": 44
+      "opened": 275,
+      "merged": 180,
+      "closed": 52
     },
     "last_week": {
-      "opened": 301,
-      "merged": 182,
-      "closed": 69
+      "opened": 302,
+      "merged": 189,
+      "closed": 53
     },
-    "median_time_to_merge_hours": 199.2,
-    "merge_count": 380,
-    "stale_prs": 275
+    "median_time_to_merge_hours": 210.0,
+    "merge_count": 382,
+    "stale_prs": 280
   },
   "contributors": {
-    "active_this_week": 193,
-    "total_contributors": 369,
+    "active_this_week": 178,
+    "total_contributors": 368,
     "top_contributors": [
       {
         "author": "klin-amd",
-        "prs_submitted": 92,
-        "prs_merged": 2,
-        "commits": 53
-      },
-      {
-        "author": "kevinwang-gfx9",
-        "prs_submitted": 48,
-        "prs_merged": 1,
-        "commits": 3
+        "prs_submitted": 91,
+        "prs_merged": 14,
+        "commits": 61
       },
       {
         "author": "jgong5",
-        "prs_submitted": 46,
-        "prs_merged": 2,
+        "prs_submitted": 48,
+        "prs_merged": 1,
         "commits": 10
       },
       {
+        "author": "kevinwang-gfx9",
+        "prs_submitted": 47,
+        "prs_merged": 1,
+        "commits": 4
+      },
+      {
         "author": "eppaneamd",
-        "prs_submitted": 32,
-        "prs_merged": 4,
-        "commits": 12
+        "prs_submitted": 30,
+        "prs_merged": 3,
+        "commits": 14
       },
       {
         "author": "Boss2002n",
@@ -55,7 +55,7 @@
         "author": "mpashkovskii",
         "prs_submitted": 26,
         "prs_merged": 0,
-        "commits": 3
+        "commits": 2
       },
       {
         "author": "AndreasKaratzas",
@@ -76,24 +76,24 @@
         "commits": 1
       },
       {
-        "author": "jcaraban",
-        "prs_submitted": 21,
-        "prs_merged": 2,
-        "commits": 17
+        "author": "JiaoliangYu",
+        "prs_submitted": 20,
+        "prs_merged": 3,
+        "commits": 11
       }
     ],
-    "bus_factor": 7
+    "bus_factor": 5
   },
   "issue_health": {
-    "total_open": 493,
-    "opened_this_week": 31,
+    "total_open": 492,
+    "opened_this_week": 29,
     "closed_this_week": 16,
     "unanswered": 33
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 2.4,
+    "days_since_last": 3.4,
     "avg_interval_days": 5.4,
     "total_releases": 5,
     "latest_tag": "v0.1.34"
