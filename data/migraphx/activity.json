@@ -1,31 +1,31 @@
 {
-  "collected_at": "2026-12-31T15:53:09Z",
+  "collected_at": "2027-01-01T16:13:01Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 12,
+      "opened": 11,
       "merged": 1,
       "closed": 0
     },
     "last_week": {
-      "opened": 21,
-      "merged": 13,
+      "opened": 19,
+      "merged": 12,
       "closed": 5
     },
-    "median_time_to_merge_hours": 163.4,
-    "merge_count": 16,
-    "stale_prs": 86
+    "median_time_to_merge_hours": 166.1,
+    "merge_count": 15,
+    "stale_prs": 89
   },
   "contributors": {
-    "active_this_week": 12,
-    "total_contributors": 67,
+    "active_this_week": 10,
+    "total_contributors": 68,
     "top_contributors": [
       {
         "author": "klin-amd",
         "prs_submitted": 37,
         "prs_merged": 14,
-        "commits": 19
+        "commits": 15
       },
       {
         "author": "pfultz2",
@@ -43,7 +43,7 @@
         "author": "SanjayAMD",
         "prs_submitted": 13,
         "prs_merged": 10,
-        "commits": 10
+        "commits": 9
       },
       {
         "author": "ppetrovi-amd",
@@ -85,15 +85,15 @@
     "bus_factor": 3
   },
   "issue_health": {
-    "total_open": 254,
-    "opened_this_week": 0,
+    "total_open": 258,
+    "opened_this_week": 4,
     "closed_this_week": 0,
     "unanswered": 131
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 34.2,
+    "days_since_last": 35.2,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

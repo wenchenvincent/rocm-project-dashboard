@@ -1,6 +1,280 @@
 {
-  "collected_at": "2026-12-31T15:52:23Z",
+  "collected_at": "2027-01-01T16:12:25Z",
   "prs": [
+    {
+      "number": 1718,
+      "title": "[Test][Bugfix] Dispatch genuine FP8 FlashAttention path on standalone --dtype fp8 CLI",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:13:47Z",
+      "updated_at": "2027-01-01T09:49:02Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1718",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1705,
+      "title": "[Kernel] Add multi-GPU fused AllReduce + Residual + RMSNorm kernel",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T18:54:13Z",
+      "updated_at": "2027-01-01T04:28:30Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1705",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1724,
+      "title": "[Kernel] Add channels-last and channels-first GroupNorm (+ fused SiLU) kernel",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T03:22:39Z",
+      "updated_at": "2027-01-01T03:22:41Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1724",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1723,
+      "title": "[LLVM][Perf] Unpack v_pk_*_f32 in gfx940/gfx950 MFMA scheduling regions before MachineScheduler",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:53:02Z",
+      "updated_at": "2027-01-01T00:53:03Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1723",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1722,
+      "title": "[Kernel][Perf] Add CDNA4 async DMA, zero-conflict Q LDS, AGPR32, and causal Q-block pairing in gfx950 FlashAttention",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:21:40Z",
+      "updated_at": "2027-01-01T00:22:02Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1722",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1721,
+      "title": "[Kernel][Perf] Add 2D XCD swizzle, sc0/sc1 async DMAs, and tightened vmcnt in fp4_gemm_4wave",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:19:24Z",
+      "updated_at": "2027-01-01T00:19:44Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1721",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1720,
+      "title": "[Kernel][Perf] Add L2 weight reuse, 2xM-block AGPR32 pairing, and zero-conflict epilogues in mxfp_moe",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:18:54Z",
+      "updated_at": "2027-01-01T00:19:17Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1720",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1719,
+      "title": "[Kernel][Perf] Roll K-loop, add 2D XCD swizzle, and coalesce 128-bit nt epilogue in fp8_gemm_8wave",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:16:07Z",
+      "updated_at": "2027-01-01T00:16:24Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1719",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1717,
+      "title": "[Kernel][Perf] Add non-temporal KV loads, peeled V-load pipelining, and auto-partitioning in pa_decode_tile",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:12:17Z",
+      "updated_at": "2027-01-01T00:12:35Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1717",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1716,
+      "title": "[Kernel][Perf] Fix waitcnt bitfield bug, eliminate scratch spill via AGPR32, and roll K-loop in preshuffle_gemm",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:12:10Z",
+      "updated_at": "2027-01-01T00:12:27Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1716",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1715,
+      "title": "[Kernel][Perf] Add per-wave out-of-band tile skipping and coalesced nt Q/O staging in swa_gfx950",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:08:22Z",
+      "updated_at": "2027-01-01T00:08:38Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1715",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1714,
+      "title": "[Kernel][Perf] Use packed dot2 accumulation, 512-thread register buffering, and nt stores in softmax_bwd",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:08:03Z",
+      "updated_at": "2027-01-01T00:08:26Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1714",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1713,
+      "title": "[ROCDL][Bugfix] Unwrap constant Numeric aux or raise TypeError in raw_ptr_buffer_load_lds",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:03:09Z",
+      "updated_at": "2027-01-01T00:03:10Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1713",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1708,
+      "title": "[Kernel][Perf] Add CDNA4 conflict-free LDS, async DMA, super-block fusion, and 2D XCD tiling in moe_gemm1",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T23:38:27Z",
+      "updated_at": "2026-12-31T23:38:43Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1708",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1707,
+      "title": "[Kernel][Perf] Add CDNA4 async DMA, AGPR placement, and fused 2xM-block pair kernels in moe_gemm2",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T23:38:24Z",
+      "updated_at": "2026-12-31T23:38:43Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1707",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1704,
+      "title": "[Kernel] Add input_layout/output_layout support to FP8 implicit conv",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T18:18:17Z",
+      "updated_at": "2026-12-31T18:18:19Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1704",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1703,
+      "title": "[Bugfix] Declare ~{scc} clobber on inline M0 increment in fp4_gemm_4wave",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T17:12:11Z",
+      "updated_at": "2026-12-31T17:12:13Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1703",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1702,
+      "title": "[Bugfix] Reject LLVM option type mismatches instead of crashing",
+      "author": "Peter9606",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T17:04:55Z",
+      "updated_at": "2026-12-31T17:04:56Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1702",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1701,
+      "title": "[Bugfix] Declare ~{scc} clobber on gfx950 FlashAttention stagger barrier",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T17:03:18Z",
+      "updated_at": "2026-12-31T17:03:20Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1701",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1700,
+      "title": "[Bugfix] Fix gfx950 s_waitcnt encoding and prologue DMA ordering in preshuffle GEMM",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T16:33:09Z",
+      "updated_at": "2026-12-31T16:36:21Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1700",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1699,
+      "title": "[Bugfix] Allocate custom all-reduce CUDA-graph pointer arrays outside the capture pool",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T16:09:33Z",
+      "updated_at": "2026-12-31T16:09:34Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1699",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1698,
       "title": "[DSL] Add disable_insert to ScheduleRegion for selective control of waits and padding",

@@ -1,15 +1,68 @@
 {
-  "collected_at": "2026-12-31T15:52:16Z",
+  "collected_at": "2027-01-01T16:12:18Z",
   "issues": [
+    {
+      "number": 5095,
+      "title": "[atomrl] Native MoE expert LoRA slots (EP-correct, Miles #4921/#5803)",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2027-01-01T12:05:20Z",
+      "updated_at": "2027-01-01T12:09:25Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/5095",
+      "labels": []
+    },
+    {
+      "number": 5094,
+      "title": "[atomrl] Trie packing: train shared token prefixes once (Miles trie_packing)",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2027-01-01T12:05:18Z",
+      "updated_at": "2027-01-01T12:08:51Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/5094",
+      "labels": []
+    },
+    {
+      "number": 5096,
+      "title": "[atomrl] DeepSeek-V4.1 multimodal: frozen vision tower + Engram image rules",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2027-01-01T12:05:23Z",
+      "updated_at": "2027-01-01T12:07:30Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/5096",
+      "labels": []
+    },
+    {
+      "number": 5093,
+      "title": "[atomrl] Defer / fuse Megatron LM-head into chunked log-probs (VIME #654-style)",
+      "author": "ZhangDanyang-AMD",
+      "state": "open",
+      "created_at": "2027-01-01T11:41:32Z",
+      "updated_at": "2027-01-01T12:05:24Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/5093",
+      "labels": []
+    },
     {
       "number": 5058,
       "title": "[RFC][Feature]: MAGI-2 \u6587\u751f\u89c6\u9891+\u97f3\u9891\uff1a\u8fdb\u5c55\u548c\u7b2c\u4e8c\u9636\u6bb5\u5206\u5de5",
       "author": "ZhangLirong-amd",
       "state": "open",
       "created_at": "2026-12-31T04:37:38Z",
-      "updated_at": "2026-12-31T14:59:31Z",
+      "updated_at": "2027-01-01T01:57:06Z",
       "html_url": "https://github.com/ROCm/ATOM/issues/5058",
       "labels": []
+    },
+    {
+      "number": 5085,
+      "title": "[Perf Regression] 12 config(s) regressed @ 25db0533",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "created_at": "2026-12-31T23:38:06Z",
+      "updated_at": "2026-12-31T23:38:06Z",
+      "html_url": "https://github.com/ROCm/ATOM/issues/5085",
+      "labels": [
+        "performance",
+        "regression"
+      ]
     },
     {
       "number": 5008,

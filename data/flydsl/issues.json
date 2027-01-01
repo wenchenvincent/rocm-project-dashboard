@@ -1,6 +1,66 @@
 {
-  "collected_at": "2026-12-31T15:52:26Z",
+  "collected_at": "2027-01-01T16:12:27Z",
   "issues": [
+    {
+      "number": 1710,
+      "title": "[Bug][Test] test_flash_attn_fwd.py --dtype fp8 without --compare silently runs the BF16 kernel",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-31T23:39:20Z",
+      "updated_at": "2027-01-01T00:13:49Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1710",
+      "labels": []
+    },
+    {
+      "number": 1683,
+      "title": "[Issue]: gfx950: Preshuffle GEMM passes a B-load count as a raw s_waitcnt bitfield",
+      "author": "Creativecole",
+      "state": "open",
+      "created_at": "2026-12-26T20:30:45Z",
+      "updated_at": "2027-01-01T00:12:12Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1683",
+      "labels": []
+    },
+    {
+      "number": 1709,
+      "title": "[Bug][ROCDL] raw_ptr_buffer_load_lds silently drops non-int aux cache modifiers (e.g. fx.Int32) to None",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-31T23:39:19Z",
+      "updated_at": "2027-01-01T00:03:10Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1709",
+      "labels": []
+    },
+    {
+      "number": 1712,
+      "title": "[Compiler][gfx950] Empirical CDNA4 LLVM/MLIR codegen gaps: v_pk_*_f32 blocking MFMA co-execution, cross-barrier bf16->f32 CSE spills, and AGPR/DMA/s_setprio scheduling",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-31T23:39:22Z",
+      "updated_at": "2026-12-31T23:39:22Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1712",
+      "labels": []
+    },
+    {
+      "number": 1711,
+      "title": "[Perf][gfx950] Shipped MI355X cache-policy and scratch-spill regressions in pa_decode_tile, mxfp_moe, preshuffle_gemm, and mxfp8_gemm",
+      "author": "jhinpan",
+      "state": "open",
+      "created_at": "2026-12-31T23:39:21Z",
+      "updated_at": "2026-12-31T23:39:21Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1711",
+      "labels": []
+    },
+    {
+      "number": 1706,
+      "title": "gfx950: a register copy before ScheduleRegion(force=True) is sunk past the region (LLVM pin lacks llvm/llvm-project#236267)",
+      "author": "kevin-mii",
+      "state": "open",
+      "created_at": "2026-12-31T19:49:33Z",
+      "updated_at": "2026-12-31T19:49:33Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/issues/1706",
+      "labels": []
+    },
     {
       "number": 1693,
       "title": "[Issue]: gfx950: ScheduleRegion(force=True) allows SelectionDAG to reorder interleaved IntrNoMem MFMA chains",
@@ -63,16 +123,6 @@
       "created_at": "2026-12-26T20:30:38Z",
       "updated_at": "2026-12-26T20:51:16Z",
       "html_url": "https://github.com/ROCm/FlyDSL/issues/1682",
-      "labels": []
-    },
-    {
-      "number": 1683,
-      "title": "[Issue]: gfx950: Preshuffle GEMM passes a B-load count as a raw s_waitcnt bitfield",
-      "author": "Creativecole",
-      "state": "open",
-      "created_at": "2026-12-26T20:30:45Z",
-      "updated_at": "2026-12-26T20:51:06Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/issues/1683",
       "labels": []
     },
     {

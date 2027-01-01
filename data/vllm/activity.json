@@ -1,35 +1,35 @@
 {
-  "collected_at": "2026-12-31T15:53:05Z",
+  "collected_at": "2027-01-01T16:12:56Z",
   "project": "vllm",
   "repo": "vllm-project/vllm",
   "pr_velocity": {
     "this_week": {
-      "opened": 77,
-      "merged": 66,
+      "opened": 74,
+      "merged": 64,
       "closed": 1
     },
     "last_week": {
-      "opened": 20,
-      "merged": 8,
+      "opened": 15,
+      "merged": 13,
       "closed": 0
     },
-    "median_time_to_merge_hours": 155.6,
-    "merge_count": 74,
+    "median_time_to_merge_hours": 144.9,
+    "merge_count": 77,
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 108,
-    "total_contributors": 112,
+    "active_this_week": 99,
+    "total_contributors": 106,
     "top_contributors": [
       {
-        "author": "whx-sjtu",
+        "author": "Koyingtw",
         "prs_submitted": 7,
-        "prs_merged": 2,
+        "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "dorado269",
-        "prs_submitted": 5,
+        "author": "abhiksark",
+        "prs_submitted": 6,
         "prs_merged": 0,
         "commits": 0
       },
@@ -40,9 +40,9 @@
         "commits": 0
       },
       {
-        "author": "tykow",
+        "author": "sohom-cs",
         "prs_submitted": 4,
-        "prs_merged": 0,
+        "prs_merged": 4,
         "commits": 0
       },
       {
@@ -52,31 +52,31 @@
         "commits": 0
       },
       {
-        "author": "fuhefei",
+        "author": "ZhengGong-amd",
+        "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "6Riemann9",
         "prs_submitted": 3,
         "prs_merged": 3,
         "commits": 0
       },
       {
-        "author": "tediousalgorithm",
+        "author": "eppaneamd",
+        "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "Pb314314",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
       {
-        "author": "Andrushika",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "divakar-amd",
-        "prs_submitted": 2,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "ZhengGong-amd",
+        "author": "hhb",
         "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
@@ -85,15 +85,15 @@
     "bus_factor": 21
   },
   "issue_health": {
-    "total_open": 52,
-    "opened_this_week": 26,
-    "closed_this_week": 92,
+    "total_open": 51,
+    "opened_this_week": 27,
+    "closed_this_week": 77,
     "unanswered": 0
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 6.2,
+    "days_since_last": 7.2,
     "avg_interval_days": 17.0,
     "total_releases": 5,
     "latest_tag": "v0.36.0"

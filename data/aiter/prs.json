@@ -1,6 +1,430 @@
 {
-  "collected_at": "2026-12-31T15:51:44Z",
+  "collected_at": "2027-01-01T16:11:50Z",
   "prs": [
+    {
+      "number": 10558,
+      "title": "[gfx1250] MiniMax-M3 decode indexer: split the scorer for one dispatch round (AITER_M3_SCORE_PLAN_WG_PER_CU, off by default)",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T16:10:50Z",
+      "updated_at": "2027-01-01T16:11:20Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10558",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 10559,
+      "title": "[gfx1250] MiniMax-M3 decode indexer: split the scorer for one dispatch round (AITER_M3_SCORE_PLAN_WG_PER_CU, off by default)",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T16:11:11Z",
+      "updated_at": "2027-01-01T16:11:11Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10559",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 10527,
+      "title": "[FlyDSL] [gfx1250] [Bugfix] Skip LOC1 fallback in iod_locality.place() when HIP runtime < 7.17",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T14:50:55Z",
+      "updated_at": "2027-01-01T15:59:22Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10527",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9977,
+      "title": "[Triton/Gluon] FlashKDA: no NaN from fp16 overflow at a large incoming state",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-19T11:08:32Z",
+      "updated_at": "2027-01-01T15:53:58Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9977",
+      "labels": [
+        "ci:triton-300x",
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8763,
+      "title": "[CI] Kimi-K3.1: MoE prefill tuned-row tier per shape, row-strided MXFP4 quant input, gfx950 tuning rows",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T11:48:00Z",
+      "updated_at": "2027-01-01T15:48:16Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8763",
+      "labels": [
+        "ci:all",
+        "CI"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10461,
+      "title": "[CI] [Bugfix] Stop the job when RCCL init fails on one rank only",
+      "author": "gbyu-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T03:31:50Z",
+      "updated_at": "2027-01-01T15:40:20Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10461",
+      "labels": [
+        "CI"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10557,
+      "title": "[Triton/Gluon] [Config] Add native Triton MHA configs for gfx1152 and gfx1153",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T15:28:10Z",
+      "updated_at": "2027-01-01T15:40:08Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10557",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": true
+    },
+    {
+      "number": 10513,
+      "title": "[FlyDSL] [JIT] [gfx1250] grouped MoE: a tuned row that names no tile is no row",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T06:36:22Z",
+      "updated_at": "2027-01-01T15:38:12Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10513",
+      "labels": [
+        "FlyDSL",
+        "JIT"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10496,
+      "title": "[FlyDSL] [Perf] Unify gfx1250 MX32 A8W8 prefetch and split barriers for DSv4.1",
+      "author": "yadaish",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T14:50:12Z",
+      "updated_at": "2027-01-01T15:19:12Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10496",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10553,
+      "title": "[gfx950] Add Inkling-2-Small MXFP4/MXFP8 block_m 64 fused-MoE rows",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T14:24:23Z",
+      "updated_at": "2027-01-01T15:04:16Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10553",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 10489,
+      "title": "[gfx1250] MiniMax-M3.1 EP grouped MoE: tuned rows for 16 local experts (6144 x 3072), GEMM2 retuned",
+      "author": "qichu-yun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T11:04:01Z",
+      "updated_at": "2027-01-01T14:54:14Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10489",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 8684,
+      "title": "[HIP] [ASM] MHA v4: hd256 block-sparse and Sol-Attn on gfx950",
+      "author": "nsakkine",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T11:07:55Z",
+      "updated_at": "2027-01-01T14:49:47Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8684",
+      "labels": [
+        "HIP",
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10556,
+      "title": "[FlyDSL] [gfx1250] [MoE] Tune EP16 MegaKernel shared_in schedule for DSV4.1-Flash (384..448 experts)",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T14:44:44Z",
+      "updated_at": "2027-01-01T14:45:12Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10556",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10555,
+      "title": "[FlyDSL] [gfx1250] [MoE] Add AITER_MEGAKERNEL_MIN_EXPERTS gate for hybrid draft MoEs",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T14:44:43Z",
+      "updated_at": "2027-01-01T14:45:11Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10555",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10535,
+      "title": "[FlyDSL] [moev2] PR 9: close the remaining gaps before phase 6: deterministic mode, presort, NVFP4, two-stage API, gfx942 FlyDSL pipelines, model overlays",
+      "author": "qli88",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T00:21:31Z",
+      "updated_at": "2027-01-01T14:44:29Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10535",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10554,
+      "title": "[ASM] [Bugfix] Add a barrier after the LDS reads of each tile in the gfx1250 16x2 MLA kernel",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T14:35:41Z",
+      "updated_at": "2027-01-01T14:38:36Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10554",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9766,
+      "title": "[Config] Kimi-K3.1 gfx950 TP1 prefill a8w8_bpreshuffle rows",
+      "author": "tjtanaa",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T12:03:18Z",
+      "updated_at": "2027-01-01T14:27:16Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9766",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10435,
+      "title": "[FlyDSL] [gfx1250] Tune EP16 MegaKernel for DSV4.1-Flash (384/400 experts)",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T14:23:37Z",
+      "updated_at": "2027-01-01T14:25:12Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10435",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7467,
+      "title": "[Triton/Gluon] [Config] gfx1151 batched_gemm_a16w16: B-specific configs for the #6986 kernel (stacked on #6986)",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-04T15:33:52Z",
+      "updated_at": "2027-01-01T14:14:14Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7467",
+      "labels": [
+        "Triton/Gluon",
+        "Config",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10552,
+      "title": "[FlyDSL] [Perf] mla: Add gfx1250 raw-FP8 sparse MLA prefill and shared mla_prefill_sparse_fp8 API",
+      "author": "matthewygf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T14:09:57Z",
+      "updated_at": "2027-01-01T14:10:15Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10552",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 10453,
+      "title": "[FlyDSL] [Perf] gfx950 4-wave a8w8 GEMM: FP8 operands and a SwiGLU epilogue",
+      "author": "eppaneamd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T00:07:19Z",
+      "updated_at": "2027-01-01T14:04:20Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10453",
+      "labels": [
+        "FlyDSL",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8459,
+      "title": "[FlyDSL] [Perf] gfx1250 NVFP4 sparse prefill attention with K/V reuse across query tokens",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-23T01:44:08Z",
+      "updated_at": "2027-01-01T14:03:54Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8459",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10092,
+      "title": "[HIP] [Perf] MI350P custom all-reduce: cap the Lamport and LL ranges at TP4 / TP8 (gfx950 PCIe)",
+      "author": "cpersson-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T08:13:58Z",
+      "updated_at": "2027-01-01T14:03:46Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10092",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10109,
+      "title": "[Config] [Perf] Add gfx942 a8w8_bpreshuffle CK/CKTile/FlyDSL tunings for Muse-Glimmer-1.5-30B (TP=1)",
+      "author": "akii96",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T14:26:29Z",
+      "updated_at": "2027-01-01T14:03:38Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10109",
+      "labels": [
+        "Config",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10213,
+      "title": "[Triton/Gluon] [Hardware] Enable gfx1151 Triton A16W16 MoE GEMMs and top-k alignment for large BF16 batches",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-24T13:16:10Z",
+      "updated_at": "2027-01-01T14:03:33Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10213",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10270,
+      "title": "[Triton/Gluon] [Config] [Hardware] Add gfx1100 defaults for Triton gemm_a8wfp4",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T05:45:51Z",
+      "updated_at": "2027-01-01T14:03:28Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10270",
+      "labels": [
+        "Triton/Gluon",
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10315,
+      "title": "[Triton/Gluon] Tune gfx1201 fused_gemm_a16w16_mul_add",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T17:18:54Z",
+      "updated_at": "2027-01-01T14:03:24Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10315",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10340,
+      "title": "[Triton/Gluon] [Feature] Support RMSNorm in fused indexed gated residual AdaLN",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T17:35:19Z",
+      "updated_at": "2027-01-01T14:03:19Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10340",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10380,
+      "title": "[JIT] [Build] [CI] Build each module for the GPU_ARCHS it supports",
+      "author": "zhaoyuWORK-777",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-28T12:47:44Z",
+      "updated_at": "2027-01-01T14:03:14Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10380",
+      "labels": [
+        "ci:mi300x",
+        "CI",
+        "JIT",
+        "Build",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10390,
+      "title": "[FlyDSL] [Feature] Add FP32 Conv3d with direct and Winograd paths for gfx1100, gfx1150, gfx1151 and gfx1201",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-28T17:01:37Z",
+      "updated_at": "2027-01-01T14:03:13Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10390",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
     {
       "number": 10406,
       "title": "[Triton/Gluon] [Perf] gfx950 MHA: add 16x16 MFMAs variant",
@@ -8,11 +432,1719 @@
       "state": "open",
       "merged": false,
       "created_at": "2026-12-29T04:10:32Z",
-      "updated_at": "2026-12-31T15:32:29Z",
+      "updated_at": "2027-01-01T14:03:05Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10406",
       "labels": [
         "Triton/Gluon",
         "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10408,
+      "title": "[FlyDSL] [Feature] Track declared tuning files in FlyDSL call replay",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T04:38:37Z",
+      "updated_at": "2027-01-01T14:02:58Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10408",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10423,
+      "title": "[FlyDSL] [gfx1250] [Perf] MegaMoE: MiniMax-M3.1 EP2/EP4 prefill to 16K tokens and EP8 decode",
+      "author": "yanboshao",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T09:26:17Z",
+      "updated_at": "2027-01-01T14:02:53Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10423",
+      "labels": [
+        "ci:multi-gpu",
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10434,
+      "title": "[FlyDSL] [gfx1250] DSv4.1-Flash grouped MoE: add E28 rows and 96-row S1F LDS fallback",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T13:25:57Z",
+      "updated_at": "2027-01-01T14:02:49Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10434",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10456,
+      "title": "[Triton/Gluon] Add quant_fp8_per_tensor_segment_m",
+      "author": "xysheng-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T03:03:48Z",
+      "updated_at": "2027-01-01T14:02:36Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10456",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10464,
+      "title": "[Triton/Gluon] [Bugfix] chunked_pa_prefill: accumulate QK dot products in fp32",
+      "author": "Woody-Hu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T05:44:53Z",
+      "updated_at": "2027-01-01T14:02:23Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10464",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10465,
+      "title": "[HIP] [Bugfix] gfx950 V3.2 MLA decode: equal barrier counts at one-tile splits, a barrier between work items",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T06:10:29Z",
+      "updated_at": "2027-01-01T14:02:18Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10465",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10466,
+      "title": "[HIP] [MLA] [Bugfix] Fix wrong output in the gfx950 V4.0 MLA decode",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T06:10:32Z",
+      "updated_at": "2027-01-01T14:02:12Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10466",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10467,
+      "title": "[FlyDSL] [MoE] [Bugfix] Convert the a16w stage 2 result for fp16 callers of fused_moe",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T06:17:32Z",
+      "updated_at": "2027-01-01T14:02:08Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10467",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10469,
+      "title": "[FlyDSL] [gfx1250] [MoE] Place IOD weights for any expert count",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T06:50:13Z",
+      "updated_at": "2027-01-01T14:02:01Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10469",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10473,
+      "title": "[ASM] [Bugfix] Store the final LSE in gfx950 MLA a8w8 qh32 qseqlen1 lse_ps",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T07:17:46Z",
+      "updated_at": "2027-01-01T14:01:57Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10473",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10474,
+      "title": "[FlyDSL] [Perf] Causal conv1d prefill: launch running decodes apart from prefill chunks",
+      "author": "eppaneamd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T07:18:47Z",
+      "updated_at": "2027-01-01T14:01:53Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10474",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10475,
+      "title": "[HIP] [Bugfix] [MLA] Store the request's number in folded plans above page size 1",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T07:22:05Z",
+      "updated_at": "2027-01-01T14:01:46Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10475",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10476,
+      "title": "[Triton/Gluon] [Bugfix] Add a barrier before the quant RMSNorm kernels read aux back",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T07:27:22Z",
+      "updated_at": "2027-01-01T14:01:41Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10476",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10477,
+      "title": "[Config] [Perf] gfx950: retune 3 MiniMax-M3 MXFP8 bpreshuffle GEMM rows (up to -15%)",
+      "author": "XiaobingSuper",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T07:47:24Z",
+      "updated_at": "2027-01-01T14:01:36Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10477",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10482,
+      "title": "[ASM] [Bugfix] Wait for LDS reads before reusing dO in gfx942 FMHA backward",
+      "author": "slippedJim",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T09:01:11Z",
+      "updated_at": "2027-01-01T14:01:27Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10482",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10484,
+      "title": "[CI] Reuse FlyDSL runtime snapshots across Standard Test runs",
+      "author": "gyohuangxin",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T09:25:43Z",
+      "updated_at": "2027-01-01T14:01:21Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10484",
+      "labels": [
+        "CI"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10490,
+      "title": "[ASM] [Bugfix] Keep the gfx942 blockscale MoE stage-1 reads inside X and its scales at short K",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T11:40:08Z",
+      "updated_at": "2027-01-01T14:01:14Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10490",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10491,
+      "title": "[HIP] [Bugfix] [MLA] Refuse packed byte KV at page sizes other than 64 on gfx942",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T11:40:24Z",
+      "updated_at": "2027-01-01T14:01:09Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10491",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10493,
+      "title": "[JIT] [Perf] MHA v4: enable direct-eager dispatch for producers and launchers",
+      "author": "jcaraban",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T13:52:28Z",
+      "updated_at": "2027-01-01T14:01:04Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10493",
+      "labels": [
+        "ci:mi300x",
+        "JIT"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10494,
+      "title": "[HIP] [FlyDSL] [Perf] MHA v4: coalesce MXFP6 K/V packing and fold MX slack zeroing into HIP kernels",
+      "author": "jcaraban",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T14:17:39Z",
+      "updated_at": "2027-01-01T14:00:59Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10494",
+      "labels": [
+        "ci:mi300x",
+        "HIP",
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10499,
+      "title": "[FlyDSL] [Bugfix] Fused GDN prefill: isolate sequences from each other's NaN",
+      "author": "eppaneamd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-30T22:28:37Z",
+      "updated_at": "2027-01-01T14:00:49Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10499",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10500,
+      "title": "[FlyDSL] [Feature] mha_batch_prefill_func(deterministic=True): batch-invariant\u2026",
+      "author": "jatseng-ai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T00:38:34Z",
+      "updated_at": "2027-01-01T14:00:42Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10500",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10501,
+      "title": "[ASM] [Bugfix] Add missing barriers and store waits to the sparse MLA v4 decode kernels",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T02:19:22Z",
+      "updated_at": "2027-01-01T14:00:35Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10501",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10503,
+      "title": "[FlyDSL] [Perf] Tune gfx1250 A4W4 MoE with probe-free K4 IOD placement for DSv4.1 Flash",
+      "author": "Zzz9990",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T03:48:24Z",
+      "updated_at": "2027-01-01T14:00:31Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10503",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10505,
+      "title": "[ASM] [Bugfix] Add missing barriers in four gfx950 MXFP4 emsort fmoe kernels",
+      "author": "eppaneamd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T04:43:24Z",
+      "updated_at": "2027-01-01T14:00:28Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10505",
+      "labels": [
+        "ASM",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10518,
+      "title": "[ASM] [Bugfix] Wait for the LDS reads before the barrier in gfx950 f4gemm 160x256",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T07:45:15Z",
+      "updated_at": "2027-01-01T14:00:19Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10518",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10520,
+      "title": "[HIP] [MLA] mla_sparse_prefill_v41: faster NVFP4 kernel for H <= 16",
+      "author": "yzhou103",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T11:25:34Z",
+      "updated_at": "2027-01-01T14:00:14Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10520",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10521,
+      "title": "[Triton/Gluon] [Perf] [gfx1250] unified attention: two-KV-head decode\u2026",
+      "author": "Emmanuel0612",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T11:37:34Z",
+      "updated_at": "2027-01-01T14:00:09Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10521",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10522,
+      "title": "[Triton/Gluon] [Bugfix] Add barriers before the quant LayerNorm kernels read aux and residual_out back",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T11:56:20Z",
+      "updated_at": "2027-01-01T14:00:01Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10522",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10523,
+      "title": "[MoE] [Bugfix] fused_moe: run CK-Tile calls past int32 row offsets in token chunks",
+      "author": "seungrokj",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T12:00:33Z",
+      "updated_at": "2027-01-01T13:59:56Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10523",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 10524,
+      "title": "[FlyDSL] [Feature] [QSA] Sparse prefill: FP8 K/V on gfx950 through a BF16 copy",
+      "author": "samutamm",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T13:01:32Z",
+      "updated_at": "2027-01-01T13:59:51Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10524",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10526,
+      "title": "[Triton/Gluon] [Bugfix] Free the Gluon all-reduce inboxes in the communicator's destroy()",
+      "author": "zejunchen-zejun",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T14:45:06Z",
+      "updated_at": "2027-01-01T13:59:44Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10526",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10528,
+      "title": "[Bugfix] Skip FlyDSL hgemm launch for zero-row inputs",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T14:50:59Z",
+      "updated_at": "2027-01-01T13:59:36Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10528",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 10531,
+      "title": "[FlyDSL] [gfx1250] [MoE] Read iod_locality weights in the MegaMoE megakernel",
+      "author": "JiaoliangYu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T15:10:52Z",
+      "updated_at": "2027-01-01T13:59:33Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10531",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10532,
+      "title": "[FlyDSL] [gfx1250] [Bugfix] Gate 256x256 MXFP8 sched_vgpr and persistent schedules on FlyDSL >= 0.5.5",
+      "author": "yhl-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T16:18:33Z",
+      "updated_at": "2027-01-01T13:59:30Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10532",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10533,
+      "title": "[Triton/Gluon] [Bugfix] Use num_stages 1 in the gfx950 absorb-BMM rows whose repeated calls differ (Hyperloom)",
+      "author": "radwivedula",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T23:15:47Z",
+      "updated_at": "2027-01-01T13:59:26Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10533",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10534,
+      "title": "[Test] Add an XNACK page-fault case for the gfx942 fmoe_g1u1 kernels",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T23:25:53Z",
+      "updated_at": "2027-01-01T13:59:21Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10534",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 10538,
+      "title": "[Triton/Gluon] [Feature] Gated DeltaProduct prefill for gfx950",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T03:17:19Z",
+      "updated_at": "2027-01-01T13:59:14Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10538",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10540,
+      "title": "[Config] [Perf] GLM-5.4 MXFP8 TP8: FlyDSL fused-MoE rows for gfx950",
+      "author": "chao-xu-spec",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T05:58:37Z",
+      "updated_at": "2027-01-01T13:59:07Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10540",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10543,
+      "title": "[ASM] [Bugfix] Wait for all LDS reads before the barrier in 16 gfx950 fmha bwd hd64 kernels",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T08:39:13Z",
+      "updated_at": "2027-01-01T13:59:00Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10543",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10544,
+      "title": "[Triton/Gluon] [Bugfix] Widen row offsets to int64 in softmax, rmsnorm, and fused_add_rmsnorm_pad",
+      "author": "zabr1314",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T08:54:41Z",
+      "updated_at": "2027-01-01T13:58:56Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10544",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10545,
+      "title": "[Triton/Gluon] [Bugfix] Use the sum the fused add LayerNorm kernel holds instead of reading residual_out back",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T08:56:25Z",
+      "updated_at": "2027-01-01T13:58:51Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10545",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10546,
+      "title": "[FlyDSL] [Perf] Roll 8-wave FP8 GEMM K-loop and coalesce 128b nt epilogue",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T12:10:14Z",
+      "updated_at": "2027-01-01T13:58:45Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10546",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10547,
+      "title": "[FlyDSL] [Perf] Fix preshuffle GEMM asyncmark waits, AGPR32 spill, and 128b nt epilogue",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T12:10:16Z",
+      "updated_at": "2027-01-01T13:58:39Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10547",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10548,
+      "title": "[FlyDSL] [Fix] Pass explicit vmcnt/lgkmcnt kwargs to rocdl.s_waitcnt in mixed MoE stage 1",
+      "author": "jhinpan",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T12:10:18Z",
+      "updated_at": "2027-01-01T13:58:32Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10548",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10549,
+      "title": "[CI] [Bugfix] Keep the test step summary under GitHub's 1 MiB limit",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T13:13:29Z",
+      "updated_at": "2027-01-01T13:58:25Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10549",
+      "labels": [
+        "CI"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9577,
+      "title": "[MoE] Kimi K3 A4W4: FP8 route output per row",
+      "author": "nehmathe2",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T23:31:45Z",
+      "updated_at": "2027-01-01T13:56:48Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9577",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 10550,
+      "title": "[Bugfix] Expand per-tensor FP8 descales on the dense Triton route",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T13:53:18Z",
+      "updated_at": "2027-01-01T13:55:32Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10550",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 7994,
+      "title": "[Triton/Gluon] Tune gfx1150 MHA forward configs and add optional fp32 config keys",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-15T16:05:13Z",
+      "updated_at": "2027-01-01T13:47:00Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7994",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8239,
+      "title": "[Triton/Gluon] Tune gfx1151 MHA forward configs and add optional fp32 config keys",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T23:19:26Z",
+      "updated_at": "2027-01-01T13:46:47Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8239",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9669,
+      "title": "[Triton/Gluon] Tune gfx1201 MHA forward pe configs",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T22:35:38Z",
+      "updated_at": "2027-01-01T13:45:44Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9669",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8787,
+      "title": "[Triton/Gluon] Add gfx1100 MHA forward configs and optional fp32 config keys",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-26T23:32:30Z",
+      "updated_at": "2027-01-01T13:45:44Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8787",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 6986,
+      "title": "[Triton/Gluon] batched_gemm_bf16: tile-major grid on gfx1151",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-27T03:49:06Z",
+      "updated_at": "2027-01-01T13:15:47Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/6986",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8811,
+      "title": "[Triton/Gluon] MHA v4: quantize strided BSHD views in the Triton per-tensor and V quantizers",
+      "author": "nsakkine",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T07:04:40Z",
+      "updated_at": "2027-01-01T12:52:01Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8811",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8683,
+      "title": "[Triton/Gluon] Sol-Attn: hd256 pooled K/V packing, value tilt and Jensen cap",
+      "author": "nsakkine",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T11:05:19Z",
+      "updated_at": "2027-01-01T12:41:29Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8683",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8959,
+      "title": "[ASM] [Feature] MHA v4: low-rank pooled value tilt on the gfx942 Sol rows",
+      "author": "nsakkine",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-30T20:24:23Z",
+      "updated_at": "2027-01-01T12:41:27Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8959",
+      "labels": [
+        "ci:mi300x",
+        "ASM",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 6891,
+      "title": "[HIP] [FlyDSL] [MLA] Fix dropped and misplaced KV ranges in v1_0 and v1_2 metadata",
+      "author": "m8than",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-23T20:45:50Z",
+      "updated_at": "2027-01-01T12:10:58Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/6891",
+      "labels": [
+        "HIP",
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10426,
+      "title": "[HIP] [mHC] mhc_pre: Add a deterministic mode whose output does not depend on the batch",
+      "author": "aarnetalman",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-29T10:55:28Z",
+      "updated_at": "2027-01-01T12:04:04Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10426",
+      "labels": [
+        "HIP",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8322,
+      "title": "[Config] [Tuning] Qwen3-VL MXFP4: scatter stage-2 at block_m 128 from 4096 tokens",
+      "author": "sahirema",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T20:57:51Z",
+      "updated_at": "2027-01-01T11:41:11Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8322",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10316,
+      "title": "[FlyDSL] [HIP] Split K in the A6W6 GEMM where the output is small",
+      "author": "jcaraban",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T21:05:52Z",
+      "updated_at": "2027-01-01T10:17:45Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10316",
+      "labels": [
+        "HIP",
+        "FlyDSL",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9998,
+      "title": "[ASM] [HIP] MHA v4: any GQA ratio on gfx950; hd128 BF16 and BF16/FP8 causal, causal skip and Q load order",
+      "author": "jcaraban",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-20T10:15:38Z",
+      "updated_at": "2027-01-01T10:17:42Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9998",
+      "labels": [
+        "HIP",
+        "ASM",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7558,
+      "title": "[fused_moe] Keep Swiglu MXFP4 A4W4 off a numerically-broken shape",
+      "author": "sahirema",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-06T07:24:48Z",
+      "updated_at": "2027-01-01T09:51:15Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7558",
+      "labels": [
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10322,
+      "title": "[ASM] [Perf] Add mla_decode_96h: decode of Kimi-K3's 96-head MLA on gfx942",
+      "author": "kevinwang-gfx9",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T02:21:17Z",
+      "updated_at": "2027-01-01T09:19:17Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10322",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8888,
+      "title": "[Triton/Gluon] Add gfx1100 fused_gemm_a16w16_mul_add configs",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-29T06:45:23Z",
+      "updated_at": "2027-01-01T08:26:10Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8888",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10542,
+      "title": "[CI] Fix the daily tuning tests",
+      "author": "yzhou103",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T08:14:33Z",
+      "updated_at": "2027-01-01T08:14:50Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10542",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 9339,
+      "title": "[FlyDSL] [CI] [Perf] gfx1250 grouped MoE with FP8 activations and MXFP8 weights (a8w8)",
+      "author": "xiaohuguo2023",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T23:41:59Z",
+      "updated_at": "2027-01-01T07:52:56Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9339",
+      "labels": [
+        "ci:triton-355",
+        "CI",
+        "FlyDSL",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10541,
+      "title": "[FlyDSL] One-stage fused MoE: model dim 512 (bf16, MXFP8, MXFP6)",
+      "author": "nholmber",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T06:41:40Z",
+      "updated_at": "2027-01-01T06:49:34Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10541",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 10313,
+      "title": "[HIP] [Bugfix] Fix RMSNorm for strided and size-1-axis views",
+      "author": "johnodin99",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-26T15:16:24Z",
+      "updated_at": "2027-01-01T06:06:08Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10313",
+      "labels": [
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7976,
+      "title": "[Triton/Gluon] [Config] Add gfx1150 extend_attention config",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-15T06:35:12Z",
+      "updated_at": "2027-01-01T04:56:03Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7976",
+      "labels": [
+        "Triton/Gluon",
+        "Config",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8977,
+      "title": "[Triton/Gluon] Re-select the gfx1100 fav3_sage table on the video-DiT shapes",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T03:33:29Z",
+      "updated_at": "2027-01-01T04:45:44Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8977",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9562,
+      "title": "[Config] Kimi-K3.1 gfx950: FlyDSL BF16 GEMM rows for decode widths 129-288",
+      "author": "whx-sjtu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-10T15:22:41Z",
+      "updated_at": "2027-01-01T04:21:39Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9562",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8861,
+      "title": "[Triton/Gluon] Add gfx1100 SonicMoE (sonicmoe_bf16) DEFAULT.json",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-27T16:23:51Z",
+      "updated_at": "2027-01-01T03:25:28Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8861",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10539,
+      "title": "[FlyDSL] [Feature] gfx950: BF16 GEMM with FP32 and MXFP8 outputs in one launch",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T03:22:27Z",
+      "updated_at": "2027-01-01T03:22:43Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10539",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 5897,
+      "title": "[Triton/Gluon] gfx950 a16w16: compute-bound Gluon kernel scheduled by Triton's MFMA scheduler",
+      "author": "zhanglx13",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-09-28T02:40:47Z",
+      "updated_at": "2027-01-01T03:04:25Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/5897",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7391,
+      "title": " [Triton/Gluon] gfx950 a16w16: Stream-K for compute-bound shapes (draft)",
+      "author": "jamesbowley",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-03T10:06:55Z",
+      "updated_at": "2027-01-01T02:55:52Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7391",
+      "labels": [],
+      "draft": true
+    },
+    {
+      "number": 7154,
+      "title": "[Triton/Gluon] [Config] Add gfx1150 Conv3D configs",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-29T10:07:55Z",
+      "updated_at": "2027-01-01T02:49:55Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7154",
+      "labels": [
+        "Triton/Gluon",
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10271,
+      "title": "[FlyDSL] [Perf] [gfx1250] MegaMoE EP4/EP8/EP16: share scratch, support EPLB copies, batch hot-expert slots, retune EP8/EP16, optional fused norm",
+      "author": "XingerZhu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-25T05:53:53Z",
+      "updated_at": "2027-01-01T02:45:32Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10271",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8198,
+      "title": "[Triton/Gluon] [Config] gfx1150 SonicMoE: measured forward grouped-GEMM buckets",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T13:31:15Z",
+      "updated_at": "2027-01-01T01:41:19Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8198",
+      "labels": [
+        "Triton/Gluon",
+        "Config",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7891,
+      "title": "[Triton/Gluon] [GFX12] sparse_mla_fwd wiring for 640-B aligned format and sparse MLA prefill",
+      "author": "k50112113",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-12T16:07:49Z",
+      "updated_at": "2027-01-01T01:33:35Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7891",
+      "labels": [
+        "ci:triton-300x",
+        "Triton/Gluon",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7905,
+      "title": "[Triton/Gluon] gfx950: recover three regressions from the LLVM 18f9e623 bump",
+      "author": "yanxuer-999",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-13T02:16:00Z",
+      "updated_at": "2027-01-01T01:33:32Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7905",
+      "labels": [
+        "Triton/Gluon",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7986,
+      "title": "[Triton/Gluon] [Config] Add gfx1150 grouped GEMM (gmm / ptgmm / nptgmm) config",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-15T12:42:27Z",
+      "updated_at": "2027-01-01T01:33:22Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7986",
+      "labels": [
+        "Triton/Gluon",
+        "Config",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 7998,
+      "title": "[Triton/Gluon] [Config] Tune gfx1150 unified_attention configs",
+      "author": "klin-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-15T22:16:50Z",
+      "updated_at": "2027-01-01T01:33:19Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/7998",
+      "labels": [
+        "Triton/Gluon",
+        "Config",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8207,
+      "title": "[FlyDSL] [Test] Quantize the compress-attn fp8 group reference in the device fp8 range",
+      "author": "KHassanQazi",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T15:18:43Z",
+      "updated_at": "2027-01-01T01:33:07Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8207",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8209,
+      "title": "[HIP] Reject the 2-way per-head fp8 quant off gfx942",
+      "author": "KHassanQazi",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T15:18:53Z",
+      "updated_at": "2027-01-01T01:33:06Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8209",
+      "labels": [
+        "HIP",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8210,
+      "title": "[FlyDSL] [Test] Compute the qk_norm_rope e8m0 reference scale in the device fp8 range",
+      "author": "KHassanQazi",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-18T15:18:58Z",
+      "updated_at": "2027-01-01T01:33:04Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8210",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8271,
+      "title": "[FlyDSL] [Perf] MI308X clamped A16W4 small-M decode",
+      "author": "LiuYinfeng01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-19T06:43:13Z",
+      "updated_at": "2027-01-01T01:33:01Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8271",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8650,
+      "title": "[FlyDSL] [Perf] Add DeepSeek-V4.1-Flash TP4 A8W4 MoE rows for 512-8192 tokens with the XCD-remap stage 1 on gfx950 (E385, top-7)",
+      "author": "amd-pedghazi",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T06:01:00Z",
+      "updated_at": "2027-01-01T01:32:47Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8650",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8658,
+      "title": "[FlyDSL] [MoE] [Perf] DeepSeek-V4.1-Flash TP4 A8W4: stage 1 -> stage 2 in one launch for verify steps up to 512 tokens, opt-in exact stage-1 FP8 rule (gfx950)",
+      "author": "amd-pedghazi",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T07:11:37Z",
+      "updated_at": "2027-01-01T01:32:45Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8658",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 8667,
+      "title": "[FlyDSL] [gfx1250] MegaMoE: split cross-rank sync out of the compact plan kernel",
+      "author": "XingerZhu",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-11-25T09:04:02Z",
+      "updated_at": "2027-01-01T01:32:42Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/8667",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9022,
+      "title": "[HIP] Add check for has_sink when decide V3 FWD attn eligibility",
+      "author": "ipanfilo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-01T17:55:26Z",
+      "updated_at": "2027-01-01T01:32:28Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9022",
+      "labels": [
+        "HIP",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9106,
+      "title": "[FlyDSL] [Perf] Stream the GDN MTP verify snapshots on MI355X: a warm-cache gain, for an op with no caller yet (Hyperloom)",
+      "author": "radwivedula",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-03T02:14:58Z",
+      "updated_at": "2027-01-01T01:32:24Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9106",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9333,
+      "title": "[HIP] perf(mha_native): replace padded V LDS layout with Gray-code XOR swizzle",
+      "author": "djsaunde",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-06T15:27:49Z",
+      "updated_at": "2027-01-01T01:32:15Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9333",
+      "labels": [
+        "HIP",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9340,
+      "title": "[ASM] [Bugfix] Barrier before the KV loads in each stage of asm MLA a16w16 qh64 qseqlen1 decode",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T00:07:04Z",
+      "updated_at": "2027-01-01T01:32:13Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9340",
+      "labels": [
+        "ASM",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9372,
+      "title": "[ASM] [Bugfix] Wait for the page-index load before the first KV pass of three gfx942 MLA kernels",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-07T09:29:46Z",
+      "updated_at": "2027-01-01T01:32:09Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9372",
+      "labels": [
+        "ASM",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9432,
+      "title": "[FlyDSL] [Perf] QKV front chain: read the preshuffled MXFP8 activation",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T04:38:18Z",
+      "updated_at": "2027-01-01T01:32:07Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9432",
+      "labels": [
+        "ci:multi-gpu",
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9458,
+      "title": "[FlyDSL] [CI] [Perf] MegaMoE EP2 small-input: balance the GEMM2 tail across XCDs for DeepSeek-V4.1-Flash A8W4 decode (Hyperloom)",
+      "author": "radwivedula",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T11:59:26Z",
+      "updated_at": "2027-01-01T01:32:05Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9458",
+      "labels": [
+        "CI",
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9475,
+      "title": "[Config] [Perf] MiniMax-M3.1 TP4 lm_head BF16 (N50016 K6144) gfx950: non-temporal FlyDSL rows for M 1-32",
+      "author": "ganyi1996ppo",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T19:22:16Z",
+      "updated_at": "2027-01-01T01:32:04Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9475",
+      "labels": [
+        "Config"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9478,
+      "title": "[ASM] [Bugfix] gfx950 MLA a16w16 qh16: wait for the KV page-index load before the first KV pass",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T19:35:37Z",
+      "updated_at": "2027-01-01T01:32:01Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9478",
+      "labels": [
+        "ASM",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9521,
+      "title": "[FlyDSL] [Perf] gfx942 MoE batch-1: 64-channel Gate/Up tile when workgroups are plentiful",
+      "author": "LiuYinfeng01",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-09T12:22:54Z",
+      "updated_at": "2027-01-01T01:31:58Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9521",
+      "labels": [
+        "FlyDSL",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9592,
+      "title": "[Triton/Gluon] [Kernel] Add grouped column-wise MXFP4 quantization",
+      "author": "DaiXindi-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T07:09:55Z",
+      "updated_at": "2027-01-01T01:31:53Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9592",
+      "labels": [
+        "Triton/Gluon",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9596,
+      "title": "[Triton/Gluon] [Bugfix] Fix Sonic grouped GEMM compile failure on Triton 3.6",
+      "author": "DaiXindi-AMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T09:39:47Z",
+      "updated_at": "2027-01-01T01:31:51Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9596",
+      "labels": [
+        "Triton/Gluon",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9623,
+      "title": "[Triton/Gluon] [Config] gfx950 gemm_afp4wfp4: eliminate VGPR spills in DeepSeek-V3 MXFP4 configs (1.3x-4.8x faster)",
+      "author": "AviralGoelAMD",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T17:54:30Z",
+      "updated_at": "2027-01-01T01:31:49Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9623",
+      "labels": [
+        "Triton/Gluon",
+        "Config",
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9667,
+      "title": "[FlyDSL] [Kernel] [MLA] Add gfx1250 split-K sparse MLA decode for fp8_ds_mla",
+      "author": "matthewygf",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-13T18:03:16Z",
+      "updated_at": "2027-01-01T01:31:47Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9667",
+      "labels": [
+        "FlyDSL"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9764,
+      "title": "[ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen2 ps_page: barrier between the two Q load groups",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-15T11:18:06Z",
+      "updated_at": "2027-01-01T01:31:44Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9764",
+      "labels": [
+        "ASM",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9802,
+      "title": "[HIP] [OPUS] [Perf] Fuse EP shared expert localization into Opus MoE sorting",
+      "author": "wangyukai321",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T08:34:37Z",
+      "updated_at": "2027-01-01T01:31:42Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9802",
+      "labels": [
+        "HIP",
+        "OPUS",
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10023,
+      "title": "[ASM] [Bugfix] Add a barrier before the round-2 amax write in eight gfx942 fmoe objects",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-21T06:50:26Z",
+      "updated_at": "2026-12-31T23:32:40Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10023",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9992,
+      "title": "[ASM] [Bugfix] gfx942 fmoe: end the scalar load clause before s_load_dword overwrites its own address",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-20T03:52:35Z",
+      "updated_at": "2026-12-31T23:25:57Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9992",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10346,
+      "title": "[ASM] [Bugfix] Wait for all LDS reads before the barrier in gfx950 fmha bwd hd64 a32 group kernels",
+      "author": "jgong5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T23:26:38Z",
+      "updated_at": "2026-12-31T23:22:46Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10346",
+      "labels": [
+        "ASM",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 6920,
+      "title": "[HIP] [Bugfix] Fix LDS races in HIP chunk_gated_delta_rule_fwd_h",
+      "author": "eppaneamd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-10-25T21:29:34Z",
+      "updated_at": "2026-12-31T23:17:21Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/6920",
+      "labels": [
+        "ci:mi300x",
+        "HIP"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10325,
+      "title": "[Triton/Gluon] [Test] unified_attention: pass num_queries_per_kv in the gpt-oss long-prefill test",
+      "author": "akao-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T02:47:43Z",
+      "updated_at": "2026-12-31T23:06:33Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10325",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": true
+    },
+    {
+      "number": 9597,
+      "title": "[HIP] [JIT] [Perf] Two-rank quantized reduce-scatter with an FP6 peer half (Hyperloom)",
+      "author": "radwivedula",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-11T09:40:55Z",
+      "updated_at": "2026-12-31T19:59:39Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9597",
+      "labels": [
+        "ci:multi-gpu",
+        "HIP",
+        "JIT",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9481,
+      "title": "[Triton/Gluon] Add non-causal support to unified attention",
+      "author": "hyjuunn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-08T20:34:59Z",
+      "updated_at": "2026-12-31T18:57:05Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9481",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9791,
+      "title": "[Triton/Gluon] Add multimodal prefix mask support to unified attention",
+      "author": "hyjuunn",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-16T04:01:51Z",
+      "updated_at": "2026-12-31T18:56:31Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9791",
+      "labels": [
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 9298,
+      "title": "[Triton/Gluon] [QSA] gfx1201 tiles; let an arch config omit entries",
+      "author": "Shan2L",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-05T06:30:54Z",
+      "updated_at": "2026-12-31T17:42:42Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9298",
+      "labels": [
+        "Triton/Gluon"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4698,
+      "title": "[Triton/Gluon] [GDN] Accept token-major w/u/g in opt-VK prefill state",
+      "author": "JohnQin-llm",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-12T00:23:59Z",
+      "updated_at": "2026-12-31T17:41:58Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/4698",
+      "labels": [
+        "stale",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 4640,
+      "title": "feat(triton): enable gfx1100 MXFP4 MoE",
+      "author": "skyguan92",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-08-08T11:35:36Z",
+      "updated_at": "2026-12-31T17:41:55Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/4640",
+      "labels": [
+        "stale"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10330,
+      "title": "[ASM] [Perf] Add gfx942 MoE kernels for DeepSeek-V4.1-Flash: vLLM MoE layer 1.54-2.63x as fast",
+      "author": "kevinwang-gfx9",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-27T06:14:00Z",
+      "updated_at": "2026-12-31T17:08:36Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10330",
+      "labels": [
+        "ASM"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10119,
+      "title": "[ASM] [Perf] moe_w4a16: gfx942 prebuilt kernels for DeepSeek-V4-Pro's MXFP4 experts (vLLM MoE layer 1.26-5.11x as fast)",
+      "author": "kevinwang-gfx9",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-22T22:48:43Z",
+      "updated_at": "2026-12-31T17:07:40Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10119",
+      "labels": [
+        "ASM"
       ],
       "draft": false
     },
@@ -25,35 +2157,6 @@
       "created_at": "2026-12-07T09:39:38Z",
       "updated_at": "2026-12-31T15:29:25Z",
       "html_url": "https://github.com/ROCm/aiter/pull/9374",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10390,
-      "title": "[FlyDSL] [Feature] Add FP32 Conv3d with direct and Winograd paths for gfx1100, gfx1150, gfx1151 and gfx1201",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T17:01:37Z",
-      "updated_at": "2026-12-31T15:29:23Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10390",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9791,
-      "title": "[Triton/Gluon] Add multimodal prefix mask support to unified attention",
-      "author": "hyjuunn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T04:01:51Z",
-      "updated_at": "2026-12-31T15:29:18Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9791",
       "labels": [
         "Triton/Gluon",
         "run-ci"
@@ -76,36 +2179,6 @@
       "draft": false
     },
     {
-      "number": 10315,
-      "title": "[Triton/Gluon] Tune gfx1201 fused_gemm_a16w16_mul_add",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T17:18:54Z",
-      "updated_at": "2026-12-31T15:28:57Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10315",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8888,
-      "title": "[Triton/Gluon] Add gfx1100 fused_gemm_a16w16_mul_add configs",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-29T06:45:23Z",
-      "updated_at": "2026-12-31T15:28:52Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8888",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 7293,
       "title": "[Triton/Gluon] Add gfx1150 fused_gemm_a16w16_mul_add configs",
       "author": "klin-amd",
@@ -114,21 +2187,6 @@
       "created_at": "2026-11-02T03:27:56Z",
       "updated_at": "2026-12-31T15:28:46Z",
       "html_url": "https://github.com/ROCm/aiter/pull/7293",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10456,
-      "title": "[Triton/Gluon] Add quant_fp8_per_tensor_segment_m",
-      "author": "xysheng-AMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T03:03:48Z",
-      "updated_at": "2026-12-31T15:28:41Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10456",
       "labels": [
         "Triton/Gluon",
         "run-ci"
@@ -159,21 +2217,6 @@
       "created_at": "2026-12-30T03:23:57Z",
       "updated_at": "2026-12-31T15:28:29Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10460",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10522,
-      "title": "[Triton/Gluon] [Bugfix] Add barriers before the quant LayerNorm kernels read aux and residual_out back",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T11:56:20Z",
-      "updated_at": "2026-12-31T15:28:25Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10522",
       "labels": [
         "Triton/Gluon",
         "run-ci"
@@ -226,21 +2269,6 @@
       "draft": false
     },
     {
-      "number": 10464,
-      "title": "[Triton/Gluon] [Bugfix] chunked_pa_prefill: accumulate QK dot products in fp32",
-      "author": "Woody-Hu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T05:44:53Z",
-      "updated_at": "2026-12-31T15:27:38Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10464",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 9706,
       "title": "[Triton/Gluon] [gfx1250] Gluon MXFP4 preshuffle GEMM: tuning keys (kernel)",
       "author": "Boss2002n",
@@ -268,53 +2296,6 @@
         "ci:triton-300x",
         "CI",
         "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 6986,
-      "title": "[Triton/Gluon] batched_gemm_bf16: tile-major grid on gfx1151",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-27T03:49:06Z",
-      "updated_at": "2026-12-31T15:27:15Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/6986",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8198,
-      "title": "[Triton/Gluon] [Config] gfx1150 SonicMoE: measured forward grouped-GEMM buckets",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T13:31:15Z",
-      "updated_at": "2026-12-31T15:27:09Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8198",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8861,
-      "title": "[Triton/Gluon] [Config] Add gfx1100 SonicMoE (sonicmoe_bf16) DEFAULT.json",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T16:23:51Z",
-      "updated_at": "2026-12-31T15:27:07Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8861",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
         "run-ci"
       ],
       "draft": false
@@ -348,35 +2329,6 @@
       "draft": false
     },
     {
-      "number": 9977,
-      "title": "[Triton/Gluon] FlashKDA: no NaN from fp16 overflow at a large incoming state",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-19T11:08:32Z",
-      "updated_at": "2026-12-31T15:26:59Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9977",
-      "labels": [
-        "ci:triton-300x",
-        "Triton/Gluon"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10521,
-      "title": "[Triton/Gluon] [Perf] [gfx1250] unified attention: two-KV-head decode\u2026",
-      "author": "Emmanuel0612",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T11:37:34Z",
-      "updated_at": "2026-12-31T15:26:56Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10521",
-      "labels": [
-        "Triton/Gluon"
-      ],
-      "draft": false
-    },
-    {
       "number": 8863,
       "title": "[Triton/Gluon] [GFX12] Add a gfx1250 Gluon AttnRes path",
       "author": "omuhamma",
@@ -387,66 +2339,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/8863",
       "labels": [
         "Triton/Gluon"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7154,
-      "title": "[Triton/Gluon] [Config] Add gfx1150 Conv3D configs",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-29T10:07:55Z",
-      "updated_at": "2026-12-31T15:26:49Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7154",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8977,
-      "title": "[Triton/Gluon] [Config] Re-select the gfx1100 fav3_sage table on the video-DiT shapes",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T03:33:29Z",
-      "updated_at": "2026-12-31T15:26:46Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8977",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10477,
-      "title": "[Config] [Perf] gfx950: retune 3 MiniMax-M3 MXFP8 bpreshuffle GEMM rows (up to -15%)",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T07:47:24Z",
-      "updated_at": "2026-12-31T15:25:29Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10477",
-      "labels": [
-        "Config"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9562,
-      "title": "[Config] Kimi-K3.1 gfx950: FlyDSL BF16 GEMM rows for decode widths 129-288",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T15:22:41Z",
-      "updated_at": "2026-12-31T15:25:21Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9562",
-      "labels": [
-        "Config"
       ],
       "draft": false
     },
@@ -463,66 +2355,6 @@
         "Triton/Gluon",
         "Config",
         "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9432,
-      "title": "[FlyDSL] [Perf] QKV front chain: read the preshuffled MXFP8 activation",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T04:38:18Z",
-      "updated_at": "2026-12-31T15:12:05Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9432",
-      "labels": [
-        "ci:multi-gpu",
-        "FlyDSL",
-        "stale"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9475,
-      "title": "[Config] [Perf] MiniMax-M3.1 TP4 lm_head BF16 (N50016 K6144) gfx950: non-temporal FlyDSL rows for M 1-32",
-      "author": "ganyi1996ppo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T19:22:16Z",
-      "updated_at": "2026-12-31T15:12:04Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9475",
-      "labels": [
-        "Config",
-        "stale"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10531,
-      "title": "[FlyDSL] [gfx1250] [MoE] Read iod_locality weights in the MegaMoE megakernel",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T15:10:52Z",
-      "updated_at": "2026-12-31T15:11:24Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10531",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10526,
-      "title": "[Triton/Gluon] [CI] [Bugfix] Free the Gluon all-reduce inboxes in the communicator's destroy()",
-      "author": "zejunchen-zejun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T14:45:06Z",
-      "updated_at": "2026-12-31T15:00:46Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10526",
-      "labels": [
-        "CI",
-        "Triton/Gluon"
       ],
       "draft": false
     },
@@ -548,32 +2380,6 @@
       "updated_at": "2026-12-31T14:56:03Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10529",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 10528,
-      "title": "[Bugfix] Skip FlyDSL hgemm launch for zero-row inputs",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T14:50:59Z",
-      "updated_at": "2026-12-31T14:51:27Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10528",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 10527,
-      "title": "[FlyDSL] [gfx1250] [Bugfix] Skip LOC1 fallback in iod_locality.place() when HIP runtime < 7.17",
-      "author": "yhl-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T14:50:55Z",
-      "updated_at": "2026-12-31T14:51:21Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10527",
-      "labels": [
-        "FlyDSL"
-      ],
       "draft": false
     },
     {
@@ -623,79 +2429,6 @@
       "draft": false
     },
     {
-      "number": 10505,
-      "title": "[ASM] [Bugfix] Add missing barriers in four gfx950 MXFP4 emsort fmoe kernels",
-      "author": "eppaneamd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T04:43:24Z",
-      "updated_at": "2026-12-31T14:10:10Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10505",
-      "labels": [
-        "ASM",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10426,
-      "title": "[HIP] [mHC] mhc_pre: Add a deterministic mode whose output does not depend on the batch",
-      "author": "aarnetalman",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T10:55:28Z",
-      "updated_at": "2026-12-31T14:04:51Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10426",
-      "labels": [
-        "HIP",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10484,
-      "title": "[FlyDSL] [CI] [DO NOT MERGE] Reuse FlyDSL runtime snapshots across Standard Test runs",
-      "author": "gyohuangxin",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T09:25:43Z",
-      "updated_at": "2026-12-31T13:14:56Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10484",
-      "labels": [
-        "CI",
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10524,
-      "title": "[FlyDSL] [Feature] [QSA] Sparse prefill: FP8 K/V on gfx950 through a BF16 copy",
-      "author": "samutamm",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T13:01:32Z",
-      "updated_at": "2026-12-31T13:03:57Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10524",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8459,
-      "title": "[FlyDSL] [Perf] gfx1250 NVFP4 sparse prefill attention with K/V reuse across query tokens",
-      "author": "XiaobingSuper",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-23T01:44:08Z",
-      "updated_at": "2026-12-31T13:01:00Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8459",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 10215,
       "title": "[ASM] [Perf] Add gemm_a16w16_decode: BF16 linear for 8 to 48 rows on gfx942",
       "author": "kevinwang-gfx9",
@@ -709,18 +2442,6 @@
         "ASM",
         "run-ci"
       ],
-      "draft": false
-    },
-    {
-      "number": 10523,
-      "title": "[MoE] [Bugfix] fused_moe: run CK-Tile calls past int32 row offsets in token chunks",
-      "author": "seungrokj",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T12:00:33Z",
-      "updated_at": "2026-12-31T12:47:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10523",
-      "labels": [],
       "draft": false
     },
     {
@@ -753,20 +2474,6 @@
       "draft": false
     },
     {
-      "number": 10520,
-      "title": "[HIP] [MLA] mla_sparse_prefill_v41: faster NVFP4 kernel for H <= 16",
-      "author": "yzhou103",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T11:25:34Z",
-      "updated_at": "2026-12-31T11:28:29Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10520",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
       "number": 10463,
       "title": "[gfx1250] MiniMax-M3.1 EP grouped MoE: tuned rows for 16 local experts (6144 x 3072), GEMM2 retuned",
       "author": "qichu-yun",
@@ -776,61 +2483,6 @@
       "updated_at": "2026-12-31T10:46:01Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10463",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 10489,
-      "title": "[gfx1250] MiniMax-M3.1 EP grouped MoE: tuned rows for 16 local experts (6144 x 3072), GEMM2 retuned",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T11:04:01Z",
-      "updated_at": "2026-12-31T10:44:41Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10489",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 10109,
-      "title": "[Config] [Perf] Add gfx942 a8w8_bpreshuffle CK/CKTile/FlyDSL tunings for Muse-Glimmer-1.5-30B (TP=1)",
-      "author": "akii96",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T14:26:29Z",
-      "updated_at": "2026-12-31T10:40:17Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10109",
-      "labels": [
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10434,
-      "title": "[FlyDSL] [gfx1250] DSv4.1-Flash grouped MoE: add E28 rows and 96-row S1F LDS fallback",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T13:25:57Z",
-      "updated_at": "2026-12-31T10:36:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10434",
-      "labels": [
-        "Config"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10469,
-      "title": "[FlyDSL] [gfx1250] [MoE] Place IOD weights for any expert count",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T06:50:13Z",
-      "updated_at": "2026-12-31T10:25:19Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10469",
-      "labels": [
-        "FlyDSL"
-      ],
       "draft": false
     },
     {
@@ -851,35 +2503,6 @@
       "draft": false
     },
     {
-      "number": 10496,
-      "title": "[FlyDSL] [Perf] Unify gfx1250 MX32 A8W8 prefetch and split barriers for DSv4.1",
-      "author": "yadaish",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T14:50:12Z",
-      "updated_at": "2026-12-31T09:58:58Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10496",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8763,
-      "title": "[CI] Kimi-K3.1: MoE prefill tuned-row tier per shape, row-strided MXFP4 quant input, gfx950 tuning rows",
-      "author": "whx-sjtu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T11:48:00Z",
-      "updated_at": "2026-12-31T09:58:39Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8763",
-      "labels": [
-        "ci:all",
-        "CI"
-      ],
-      "draft": false
-    },
-    {
       "number": 10504,
       "title": "[OPUS] [Bugfix] gfx1250 BF16 GEMM: fix an LDS race that can zero rows of the output",
       "author": "Jasen2201",
@@ -890,21 +2513,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/10504",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 10423,
-      "title": "[FlyDSL] [gfx1250] [Perf] MegaMoE: MiniMax-M3.1 EP2/EP4 prefill to 16K tokens and EP8 decode",
-      "author": "yanboshao",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T09:26:17Z",
-      "updated_at": "2026-12-31T09:42:16Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10423",
-      "labels": [
-        "ci:multi-gpu",
-        "FlyDSL"
-      ],
-      "draft": false
     },
     {
       "number": 10487,
@@ -959,46 +2567,6 @@
       "draft": false
     },
     {
-      "number": 10513,
-      "title": "[FlyDSL] [gfx1250] grouped MoE: a tuned row that names no tile is no row",
-      "author": "qichu-yun",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T06:36:22Z",
-      "updated_at": "2026-12-31T08:53:42Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10513",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10518,
-      "title": "[ASM] [Bugfix] Wait for the LDS reads before the barrier in gfx950 f4gemm 160x256",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T07:45:15Z",
-      "updated_at": "2026-12-31T08:43:43Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10518",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10358,
-      "title": "[HIP] chunk_gated_delta_rule_fwd_h: Repeatability test at 48 value heads, BV 32 and auto BV (for #6920)",
-      "author": "yueliu14",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T03:55:23Z",
-      "updated_at": "2026-12-31T08:40:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10358",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 10367,
       "title": "[Triton/Gluon] [Perf] Speed up gfx1151 gemm_a16w16_gated with packed SwiGLU for both gate orders",
       "author": "klin-amd",
@@ -1036,37 +2604,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/9625",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 10453,
-      "title": "[FlyDSL] [Perf] gfx950 4-wave a8w8 GEMM: FP8 operands and a SwiGLU epilogue",
-      "author": "eppaneamd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T00:07:19Z",
-      "updated_at": "2026-12-31T08:00:13Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10453",
-      "labels": [
-        "FlyDSL",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9458,
-      "title": "[FlyDSL] [CI] [Perf] MegaMoE EP2 small-input: balance the GEMM2 tail across XCDs for DeepSeek-V4.1-Flash A8W4 decode (Hyperloom)",
-      "author": "radwivedula",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T11:59:26Z",
-      "updated_at": "2026-12-31T07:57:24Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9458",
-      "labels": [
-        "CI",
-        "FlyDSL",
-        "stale"
-      ],
-      "draft": false
     },
     {
       "number": 10387,
@@ -1189,84 +2726,6 @@
       "draft": true
     },
     {
-      "number": 9619,
-      "title": "[FlyDSL] [Fix] gfx1250 NVFP4 index kernels: ROCDL attributes in the FlyDSL 0.5.5 spelling",
-      "author": "nsusanto",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T16:44:47Z",
-      "updated_at": "2026-12-31T06:34:57Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9619",
-      "labels": [
-        "FlyDSL",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9597,
-      "title": "[HIP] [JIT] [Perf] Two-rank quantized reduce-scatter with an FP6 peer half (Hyperloom)",
-      "author": "radwivedula",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T09:40:55Z",
-      "updated_at": "2026-12-31T06:17:00Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9597",
-      "labels": [
-        "ci:multi-gpu",
-        "HIP",
-        "JIT",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10380,
-      "title": "[JIT] [Build] [CI] Build each module for the GPU_ARCHS it supports",
-      "author": "zhaoyuWORK-777",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-28T12:47:44Z",
-      "updated_at": "2026-12-31T06:03:48Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10380",
-      "labels": [
-        "ci:mi300x",
-        "CI",
-        "JIT",
-        "Build",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9766,
-      "title": "[Config] Kimi-K3.1 gfx950 TP1 prefill a8w8_bpreshuffle rows",
-      "author": "tjtanaa",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T12:03:18Z",
-      "updated_at": "2026-12-31T06:02:26Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9766",
-      "labels": [
-        "Config"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10482,
-      "title": "[ASM] [Bugfix] Wait for LDS reads before reusing dO in gfx942 FMHA backward",
-      "author": "slippedJim",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T09:01:11Z",
-      "updated_at": "2026-12-31T05:50:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10482",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
       "number": 10511,
       "title": "[FlyDSL] Specialize gfx1250 grouped MXFP4 MoE execution for Qwen3.8",
       "author": "dorado269",
@@ -1277,20 +2736,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/10511",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 8322,
-      "title": "[Config] [Tuning] Qwen3-VL MXFP4: scatter stage-2 at block_m 128 from 4096 tokens",
-      "author": "sahirema",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T20:57:51Z",
-      "updated_at": "2026-12-31T05:38:16Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8322",
-      "labels": [
-        "Config"
-      ],
-      "draft": false
     },
     {
       "number": 9730,
@@ -1442,20 +2887,6 @@
       "draft": false
     },
     {
-      "number": 10503,
-      "title": "[FlyDSL] [Perf] Tune gfx1250 A4W4 MoE with probe-free K4 IOD placement for DSv4.1 Flash",
-      "author": "Zzz9990",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T03:48:24Z",
-      "updated_at": "2026-12-31T03:50:35Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10503",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 10398,
       "title": "[FlyDSL] [Fix] MegaMoEV2: combine_wire=\"bf16\" assertion on EP8 V4.1-Flash at capacity 1024",
       "author": "Yaowu-Xiong",
@@ -1497,34 +2928,6 @@
       "labels": [
         "ci:mi300x",
         "Config"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10500,
-      "title": "[FlyDSL] [Feature] mha_batch_prefill_func(deterministic=True): batch-invariant\u2026",
-      "author": "jatseng-ai",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T00:38:34Z",
-      "updated_at": "2026-12-31T02:33:36Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10500",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10501,
-      "title": "[ASM] [Bugfix] Add missing barriers and store waits to the sparse MLA v4 decode kernels",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T02:19:22Z",
-      "updated_at": "2026-12-31T02:22:26Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10501",
-      "labels": [
-        "ASM"
       ],
       "draft": false
     },
@@ -1662,21 +3065,6 @@
       "draft": false
     },
     {
-      "number": 9667,
-      "title": "[FlyDSL] [Kernel] [MLA] Add gfx1250 split-K sparse MLA decode for fp8_ds_mla",
-      "author": "matthewygf",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-13T18:03:16Z",
-      "updated_at": "2026-12-31T01:32:00Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9667",
-      "labels": [
-        "FlyDSL",
-        "stale"
-      ],
-      "draft": false
-    },
-    {
       "number": 9728,
       "title": "[ASM] [Bugfix] gfx950 MLA a8w8 qh32 qseqlen1 ps: barriers in the partial-tile tail and final output",
       "author": "jgong5",
@@ -1704,21 +3092,6 @@
         "FlyDSL"
       ],
       "draft": false
-    },
-    {
-      "number": 10325,
-      "title": "[Triton/Gluon] [Test] unified_attention: pass num_queries_per_kv in the gpt-oss long-prefill test",
-      "author": "akao-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T02:47:43Z",
-      "updated_at": "2026-12-31T01:25:12Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10325",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": true
     },
     {
       "number": 10008,
@@ -1763,20 +3136,6 @@
       "draft": false
     },
     {
-      "number": 10499,
-      "title": "[FlyDSL] [Bugfix] Fused GDN prefill: isolate sequences from each other's NaN",
-      "author": "eppaneamd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T22:28:37Z",
-      "updated_at": "2026-12-31T00:32:48Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10499",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 9966,
       "title": "[HIP] [Perf] MHA v4: MXFP8 hd128 quantize chain in three launches",
       "author": "eppaneamd",
@@ -1805,22 +3164,6 @@
       "draft": true
     },
     {
-      "number": 10441,
-      "title": "[CI] chore(deps): bump peter-evans/create-pull-request from 8.1.4 to 8.1.5 in the github-actions group across 1 directory",
-      "author": "dependabot[bot]",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T20:17:29Z",
-      "updated_at": "2026-12-30T20:17:36Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10441",
-      "labels": [
-        "CI",
-        "dependencies",
-        "github_actions"
-      ],
-      "draft": false
-    },
-    {
       "number": 10428,
       "title": "[Docs] Fix relative link to op_tests/opus in README",
       "author": "agilealpha1",
@@ -1831,22 +3174,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/10428",
       "labels": [
         "Docs"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9998,
-      "title": "[ASM] [HIP] MHA v4: any GQA ratio on gfx950; hd128 BF16 and BF16/FP8 causal, causal skip and Q load order",
-      "author": "jcaraban",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-20T10:15:38Z",
-      "updated_at": "2026-12-30T19:32:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9998",
-      "labels": [
-        "HIP",
-        "ASM",
-        "run-ci"
       ],
       "draft": false
     },
@@ -1906,23 +3233,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/9735",
       "labels": [
         "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9339,
-      "title": "[FlyDSL] [CI] [Perf] gfx1250 grouped MoE with FP8 activations and MXFP8 weights (a8w8)",
-      "author": "xiaohuguo2023",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T23:41:59Z",
-      "updated_at": "2026-12-30T18:00:58Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9339",
-      "labels": [
-        "ci:triton-355",
-        "CI",
-        "FlyDSL",
         "run-ci"
       ],
       "draft": false
@@ -2179,66 +3489,6 @@
       "draft": false
     },
     {
-      "number": 10494,
-      "title": "[HIP] [FlyDSL] [Perf] MHA v4: coalesce MXFP6 K/V packing and fold MX slack zeroing into HIP kernels",
-      "author": "jcaraban",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T14:17:39Z",
-      "updated_at": "2026-12-30T17:00:52Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10494",
-      "labels": [
-        "ci:mi300x",
-        "HIP",
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10493,
-      "title": "[JIT] [Perf] MHA v4: enable direct-eager dispatch for producers and launchers",
-      "author": "jcaraban",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T13:52:28Z",
-      "updated_at": "2026-12-30T16:45:25Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10493",
-      "labels": [
-        "ci:mi300x",
-        "JIT"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10092,
-      "title": "[HIP] [Perf] MI350P custom all-reduce: cap the Lamport and LL ranges at TP4 / TP8 (gfx950 PCIe)",
-      "author": "cpersson-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T08:13:58Z",
-      "updated_at": "2026-12-30T16:38:18Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10092",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10476,
-      "title": "[Triton/Gluon] [Bugfix] Add a barrier before the quant RMSNorm kernels read aux back",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T07:27:22Z",
-      "updated_at": "2026-12-30T16:31:39Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10476",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 6755,
       "title": "[Triton/Gluon] gfx950 Gluon unified attention: skip stale V rows past the sequence end",
       "author": "WhatGhost",
@@ -2249,21 +3499,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/6755",
       "labels": [
         "Triton/Gluon"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9481,
-      "title": "[Triton/Gluon] Add non-causal support to unified attention",
-      "author": "hyjuunn",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T20:34:59Z",
-      "updated_at": "2026-12-30T16:24:41Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9481",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
       ],
       "draft": false
     },
@@ -2421,22 +3656,6 @@
       "draft": false
     },
     {
-      "number": 10436,
-      "title": "[Triton/Gluon] [Bugfix] sparse_mla_dsv4_train: fp32 dots in IEEE precision on gfx942",
-      "author": "vgokhale",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T14:25:04Z",
-      "updated_at": "2026-12-30T15:01:44Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10436",
-      "labels": [
-        "ci:triton-300x",
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 10216,
       "title": "[ASM] Add gemm_a16w16_large_m: BF16 linear for 1024 to 65536 rows on gfx942",
       "author": "kevinwang-gfx9",
@@ -2463,22 +3682,6 @@
       "draft": false
     },
     {
-      "number": 10316,
-      "title": "[FlyDSL] [HIP] Split K in the A6W6 GEMM where the output is small",
-      "author": "jcaraban",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T21:05:52Z",
-      "updated_at": "2026-12-30T14:27:42Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10316",
-      "labels": [
-        "HIP",
-        "FlyDSL",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 10373,
       "title": "[Config] [Perf] Add gfx942 decode rows for the Qwen3.5/3.6/4-35B-A3B FP8 MoE at 1-512 tokens",
       "author": "jin-amd",
@@ -2490,34 +3693,6 @@
       "labels": [
         "Config",
         "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10474,
-      "title": "[FlyDSL] [Perf] Causal conv1d prefill: launch running decodes apart from prefill chunks",
-      "author": "eppaneamd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T07:18:47Z",
-      "updated_at": "2026-12-30T14:10:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10474",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10271,
-      "title": "[FlyDSL] [Perf] [gfx1250] MegaMoE EP4/EP8/EP16: share scratch, support EPLB copies, batch hot-expert slots, retune EP8/EP16, optional fused norm",
-      "author": "XingerZhu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T05:53:53Z",
-      "updated_at": "2026-12-30T14:09:50Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10271",
-      "labels": [
-        "FlyDSL"
       ],
       "draft": false
     },
@@ -2546,20 +3721,6 @@
       "updated_at": "2026-12-30T13:52:27Z",
       "html_url": "https://github.com/ROCm/aiter/pull/7280",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 10408,
-      "title": "[FlyDSL] [Feature] Track declared tuning files in FlyDSL call replay",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T04:38:37Z",
-      "updated_at": "2026-12-30T13:41:31Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10408",
-      "labels": [
-        "FlyDSL"
-      ],
       "draft": false
     },
     {
@@ -2652,62 +3813,6 @@
       "draft": false
     },
     {
-      "number": 10435,
-      "title": "[FlyDSL] [gfx1250] Tune EP16 MegaKernel for DSV4.1-Flash (384/400 experts)",
-      "author": "JiaoliangYu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-29T14:23:37Z",
-      "updated_at": "2026-12-30T11:58:49Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10435",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10491,
-      "title": "[HIP] [Bugfix] [MLA] Refuse packed byte KV at page sizes other than 64 on gfx942",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T11:40:24Z",
-      "updated_at": "2026-12-30T11:43:01Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10491",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10490,
-      "title": "[ASM] [Bugfix] Keep the gfx942 blockscale MoE stage-1 reads inside X and its scales at short K",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T11:40:08Z",
-      "updated_at": "2026-12-30T11:42:50Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10490",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10475,
-      "title": "[HIP] [Bugfix] [MLA] Store the request's number in folded plans above page size 1",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T07:22:05Z",
-      "updated_at": "2026-12-30T11:40:25Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10475",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
       "number": 10458,
       "title": "[gfx1250] MiniMax-M3 decode index select: opt-in XCD-aligned placement (AITER_M3_SELECT_XCD)",
       "author": "qichu-yun",
@@ -2717,21 +3822,6 @@
       "updated_at": "2026-12-30T10:32:49Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10458",
       "labels": [],
-      "draft": false
-    },
-    {
-      "number": 10346,
-      "title": "[ASM] [Bugfix] Wait for all LDS reads before the barrier in gfx950 fmha bwd hd64 a32 group kernels",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T23:26:38Z",
-      "updated_at": "2026-12-30T10:32:37Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10346",
-      "labels": [
-        "ASM",
-        "run-ci"
-      ],
       "draft": false
     },
     {
@@ -2772,21 +3862,6 @@
       "labels": [
         "Triton/Gluon",
         "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10479,
-      "title": "[HIP] [ASM] [Bugfix] Fix an SGPR race and flush LDS before result stores in gfx1250 MLA prefill",
-      "author": "kaiyang-1",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T08:21:14Z",
-      "updated_at": "2026-12-30T09:50:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10479",
-      "labels": [
-        "HIP",
-        "ASM"
       ],
       "draft": false
     },
@@ -2882,20 +3957,6 @@
       "draft": false
     },
     {
-      "number": 10473,
-      "title": "[ASM] [Bugfix] Store the final LSE in gfx950 MLA a8w8 qh32 qseqlen1 lse_ps",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T07:17:46Z",
-      "updated_at": "2026-12-30T08:43:22Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10473",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
       "number": 10031,
       "title": "[Config] [MoE] Add Kimi-K2 MXFP4 grouped MoE tuning configs for EP8/EP16 on gfx1250",
       "author": "mqhc2020",
@@ -2948,34 +4009,6 @@
       "draft": false
     },
     {
-      "number": 10330,
-      "title": "[ASM] [Perf] Add gfx942 MoE kernels for DeepSeek-V4.1-Flash: vLLM MoE layer 1.54-2.63x as fast",
-      "author": "kevinwang-gfx9",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T06:14:00Z",
-      "updated_at": "2026-12-30T07:27:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10330",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10467,
-      "title": "[FlyDSL] [MoE] [Bugfix] Convert the a16w stage 2 result for fp16 callers of fused_moe",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T06:17:32Z",
-      "updated_at": "2026-12-30T07:26:10Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10467",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 10472,
       "title": "[FlyDSL] Post-attention monokernel on the INT8 GEMM",
       "author": "ksikiric",
@@ -3000,48 +4033,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/10386",
       "labels": [
         "HIP"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10465,
-      "title": "[HIP] [Bugfix] gfx950 V3.2 MLA decode: equal barrier counts at one-tile splits, a barrier between work items",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T06:10:29Z",
-      "updated_at": "2026-12-30T07:14:24Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10465",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10466,
-      "title": "[HIP] [MLA] [Bugfix] Fix wrong output in the gfx950 V4.0 MLA decode",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T06:10:32Z",
-      "updated_at": "2026-12-30T07:14:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10466",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10461,
-      "title": "[CI] [Bugfix] Stop the job when RCCL init fails on one rank only",
-      "author": "gbyu-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-30T03:31:50Z",
-      "updated_at": "2026-12-30T06:20:07Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10461",
-      "labels": [
-        "CI"
       ],
       "draft": false
     },
@@ -3152,20 +4143,6 @@
       "draft": true
     },
     {
-      "number": 9777,
-      "title": "[Triton] Add gfx90a MHA forward and backward configs for FP16, BF16 and FP32",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T17:12:43Z",
-      "updated_at": "2026-12-30T04:32:45Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9777",
-      "labels": [
-        "Triton/Gluon"
-      ],
-      "draft": true
-    },
-    {
       "number": 10289,
       "title": "[Triton/Gluon] [Perf] Tune dense Dao-AI FA2 and FA3 forward for image and video workloads on gfx1151",
       "author": "klin-amd",
@@ -3174,18 +4151,6 @@
       "created_at": "2026-12-25T13:38:32Z",
       "updated_at": "2026-12-30T04:32:44Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10289",
-      "labels": [],
-      "draft": true
-    },
-    {
-      "number": 10213,
-      "title": "[Hardware] Enable gfx1151 Triton A16W16 MoE GEMMs and top-k alignment for large BF16 batches",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-24T13:16:10Z",
-      "updated_at": "2026-12-30T04:32:42Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10213",
       "labels": [],
       "draft": true
     },
@@ -3236,34 +4201,6 @@
       "created_at": "2026-12-25T11:11:29Z",
       "updated_at": "2026-12-30T04:32:39Z",
       "html_url": "https://github.com/ROCm/aiter/pull/10284",
-      "labels": [
-        "Triton/Gluon"
-      ],
-      "draft": true
-    },
-    {
-      "number": 10270,
-      "title": "[Triton/Gluon] [Hardware] Add gfx1100 defaults for Triton gemm_a8wfp4",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-25T05:45:51Z",
-      "updated_at": "2026-12-30T04:32:39Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10270",
-      "labels": [
-        "Triton/Gluon"
-      ],
-      "draft": true
-    },
-    {
-      "number": 10340,
-      "title": "[Triton/Gluon] [Feature] Support RMSNorm in fused indexed gated residual AdaLN",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T17:35:19Z",
-      "updated_at": "2026-12-30T04:31:17Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10340",
       "labels": [
         "Triton/Gluon"
       ],
@@ -3464,22 +4401,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/9979",
       "labels": [
         "Config"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10133,
-      "title": "[FlyDSL] [Perf] gemm_a8w8_blockscale: read padded FP8 weight rows in place for five (N, K) on gfx942 (bit-identical on ROCm 10.0)",
-      "author": "kevinwang-gfx9",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-23T03:34:05Z",
-      "updated_at": "2026-12-30T03:03:13Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10133",
-      "labels": [
-        "ci:mi300x",
-        "FlyDSL",
-        "run-ci"
       ],
       "draft": false
     },
@@ -4225,32 +5146,6 @@
       "draft": false
     },
     {
-      "number": 10119,
-      "title": "[ASM] [Perf] moe_w4a16: gfx942 prebuilt kernels for DeepSeek-V4-Pro's MXFP4 experts (vLLM MoE layer 1.26-5.11x as fast)",
-      "author": "kevinwang-gfx9",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-22T22:48:43Z",
-      "updated_at": "2026-12-29T18:18:06Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10119",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9577,
-      "title": "[MoE] Kimi K3 A4W4: FP8 route output per row",
-      "author": "nehmathe2",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-10T23:31:45Z",
-      "updated_at": "2026-12-29T18:13:19Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9577",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 10309,
       "title": "[ASM] [Perf] Add paged_attn_decode and paged_attn_decode_long: GQA decode with an FP8 KV cache on gfx942",
       "author": "kevinwang-gfx9",
@@ -4420,21 +5315,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/10431",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 8959,
-      "title": "[ASM] [Feature] MHA v4: low-rank pooled value tilt on the gfx942 Sol rows",
-      "author": "nsakkine",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-30T20:24:23Z",
-      "updated_at": "2026-12-29T14:34:19Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8959",
-      "labels": [
-        "ASM",
-        "run-ci"
-      ],
-      "draft": false
     },
     {
       "number": 9509,
@@ -5259,20 +6139,6 @@
       "draft": false
     },
     {
-      "number": 10322,
-      "title": "[ASM] [Perf] Add mla_decode_96h: decode of Kimi-K3's 96-head MLA on gfx942",
-      "author": "kevinwang-gfx9",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-27T02:21:17Z",
-      "updated_at": "2026-12-29T06:52:14Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10322",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
       "number": 10332,
       "title": "[ASM] [Perf] Add gemm_mid_m: linear layers with 5 to 64 rows on gfx942",
       "author": "kevinwang-gfx9",
@@ -5532,20 +6398,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/6022",
       "labels": [
         "CK"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9992,
-      "title": "[ASM] [Bugfix] gfx942 fmoe: end the scalar load clause before s_load_dword overwrites its own address",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-20T03:52:35Z",
-      "updated_at": "2026-12-29T03:06:30Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9992",
-      "labels": [
-        "ASM"
       ],
       "draft": false
     },
@@ -5966,21 +6818,6 @@
       "draft": false
     },
     {
-      "number": 6920,
-      "title": "[HIP] [Bugfix] Fix LDS races in HIP chunk_gated_delta_rule_fwd_h",
-      "author": "eppaneamd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-25T21:29:34Z",
-      "updated_at": "2026-12-28T21:23:50Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/6920",
-      "labels": [
-        "ci:mi300x",
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
       "number": 5868,
       "title": "[Triton/Gluon] unified_attention 2D: optional block skipping (BLASST)",
       "author": "amd-sonsingh",
@@ -6004,21 +6841,6 @@
       "created_at": "2026-12-13T04:02:49Z",
       "updated_at": "2026-12-28T17:38:36Z",
       "html_url": "https://github.com/ROCm/aiter/pull/9643",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 5897,
-      "title": "[Triton/Gluon] gfx950 a16w16: compute-bound Gluon kernel scheduled by Triton's MFMA scheduler",
-      "author": "zhanglx13",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-09-28T02:40:47Z",
-      "updated_at": "2026-12-28T17:38:29Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/5897",
       "labels": [
         "Triton/Gluon",
         "run-ci"
@@ -6096,20 +6918,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/9712",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 10313,
-      "title": "[HIP] [Bugfix] Fix RMSNorm for strided and size-1-axis views",
-      "author": "johnodin99",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-26T15:16:24Z",
-      "updated_at": "2026-12-28T14:48:38Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10313",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
     },
     {
       "number": 10004,
@@ -7999,20 +8807,6 @@
       "draft": false
     },
     {
-      "number": 9298,
-      "title": "[Triton/Gluon] [QSA] gfx1201 tiles; let an arch config omit entries",
-      "author": "Shan2L",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-05T06:30:54Z",
-      "updated_at": "2026-12-24T10:32:48Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9298",
-      "labels": [
-        "Triton/Gluon"
-      ],
-      "draft": false
-    },
-    {
       "number": 7069,
       "title": "[Triton/Gluon] GDR decode: optional deferred spec-decode state",
       "author": "zhentaocc",
@@ -8263,20 +9057,6 @@
       "labels": [
         "Build",
         "OPUS",
-        "stale"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7558,
-      "title": "[fused_moe] Keep Swiglu MXFP4 A4W4 off a numerically-broken shape",
-      "author": "sahirema",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-06T07:24:48Z",
-      "updated_at": "2026-12-24T01:36:19Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7558",
-      "labels": [
         "stale"
       ],
       "draft": false
@@ -8594,21 +9374,6 @@
       "draft": false
     },
     {
-      "number": 6891,
-      "title": "[HIP] [FlyDSL] [MLA] Fix dropped and misplaced KV ranges in v1_0 and v1_2 metadata",
-      "author": "m8than",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-10-23T20:45:50Z",
-      "updated_at": "2026-12-23T19:47:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/6891",
-      "labels": [
-        "HIP",
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 10167,
       "title": "[FlyDSL] MegaMoEV2: Muse Spark tune and AOT profiles with expert replicas",
       "author": "amd-mghanimi",
@@ -8787,20 +9552,6 @@
       "created_at": "2026-06-17T03:24:59Z",
       "updated_at": "2026-12-23T14:57:33Z",
       "html_url": "https://github.com/ROCm/aiter/pull/3766",
-      "labels": [
-        "stale"
-      ],
-      "draft": false
-    },
-    {
-      "number": 4640,
-      "title": "feat(triton): enable gfx1100 MXFP4 MoE",
-      "author": "skyguan92",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-08T11:35:36Z",
-      "updated_at": "2026-12-23T14:57:32Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/4640",
       "labels": [
         "stale"
       ],
@@ -9028,21 +9779,6 @@
       "draft": false
     },
     {
-      "number": 4698,
-      "title": "[Triton/Gluon] [GDN] Accept token-major w/u/g in opt-VK prefill state",
-      "author": "JohnQin-llm",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-08-12T00:23:59Z",
-      "updated_at": "2026-12-23T14:54:21Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/4698",
-      "labels": [
-        "stale",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 3355,
       "title": "[gluon gemm_afp4wfp4] Fix data access pattern to remove redundant data loads",
       "author": "Arech8",
@@ -9097,21 +9833,6 @@
       "created_at": "2026-12-02T06:28:43Z",
       "updated_at": "2026-12-23T14:53:21Z",
       "html_url": "https://github.com/ROCm/aiter/pull/9048",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8239,
-      "title": "[Triton/Gluon] Tune gfx1151 MHA forward configs and add optional fp32 config keys",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T23:19:26Z",
-      "updated_at": "2026-12-23T14:52:48Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8239",
       "labels": [
         "Triton/Gluon",
         "run-ci"
@@ -9249,36 +9970,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/10080",
       "labels": [
         "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8811,
-      "title": "[Triton/Gluon] MHA v4: quantize strided BSHD views in the Triton per-tensor and V quantizers",
-      "author": "nsakkine",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-27T07:04:40Z",
-      "updated_at": "2026-12-23T09:55:52Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8811",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8683,
-      "title": "[Triton/Gluon] Sol-Attn: hd256 pooled K/V packing, value tilt and Jensen cap",
-      "author": "nsakkine",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T11:05:19Z",
-      "updated_at": "2026-12-23T09:43:30Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8683",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
       ],
       "draft": false
     },
@@ -9510,21 +10201,6 @@
       "labels": [
         "HIP",
         "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8684,
-      "title": "[HIP] [ASM] MHA v4: hd256 block-sparse and Sol-Attn on gfx950",
-      "author": "nsakkine",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T11:07:55Z",
-      "updated_at": "2026-12-22T21:10:18Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8684",
-      "labels": [
-        "HIP",
-        "ASM"
       ],
       "draft": false
     },
@@ -9943,20 +10619,6 @@
       "draft": false
     },
     {
-      "number": 10023,
-      "title": "[ASM] [Bugfix] Add a barrier before the round-2 amax write in seven gfx942 fmoe objects",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-21T06:50:26Z",
-      "updated_at": "2026-12-22T08:32:21Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10023",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
       "number": 8770,
       "title": "[Triton/Gluon] [Feature] [Perf] unified_attention: support speculative tree verify using per-request qq_bias",
       "author": "omoisis-dn",
@@ -10212,21 +10874,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/8989",
       "labels": [
         "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9106,
-      "title": "[FlyDSL] [Perf] Stream the GDN MTP verify snapshots on MI355X: a warm-cache gain, for an op with no caller yet (Hyperloom)",
-      "author": "radwivedula",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-03T02:14:58Z",
-      "updated_at": "2026-12-22T01:32:08Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9106",
-      "labels": [
-        "FlyDSL",
-        "stale"
       ],
       "draft": false
     },
@@ -11342,21 +11989,6 @@
       "draft": false
     },
     {
-      "number": 9669,
-      "title": "[Triton/Gluon] Tune gfx1201 MHA forward pe configs",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-13T22:35:38Z",
-      "updated_at": "2026-12-21T04:21:49Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9669",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 9560,
       "title": "[Triton/Gluon] fix(attention): scale sparse decode scores after FP32 accumulation",
       "author": "ZhiweiYan-96",
@@ -12347,21 +12979,6 @@
       "draft": false
     },
     {
-      "number": 8787,
-      "title": "[Triton/Gluon] Add gfx1100 MHA forward configs and optional fp32 config keys",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-26T23:32:30Z",
-      "updated_at": "2026-12-20T01:12:15Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8787",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 8639,
       "title": "[Triton/Gluon] [Attention] Deterministic sink gradient in the onekernel backward",
       "author": "Z-Y00",
@@ -12650,21 +13267,6 @@
       "labels": [
         "Triton/Gluon",
         "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7994,
-      "title": "[Triton/Gluon] Tune gfx1150 MHA forward configs and add optional fp32 config keys",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-15T16:05:13Z",
-      "updated_at": "2026-12-19T15:00:41Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7994",
-      "labels": [
-        "Triton/Gluon",
         "run-ci"
       ],
       "draft": false
@@ -13436,22 +14038,6 @@
       "draft": true
     },
     {
-      "number": 7467,
-      "title": "[Triton/Gluon] [Config] gfx1151 batched_gemm_a16w16: B-specific configs for the #6986 kernel (stacked on #6986)",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-04T15:33:52Z",
-      "updated_at": "2026-12-17T09:54:55Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7467",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
       "number": 9586,
       "title": "[HIP] perf(moe): use the shifted E384 top-six router on MI308X",
       "author": "ZhiweiYan-96",
@@ -13608,35 +14194,6 @@
       "draft": false
     },
     {
-      "number": 7905,
-      "title": "[Triton/Gluon] gfx950: recover three regressions from the LLVM 18f9e623 bump",
-      "author": "yanxuer-999",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-13T02:16:00Z",
-      "updated_at": "2026-12-17T01:32:54Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7905",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8667,
-      "title": "[FlyDSL] [gfx1250] MegaMoE: split cross-rank sync out of the compact plan kernel",
-      "author": "XingerZhu",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T09:04:02Z",
-      "updated_at": "2026-12-17T01:32:17Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8667",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 8822,
       "title": "[CI] [Misc] Log GEMM tuned-config misses once per N/K unless AITER_LOG_TUNED_CONFIG=1",
       "author": "demonsan",
@@ -13713,63 +14270,6 @@
       "draft": false
     },
     {
-      "number": 8207,
-      "title": "[FlyDSL] [Test] Quantize the compress-attn fp8 group reference in the device fp8 range",
-      "author": "KHassanQazi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T15:18:43Z",
-      "updated_at": "2026-12-17T01:29:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8207",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8209,
-      "title": "[HIP] Reject the 2-way per-head fp8 quant off gfx942",
-      "author": "KHassanQazi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T15:18:53Z",
-      "updated_at": "2026-12-17T01:29:01Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8209",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8210,
-      "title": "[FlyDSL] [Test] Compute the qk_norm_rope e8m0 reference scale in the device fp8 range",
-      "author": "KHassanQazi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-18T15:18:58Z",
-      "updated_at": "2026-12-17T01:28:56Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8210",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9802,
-      "title": "[HIP] [OPUS] [Perf] Fuse EP shared expert localization into Opus MoE sorting",
-      "author": "wangyukai321",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-16T08:34:37Z",
-      "updated_at": "2026-12-17T01:26:55Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9802",
-      "labels": [
-        "HIP",
-        "OPUS"
-      ],
-      "draft": false
-    },
-    {
       "number": 9837,
       "title": "[Config] [Perf] Qwen3.6-27B FP8 gfx950: tuned a8w8 block-scale GEMM rows (TP2 plain, TP1 B-preshuffle prefill)",
       "author": "bichowdh",
@@ -13780,54 +14280,6 @@
       "html_url": "https://github.com/ROCm/aiter/pull/9837",
       "labels": [],
       "draft": true
-    },
-    {
-      "number": 9623,
-      "title": "[Triton/Gluon] [Config] gfx950 gemm_afp4wfp4: eliminate VGPR spills in DeepSeek-V3 MXFP4 configs (1.3x-4.8x faster)",
-      "author": "AviralGoelAMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T17:54:30Z",
-      "updated_at": "2026-12-16T21:42:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9623",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7998,
-      "title": "[Triton/Gluon] [Config] Tune gfx1150 unified_attention configs",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-15T22:16:50Z",
-      "updated_at": "2026-12-16T21:42:20Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7998",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7891,
-      "title": "[Triton/Gluon] [GFX12] sparse_mla_fwd wiring for 640-B aligned format and sparse MLA prefill",
-      "author": "k50112113",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-12T16:07:49Z",
-      "updated_at": "2026-12-16T21:42:11Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7891",
-      "labels": [
-        "ci:triton-300x",
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
     },
     {
       "number": 7831,
@@ -13932,36 +14384,6 @@
       "created_at": "2026-10-22T11:14:39Z",
       "updated_at": "2026-12-16T21:40:45Z",
       "html_url": "https://github.com/ROCm/aiter/pull/6832",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9596,
-      "title": "[Triton/Gluon] [Bugfix] Fix Sonic grouped GEMM compile failure on Triton 3.6",
-      "author": "DaiXindi-AMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T09:39:47Z",
-      "updated_at": "2026-12-16T21:04:51Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9596",
-      "labels": [
-        "Triton/Gluon",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9592,
-      "title": "[Triton/Gluon] [Kernel] Add grouped column-wise MXFP4 quantization",
-      "author": "DaiXindi-AMD",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-11T07:09:55Z",
-      "updated_at": "2026-12-16T21:04:46Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9592",
       "labels": [
         "Triton/Gluon",
         "run-ci"
@@ -14133,20 +14555,6 @@
       "draft": false
     },
     {
-      "number": 9333,
-      "title": "[HIP] perf(mha_native): replace padded V LDS layout with Gray-code XOR swizzle",
-      "author": "djsaunde",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-06T15:27:49Z",
-      "updated_at": "2026-12-16T19:57:45Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9333",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
-    },
-    {
       "number": 7453,
       "title": "[CK] [MoE] Speed up the a16w16 CK 2-stage MoE: build without scale code, fill stage-2 output atomics, add a K=128 stage-1 tile on gfx950",
       "author": "waqahmed-amd-fi",
@@ -14167,38 +14575,6 @@
       "created_at": "2026-11-10T05:03:22Z",
       "updated_at": "2026-12-16T17:05:44Z",
       "html_url": "https://github.com/ROCm/aiter/pull/7704",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7986,
-      "title": "[Triton/Gluon] [Config] Add gfx1150 grouped GEMM (gmm / ptgmm / nptgmm) config",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-15T12:42:27Z",
-      "updated_at": "2026-12-16T17:04:16Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7986",
-      "labels": [
-        "Triton/Gluon",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7976,
-      "title": "[Triton/Gluon] [Config] Add gfx1150 extend_attention config",
-      "author": "klin-amd",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-15T06:35:12Z",
-      "updated_at": "2026-12-16T17:04:03Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7976",
       "labels": [
         "Triton/Gluon",
         "Config",
@@ -14347,62 +14723,6 @@
       "draft": false
     },
     {
-      "number": 8658,
-      "title": "[FlyDSL] [MoE] [Perf] DeepSeek-V4.1-Flash TP4 A8W4: stage 1 -> stage 2 in one launch for verify steps up to 512 tokens, opt-in exact stage-1 FP8 rule (gfx950)",
-      "author": "amd-pedghazi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T07:11:37Z",
-      "updated_at": "2026-12-16T15:42:44Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8658",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8650,
-      "title": "[FlyDSL] [Perf] Add DeepSeek-V4.1-Flash TP4 A8W4 MoE rows for 512-8192 tokens with the XCD-remap stage 1 on gfx950 (E385, top-7)",
-      "author": "amd-pedghazi",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-25T06:01:00Z",
-      "updated_at": "2026-12-16T15:34:05Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8650",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8271,
-      "title": "[FlyDSL] [Perf] MI308X clamped A16W4 small-M decode",
-      "author": "LiuYinfeng01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-19T06:43:13Z",
-      "updated_at": "2026-12-16T13:37:42Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8271",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9521,
-      "title": "[FlyDSL] [Perf] gfx942 MoE batch-1: 64-channel Gate/Up tile when workgroups are plentiful",
-      "author": "LiuYinfeng01",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-09T12:22:54Z",
-      "updated_at": "2026-12-16T13:37:38Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9521",
-      "labels": [
-        "FlyDSL"
-      ],
-      "draft": false
-    },
-    {
       "number": 4577,
       "title": "[FlyDSL] [Feature] Add the Kimi-K3 KDA per-channel decay gate to GDR decode",
       "author": "waqahmed-amd-fi",
@@ -14458,20 +14778,6 @@
       "draft": false
     },
     {
-      "number": 9764,
-      "title": "[ASM] [Bugfix] gfx950 MLA a8w8 qh16 qseqlen2 ps_page: barrier between the two Q load groups",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-15T11:18:06Z",
-      "updated_at": "2026-12-16T03:55:54Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9764",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
       "number": 9703,
       "title": "[CI] Carry run-ci approval across update branch",
       "author": "gyohuangxin",
@@ -14484,62 +14790,6 @@
         "CI"
       ],
       "draft": true
-    },
-    {
-      "number": 9478,
-      "title": "[ASM] [Bugfix] gfx950 MLA a16w16 qh16: wait for the KV page-index load before the first KV pass",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-08T19:35:37Z",
-      "updated_at": "2026-12-16T02:56:33Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9478",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9372,
-      "title": "[ASM] [Bugfix] Wait for the page-index load before the first KV pass of three gfx942 MLA kernels",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T09:29:46Z",
-      "updated_at": "2026-12-16T02:56:28Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9372",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9340,
-      "title": "[ASM] [Bugfix] Barrier before the KV loads in each stage of asm MLA a16w16 qh64 qseqlen1 decode",
-      "author": "jgong5",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-07T00:07:04Z",
-      "updated_at": "2026-12-16T02:56:23Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9340",
-      "labels": [
-        "ASM"
-      ],
-      "draft": false
-    },
-    {
-      "number": 9022,
-      "title": "[HIP] Add check for has_sink when decide V3 FWD attn eligibility",
-      "author": "ipanfilo",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-01T17:55:26Z",
-      "updated_at": "2026-12-16T02:41:32Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/9022",
-      "labels": [
-        "HIP"
-      ],
-      "draft": false
     },
     {
       "number": 7840,
@@ -16465,18 +16715,6 @@
         "stale"
       ],
       "draft": false
-    },
-    {
-      "number": 7391,
-      "title": " [Triton/Gluon] gfx950 a16w16: Stream-K for compute-bound shapes (draft)",
-      "author": "jamesbowley",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-11-03T10:06:55Z",
-      "updated_at": "2026-12-05T21:02:48Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7391",
-      "labels": [],
-      "draft": true
     },
     {
       "number": 9312,
@@ -20924,6 +21162,97 @@
       "draft": true
     },
     {
+      "number": 10479,
+      "title": "[HIP] [ASM] [Bugfix] Fix an SGPR race and flush LDS before result stores in gfx1250 MLA prefill",
+      "author": "kaiyang-1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-30T08:21:14Z",
+      "updated_at": "2027-01-01T15:20:55Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10479",
+      "labels": [
+        "HIP",
+        "ASM",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10133,
+      "title": "[FlyDSL] [Perf] gemm_a8w8_blockscale: read padded FP8 weight rows in place for five (N, K) on gfx942 (bit-identical on ROCm 10.0)",
+      "author": "kevinwang-gfx9",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-23T03:34:05Z",
+      "updated_at": "2027-01-01T13:54:49Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10133",
+      "labels": [
+        "ci:mi300x",
+        "FlyDSL",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10358,
+      "title": "[HIP] chunk_gated_delta_rule_fwd_h: Repeatability test at 48 value heads, BV 32 and auto BV (for #6920)",
+      "author": "yueliu14",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-28T03:55:23Z",
+      "updated_at": "2026-12-31T23:14:18Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10358",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 9619,
+      "title": "[FlyDSL] [Fix] gfx1250 NVFP4 index kernels: ROCDL attributes in the FlyDSL 0.5.5 spelling",
+      "author": "nsusanto",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-11T16:44:47Z",
+      "updated_at": "2026-12-31T21:27:12Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/9619",
+      "labels": [
+        "FlyDSL",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10441,
+      "title": "[CI] chore(deps): bump peter-evans/create-pull-request from 8.1.4 to 8.1.5 in the github-actions group across 1 directory",
+      "author": "dependabot[bot]",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-29T20:17:29Z",
+      "updated_at": "2026-12-31T20:44:22Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10441",
+      "labels": [
+        "CI",
+        "dependencies",
+        "github_actions"
+      ],
+      "draft": false
+    },
+    {
+      "number": 10436,
+      "title": "[Triton/Gluon] [Bugfix] sparse_mla_dsv4_train: fp32 dots in IEEE precision on gfx942",
+      "author": "vgokhale",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-12-29T14:25:04Z",
+      "updated_at": "2026-12-31T17:34:58Z",
+      "html_url": "https://github.com/ROCm/aiter/pull/10436",
+      "labels": [
+        "ci:triton-300x",
+        "Triton/Gluon",
+        "run-ci"
+      ],
+      "draft": false
+    },
+    {
       "number": 7071,
       "title": "[Triton/Gluon] [Config] Add gfx1150 fused_sigmoid_mul config",
       "author": "klin-amd",
@@ -21878,69 +22207,6 @@
       "labels": [
         "ci:mi300x",
         "ASM",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 8104,
-      "title": "[Config] [MoE] [gfx950] MiMo-V2.6-Pro MXFP4: FlyDSL fused-MoE rows for the EP8 shard",
-      "author": "tkarttunen",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-17T11:45:46Z",
-      "updated_at": "2026-12-29T14:36:14Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/8104",
-      "labels": [
-        "ci:multi-gpu",
-        "Config",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 10412,
-      "title": "[FlyDSL] AOT: list the JIT helpers' ROCM_HOME, HIP_PATH and GPU_ENABLE_WGP_MODE in ENV_NOT_CODE",
-      "author": "junhaha666",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-12-29T06:17:52Z",
-      "updated_at": "2026-12-29T14:21:15Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/10412",
-      "labels": [
-        "FlyDSL",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7668,
-      "title": "[FlyDSL] [gfx1250] mx32 GEMM: software-pipelined K loop, selected by a _pl kernelName suffix",
-      "author": "yhl-amd",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-11-09T15:09:16Z",
-      "updated_at": "2026-12-29T13:57:19Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7668",
-      "labels": [
-        "FlyDSL",
-        "run-ci"
-      ],
-      "draft": false
-    },
-    {
-      "number": 7088,
-      "title": "[Triton/Gluon] [Perf] unified_attention: split KV by actual sequence lengths under CUDA graphs (gfx950, head 64, bf16 Q / fp8 KV)",
-      "author": "yuychang",
-      "state": "closed",
-      "merged": true,
-      "created_at": "2026-10-28T09:27:53Z",
-      "updated_at": "2026-12-29T12:20:34Z",
-      "html_url": "https://github.com/ROCm/aiter/pull/7088",
-      "labels": [
-        "ci:sglang",
-        "ci:atom",
-        "Triton/Gluon",
         "run-ci"
       ],
       "draft": false

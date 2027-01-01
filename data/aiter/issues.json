@@ -1,14 +1,14 @@
 {
-  "collected_at": "2026-12-31T15:52:02Z",
+  "collected_at": "2027-01-01T16:12:06Z",
   "issues": [
     {
-      "number": 10012,
-      "title": "FlashKDA: Triton and gfx1250 K2 routes give NaN with a large incoming state (unguarded fp16 casts)",
-      "author": "whx-sjtu",
+      "number": 10551,
+      "title": "[CI] test_gemm_a16wfp4[True-False-False-True-16-4096-11008] gives NaN on MI35X Triton shard 7 since 2026-12-24",
+      "author": "zufayu",
       "state": "open",
-      "created_at": "2026-12-21T05:06:46Z",
-      "updated_at": "2026-12-31T08:08:35Z",
-      "html_url": "https://github.com/ROCm/aiter/issues/10012",
+      "created_at": "2027-01-01T13:57:03Z",
+      "updated_at": "2027-01-01T13:57:03Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10551",
       "labels": []
     },
     {
@@ -17,11 +17,41 @@
       "author": "github-actions[bot]",
       "state": "open",
       "created_at": "2026-12-04T07:30:28Z",
-      "updated_at": "2026-12-31T07:13:21Z",
+      "updated_at": "2027-01-01T13:37:03Z",
       "html_url": "https://github.com/ROCm/aiter/issues/9218",
       "labels": [
         "triton-nightly"
       ]
+    },
+    {
+      "number": 10012,
+      "title": "FlashKDA: Triton and gfx1250 K2 routes give NaN with a large incoming state (unguarded fp16 casts)",
+      "author": "whx-sjtu",
+      "state": "open",
+      "created_at": "2026-12-21T05:06:46Z",
+      "updated_at": "2027-01-01T04:14:35Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10012",
+      "labels": []
+    },
+    {
+      "number": 10537,
+      "title": "[RFC][FlyDSL][gfx950] BF16 GEMM with FP32 and MXFP8 outputs in one launch (router and latent projection of an MXFP8 MoE layer)",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "created_at": "2027-01-01T03:11:57Z",
+      "updated_at": "2027-01-01T03:11:57Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10537",
+      "labels": []
+    },
+    {
+      "number": 10536,
+      "title": "[RFC][Triton/Gluon][gfx950] Gated DeltaProduct prefill op (n > 1 delta-rule updates per token)",
+      "author": "vorapolsiloai",
+      "state": "open",
+      "created_at": "2027-01-01T03:11:55Z",
+      "updated_at": "2027-01-01T03:11:55Z",
+      "html_url": "https://github.com/ROCm/aiter/issues/10536",
+      "labels": []
     },
     {
       "number": 10401,
