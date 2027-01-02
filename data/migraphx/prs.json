@@ -1,6 +1,23 @@
 {
-  "collected_at": "2027-01-01T16:11:37Z",
+  "collected_at": "2027-01-02T14:54:54Z",
   "prs": [
+    {
+      "number": 5773,
+      "title": "Onnxruntime Weekly Sync 2027-01-01",
+      "author": "github-actions[bot]",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T17:12:03Z",
+      "updated_at": "2027-01-01T17:12:07Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/pull/5773",
+      "labels": [
+        "onnxruntime",
+        "dependencies",
+        "skip bot checks",
+        "automated"
+      ],
+      "draft": false
+    },
     {
       "number": 5772,
       "title": "docs: fix dead ONNX links in super resolution example README",

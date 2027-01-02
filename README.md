@@ -1,21 +1,21 @@
 # Project Dashboard
 
-Auto-updated tracking of AMD GPU ecosystem projects. Last updated: **2027-01-01 16:15 UTC**
+Auto-updated tracking of AMD GPU ecosystem projects. Last updated: **2027-01-02 14:58 UTC**
 
 ## Overview
 
 | Project | Role | Latest Release | Open PRs | Open Issues | Links |
 |---------|------|----------------|----------|-------------|-------|
-| **pytorch** | watch | v2.16.0 | 56 | 58 | [repo](https://github.com/pytorch/pytorch) |
+| **pytorch** | watch | v2.16.0 | 55 | 59 | [repo](https://github.com/pytorch/pytorch) |
 | **jax** | watch | jax-v0.12.2 | 17 | 23 | [repo](https://github.com/jax-ml/jax) |
-| **vllm** | watch | v0.36.0 | 68 | 51 | [repo](https://github.com/vllm-project/vllm) / [fork](https://github.com/sunway513/vllm) |
-| **sglang** | watch | v1.0.1 | 55 | 52 | [repo](https://github.com/sgl-project/sglang) |
+| **vllm** | watch | v0.36.0 | 77 | 48 | [repo](https://github.com/vllm-project/vllm) / [fork](https://github.com/sunway513/vllm) |
+| **sglang** | watch | v1.0.1 | 60 | 54 | [repo](https://github.com/sgl-project/sglang) |
 | **triton** | watch | v3.9.0 | 30 | 30 | [repo](https://github.com/triton-lang/triton) |
-| **migraphx** | dev | rocm-10.2 | 183 | 258 | [repo](https://github.com/ROCm/AMDMIGraphX) |
-| **aiter** | dev | v0.1.34 | 1494 | 495 | [repo](https://github.com/ROCm/aiter) / [fork](https://github.com/sunway513/aiter) |
-| **atom** | dev | v0.1.13 | 722 | 159 | [repo](https://github.com/ROCm/ATOM) / [fork](https://github.com/sunway513/ATOM) |
-| **mori** | dev | v1.2.6.post1 | 160 | 49 | [repo](https://github.com/ROCm/mori) / [fork](https://github.com/sunway513/mori) |
-| **flydsl** | dev | v0.6.0 | 156 | 92 | [repo](https://github.com/ROCm/FlyDSL) / [fork](https://github.com/sunway513/FlyDSL) |
+| **migraphx** | dev | rocm-10.2 | 184 | 259 | [repo](https://github.com/ROCm/AMDMIGraphX) |
+| **aiter** | dev | v0.1.34 | 1504 | 503 | [repo](https://github.com/ROCm/aiter) / [fork](https://github.com/sunway513/aiter) |
+| **atom** | dev | v0.1.13 | 744 | 160 | [repo](https://github.com/ROCm/ATOM) / [fork](https://github.com/sunway513/ATOM) |
+| **mori** | dev | v1.2.6.post1 | 161 | 49 | [repo](https://github.com/ROCm/mori) / [fork](https://github.com/sunway513/mori) |
+| **flydsl** | dev | v0.6.0 | 157 | 92 | [repo](https://github.com/ROCm/FlyDSL) / [fork](https://github.com/sunway513/FlyDSL) |
 | **transformer_engine** | dev | v2.19_rocm | 71 | 11 | [repo](https://github.com/ROCm/TransformerEngine) |
 
 ## Live Dashboard

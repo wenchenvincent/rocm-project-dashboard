@@ -1,10 +1,10 @@
 {
-  "collected_at": "2027-01-01T16:12:53Z",
+  "collected_at": "2027-01-02T14:56:13Z",
   "project": "pytorch",
   "repo": "pytorch/pytorch",
   "pr_velocity": {
     "this_week": {
-      "opened": 17,
+      "opened": 18,
       "merged": 0,
       "closed": 0
     },
@@ -18,8 +18,8 @@
     "stale_prs": 0
   },
   "contributors": {
-    "active_this_week": 45,
-    "total_contributors": 50,
+    "active_this_week": 43,
+    "total_contributors": 48,
     "top_contributors": [
       {
         "author": "atalman",
@@ -34,14 +34,32 @@
         "commits": 0
       },
       {
-        "author": "leimao",
+        "author": "XiaobingSuper",
         "prs_submitted": 3,
-        "prs_merged": 0,
+        "prs_merged": 1,
         "commits": 0
       },
       {
         "author": "anatoliylitv",
         "prs_submitted": 3,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "leimao",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "etaf",
+        "prs_submitted": 2,
+        "prs_merged": 0,
+        "commits": 0
+      },
+      {
+        "author": "warrendeng",
+        "prs_submitted": 2,
         "prs_merged": 0,
         "commits": 0
       },
@@ -58,25 +76,7 @@
         "commits": 0
       },
       {
-        "author": "malfet",
-        "prs_submitted": 2,
-        "prs_merged": 1,
-        "commits": 0
-      },
-      {
-        "author": "amdfaa",
-        "prs_submitted": 2,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "naveenthangudu",
-        "prs_submitted": 1,
-        "prs_merged": 0,
-        "commits": 0
-      },
-      {
-        "author": "alexsamardzic",
+        "author": "li-lizhe",
         "prs_submitted": 1,
         "prs_merged": 0,
         "commits": 0
@@ -85,43 +85,43 @@
     "bus_factor": 1
   },
   "issue_health": {
-    "total_open": 58,
-    "opened_this_week": 37,
-    "closed_this_week": 112,
+    "total_open": 59,
+    "opened_this_week": 41,
+    "closed_this_week": 111,
     "unanswered": 0
   },
   "ci_health": {
     "rocm": {
       "total_runs": 20,
-      "succeeded": 13,
+      "succeeded": 17,
       "failed": 0,
-      "success_rate": 65.0
+      "success_rate": 85.0
     },
     "cuda": {
       "total_runs": 20,
-      "succeeded": 17,
-      "failed": 3,
-      "success_rate": 85.0
+      "succeeded": 19,
+      "failed": 0,
+      "success_rate": 95.0
     }
   },
   "ci_signal_time": {
     "rocm": {
       "sample_size": 20,
-      "median_minutes": 160.7,
-      "p90_minutes": 249.8,
+      "median_minutes": 179.8,
+      "p90_minutes": 267.6,
       "min_minutes": 12.3,
-      "max_minutes": 265.9
+      "max_minutes": 434.4
     },
     "cuda": {
       "sample_size": 20,
-      "median_minutes": 182.1,
-      "p90_minutes": 228.3,
-      "min_minutes": 98.8,
-      "max_minutes": 241.9
+      "median_minutes": 151.3,
+      "p90_minutes": 273.7,
+      "min_minutes": 8.6,
+      "max_minutes": 278.0
     }
   },
   "release_cadence": {
-    "days_since_last": 15.0,
+    "days_since_last": 15.9,
     "avg_interval_days": 40.5,
     "total_releases": 5,
     "latest_tag": "v2.16.0"

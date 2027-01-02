@@ -1,21 +1,21 @@
 {
-  "collected_at": "2027-01-01T16:13:01Z",
+  "collected_at": "2027-01-02T14:56:21Z",
   "project": "migraphx",
   "repo": "ROCm/AMDMIGraphX",
   "pr_velocity": {
     "this_week": {
-      "opened": 11,
+      "opened": 9,
       "merged": 1,
       "closed": 0
     },
     "last_week": {
-      "opened": 19,
+      "opened": 20,
       "merged": 12,
       "closed": 5
     },
     "median_time_to_merge_hours": 166.1,
     "merge_count": 15,
-    "stale_prs": 89
+    "stale_prs": 92
   },
   "contributors": {
     "active_this_week": 10,
@@ -25,7 +25,7 @@
         "author": "klin-amd",
         "prs_submitted": 37,
         "prs_merged": 14,
-        "commits": 15
+        "commits": 14
       },
       {
         "author": "pfultz2",
@@ -37,7 +37,7 @@
         "author": "VishalX",
         "prs_submitted": 14,
         "prs_merged": 13,
-        "commits": 12
+        "commits": 9
       },
       {
         "author": "SanjayAMD",
@@ -49,13 +49,13 @@
         "author": "ppetrovi-amd",
         "prs_submitted": 13,
         "prs_merged": 4,
-        "commits": 3
+        "commits": 2
       },
       {
         "author": "menglcai-amd",
         "prs_submitted": 10,
         "prs_merged": 6,
-        "commits": 6
+        "commits": 5
       },
       {
         "author": "rlegithub",
@@ -67,7 +67,7 @@
         "author": "anilmartha",
         "prs_submitted": 7,
         "prs_merged": 3,
-        "commits": 4
+        "commits": 3
       },
       {
         "author": "GraceWangA",
@@ -79,21 +79,21 @@
         "author": "kazhang2",
         "prs_submitted": 6,
         "prs_merged": 3,
-        "commits": 5
+        "commits": 3
       }
     ],
     "bus_factor": 3
   },
   "issue_health": {
-    "total_open": 258,
-    "opened_this_week": 4,
+    "total_open": 259,
+    "opened_this_week": 5,
     "closed_this_week": 0,
     "unanswered": 131
   },
   "ci_health": null,
   "ci_signal_time": null,
   "release_cadence": {
-    "days_since_last": 35.2,
+    "days_since_last": 36.1,
     "avg_interval_days": 45.7,
     "total_releases": 5,
     "latest_tag": "rocm-10.2"

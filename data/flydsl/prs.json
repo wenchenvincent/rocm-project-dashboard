@@ -1,6 +1,110 @@
 {
-  "collected_at": "2027-01-01T16:12:25Z",
+  "collected_at": "2027-01-02T14:55:45Z",
   "prs": [
+    {
+      "number": 1725,
+      "title": "[DSL][Bugfix] Make `@fx.struct` work with `from __future__ import annotations`",
+      "author": "menglcai-amd",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T20:20:33Z",
+      "updated_at": "2027-01-02T12:24:20Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1725",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1703,
+      "title": "[Bugfix] Declare ~{scc} clobber on inline M0 increment in fp4_gemm_4wave",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T17:12:11Z",
+      "updated_at": "2027-01-02T06:34:11Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1703",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1701,
+      "title": "[Bugfix] Declare ~{scc} clobber on gfx950 FlashAttention stagger barrier",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T17:03:18Z",
+      "updated_at": "2027-01-02T06:34:10Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1701",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1700,
+      "title": "[Bugfix] Fix gfx950 s_waitcnt encoding and prologue DMA ordering in preshuffle GEMM",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T16:33:09Z",
+      "updated_at": "2027-01-02T06:34:10Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1700",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1699,
+      "title": "[Bugfix] Allocate custom all-reduce CUDA-graph pointer arrays outside the capture pool",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T16:09:33Z",
+      "updated_at": "2027-01-02T06:34:10Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1699",
+      "labels": [
+        "kernels"
+      ],
+      "draft": false
+    },
+    {
+      "number": 1704,
+      "title": "[Kernel] Add input_layout/output_layout support to FP8 implicit conv",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T18:18:17Z",
+      "updated_at": "2027-01-02T06:28:23Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1704",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1705,
+      "title": "[Kernel] Add multi-GPU fused AllReduce + Residual + RMSNorm kernel",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-12-31T18:54:13Z",
+      "updated_at": "2027-01-02T06:23:57Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1705",
+      "labels": [],
+      "draft": false
+    },
+    {
+      "number": 1724,
+      "title": "[Kernel] Add channels-last and channels-first GroupNorm (+ fused SiLU) kernel",
+      "author": "abhiksark",
+      "state": "open",
+      "merged": false,
+      "created_at": "2027-01-01T03:22:39Z",
+      "updated_at": "2027-01-02T06:19:30Z",
+      "html_url": "https://github.com/ROCm/FlyDSL/pull/1724",
+      "labels": [],
+      "draft": false
+    },
     {
       "number": 1718,
       "title": "[Test][Bugfix] Dispatch genuine FP8 FlashAttention path on standalone --dtype fp8 CLI",
@@ -13,30 +117,6 @@
       "labels": [
         "kernels"
       ],
-      "draft": false
-    },
-    {
-      "number": 1705,
-      "title": "[Kernel] Add multi-GPU fused AllReduce + Residual + RMSNorm kernel",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T18:54:13Z",
-      "updated_at": "2027-01-01T04:28:30Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1705",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1724,
-      "title": "[Kernel] Add channels-last and channels-first GroupNorm (+ fused SiLU) kernel",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2027-01-01T03:22:39Z",
-      "updated_at": "2027-01-01T03:22:41Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1724",
-      "labels": [],
       "draft": false
     },
     {
@@ -204,30 +284,6 @@
       "draft": false
     },
     {
-      "number": 1704,
-      "title": "[Kernel] Add input_layout/output_layout support to FP8 implicit conv",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T18:18:17Z",
-      "updated_at": "2026-12-31T18:18:19Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1704",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1703,
-      "title": "[Bugfix] Declare ~{scc} clobber on inline M0 increment in fp4_gemm_4wave",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T17:12:11Z",
-      "updated_at": "2026-12-31T17:12:13Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1703",
-      "labels": [],
-      "draft": false
-    },
-    {
       "number": 1702,
       "title": "[Bugfix] Reject LLVM option type mismatches instead of crashing",
       "author": "Peter9606",
@@ -236,42 +292,6 @@
       "created_at": "2026-12-31T17:04:55Z",
       "updated_at": "2026-12-31T17:04:56Z",
       "html_url": "https://github.com/ROCm/FlyDSL/pull/1702",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1701,
-      "title": "[Bugfix] Declare ~{scc} clobber on gfx950 FlashAttention stagger barrier",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T17:03:18Z",
-      "updated_at": "2026-12-31T17:03:20Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1701",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1700,
-      "title": "[Bugfix] Fix gfx950 s_waitcnt encoding and prologue DMA ordering in preshuffle GEMM",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T16:33:09Z",
-      "updated_at": "2026-12-31T16:36:21Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1700",
-      "labels": [],
-      "draft": false
-    },
-    {
-      "number": 1699,
-      "title": "[Bugfix] Allocate custom all-reduce CUDA-graph pointer arrays outside the capture pool",
-      "author": "abhiksark",
-      "state": "open",
-      "merged": false,
-      "created_at": "2026-12-31T16:09:33Z",
-      "updated_at": "2026-12-31T16:09:34Z",
-      "html_url": "https://github.com/ROCm/FlyDSL/pull/1699",
       "labels": [],
       "draft": false
     },

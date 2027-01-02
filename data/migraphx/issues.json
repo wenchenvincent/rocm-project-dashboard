@@ -1,6 +1,16 @@
 {
-  "collected_at": "2027-01-01T16:11:40Z",
+  "collected_at": "2027-01-02T14:54:58Z",
   "issues": [
+    {
+      "number": 5774,
+      "title": "[MIGraphX][ONNX] MultiHeadAttention parser rejects empty optional attention_bias (attention_bias must be 4D shape); decoder dynamic KV-cache shapes",
+      "author": "soulafein83",
+      "state": "open",
+      "created_at": "2027-01-01T19:34:51Z",
+      "updated_at": "2027-01-01T19:34:51Z",
+      "html_url": "https://github.com/ROCm/AMDMIGraphX/issues/5774",
+      "labels": []
+    },
     {
       "number": 5771,
       "title": "schedule pass takes minutes when instruction weights overflow size_t",

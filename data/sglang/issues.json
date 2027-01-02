@@ -1,27 +1,129 @@
 {
-  "collected_at": "2027-01-01T16:11:32Z",
+  "collected_at": "2027-01-02T14:54:50Z",
   "issues": [
-    {
-      "number": 17050,
-      "title": "[Tracking] CI Test Failures and Fixes",
-      "author": "alisonshao",
-      "state": "open",
-      "created_at": "2026-01-14T01:49:31Z",
-      "updated_at": "2027-01-01T16:10:25Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
-      "labels": []
-    },
     {
       "number": 45847,
       "title": "[Failure Tracker] PR Test (AMD)",
       "author": "bingxche",
       "state": "open",
       "created_at": "2026-10-22T16:44:47Z",
-      "updated_at": "2027-01-01T15:37:53Z",
+      "updated_at": "2027-01-02T14:42:44Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/45847",
       "labels": [
         "ci-failure-tracker"
       ]
+    },
+    {
+      "number": 17050,
+      "title": "[Tracking] CI Test Failures and Fixes",
+      "author": "alisonshao",
+      "state": "open",
+      "created_at": "2026-01-14T01:49:31Z",
+      "updated_at": "2027-01-02T14:28:42Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/17050",
+      "labels": []
+    },
+    {
+      "number": 64151,
+      "title": "[Bug] sgl_kernel.fused_qk_norm_rope crashes the host with SIGFPE on the CUDA build (only reached on HIP via sglang, but the exported op is callable by anyone)",
+      "author": "qingmengmeng",
+      "state": "open",
+      "created_at": "2027-01-02T11:03:55Z",
+      "updated_at": "2027-01-02T11:03:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/64151",
+      "labels": []
+    },
+    {
+      "number": 59235,
+      "title": "[RFC] Partitioned unified-memory devices: quota detection and weight-aware KV sizing (follow-up to #47655)",
+      "author": "Woody-Hu",
+      "state": "open",
+      "created_at": "2026-12-18T01:26:36Z",
+      "updated_at": "2027-01-02T09:11:36Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/59235",
+      "labels": []
+    },
+    {
+      "number": 63964,
+      "title": "[Perf] sgl-router: Replace O(N^2) full-shard rescan in HashTree::evict_lru with O(N + K log L) global min-heap (162.9x faster at 50k nodes)",
+      "author": "thecharge",
+      "state": "open",
+      "created_at": "2027-01-01T19:36:08Z",
+      "updated_at": "2027-01-02T06:34:24Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/63964",
+      "labels": []
+    },
+    {
+      "number": 39499,
+      "title": "[Roadmap] SGLang dLLM Serving",
+      "author": "rwang5203",
+      "state": "open",
+      "created_at": "2026-09-15T01:21:47Z",
+      "updated_at": "2027-01-02T05:39:25Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
+      "labels": []
+    },
+    {
+      "number": 43098,
+      "title": "Agentic Cache Scheduling System Roadmap (Q4)",
+      "author": "hzh0425",
+      "state": "open",
+      "created_at": "2026-10-08T11:44:11Z",
+      "updated_at": "2027-01-02T02:59:25Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/43098",
+      "labels": []
+    },
+    {
+      "number": 55394,
+      "title": "sglang: no pip path for RDNA iGPU (gfx1151) \u2014 torch pin gap + CDNA-only srt_hip extras",
+      "author": "bobwei192-star",
+      "state": "open",
+      "created_at": "2026-12-04T16:22:42Z",
+      "updated_at": "2027-01-02T01:10:17Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/55394",
+      "labels": []
+    },
+    {
+      "number": 64002,
+      "title": "[Perf] gemma3: Gemma3Attention.forward_native runs unfused strided Q/K norm and RoPE",
+      "author": "VitalyAnkh",
+      "state": "open",
+      "created_at": "2027-01-02T00:05:55Z",
+      "updated_at": "2027-01-02T00:05:55Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/64002",
+      "labels": []
+    },
+    {
+      "number": 63987,
+      "title": "[Bug] can_use_fused_qk_complex_rope blocks SM80-SM89 via props.major >= 9",
+      "author": "VitalyAnkh",
+      "state": "open",
+      "created_at": "2027-01-01T22:07:08Z",
+      "updated_at": "2027-01-01T22:07:08Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/63987",
+      "labels": []
+    },
+    {
+      "number": 62349,
+      "title": "[RFC] Converged Model Loading Interface (Raw, Snapshot, VMM, and Live Updates)",
+      "author": "b8zhong",
+      "state": "open",
+      "created_at": "2026-12-28T04:56:34Z",
+      "updated_at": "2027-01-01T21:04:35Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/62349",
+      "labels": [
+        "RFC"
+      ]
+    },
+    {
+      "number": 63951,
+      "title": "[Bug] Live NGRAM corpus loading blocks the tokenizer event loop for seconds before scheduler dispatch",
+      "author": "yihong-w",
+      "state": "open",
+      "created_at": "2027-01-01T17:23:27Z",
+      "updated_at": "2027-01-01T20:01:15Z",
+      "html_url": "https://github.com/sgl-project/sglang/issues/63951",
+      "labels": []
     },
     {
       "number": 50395,
@@ -31,26 +133,6 @@
       "created_at": "2026-11-13T23:07:09Z",
       "updated_at": "2027-01-01T09:28:57Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50395",
-      "labels": []
-    },
-    {
-      "number": 59235,
-      "title": "[RFC] Partitioned unified-memory devices: quota detection and weight-aware KV sizing (follow-up to #47655)",
-      "author": "Woody-Hu",
-      "state": "open",
-      "created_at": "2026-12-18T01:26:36Z",
-      "updated_at": "2027-01-01T03:30:27Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59235",
-      "labels": []
-    },
-    {
-      "number": 39499,
-      "title": "[Roadmap] SGLang dLLM Serving",
-      "author": "rwang5203",
-      "state": "open",
-      "created_at": "2026-09-15T01:21:47Z",
-      "updated_at": "2026-12-31T21:10:32Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/39499",
       "labels": []
     },
     {
@@ -84,18 +166,6 @@
       "labels": []
     },
     {
-      "number": 62349,
-      "title": "[RFC] Converged Model Loading Interface (Raw, Snapshot, VMM, and Live Updates)",
-      "author": "b8zhong",
-      "state": "open",
-      "created_at": "2026-12-28T04:56:34Z",
-      "updated_at": "2026-12-31T08:33:16Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/62349",
-      "labels": [
-        "RFC"
-      ]
-    },
-    {
       "number": 49944,
       "title": "[Tracking] Unified Memory Roadmap",
       "author": "ch-wan",
@@ -113,16 +183,6 @@
       "created_at": "2026-12-30T10:43:16Z",
       "updated_at": "2026-12-30T14:45:03Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/63235",
-      "labels": []
-    },
-    {
-      "number": 43098,
-      "title": "Agentic Cache Scheduling System Roadmap (Q4)",
-      "author": "hzh0425",
-      "state": "open",
-      "created_at": "2026-10-08T11:44:11Z",
-      "updated_at": "2026-12-30T06:19:06Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/43098",
       "labels": []
     },
     {
@@ -321,16 +381,6 @@
       "labels": []
     },
     {
-      "number": 58450,
-      "title": "[Bug] UnifiedRadixCache.release_host_resources() destroys host pools without waiting for _fenced_write_acks",
-      "author": "Niezehua",
-      "state": "open",
-      "created_at": "2026-12-15T13:26:19Z",
-      "updated_at": "2026-12-24T08:20:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/58450",
-      "labels": []
-    },
-    {
       "number": 21302,
       "title": "[AITER-Upgrade] PR readiness",
       "author": "HaiShaw",
@@ -398,16 +448,6 @@
       "created_at": "2026-11-13T06:02:06Z",
       "updated_at": "2026-12-22T11:23:32Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/50241",
-      "labels": []
-    },
-    {
-      "number": 59982,
-      "title": "[Performance] SM89 cuBLASLt disables Split-K for BF16 small-(M, N) GEMMs (2 <= M <= 16, M*N < 512), causing 5.5x slowdown on GDN in_proj_ba under speculative decoding",
-      "author": "sm-consulting",
-      "state": "open",
-      "created_at": "2026-12-21T00:30:55Z",
-      "updated_at": "2026-12-22T10:39:42Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59982",
       "labels": []
     },
     {
@@ -508,26 +548,6 @@
       "created_at": "2026-10-28T00:39:48Z",
       "updated_at": "2026-12-20T02:50:20Z",
       "html_url": "https://github.com/sgl-project/sglang/issues/46900",
-      "labels": []
-    },
-    {
-      "number": 59387,
-      "title": "[RFC] Add HostShmAllreduce fallback for non-XGMI / non-P2P PCIe multi-GPU (RDNA3/RDNA4 gfx1100/gfx1201 & consumer CUDA)",
-      "author": "znwang-gpu",
-      "state": "open",
-      "created_at": "2026-12-18T11:08:26Z",
-      "updated_at": "2026-12-20T02:50:16Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59387",
-      "labels": []
-    },
-    {
-      "number": 59710,
-      "title": "PagedTokenToKVPoolAllocator's decode accounting assumes page_size > 1, and only the SWA allocator enforces it",
-      "author": "DsThakurRawat",
-      "state": "open",
-      "created_at": "2026-12-19T18:29:49Z",
-      "updated_at": "2026-12-19T18:29:49Z",
-      "html_url": "https://github.com/sgl-project/sglang/issues/59710",
       "labels": []
     }
   ]

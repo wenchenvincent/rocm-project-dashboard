@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T16:12:52Z",
+  "collected_at": "2027-01-02T14:56:12Z",
   "source": "automated",
   "rocm": {
     "workflow_name": "TransformerEngine CI",
